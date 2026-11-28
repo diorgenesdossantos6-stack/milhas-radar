@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T18:34:30.958Z",
+  "atualizadoEm": "2026-11-28T18:44:34.770Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -622,6 +622,30 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "accor all|27|clube|2026-12-01",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Accor ALL",
+      "origens": [],
+      "percentual": 27,
+      "ate": "2026-12-01T18:40:12.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 16,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Black Friday ALL Signature XP: planos oferecem até 90 mil pontos Reward e até 27% off",
+      "publicado": "2026-11-28T18:40:12.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/black-friday-all-signature-xp-planos-oferecem-ate-90-mil-pontos-reward-e-ate-27-off/",
+          "titulo": "Black Friday ALL Signature XP: planos oferecem até 90 mil pontos Reward e até 27% off",
+          "publicado": "2026-11-28T18:40:12.000Z"
+        }
+      ]
     },
     {
       "id": "azul fidelidade|25|pontos_dinheiro|2026-11-30",
@@ -2481,18 +2505,19 @@
     },
     "Accor ALL": {
       "maxPercentual": 50,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-11-23",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-28"
       ],
-      "ultimaEm": "2026-11-27T11:00:21.000Z",
-      "mediaPercentual": 45,
+      "ultimaEm": "2026-11-28T18:40:12.000Z",
+      "mediaPercentual": 39,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-11-27"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-11-28"
       }
     },
     "Itau -> Latam Pass": {
