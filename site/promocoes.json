@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T19:14:31.609Z",
+  "atualizadoEm": "2026-11-28T19:24:29.208Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -1497,6 +1497,22 @@
   ],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
+      "titulo": "Califórnia! Passagens aéreas para Los Angeles a partir de 42 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-28T19:19:35.000Z",
+      "ate": "2026-12-01T19:19:35.000Z",
+      "dinheiro": null,
+      "milhas": 42000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Los Angeles",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-friday-chile-nov26",
       "titulo": "Chile! Latam Pass tem voos para Santiago a partir de 21 mil milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-friday-chile-nov26",
@@ -1876,22 +1892,6 @@
       "destino": null,
       "idaEVolta": false,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-latam-bf-nov26",
-      "titulo": "África do Sul! Latam tem voos diretos de São Paulo para Joanesburgo por 47 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-latam-bf-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-26T23:17:37.000Z",
-      "ate": "2026-11-29T23:17:37.000Z",
-      "dinheiro": null,
-      "milhas": 47000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Joanesburgo",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],

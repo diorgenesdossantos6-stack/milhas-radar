@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T19:14:31.609Z",
+  "atualizadoEm": "2026-11-28T19:24:29.208Z",
   "totalAtivas": 68,
   "totalCampanhasAtivas": 35,
   "combinacoes": [
@@ -161,6 +161,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
+      "titulo": "Califórnia! Passagens aéreas para Los Angeles a partir de 42 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-28T19:19:35.000Z",
+      "ate": "2026-12-01T19:19:35.000Z",
+      "dinheiro": null,
+      "milhas": 42000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Los Angeles",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-friday-chile-nov26",
       "titulo": "Chile! Latam Pass tem voos para Santiago a partir de 21 mil milhas o trecho",
@@ -541,22 +557,6 @@
       "destino": null,
       "idaEVolta": false,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-latam-bf-nov26",
-      "titulo": "África do Sul! Latam tem voos diretos de São Paulo para Joanesburgo por 47 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-latam-bf-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-26T23:17:37.000Z",
-      "ate": "2026-11-29T23:17:37.000Z",
-      "dinheiro": null,
-      "milhas": 47000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Joanesburgo",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],
@@ -2657,6 +2657,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
+      "titulo": "Califórnia! Passagens aéreas para Los Angeles a partir de 42 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-11-28T19:19:35.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 42000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Los Angeles",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-01T19:19:35.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Baixaram os preços das passagens aéreas para os Estados Unidos! Encontramos voos na Mega Promo da Latam para Los Angeles, na Califórnia, a partir de 42.342 milhas Latam Pass o trecho + taxas aeroportuárias. O menor preço é com saída do Rio de Janeiro, mas também há bons valores saindo de São Paulo, para viajar… O post Califórnia! Passagens aéreas para Los Angeles a partir de 42 mil milhas o trecho",
+      "coletadoEm": "2026-11-28T19:24:29.208Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/black-friday-all-signature-xp-planos-oferecem-ate-90-mil-pontos-reward-e-ate-27-off",
       "titulo": "Black Friday ALL Signature XP: planos oferecem até 90 mil pontos Reward e até 27% off",
