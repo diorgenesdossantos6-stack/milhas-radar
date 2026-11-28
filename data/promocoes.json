@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-28T20:34:34.741Z",
+  "atualizadoEm": "2026-11-28T20:44:29.845Z",
   "totalAtivas": 67,
   "totalCampanhasAtivas": 34,
   "combinacoes": [
@@ -161,6 +161,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas",
+      "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-11-28T20:40:23.000Z",
+      "ate": "2026-12-01T20:40:23.000Z",
+      "dinheiro": null,
+      "milhas": 75000,
+      "programa": "Smiles",
+      "origem": "Smiles Tem",
+      "destino": "Miami",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 21 mil milhas Smiles + taxas",
@@ -539,22 +556,6 @@
       "programa": "Smiles",
       "origem": null,
       "destino": "Salvador",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-lim-latam-bf-nov26",
-      "titulo": "Mega Promo Latam Pass tem voos para Lima por 28 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-lim-latam-bf-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-27T12:04:07.000Z",
-      "ate": "2026-11-30T12:04:07.000Z",
-      "dinheiro": null,
-      "milhas": 28000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Lima",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
@@ -2624,6 +2625,41 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas",
+      "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-11-28T20:40:23.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "AAdvantage"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 75000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Miami",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-01T20:40:23.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Miami (MIA) a partir de 75.100 milhas Smiles + taxas por trecho, com voos operados pela American Airlines. O post Smiles tem passagens para Miami a partir de 75 mil milhas + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-11-28T20:44:29.845Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 21 mil milhas Smiles + taxas",
