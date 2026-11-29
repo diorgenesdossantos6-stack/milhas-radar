@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-11-29T15:04:29.693Z",
-  "totalAtivas": 64,
+  "atualizadoEm": "2026-11-29T15:14:33.497Z",
+  "totalAtivas": 65,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
     {
@@ -1562,9 +1562,15 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Economize no hotel! Assine o ALL Signature com até 40% OFF – o maior desconto do ano!",
+      "titulo": "Ainda dá tempo: assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
       "publicado": "2026-11-23T12:00:34.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ainda-da-tempo-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
+          "titulo": "Ainda dá tempo: assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
+          "publicado": "2026-11-29T15:00:39.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/all-signature-40-off-cupom-bf-nov26.html",
@@ -2498,6 +2504,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ainda-da-tempo-assine-all-signature-ate-40-porcento-off-black-friday-all-accor",
+      "titulo": "Ainda dá tempo: assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
+      "link": "https://pontospravoar.com/ainda-da-tempo-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-11-29T15:00:39.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": 40,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-02T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Ainda dá tempo de aproveitar a Black Friday do ALL Accor! Até o dia 2 de dezembro, é possível garantir sua assinatura do ALL Signature com até 40% de desconto, maior desconto oferecido neste ano. Ficou interessado? Confira os detalhes desta oferta abaixo. Assine o ALL Signature com até 40% desconto Nesta oferta, os associados ALL…",
+      "coletadoEm": "2026-11-29T15:14:33.497Z",
+      "nota": 24
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass",
       "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
