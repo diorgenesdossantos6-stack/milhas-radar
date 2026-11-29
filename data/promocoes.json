@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T07:54:31.927Z",
+  "atualizadoEm": "2026-11-29T08:04:31.576Z",
   "totalAtivas": 66,
   "totalCampanhasAtivas": 33,
   "combinacoes": [
@@ -1461,8 +1461,9 @@
       "teto": 60,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
-        "texto": "costuma repetir a cada 60 dias"
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
@@ -1764,8 +1765,9 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
-        "texto": "costuma repetir a cada 60 dias"
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
@@ -1810,8 +1812,9 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
-        "texto": "costuma repetir a cada 60 dias"
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
@@ -1907,8 +1910,9 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
-        "texto": "costuma repetir a cada 60 dias"
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
