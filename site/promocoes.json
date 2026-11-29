@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T11:34:32.243Z",
+  "atualizadoEm": "2026-11-29T11:44:31.876Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -505,47 +505,6 @@
       "motivo": "milheiro a R$ 0,46 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "latam pass|15|transferencia_bonificada|2026-11-29",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 15,
-      "ate": "2026-11-29T11:40:21.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 19,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Gere euro a partir de R$ 3,85 ao transferir milhas LATAM Pass para o ALL Accor",
-      "publicado": "2026-11-26T11:40:21.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/gere-euro-a-partir-de-r-385-ao-transferir-milhas-latam-pass-para-o-all-accor/",
-          "titulo": "Gere euro a partir de R$ 3,85 ao transferir milhas LATAM Pass para o ALL Accor",
-          "publicado": "2026-11-26T11:40:21.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 40%",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
-      }
     },
     {
       "id": "livelo|30|clube|2026-11-30",
