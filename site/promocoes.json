@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T11:54:29.893Z",
+  "atualizadoEm": "2026-11-29T12:04:33.914Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -370,13 +370,19 @@
       "percentual": 25,
       "ate": "2026-11-29T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 25,
+      "nota": 30,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
       "titulo": "LATAM Pass oferece 25% de bônus nas transferências",
       "publicado": "2026-11-25T14:16:42.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
+          "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
+          "publicado": "2026-11-29T12:00:01.000Z"
+        },
         {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/latam-pass-oferece-25-de-bonus-nas-transferencias-6/",
@@ -1066,6 +1072,39 @@
       "teto": null
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-11-29",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-11-29T19:30:12.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 14,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
+      "publicado": "2026-11-26T19:30:12.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-14-pontos-por-real-gasto-no-magalu-9/",
+          "titulo": "Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
+          "publicado": "2026-11-26T19:30:12.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|acumulo|2026-11-30",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1141,45 +1180,6 @@
         "min": 21,
         "max": 21,
         "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-11-29",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-11-29T19:30:12.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 18,
-        "loja": "Netshoes"
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
-      "publicado": "2026-11-26T12:00:53.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-14-pontos-por-real-gasto-no-magalu-9/",
-          "titulo": "Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
-          "publicado": "2026-11-26T19:30:12.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-friday-azul-fidelidade-oferece-ate-18-pontos-real-netshoes/",
-          "titulo": "Azul Friday! Azul Fidelidade oferece até 18 pontos por real na Netshoes",
-          "publicado": "2026-11-26T12:00:53.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
