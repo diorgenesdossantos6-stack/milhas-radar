@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T20:04:29.827Z",
+  "atualizadoEm": "2026-11-29T20:14:30.314Z",
   "totalAtivas": 64,
   "totalCampanhasAtivas": 30,
   "combinacoes": [
@@ -121,6 +121,28 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 14.435 milhas LATAM Pass + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas/",
+      "fonte": "companhia",
+      "publicado": "2026-11-29T20:00:43.000Z",
+      "ate": "2026-11-29T23:59:00.000Z",
+      "dinheiro": null,
+      "milhas": 14435,
+      "programa": "Latam Pass",
+      "origem": "RIO",
+      "destino": "Montevidéu",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "RIO",
+      "iataDestino": "MVD",
+      "data": "2027-02-25",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
       "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
@@ -502,23 +524,6 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-52-393-milhas-latam-pass-taxas-o-trecho",
-      "titulo": "Voe para Amsterdam a partir de 52.393 milhas LATAM Pass + taxas o trecho",
-      "link": "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-52-393-milhas-latam-pass-taxas-o-trecho/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-27T16:59:21.000Z",
-      "ate": "2026-11-30T16:59:21.000Z",
-      "dinheiro": null,
-      "milhas": 52393,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Amsterdam",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -2434,6 +2439,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 14.435 milhas LATAM Pass + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-11-29T20:00:43.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 14435,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Que tal aproveitar as últimas horas da LATAM Friday para garantir próxima viagem internacional usando milhas LATAM Pass? Na edição do alerta de passagens PPV deste domingo, trouxemos sugestões de passagens para diferentes destinos a partir de 14 mil milhas + taxas. Vamos aos detalhes! Passagens internacionais com milhas LATAM Pass Para garantir as suas passagens…",
+      "coletadoEm": "2026-11-29T20:14:30.314Z",
+      "nota": 5
+    },
     {
       "id": "pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass",
       "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
