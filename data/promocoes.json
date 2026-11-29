@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-28T23:54:30.030Z",
-  "totalAtivas": 67,
-  "totalCampanhasAtivas": 34,
+  "atualizadoEm": "2026-11-29T00:04:31.150Z",
+  "totalAtivas": 66,
+  "totalCampanhasAtivas": 33,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -2145,38 +2145,6 @@
       "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "livelo|6|compra_pontos|2026-11-28",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 6,
-      "ate": "2026-11-28T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 9,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Assine o Clube Livelo e turbine seu acúmulo no Festival de Pontos",
-      "publicado": "2026-11-28T11:00:13.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/assine-o-clube-livelo-e-turbine-seu-acumulo-no-festival-de-pontos-2/",
-          "titulo": "Assine o Clube Livelo e turbine seu acúmulo no Festival de Pontos",
-          "publicado": "2026-11-28T11:00:13.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "livelo|6|compra_pontos|2026-11-30",
