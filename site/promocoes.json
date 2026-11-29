@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T09:54:32.668Z",
+  "atualizadoEm": "2026-11-29T10:04:30.329Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -872,6 +872,36 @@
       "motivo": "sai mais caro do que a referência de mercado",
       "baseVeredito": "cotacao",
       "teto": null
+    },
+    {
+      "id": "smiles|x|clube|2026-12-02",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-02T10:00:00.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ressaca de Black Friday: 35 oportunidades de cartões de crédito com bônus e muito mais para aproveitar hoje!",
+      "publicado": "2026-11-29T10:00:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/resumo-ofertas-29nov26.html",
+          "titulo": "Ressaca de Black Friday: 35 oportunidades de cartões de crédito com bônus e muito mais para aproveitar hoje!",
+          "publicado": "2026-11-29T10:00:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-11-30",

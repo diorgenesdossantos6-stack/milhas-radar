@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-29T09:54:32.668Z",
-  "totalAtivas": 66,
-  "totalCampanhasAtivas": 33,
+  "atualizadoEm": "2026-11-29T10:04:30.329Z",
+  "totalAtivas": 67,
+  "totalCampanhasAtivas": 34,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -2194,6 +2194,36 @@
       "teto": null
     },
     {
+      "id": "smiles|x|clube|2026-12-02",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-02T10:00:00.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ressaca de Black Friday: 35 oportunidades de cartões de crédito com bônus e muito mais para aproveitar hoje!",
+      "publicado": "2026-11-29T10:00:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/resumo-ofertas-29nov26.html",
+          "titulo": "Ressaca de Black Friday: 35 oportunidades de cartões de crédito com bônus e muito mais para aproveitar hoje!",
+          "publicado": "2026-11-29T10:00:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-11-30",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2597,6 +2627,32 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/resumo-ofertas-29nov26.html",
+      "titulo": "Ressaca de Black Friday: 35 oportunidades de cartões de crédito com bônus e muito mais para aproveitar hoje!",
+      "link": "https://www.melhorescartoes.com.br/resumo-ofertas-29nov26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-11-29T10:00:00.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "Latam Pass"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-02T10:00:00.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Black Friday passou, mas ainda tem oferta boa neste fim de semana! Dá pra turbinar seu saldo na Smiles e no Latam Pass, pedir um cartão com bônus de boas-vindas ou assinar um clube de pontos com condições especiais. E, se você já está de olho na próxima viagem, tem voos a partir de… O post Ressaca de Black Friday: 35 oportunidades de cartões de crédito com bônus e muito mais para aproveitar hoje",
+      "coletadoEm": "2026-11-29T10:04:30.329Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas",
       "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
