@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-11-29T16:54:34.654Z",
+  "atualizadoEm": "2026-11-29T17:04:33.501Z",
   "lidoEm": "2026-11-29T16:54:34.654Z",
   "fonte": "https://www.livelo.com.br/ofertas",
-  "ok": true,
+  "ok": false,
   "total": 92,
   "emCampanha": 92,
   "parceiros": [
@@ -1622,5 +1622,6 @@
       "ate": "2026-11-30T02:59:59.000Z",
       "regras": "Campanha válida de 27 a 29/11/2026. Ganhe 51 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 50 pontos por real demais clientes. Quantidade de pontos Livelo considerando valor gasto somente na primeira parcela do consórcio e do plano. Consulte o regulamento."
     }
-  ]
+  ],
+  "erro": "HTTP 403"
 }
