@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T16:04:31.265Z",
+  "atualizadoEm": "2026-11-29T16:14:29.993Z",
   "totalAtivas": 65,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
@@ -121,6 +121,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
+      "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
+      "link": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-11-29T16:00:04.000Z",
+      "ate": "2026-12-02T16:00:04.000Z",
+      "dinheiro": null,
+      "milhas": 3400,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas",
       "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
@@ -503,22 +519,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-gol-salvador-nov26",
-      "titulo": "Bahia bom demais! Voos da Gol para Salvador a partir de 7 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-salvador-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-27T16:23:03.000Z",
-      "ate": "2026-11-30T16:23:03.000Z",
-      "dinheiro": null,
-      "milhas": 7000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Salvador",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2504,6 +2504,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
+      "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
+      "link": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-11-29T16:00:04.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3400,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-02T16:00:04.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Segue valendo a Orange Friday da Smiles! No alerta de passagens PPV de hoje, nossa equipe selecionou diversas oportunidades de voos nacionais a partir de apenas 3.400 milhas Smiles, mais taxas. Aproveite as ofertas de Black Friday para planejar sua próxima viagem pelo Brasil. Confira os destinos, trechos e datas disponíveis e garanta suas passagens…",
+      "coletadoEm": "2026-11-29T16:14:29.993Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/ainda-da-tempo-assine-all-signature-ate-40-porcento-off-black-friday-all-accor",
       "titulo": "Ainda dá tempo: assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
