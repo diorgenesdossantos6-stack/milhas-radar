@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-29T20:44:30.602Z",
+  "atualizadoEm": "2026-11-29T20:54:30.914Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -291,6 +291,30 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "aadvantage|50|compra_pontos|2026-12-02",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "AAdvantage",
+      "origens": [],
+      "percentual": 50,
+      "ate": "2026-12-02T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 40,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
+      "publicado": "2026-11-29T20:44:34.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/compre-milhas-aadvantage-com-ate-50-desconto/",
+          "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
+          "publicado": "2026-11-29T20:44:34.000Z"
+        }
+      ]
     },
     {
       "id": "latam pass|50|clube|2026-12-31",
@@ -956,41 +980,6 @@
       "motivo": "milheiro a R$ 21,60 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "livelo|x|acumulo|2026-11-29",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-11-29T20:50:20.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 10,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Segue valendo a oferta da Livelo de até 10 pontos por real gasto na compra de um combo McDonald's",
-      "publicado": "2026-11-26T20:50:20.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/segue-valendo-oferta-livelo-ate-10-pontos-real-gasto-compra-combo-mcdonalds/",
-          "titulo": "Segue valendo a oferta da Livelo de até 10 pontos por real gasto na compra de um combo McDonald's",
-          "publicado": "2026-11-26T20:50:20.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "smiles|x|clube|2026-12-10",
@@ -2332,6 +2321,21 @@
         "campanhas": 2,
         "faltam": 3,
         "ultima": "2026-11-20"
+      }
+    },
+    "AAdvantage": {
+      "maxPercentual": 50,
+      "campanhas": 1,
+      "inicios": [
+        "2026-11-29"
+      ],
+      "ultimaEm": "2026-11-29T20:44:34.000Z",
+      "mediaPercentual": 50,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-11-29"
       }
     },
     "C6 Bank -> Latam Pass": {
