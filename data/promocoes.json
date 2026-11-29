@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-11-29T17:54:31.825Z",
-  "totalAtivas": 65,
+  "atualizadoEm": "2026-11-29T18:04:30.478Z",
+  "totalAtivas": 66,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
     {
@@ -1664,6 +1664,12 @@
       "publicado": "2026-11-25T14:16:42.000Z",
       "fontes": [
         {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
+          "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
+          "publicado": "2026-11-29T18:00:33.000Z"
+        },
+        {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
           "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
@@ -2504,6 +2510,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass",
+      "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
+      "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-11-29T18:00:33.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": 25,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Pensando em transferir seus pontos? Essas são as últimas horas para aproveitar a promoção do LATAM Pass, oferecendo 25% de bônus na transferência de parceiros selecionados. Além disso, novos clientes podem receber 1.000 milhas extras. Vamos aos detalhes! LATAM Pass e parceiros selecionados A bonificação está estruturada da seguinte forma: 25% de milhas extras – todos…",
+      "coletadoEm": "2026-11-29T18:04:30.478Z",
+      "nota": 30
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
       "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
