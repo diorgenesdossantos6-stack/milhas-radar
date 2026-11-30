@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-11-30T19:54:31.104Z",
-  "totalAtivas": 57,
+  "atualizadoEm": "2026-11-30T20:04:31.499Z",
+  "totalAtivas": 58,
   "totalCampanhasAtivas": 25,
   "combinacoes": [
     {
@@ -466,22 +466,23 @@
   "historico": {
     "Caixa -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 1,
+      "campanhas": 2,
       "inicios": [
+        "2026-11-27",
         "2026-11-30"
       ],
       "ultimaEm": "2026-11-30T12:03:53.000Z",
-      "mediaPercentual": 120,
+      "mediaPercentual": 105,
       "previsao": {
         "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
+        "campanhas": 2,
+        "faltam": 3,
         "ultima": "2026-11-30"
       }
     },
     "Esfera -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 5,
+      "campanhas": 4,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -1435,6 +1436,48 @@
       ]
     },
     {
+      "id": "azul fidelidade|90|transferencia_bonificada|2026-11-30",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Caixa"
+      ],
+      "percentual": 90,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 69,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e CAIXA oferecem até 90% de bônus nas transferências",
+      "publicado": "2026-11-30T14:30:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-caixa-oferecem-ate-90-de-bonus-nas-transferencias-4/",
+          "titulo": "Azul e CAIXA oferecem até 90% de bônus nas transferências",
+          "publicado": "2026-11-30T14:30:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "90% contra um teto de 120% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "esfera|55|compra_pontos|2026-11-30",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -1683,38 +1726,6 @@
         "desde": 4,
         "falta": 56,
         "texto": "a próxima costuma demorar mais 56 dias, então esperar tem custo"
-      }
-    },
-    {
-      "id": "livelo|30|clube|2026-11-30",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 30,
-      "ate": "2026-11-30T20:00:09.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 18,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Ida e volta entre São Paulo e Buenos Aires em Executiva por R$ 3.595 + taxas com a Livelo",
-      "publicado": "2026-11-27T20:00:09.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ida-e-volta-entre-sao-paulo-e-buenos-aires-em-executiva-por-r-3-595-taxas-com-a-livelo/",
-          "titulo": "Ida e volta entre São Paulo e Buenos Aires em Executiva por R$ 3.595 + taxas com a Livelo",
-          "publicado": "2026-11-27T20:00:09.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
     {
@@ -2042,6 +2053,12 @@
       "publicado": "2026-11-26T18:00:55.000Z",
       "fontes": [
         {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/vai-acabar-ate-100-pontos-livelo-real-contratacao-consorcios-liga-vitoria/",
+          "titulo": "Vai acabar! Até 100 pontos Livelo por real na contratação de consórcios da Liga Vitória",
+          "publicado": "2026-11-30T20:00:34.000Z"
+        },
+        {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/livelo-13-pontos-parceiros-nov26.html",
           "titulo": "Livelo: ganhe até 13 pontos por real em compras na Giuliana Flores, Insider, Mizuno, Renner e mais parceiros",
@@ -2052,12 +2069,6 @@
           "link": "https://passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros/",
           "titulo": "Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros",
           "publicado": "2026-11-30T14:41:20.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
-          "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald's",
-          "publicado": "2026-11-26T18:00:55.000Z"
         }
       ],
       "referencia": {
@@ -2285,6 +2296,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/vai-acabar-ate-100-pontos-livelo-real-contratacao-consorcios-liga-vitoria",
+      "titulo": "Vai acabar! Até 100 pontos Livelo por real na contratação de consórcios da Liga Vitória",
+      "link": "https://pontospravoar.com/vai-acabar-ate-100-pontos-livelo-real-contratacao-consorcios-liga-vitoria/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-11-30T20:00:34.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje é o último dia para aproveitar da oferta da Liga Vitória em parceria com a Livelo, oferecendo até 100 pontos por real, considerando o pagamento da primeira parcela do consórcio. Abaixo, veja os detalhes e não deixe para a última hora. Como aproveitar a promoção de consórcio Livelo Liga Vitória Para garantir a pontuação turbinada…",
+      "coletadoEm": "2026-11-30T20:04:31.499Z",
+      "nota": 5
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947",
       "titulo": "Último dia para comprar pontos Livelo com 56,6% de desconto - milheiro a partir de R$ 29,47",
@@ -2714,6 +2750,33 @@
       "resumo": "A Livelo está oferecendo até 12 pontos por real gasto na na Under Armour, Renner e mais parceiros para assinantes do Clube Livelo. As ofertas são válidas somente hoje (30). O post Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros apareceu primeiro em Passageiro de Primeira .",
       "coletadoEm": "2026-11-30T14:44:32.362Z",
       "nota": 5
+    },
+    {
+      "id": "cartoesdecredito.me/noticia/azul-e-caixa-oferecem-ate-90-de-bonus-nas-transferencias-4",
+      "titulo": "Azul e CAIXA oferecem até 90% de bônus nas transferências",
+      "link": "https://www.cartoesdecredito.me/noticia/azul-e-caixa-oferecem-ate-90-de-bonus-nas-transferencias-4/",
+      "fonte": "cartoesdecredito",
+      "fonteNome": "Cartões de Crédito",
+      "publicado": "2026-11-30T14:30:00.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Caixa"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Caixa -> Azul Fidelidade",
+      "percentual": 90,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A promoção é válida apenas hoje, dia 30 de novembro de 2026 The post Azul e CAIXA oferecem até 90% de bônus nas transferências appeared first on Cartões, Milhas e Viagens .",
+      "coletadoEm": "2026-11-30T20:04:31.499Z",
+      "nota": 69
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
