@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-30T10:54:32.106Z",
-  "totalAtivas": 53,
-  "totalCampanhasAtivas": 25,
+  "atualizadoEm": "2026-11-30T11:04:30.784Z",
+  "totalAtivas": 52,
+  "totalCampanhasAtivas": 24,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -13,8 +13,14 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Voltou! Esfera oferece até 55% de desconto na compra de pontos",
+          "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
           "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/black-pp-esfera-oferece-ate-55-desconto-compra-pontos/",
+              "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
+              "publicado": "2026-11-30T11:00:57.000Z"
+            },
             {
               "fonte": "Pontos pra Voar",
               "link": "https://pontospravoar.com/compre-pontos-blackissima-esfera-ate-55-porcento-desconto-cupom-ppv/",
@@ -26,12 +32,6 @@
               "link": "https://www.melhorescartoes.com.br/desconto-compra-pontos-esfera-55-nov26.html",
               "titulo": "Cupom exclusivo! Compre pontos Esfera com até 55% de desconto parcelado no cartão de crédito",
               "publicado": "2026-11-24T18:36:27.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/black-do-pp-esfera-oferece-ate-55-de-desconto-na-compra-de-pontos/",
-              "titulo": "Black do PP! Esfera oferece até 55% de desconto na compra de pontos",
-              "publicado": "2026-11-24T14:59:17.000Z"
             },
             {
               "fonte": "Cartões de Crédito",
@@ -77,8 +77,14 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Voltou! Esfera oferece até 55% de desconto na compra de pontos",
+          "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
           "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/black-pp-esfera-oferece-ate-55-desconto-compra-pontos/",
+              "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
+              "publicado": "2026-11-30T11:00:57.000Z"
+            },
             {
               "fonte": "Pontos pra Voar",
               "link": "https://pontospravoar.com/compre-pontos-blackissima-esfera-ate-55-porcento-desconto-cupom-ppv/",
@@ -90,12 +96,6 @@
               "link": "https://www.melhorescartoes.com.br/desconto-compra-pontos-esfera-55-nov26.html",
               "titulo": "Cupom exclusivo! Compre pontos Esfera com até 55% de desconto parcelado no cartão de crédito",
               "publicado": "2026-11-24T18:36:27.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/black-do-pp-esfera-oferece-ate-55-de-desconto-na-compra-de-pontos/",
-              "titulo": "Black do PP! Esfera oferece até 55% de desconto na compra de pontos",
-              "publicado": "2026-11-24T14:59:17.000Z"
             },
             {
               "fonte": "Cartões de Crédito",
@@ -743,6 +743,22 @@
         "ate": "2026-12-01"
       }
     },
+    "Esfera": {
+      "maxPercentual": 55,
+      "campanhas": 2,
+      "inicios": [
+        "2026-11-19",
+        "2026-11-24"
+      ],
+      "ultimaEm": "2026-11-24T11:45:00.000Z",
+      "mediaPercentual": 55,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 2,
+        "faltam": 3,
+        "ultima": "2026-11-24"
+      }
+    },
     "Livelo": {
       "maxPercentual": 57,
       "campanhas": 6,
@@ -758,22 +774,6 @@
         "campanhas": 3,
         "faltam": 2,
         "ultima": "2026-11-28"
-      }
-    },
-    "Esfera": {
-      "maxPercentual": 55,
-      "campanhas": 2,
-      "inicios": [
-        "2026-11-19",
-        "2026-11-24"
-      ],
-      "ultimaEm": "2026-11-24T11:45:00.000Z",
-      "mediaPercentual": 55,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-11-24"
       }
     },
     "Itau -> Azul Fidelidade": {
@@ -1429,13 +1429,19 @@
       "percentual": 55,
       "ate": "2026-11-30T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 58,
+      "nota": 63,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Voltou! Esfera oferece até 55% de desconto na compra de pontos",
+      "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
       "publicado": "2026-11-24T11:45:00.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/black-pp-esfera-oferece-ate-55-desconto-compra-pontos/",
+          "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
+          "publicado": "2026-11-30T11:00:57.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/compre-pontos-blackissima-esfera-ate-55-porcento-desconto-cupom-ppv/",
@@ -1449,40 +1455,10 @@
           "publicado": "2026-11-24T18:36:27.000Z"
         },
         {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/black-do-pp-esfera-oferece-ate-55-de-desconto-na-compra-de-pontos/",
-          "titulo": "Black do PP! Esfera oferece até 55% de desconto na compra de pontos",
-          "publicado": "2026-11-24T14:59:17.000Z"
-        },
-        {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/voltou-esfera-oferece-ate-55-de-desconto-na-compra-de-pontos/",
           "titulo": "Voltou! Esfera oferece até 55% de desconto na compra de pontos",
           "publicado": "2026-11-24T11:45:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "accor all|50|clube|2026-11-30",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Accor ALL",
-      "origens": [],
-      "percentual": 50,
-      "ate": "2026-11-30T11:00:21.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 55,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "ALL Signature: veja como a assinatura pode se pagar já na primeira hospedagem com a Black Friday Accor",
-      "publicado": "2026-11-27T11:00:21.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/all-signature-veja-como-a-assinatura-pode-se-pagar-ja-na-primeira-hospedagem-com-a-black-friday-accor/",
-          "titulo": "ALL Signature: veja como a assinatura pode se pagar já na primeira hospedagem com a Black Friday Accor",
-          "publicado": "2026-11-27T11:00:21.000Z"
         }
       ]
     },
@@ -2181,8 +2157,8 @@
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 21,
-        "loja": null
+        "porReal": 16,
+        "loja": "Centauro"
       },
       "clube": null,
       "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
@@ -2202,9 +2178,9 @@
         },
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/pink-friday-livelo-oferece-ate-21-pontos-real-gasto-mais-130-parceiros/",
-          "titulo": "Pink Friday! Livelo oferece até 21 pontos por real gasto em mais de 130 parceiros",
-          "publicado": "2026-11-27T11:00:08.000Z"
+          "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
+          "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald's",
+          "publicado": "2026-11-26T18:00:55.000Z"
         }
       ],
       "referencia": {
@@ -2249,6 +2225,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/black-pp-esfera-oferece-ate-55-desconto-compra-pontos",
+      "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
+      "link": "https://passageirodeprimeira.com/black-pp-esfera-oferece-ate-55-desconto-compra-pontos/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-11-30T11:00:57.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [],
+      "par": "Esfera",
+      "percentual": 55,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "[Oferta] Muito bom! A Esfera está com até 55% de desconto na compra de pontos, válido somente para assinantes do Clube Esfera até hoje (30). Use o cupom 'PASSAGEIRO55' para garantir o melhor preço e aproveite! O post Último dia para comprar pontos Esfera com até 55% de desconto apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-11-30T11:04:30.784Z",
+      "nota": 63
+    },
     {
       "id": "passageirodeprimeira.com/compre-milhas-aadvantage-com-ate-50-desconto",
       "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
