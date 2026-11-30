@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-30T12:04:29.644Z",
-  "totalAtivas": 52,
-  "totalCampanhasAtivas": 24,
+  "atualizadoEm": "2026-11-30T12:10:46.996Z",
+  "totalAtivas": 53,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -638,6 +638,21 @@
         "ultima": "2026-11-27",
         "de": "2026-12-01",
         "ate": "2026-12-01"
+      }
+    },
+    "Caixa -> Azul Fidelidade": {
+      "maxPercentual": 120,
+      "campanhas": 1,
+      "inicios": [
+        "2026-11-30"
+      ],
+      "ultimaEm": "2026-11-30T12:03:53.000Z",
+      "mediaPercentual": 120,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-11-30"
       }
     },
     "Premmia -> Azul Fidelidade": {
@@ -1291,6 +1306,48 @@
   },
   "campanhasAtivas": [
     {
+      "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Caixa"
+      ],
+      "percentual": 120,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 85,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
+      "publicado": "2026-11-30T12:03:53.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/",
+          "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
+          "publicado": "2026-11-30T12:03:53.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "120% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1407,9 +1464,8 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
       }
     },
     {
@@ -2213,6 +2269,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa",
+      "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
+      "link": "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-11-30T12:03:53.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Caixa"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Caixa -> Azul Fidelidade",
+      "percentual": 120,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Para aproveitar o último dia da Azul Friday, o Azul Fidelidade liberou uma nova promoção em parceria com a Uau CAIXA. Desta vez, os clientes podem receber até 120% de bônus na transferência de pontos. Abaixo, veja os detalhes desta oferta válida apenas hoje, dia 30 de novembro. Promoção Azul Fidelidade e Uau Caixa Para…",
+      "coletadoEm": "2026-11-30T12:10:46.996Z",
+      "nota": 85
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/ultimo-dia-mega-promo-latam-pass-nov26",
       "titulo": "Último dia! Cyber Monday Latam Pass tem passagens aéreas a partir de 2.066 milhas o trecho",
