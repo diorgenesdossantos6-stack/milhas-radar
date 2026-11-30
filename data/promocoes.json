@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-29T23:54:33.343Z",
-  "totalAtivas": 64,
-  "totalCampanhasAtivas": 30,
+  "atualizadoEm": "2026-11-30T00:04:32.129Z",
+  "totalAtivas": 58,
+  "totalCampanhasAtivas": 27,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -121,28 +121,6 @@
     }
   ],
   "passagens": [
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas",
-      "titulo": "Alerta PPV! Passagens internacionais a partir de 14.435 milhas LATAM Pass + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-14435-milhas-latam-pass-taxas/",
-      "fonte": "companhia",
-      "publicado": "2026-11-29T20:00:43.000Z",
-      "ate": "2026-11-29T23:59:00.000Z",
-      "dinheiro": null,
-      "milhas": 14435,
-      "programa": "Latam Pass",
-      "origem": "RIO",
-      "destino": "Montevidéu",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "RIO",
-      "iataDestino": "MVD",
-      "data": "2027-02-25",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
-    },
     {
       "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
       "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
@@ -524,6 +502,23 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
+    },
+    {
+      "id": "passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-52-393-milhas-latam-pass-taxas-o-trecho",
+      "titulo": "Voe para Amsterdam a partir de 52.393 milhas LATAM Pass + taxas o trecho",
+      "link": "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-52-393-milhas-latam-pass-taxas-o-trecho/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-11-27T16:59:21.000Z",
+      "ate": "2026-11-30T16:59:21.000Z",
+      "dinheiro": null,
+      "milhas": 52393,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Amsterdam",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -1649,59 +1644,6 @@
       }
     },
     {
-      "id": "latam pass|25|transferencia_bonificada|2026-11-29",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-11-29T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 30,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "LATAM Pass oferece 25% de bônus nas transferências",
-      "publicado": "2026-11-25T14:16:42.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
-          "titulo": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
-          "publicado": "2026-11-29T18:00:33.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimo-dia-para-ganhar-25-de-bonus-nas-transferencias-de-pontos-dos-cartoes-para-o-latam-pass/",
-          "titulo": "Último dia para ganhar 25% de bônus nas transferências de pontos dos cartões para o LATAM Pass",
-          "publicado": "2026-11-29T12:00:01.000Z"
-        },
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/latam-pass-oferece-25-de-bonus-nas-transferencias-6/",
-          "titulo": "LATAM Pass oferece 25% de bônus nas transferências",
-          "publicado": "2026-11-25T14:16:42.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 40%",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
-      }
-    },
-    {
       "id": "latam pass|25|transferencia_bonificada|2026-11-30",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1951,38 +1893,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|clube|2026-11-29",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Itau"
-      ],
-      "percentual": null,
-      "ate": "2026-11-29T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 10,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Black Friday! Ganhe até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
-      "publicado": "2026-11-18T21:20:45.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/segue-valendo-ganhe-ate-80-000-pontos-bonus-ao-pedir-o-seu-cartao-azul-itau/",
-          "titulo": "Segue valendo! Ganhe até 80.000 pontos bônus ao pedir o seu cartão Azul Itaú",
-          "publicado": "2026-11-21T13:00:05.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2367,38 +2277,6 @@
           "link": "https://pontospravoar.com/pink-friday-livelo-oferece-ate-21-pontos-real-gasto-mais-130-parceiros/",
           "titulo": "Pink Friday! Livelo oferece até 21 pontos por real gasto em mais de 130 parceiros",
           "publicado": "2026-11-27T11:00:08.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-11-29",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-11-29T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Pink Friday! Ganhe até 390 mil pontos no upgrade para o Clube Livelo Premium",
-      "publicado": "2026-11-26T15:00:47.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/pink-friday-ganhe-ate-390-mil-pontos-upgrade-clube-livelo-premium/",
-          "titulo": "Pink Friday! Ganhe até 390 mil pontos no upgrade para o Clube Livelo Premium",
-          "publicado": "2026-11-26T15:00:47.000Z"
         }
       ],
       "referencia": {
