@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T14:14:32.474Z",
+  "atualizadoEm": "2026-11-30T14:24:32.467Z",
   "totalAtivas": 56,
   "totalCampanhasAtivas": 24,
   "combinacoes": [
@@ -121,6 +121,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
+      "titulo": "Baixou! Voos da Latam para Miami a partir de 39 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T14:18:15.000Z",
+      "ate": "2026-12-03T14:18:15.000Z",
+      "dinheiro": null,
+      "milhas": 39000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Miami",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/ultimo-dia-da-latam-friday-australia-30nov26",
       "titulo": "Últimas horas da Latam Friday! Passagens para Nova Zelândia ou Austrália a partir de R$ 5.904 em até 10x sem juros",
@@ -496,23 +512,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/alerta-de-disponibilidade-trecho-para-orlando-a-partir-de-42-mil-milhas-latam-taxas",
-      "titulo": "Alerta de disponibilidade! Trecho para Orlando a partir de 42 mil milhas LATAM + taxas",
-      "link": "https://passageirodeprimeira.com/alerta-de-disponibilidade-trecho-para-orlando-a-partir-de-42-mil-milhas-latam-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-27T19:40:23.000Z",
-      "ate": "2026-11-30T19:40:23.000Z",
-      "dinheiro": null,
-      "milhas": 42000,
-      "programa": "Latam Pass",
-      "origem": "De Disponibilidade",
-      "destino": "Orlando",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -2272,6 +2271,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
+      "titulo": "Baixou! Voos da Latam para Miami a partir de 39 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-11-30T14:18:15.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 39000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Miami",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-03T14:18:15.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Baixaram os preços das passagens aéreas para Miami na Mega Promo da Latam! Encontramos voos a partir de 39.571 milhas Latam Pass o trecho + taxas, para viajar entre fevereiro e maio de 2027. As menores tarifas são com saídas de Belo Horizonte. Também há bons preços saindo de Fortaleza e São Paulo. Para aproveitar,… O post Baixou! Voos da Latam para Miami a partir de 39 mil milhas o trecho apareceu",
+      "coletadoEm": "2026-11-30T14:24:32.467Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392",
       "titulo": "Último dia para receber até 392.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 23,92",
