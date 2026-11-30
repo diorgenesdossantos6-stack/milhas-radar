@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T15:14:32.911Z",
+  "atualizadoEm": "2026-11-30T15:24:31.994Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -1105,6 +1105,23 @@
   ],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas",
+      "titulo": "Muito barato: Voe de São Paulo para Punta del Este a partir 13 mil pontos + taxas",
+      "link": "https://passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-11-30T15:20:51.000Z",
+      "ate": "2026-12-03T15:20:51.000Z",
+      "dinheiro": null,
+      "milhas": 13000,
+      "programa": "Azul Fidelidade",
+      "origem": "De Sao Paulo",
+      "destino": "Punta Del Este",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
       "titulo": "Baixou! Voos da Latam para Miami a partir de 39 mil milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
@@ -1478,22 +1495,6 @@
       "destino": "Mega Promo",
       "idaEVolta": false,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-sao-luis-bf-nov26",
-      "titulo": "Lençóis Maranhenses barato! Voos da Latam para São Luís a partir de 6 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-sao-luis-bf-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-27T19:58:55.000Z",
-      "ate": "2026-11-30T19:58:55.000Z",
-      "dinheiro": null,
-      "milhas": 6000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "São Luís",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],
