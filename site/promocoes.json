@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T14:54:32.591Z",
+  "atualizadoEm": "2026-11-30T15:04:34.157Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -421,6 +421,12 @@
       "publicado": "2026-11-25T11:10:51.000Z",
       "fontes": [
         {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimas-horas-all-accor-oferece-ate-25-de-bonus-nas-transferencias-de-milhas-do-latam-pass/",
+          "titulo": "Últimas horas! ALL Accor oferece até 25% de bônus nas transferências de milhas do LATAM Pass",
+          "publicado": "2026-11-30T15:00:02.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/ultimo-dia-transfira-pontos-latam-pass-desconto-ganhe-ate-25-potcento-bonus-all-accor/",
           "titulo": "Último dia! Transfira pontos do LATAM Pass com desconto e ganhe até 25% de bônus no ALL Accor",
@@ -755,6 +761,41 @@
           "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
           "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald's",
           "publicado": "2026-11-26T18:00:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-03",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-03T15:00:26.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Pink Friday! Livelo oferece até 16 pontos por real gasto em mais de 80 lojas parceiras",
+      "publicado": "2026-11-30T15:00:26.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/pink-friday-livelo-oferece-ate-16-pontos-real-gasto-mais-80-parceiras/",
+          "titulo": "Pink Friday! Livelo oferece até 16 pontos por real gasto em mais de 80 lojas parceiras",
+          "publicado": "2026-11-30T15:00:26.000Z"
         }
       ],
       "referencia": {
