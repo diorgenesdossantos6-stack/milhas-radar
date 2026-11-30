@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T12:14:36.757Z",
+  "atualizadoEm": "2026-11-30T12:24:29.643Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -12,13 +12,19 @@
       "percentual": 120,
       "ate": "2026-11-30T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 85,
+      "nota": 100,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
       "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus na transferência de pontos Uau CAIXA",
       "publicado": "2026-11-30T12:03:53.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-friday-caixa-120-bonus-nov26.html",
+          "titulo": "Só hoje! Azul Fidelidade oferece até 120% de bônus no envio de pontos UAU Caixa",
+          "publicado": "2026-11-30T12:18:33.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/so-hoje-azul-fidelidade-oferece-ate-120-porcento-bonus-transferencia-pontos-uau-caixa/",
@@ -1799,6 +1805,21 @@
     }
   ],
   "historico": {
+    "Caixa -> Azul Fidelidade": {
+      "maxPercentual": 120,
+      "campanhas": 1,
+      "inicios": [
+        "2026-11-30"
+      ],
+      "ultimaEm": "2026-11-30T12:03:53.000Z",
+      "mediaPercentual": 120,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-11-30"
+      }
+    },
     "Esfera -> Azul Fidelidade": {
       "maxPercentual": 120,
       "campanhas": 5,
@@ -1920,21 +1941,6 @@
         "ultima": "2026-11-27",
         "de": "2026-12-01",
         "ate": "2026-12-01"
-      }
-    },
-    "Caixa -> Azul Fidelidade": {
-      "maxPercentual": 120,
-      "campanhas": 1,
-      "inicios": [
-        "2026-11-30"
-      ],
-      "ultimaEm": "2026-11-30T12:03:53.000Z",
-      "mediaPercentual": 120,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
-        "ultima": "2026-11-30"
       }
     },
     "Premmia -> Azul Fidelidade": {
