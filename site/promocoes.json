@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T17:14:32.345Z",
+  "atualizadoEm": "2026-11-30T17:24:36.858Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -133,48 +133,6 @@
           "publicado": "2026-11-22T19:22:41.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|90|transferencia_bonificada|2026-11-30",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": 90,
-      "ate": "2026-11-30T17:16:54.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 64,
-      "custoMilheiro": 11.67,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Transfira pontos Esfera + dinheiro para Azul - milheiro a partir de R$ 11,67",
-      "publicado": "2026-11-27T17:16:54.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/transfira-pontos-esfera-dinheiro-para-azul-milheiro-a-partir-de-r-1167/",
-          "titulo": "Transfira pontos Esfera + dinheiro para Azul - milheiro a partir de R$ 11,67",
-          "publicado": "2026-11-27T17:16:54.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Vale a pena",
-      "motivo": "milheiro R$ 11,67 contra R$ 14,95 de referência",
-      "baseVeredito": "cotacao",
-      "teto": null,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
     },
     {
       "id": "esfera|55|compra_pontos|2026-11-30",
@@ -1053,58 +1011,6 @@
               "link": "https://pontospravoar.com/orange-friday-smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-com-parceiros/",
               "titulo": "Orange Friday! Smiles oferece até 80% de bônus nas transferências de pontos com parceiros + 79% OFF na compra de milhas",
               "publicado": "2026-11-27T13:30:51.000Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "combo|esfera|55|compra_pontos|2026-11-30|azul fidelidade|90|transferencia_bonificada|2026-11-30",
-      "origem": "Esfera",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 55,
-      "bonusTransferencia": 90,
-      "ate": "2026-11-30T17:16:54.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
-          "fontes": [
-            {
-              "fonte": "Cartões de Crédito",
-              "link": "https://www.cartoesdecredito.me/noticia/ultimo-dia-esfera-oferece-ate-55-de-desconto-na-compra-de-pontos/",
-              "titulo": "Último dia! Esfera oferece até 55% de desconto na compra de pontos",
-              "publicado": "2026-11-30T11:45:00.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/black-pp-esfera-oferece-ate-55-desconto-compra-pontos/",
-              "titulo": "Último dia para comprar pontos Esfera com até 55% de desconto",
-              "publicado": "2026-11-30T11:00:57.000Z"
-            },
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/compre-pontos-blackissima-esfera-ate-55-porcento-desconto-cupom-ppv/",
-              "titulo": "Compre pontos na Blackíssima da Esfera com até 55% de desconto com o cupom do PPV",
-              "publicado": "2026-11-27T22:00:39.000Z"
-            },
-            {
-              "fonte": "Melhores Cartões",
-              "link": "https://www.melhorescartoes.com.br/desconto-compra-pontos-esfera-55-nov26.html",
-              "titulo": "Cupom exclusivo! Compre pontos Esfera com até 55% de desconto parcelado no cartão de crédito",
-              "publicado": "2026-11-24T18:36:27.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Transfira pontos Esfera + dinheiro para Azul - milheiro a partir de R$ 11,67",
-          "fontes": [
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/transfira-pontos-esfera-dinheiro-para-azul-milheiro-a-partir-de-r-1167/",
-              "titulo": "Transfira pontos Esfera + dinheiro para Azul - milheiro a partir de R$ 11,67",
-              "publicado": "2026-11-27T17:16:54.000Z"
             }
           ]
         }
