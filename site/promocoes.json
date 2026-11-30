@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T16:14:30.788Z",
+  "atualizadoEm": "2026-11-30T16:24:32.437Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -1105,6 +1105,22 @@
   ],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas",
+      "titulo": "Azul oferece passagens nacionais a partir de 3.250 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-11-30T16:20:46.000Z",
+      "ate": "2026-12-03T16:20:46.000Z",
+      "dinheiro": null,
+      "milhas": 3250,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-colombia-mega-promo-nov26",
       "titulo": "Colômbia! Voos para Cartagena ou Bogotá a partir de 29 mil milhas Latam Pass o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-colombia-mega-promo-nov26",
@@ -1475,23 +1491,6 @@
       "programa": "Latam Pass",
       "origem": null,
       "destino": "Promocionais",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-de-passagens-ppv-confira-10-resgates-a-partir-de-3-500-pontos-azul-fidelidade",
-      "titulo": "Alerta de passagens PPV: Confira 10 resgates a partir de 3.500 pontos Azul Fidelidade",
-      "link": "https://pontospravoar.com/alerta-de-passagens-ppv-confira-10-resgates-a-partir-de-3-500-pontos-azul-fidelidade/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-27T22:30:14.000Z",
-      "ate": "2026-11-30T22:30:14.000Z",
-      "dinheiro": null,
-      "milhas": 3500,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Confira",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
