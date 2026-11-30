@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-11-30T13:44:31.293Z",
-  "totalAtivas": 55,
+  "atualizadoEm": "2026-11-30T14:04:42.985Z",
+  "totalAtivas": 56,
   "totalCampanhasAtivas": 24,
   "combinacoes": [
     {
@@ -1238,6 +1238,17 @@
       "link": "https://passageirodeprimeira.com/so-hoje-assine-o-clube-azul-no-plano-anual-com-65-de-desconto-milheiro-a-partir-de-r-1083/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/so-hoje-assine-o-clube-azul-no-plano-anual-com-65-de-desconto-milheiro-a-partir-de-r-1083"
+    },
+    {
+      "em": "2026-11-30T14:00:48.000Z",
+      "valor": 23.92,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Último dia para receber até 392.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 23,92",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392"
     }
   ],
   "regua": {
@@ -1971,6 +1982,69 @@
       "teto": null
     },
     {
+      "id": "livelo|x|clube|2026-11-30",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": 21.6,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 21.6,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 21,60 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+      "publicado": "2026-11-27T04:20:53.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392/",
+          "titulo": "Último dia para receber até 392.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 23,92",
+          "publicado": "2026-11-30T14:00:48.000Z"
+        },
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/prorrogado-clube-livelo-105k-pontos-nov26",
+          "titulo": "Prorrogado! Assine o Clube Livelo e acumule 105.000 pontos em 1 ano com nosso cupom exclusivo – milheiro a partir de R$ 21,60",
+          "publicado": "2026-11-28T13:13:38.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/pink-friday-clube-livelo-essencial-oferece-13-mil-pontos-primeiro-mes-assinatura/",
+          "titulo": "Pink Friday! Clube Livelo Essencial oferece 13 mil pontos no 1° mês de assinatura",
+          "publicado": "2026-11-27T20:30:53.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 21,60 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "smiles|x|clube|2026-12-02",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2067,69 +2141,6 @@
           "publicado": "2026-11-27T16:30:09.000Z"
         }
       ]
-    },
-    {
-      "id": "livelo|x|clube|2026-11-30",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-11-30T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": 21.6,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 21.6,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,60 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
-      "publicado": "2026-11-27T04:20:53.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Destinos",
-          "link": "https://www.melhoresdestinos.com.br/milhas/prorrogado-clube-livelo-105k-pontos-nov26",
-          "titulo": "Prorrogado! Assine o Clube Livelo e acumule 105.000 pontos em 1 ano com nosso cupom exclusivo – milheiro a partir de R$ 21,60",
-          "publicado": "2026-11-28T13:13:38.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/receba-24-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2245/",
-          "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
-          "publicado": "2026-11-27T21:40:54.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/pink-friday-clube-livelo-essencial-oferece-13-mil-pontos-primeiro-mes-assinatura/",
-          "titulo": "Pink Friday! Clube Livelo Essencial oferece 13 mil pontos no 1° mês de assinatura",
-          "publicado": "2026-11-27T20:30:53.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,60 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "smiles|x|clube|2026-12-10",
@@ -2261,6 +2272,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392",
+      "titulo": "Último dia para receber até 392.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 23,92",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-11-30T14:00:48.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 23.92,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Em parceria com o PP, a Livelo está oferecendo até 112.000 pontos bônus em novas assinaturas do Clube Premium mediante inserção do cupom \"CLUBEPPBF26\" [sem aspas]. Ao todo serão creditados até 392.000 pontos no decorrer de 12 meses, gerando um milheiro a partir de R$ 23,92 - o que é bom! A campanha é válida até hoje (30) e contempla assinaturas mensais e anuais. O post Último dia para receber até ",
+      "coletadoEm": "2026-11-30T14:04:42.985Z",
+      "nota": 5
+    },
     {
       "id": "passageirodeprimeira.com/so-hoje-voce-pode-ganhar-ate-120-bonus-transferencias-pontos-uau-caixa",
       "titulo": "Ganhe até 120% de bônus nas transferências de pontos do UAU Caixa para o Azul Fidelidade",
