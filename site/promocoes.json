@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T07:54:30.484Z",
+  "atualizadoEm": "2026-11-30T08:04:30.987Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -354,9 +354,9 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
+        "desde": 4,
+        "falta": 56,
+        "texto": "a próxima costuma demorar mais 56 dias, então esperar tem custo"
       }
     },
     {
