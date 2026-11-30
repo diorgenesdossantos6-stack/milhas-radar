@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T22:34:32.654Z",
+  "atualizadoEm": "2026-11-30T22:44:30.427Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -661,6 +661,39 @@
       ]
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-11-30",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 14,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "titulo": "Azul Friday! Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
+      "publicado": "2026-11-27T18:00:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-14-pontos-real-gasto-magalu/",
+          "titulo": "Últimas horas! Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
+          "publicado": "2026-11-30T22:30:53.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-11-30",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -869,39 +902,6 @@
         "min": 14,
         "max": 20.77,
         "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-11-30",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-11-30T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 14,
-        "loja": "Magalu"
-      },
-      "clube": null,
-      "titulo": "Azul Friday! Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
-      "publicado": "2026-11-27T18:00:33.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-friday-azul-fidelidade-oferece-ate-14-pontos-real-gasto-magalu/",
-          "titulo": "Azul Friday! Azul Fidelidade oferece até 14 pontos por real gasto no Magalu",
-          "publicado": "2026-11-27T18:00:33.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
