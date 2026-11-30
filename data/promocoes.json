@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-30T20:04:31.499Z",
-  "totalAtivas": 58,
-  "totalCampanhasAtivas": 25,
+  "atualizadoEm": "2026-11-30T20:14:30.512Z",
+  "totalAtivas": 59,
+  "totalCampanhasAtivas": 26,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -86,6 +86,39 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+      "titulo": "Só hoje! Bom demais: voos para Foz do Iguaçu partir de R$ 426 ida e volta saindo de SP e mais cidades",
+      "link": "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T18:30:23.000Z",
+      "ate": "2026-11-30T23:59:00.000Z",
+      "dinheiro": 426,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Foz",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+      "titulo": "Só hoje! Cyber Monday tem passagens aéreas nacionais a partir de R$ 245 ida e volta!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T17:59:42.000Z",
+      "ate": "2026-11-30T23:59:00.000Z",
+      "dinheiro": 245,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Cyber Monday",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas",
       "titulo": "Ainda dá tempo de resgatar passagens na Smiles a partir de apenas 3.500 milhas",
       "link": "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
@@ -135,6 +168,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+      "titulo": "Termina hoje! Latam Friday tem voos para Argentina, Chile, Colômbia e Peru a partir de R$ 1.368 ida e volta, em 10x sem juros",
+      "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T15:53:15.000Z",
+      "ate": "2026-11-30T23:59:00.000Z",
+      "dinheiro": 1368,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Argentina",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas",
       "titulo": "Muito barato: Voe de São Paulo para Punta del Este a partir 13 mil pontos + taxas",
       "link": "https://passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas/",
@@ -150,6 +199,22 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+      "titulo": "Vai acabar! Promoção da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros",
+      "link": "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T15:13:25.000Z",
+      "ate": "2026-12-03T15:13:25.000Z",
+      "dinheiro": 3930,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Europa",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
@@ -395,71 +460,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas",
-      "titulo": "Alerta PPV! Resgate passagens na Smiles a partir de apenas 3.400 milhas + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-28T16:05:48.000Z",
-      "ate": "2026-12-01T16:05:48.000Z",
-      "dinheiro": null,
-      "milhas": 3400,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Smiles Apenas",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/rio-selecao-voos-latam-smiles-azul-nov26",
-      "titulo": "Cidade Maravilhosa! Passagens aéreas para o Rio de Janeiro a partir de 2.624 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/rio-selecao-voos-latam-smiles-azul-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T15:06:52.000Z",
-      "ate": "2026-12-01T15:06:52.000Z",
-      "dinheiro": null,
-      "milhas": 2624,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Rio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-genebra-suica-nov26",
-      "titulo": "Suíça na Mega Promo! Novos voos da Latam para Genebra por 61 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-genebra-suica-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T14:39:47.000Z",
-      "ate": "2026-12-01T14:39:47.000Z",
-      "dinheiro": null,
-      "milhas": 61000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Mega Promo",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas",
-      "titulo": "LATAM Friday! Resgate passagens a partir de R$ 119 ou 2 mil milhas",
-      "link": "https://pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-28T14:04:05.000Z",
-      "ate": "2026-12-01T14:04:05.000Z",
-      "dinheiro": 119,
-      "milhas": 2000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -530,19 +530,23 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 90,
-      "campanhas": 3,
+      "campanhas": 4,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30"
       ],
-      "ultimaEm": "2026-11-27T17:57:20.000Z",
-      "mediaPercentual": 67,
+      "ultimaEm": "2026-11-30T20:10:47.000Z",
+      "mediaPercentual": 56,
       "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-11-27"
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 3,
+        "maiorDias": 5,
+        "ultima": "2026-11-30",
+        "de": "2026-12-03",
+        "ate": "2026-12-05"
       }
     },
     "Esfera -> ConnectMiles": {
@@ -1753,6 +1757,36 @@
       ]
     },
     {
+      "id": "azul fidelidade|25|pontos_dinheiro|2026-12-03",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 25,
+      "ate": "2026-12-03T20:10:47.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 15,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
+      "publicado": "2026-11-30T20:10:47.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
+          "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
+          "publicado": "2026-11-30T20:10:47.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|25|pontos_dinheiro|2026-11-30",
       "tipo": "pontos_dinheiro",
       "tipoNome": "Pontos + dinheiro",
@@ -2297,6 +2331,31 @@
   ],
   "promocoes": [
     {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2",
+      "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-11-30T20:10:47.000Z",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 25,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-03T20:10:47.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Azul Fidelidade está oferecendo até 25% de desconto no resgate de passagens nacionais com pontos + reais. A promoção é válida até domingo (6) e é uma ótima oportunidade para quem planeja viajar entre 1º de dezembro de 2026 e 30 de junho de 2027. Aproveite e confira as regras específicas para cada nível de cliente! O post Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com P",
+      "coletadoEm": "2026-11-30T20:14:30.512Z",
+      "nota": 15
+    },
+    {
       "id": "pontospravoar.com/vai-acabar-ate-100-pontos-livelo-real-contratacao-consorcios-liga-vitoria",
       "titulo": "Vai acabar! Até 100 pontos Livelo por real na contratação de consórcios da Liga Vitória",
       "link": "https://pontospravoar.com/vai-acabar-ate-100-pontos-livelo-real-contratacao-consorcios-liga-vitoria/",
@@ -2431,6 +2490,38 @@
       "nota": 5
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+      "titulo": "Só hoje! Bom demais: voos para Foz do Iguaçu partir de R$ 426 ida e volta saindo de SP e mais cidades",
+      "link": "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-11-30T18:30:23.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 426,
+        "milhas": null,
+        "programa": null,
+        "origem": null,
+        "destino": "Foz",
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Últimas horas das ofertas de Black Friday para garantir uma viagem a um dos destinos mais bonitos do Brasil! Encontramos passagens aéreas para Foz do Iguaçu a partir de R$ 426 ida e volta, saindo de São Paulo. Também tem bons preços partindo de Campinas (R$ 499), Porto Alegre (R$ 536), Curitiba (R$ 663), Rio…",
+      "coletadoEm": "2026-11-30T20:14:30.512Z",
+      "nota": 15
+    },
+    {
       "id": "melhorescartoes.com.br/livelo-13-pontos-parceiros-nov26.html",
       "titulo": "Livelo: ganhe até 13 pontos por real em compras na Giuliana Flores, Insider, Mizuno, Renner e mais parceiros",
       "link": "https://www.melhorescartoes.com.br/livelo-13-pontos-parceiros-nov26.html",
@@ -2482,6 +2573,41 @@
       "resumo": "Hoje é o último dia para aproveitar a oferta da Blackíssima da Esfera, oferecendo aos leitores do Pontos pra Voar a possibilidade de comprar pontos com até 55% de desconto com cupom especial. Abaixo, veja todos os detalhes e aproveite antes que acabe. Compre pontos Esfera com 55% de desconto O desconto desta promoção está organizado…",
       "coletadoEm": "2026-11-30T18:14:30.779Z",
       "nota": 63
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+      "titulo": "Só hoje! Cyber Monday tem passagens aéreas nacionais a partir de R$ 245 ida e volta!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-11-30T17:59:42.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass",
+        "Azul Fidelidade"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 245,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Cyber Monday é a última oportunidade de você aproveitar as promoções de Black Friday para garantir passagens aéreas nacionais da Latam, Gol e Azul, com preços a partir de R$ 245 ida e volta, taxas incluídas. Depois não adianta chorar que perdeu, a hora de aproveitar é agora! 🔥 Confira as datas abaixo e…",
+      "coletadoEm": "2026-11-30T20:14:30.512Z",
+      "nota": 5
     },
     {
       "id": "passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas",
@@ -2636,6 +2762,40 @@
       "nota": 5
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+      "titulo": "Termina hoje! Latam Friday tem voos para Argentina, Chile, Colômbia e Peru a partir de R$ 1.368 ida e volta, em 10x sem juros",
+      "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-11-30T15:53:15.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 1368,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Argentina",
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Última chamada para garantir uma viagem pela América do Sul na Mega Promo de Black Friday da Latam, que termina nesta segunda-feira! Atualizamos nossa seleção de passagens aéreas e encontramos voos para Buenos Aires, Santiago, Lima, Mendoza, Bogotá, Cartagena, Cusco e Puerto Montt a partir de R$ 1.368 ida e volta, em até 10 vezes…",
+      "coletadoEm": "2026-11-30T20:14:30.512Z",
+      "nota": 5
+    },
+    {
       "id": "passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas",
       "titulo": "Muito barato: Voe de São Paulo para Punta del Este a partir 13 mil pontos + taxas",
       "link": "https://passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas/",
@@ -2668,6 +2828,38 @@
       "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Punta del Este (PDP) com a Azul, a partir de 13.350 pontos Azul + taxas por trecho. Aproveite essa chance de conhecer um dos destinos mais charmosos do Uruguai! O post Muito barato: Voe de São Paulo para Punta del Este a partir 13 mil pontos + taxas apareceu primeiro em ",
       "coletadoEm": "2026-11-30T15:24:31.994Z",
       "nota": 0
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+      "titulo": "Vai acabar! Promoção da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros",
+      "link": "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-11-30T15:13:25.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 3930,
+        "milhas": null,
+        "programa": null,
+        "origem": null,
+        "destino": "Europa",
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-03T15:13:25.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Black Friday da TAP Air Portugal está acabando e você só tem mais algumas horas para aproveitar a promoção da companhia portuguesa! Encontramos nesta oferta passagens aéreas para a Europa a partir de R$ 3.930, com possibilidade de fazer uma parada gratuita em Lisboa ou no Porto. O pagamento pode ser parcelado em até…",
+      "coletadoEm": "2026-11-30T20:14:30.512Z",
+      "nota": 10
     },
     {
       "id": "pontospravoar.com/pink-friday-livelo-oferece-ate-16-pontos-real-gasto-mais-80-parceiras",

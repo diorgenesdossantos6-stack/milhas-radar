@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T20:04:31.499Z",
+  "atualizadoEm": "2026-11-30T20:14:30.512Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -450,6 +450,36 @@
           "publicado": "2026-11-28T18:40:12.000Z"
         }
       ]
+    },
+    {
+      "id": "azul fidelidade|25|pontos_dinheiro|2026-12-03",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 25,
+      "ate": "2026-12-03T20:10:47.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 15,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
+      "publicado": "2026-11-30T20:10:47.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
+          "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
+          "publicado": "2026-11-30T20:10:47.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "azul fidelidade|25|pontos_dinheiro|2026-11-30",
@@ -1078,6 +1108,39 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+      "titulo": "Só hoje! Bom demais: voos para Foz do Iguaçu partir de R$ 426 ida e volta saindo de SP e mais cidades",
+      "link": "https://www.melhoresdestinos.com.br/promocao/foz-do-iguacu-black-friday-passagens-aereas-469",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T18:30:23.000Z",
+      "ate": "2026-11-30T23:59:00.000Z",
+      "dinheiro": 426,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Foz",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+      "titulo": "Só hoje! Cyber Monday tem passagens aéreas nacionais a partir de R$ 245 ida e volta!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-nacionais-cyber-monday-30-11-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T17:59:42.000Z",
+      "ate": "2026-11-30T23:59:00.000Z",
+      "dinheiro": 245,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Cyber Monday",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas",
       "titulo": "Ainda dá tempo de resgatar passagens na Smiles a partir de apenas 3.500 milhas",
       "link": "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
@@ -1127,6 +1190,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+      "titulo": "Termina hoje! Latam Friday tem voos para Argentina, Chile, Colômbia e Peru a partir de R$ 1.368 ida e volta, em 10x sem juros",
+      "link": "https://www.melhoresdestinos.com.br/promocao/termina-hoje-latam-friday-voos-argentina-chile-1368",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T15:53:15.000Z",
+      "ate": "2026-11-30T23:59:00.000Z",
+      "dinheiro": 1368,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Argentina",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas",
       "titulo": "Muito barato: Voe de São Paulo para Punta del Este a partir 13 mil pontos + taxas",
       "link": "https://passageirodeprimeira.com/muito-barato-voe-de-sao-paulo-para-punta-del-este-a-partir-13-mil-pontos-taxas/",
@@ -1142,6 +1221,22 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+      "titulo": "Vai acabar! Promoção da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros",
+      "link": "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T15:13:25.000Z",
+      "ate": "2026-12-03T15:13:25.000Z",
+      "dinheiro": 3930,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Europa",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
@@ -1387,71 +1482,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas",
-      "titulo": "Alerta PPV! Resgate passagens na Smiles a partir de apenas 3.400 milhas + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-28T16:05:48.000Z",
-      "ate": "2026-12-01T16:05:48.000Z",
-      "dinheiro": null,
-      "milhas": 3400,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Smiles Apenas",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/rio-selecao-voos-latam-smiles-azul-nov26",
-      "titulo": "Cidade Maravilhosa! Passagens aéreas para o Rio de Janeiro a partir de 2.624 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/rio-selecao-voos-latam-smiles-azul-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T15:06:52.000Z",
-      "ate": "2026-12-01T15:06:52.000Z",
-      "dinheiro": null,
-      "milhas": 2624,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Rio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-genebra-suica-nov26",
-      "titulo": "Suíça na Mega Promo! Novos voos da Latam para Genebra por 61 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-genebra-suica-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T14:39:47.000Z",
-      "ate": "2026-12-01T14:39:47.000Z",
-      "dinheiro": null,
-      "milhas": 61000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Mega Promo",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas",
-      "titulo": "LATAM Friday! Resgate passagens a partir de R$ 119 ou 2 mil milhas",
-      "link": "https://pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-28T14:04:05.000Z",
-      "ate": "2026-12-01T14:04:05.000Z",
-      "dinheiro": 119,
-      "milhas": 2000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -1869,19 +1899,23 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 90,
-      "campanhas": 3,
+      "campanhas": 4,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30"
       ],
-      "ultimaEm": "2026-11-27T17:57:20.000Z",
-      "mediaPercentual": 67,
+      "ultimaEm": "2026-11-30T20:10:47.000Z",
+      "mediaPercentual": 56,
       "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-11-27"
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 3,
+        "maiorDias": 5,
+        "ultima": "2026-11-30",
+        "de": "2026-12-03",
+        "ate": "2026-12-05"
       }
     },
     "Esfera -> ConnectMiles": {
