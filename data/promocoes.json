@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-11-30T18:34:32.206Z",
-  "totalAtivas": 56,
+  "atualizadoEm": "2026-11-30T18:44:30.592Z",
+  "totalAtivas": 57,
   "totalCampanhasAtivas": 23,
   "combinacoes": [
     {
@@ -1853,6 +1853,12 @@
       "publicado": "2026-11-17T14:30:57.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/shopping-smiles-27-milhas-parceiros-nov26.html",
+          "titulo": "Shopping Smiles oferece até 27 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+          "publicado": "2026-11-30T18:42:45.000Z"
+        },
+        {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/orange-friday-smiles-confira-as-principais-ofertas-de-milhas-passagens-e-bonus/",
           "titulo": "Orange Friday Smiles: confira as principais ofertas de milhas, passagens e bônus",
@@ -2211,6 +2217,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/shopping-smiles-27-milhas-parceiros-nov26.html",
+      "titulo": "Shopping Smiles oferece até 27 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+      "link": "https://www.melhorescartoes.com.br/shopping-smiles-27-milhas-parceiros-nov26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-11-30T18:42:45.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O Shopping Smiles está com promoção durante a Cyber Monday. Você tem a oportunidade de acumular até 27 milhas por real gasto em compras nas lojas Polishop, Portal das Malas e Magalu. A oferta é válida somente hoje, 30 de novembro. Para aproveitar, clique aqui. Os assinantes do Clube Smiles ganham milhas bônus conforme o… O post Shopping Smiles oferece até 27 milhas por real gasto em compras na Pol",
+      "coletadoEm": "2026-11-30T18:44:30.592Z",
+      "nota": 5
+    },
     {
       "id": "melhorescartoes.com.br/livelo-13-pontos-parceiros-nov26.html",
       "titulo": "Livelo: ganhe até 13 pontos por real em compras na Giuliana Flores, Insider, Mizuno, Renner e mais parceiros",
