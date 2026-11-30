@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T14:34:31.344Z",
+  "atualizadoEm": "2026-11-30T14:44:32.362Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -718,6 +718,53 @@
       "teto": null
     },
     {
+      "id": "livelo|x|acumulo|2026-11-30",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": "Centauro"
+      },
+      "clube": null,
+      "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
+      "publicado": "2026-11-26T18:00:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros/",
+          "titulo": "Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros",
+          "publicado": "2026-11-30T14:41:20.000Z"
+        },
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-mcdonalds-prorrogado-nov26.html",
+          "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
+          "publicado": "2026-11-28T16:46:31.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
+          "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald's",
+          "publicado": "2026-11-26T18:00:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-02",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -862,53 +909,6 @@
       "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "livelo|x|acumulo|2026-11-30",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-11-30T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 16,
-        "loja": "Centauro"
-      },
-      "clube": null,
-      "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
-      "publicado": "2026-11-26T18:00:55.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/livelo-mcdonalds-prorrogado-nov26.html",
-          "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
-          "publicado": "2026-11-28T16:46:31.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/festival-pontos-livelo-ganhe-ate-16-pontos-por-real-gasto-centauro-mais-parceiros/",
-          "titulo": "Festival de Pontos Livelo! Ganhe até 16 pontos por real gasto na Centauro e mais parceiros",
-          "publicado": "2026-11-27T16:03:26.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
-          "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald's",
-          "publicado": "2026-11-26T18:00:55.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "azul fidelidade|x|acumulo|2027-12-31",

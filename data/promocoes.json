@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-11-30T14:34:31.344Z",
-  "totalAtivas": 55,
+  "atualizadoEm": "2026-11-30T14:44:32.362Z",
+  "totalAtivas": 56,
   "totalCampanhasAtivas": 24,
   "combinacoes": [
     {
@@ -2044,6 +2044,53 @@
       "teto": null
     },
     {
+      "id": "livelo|x|acumulo|2026-11-30",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": "Centauro"
+      },
+      "clube": null,
+      "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
+      "publicado": "2026-11-26T18:00:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros/",
+          "titulo": "Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros",
+          "publicado": "2026-11-30T14:41:20.000Z"
+        },
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-mcdonalds-prorrogado-nov26.html",
+          "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
+          "publicado": "2026-11-28T16:46:31.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
+          "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald's",
+          "publicado": "2026-11-26T18:00:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-02",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2190,53 +2237,6 @@
       "teto": null
     },
     {
-      "id": "livelo|x|acumulo|2026-11-30",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-11-30T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 16,
-        "loja": "Centauro"
-      },
-      "clube": null,
-      "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
-      "publicado": "2026-11-26T18:00:55.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/livelo-mcdonalds-prorrogado-nov26.html",
-          "titulo": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
-          "publicado": "2026-11-28T16:46:31.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/festival-pontos-livelo-ganhe-ate-16-pontos-por-real-gasto-centauro-mais-parceiros/",
-          "titulo": "Festival de Pontos Livelo! Ganhe até 16 pontos por real gasto na Centauro e mais parceiros",
-          "publicado": "2026-11-27T16:03:26.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/prorrogou-ganhe-10-pontos-livelo-real-gasto-combo-promocional-mcdonalds/",
-          "titulo": "Prorrogou! Ganhe 10 pontos Livelo por real gasto em combo promocional do McDonald's",
-          "publicado": "2026-11-26T18:00:55.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "azul fidelidade|x|acumulo|2027-12-31",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2271,6 +2271,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros",
+      "titulo": "Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros",
+      "link": "https://passageirodeprimeira.com/oferta-de-cyber-monday-ganhe-ate-12-pontos-por-real-gasto-na-under-armour-renner-e-mais-parceiros/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-11-30T14:41:20.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": "Under Armour"
+      },
+      "clube": null,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Livelo está oferecendo até 12 pontos por real gasto na na Under Armour, Renner e mais parceiros para assinantes do Clube Livelo. As ofertas são válidas somente hoje (30). O post Oferta de Cyber Monday: Ganhe até 12 pontos por real gasto na Under Armour, Renner e mais parceiros apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-11-30T14:44:32.362Z",
+      "nota": 5
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-miami-39k-nov26",
       "titulo": "Baixou! Voos da Latam para Miami a partir de 39 mil milhas o trecho",
