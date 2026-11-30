@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-30T17:54:30.954Z",
-  "totalAtivas": 56,
-  "totalCampanhasAtivas": 24,
+  "atualizadoEm": "2026-11-30T18:04:31.330Z",
+  "totalAtivas": 55,
+  "totalCampanhasAtivas": 23,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -1502,36 +1502,6 @@
           "publicado": "2026-11-23T12:00:34.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|80|pontos_dinheiro|2026-11-30",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 80,
-      "ate": "2026-11-30T17:57:20.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 48,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Resgate produtos no Shopping Azul com até 80% de desconto",
-      "publicado": "2026-11-27T17:57:20.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/resgate-produtos-shopping-azul-com-ate-80-desconto/",
-          "titulo": "Resgate produtos no Shopping Azul com até 80% de desconto",
-          "publicado": "2026-11-27T17:57:20.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "azul fidelidade|65|clube|2026-11-30",
