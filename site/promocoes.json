@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T19:44:31.697Z",
+  "atualizadoEm": "2026-11-30T19:54:31.104Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -592,6 +592,43 @@
       "rotulo": "Bom preço",
       "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
+      "teto": null
+    },
+    {
+      "id": "livelo|6|compra_pontos|2026-11-30",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 6,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 9,
+      "custoMilheiro": 29.47,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Último dia para comprar pontos Livelo com 56,6% de desconto - milheiro a partir de R$ 29,47",
+      "publicado": "2026-11-30T19:50:23.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/",
+          "titulo": "Último dia para comprar pontos Livelo com 56,6% de desconto - milheiro a partir de R$ 29,47",
+          "publicado": "2026-11-30T19:50:23.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
       "teto": null
     },
     {
@@ -1485,15 +1522,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-17T15:00:15.000Z",
-      "valor": 12.81,
-      "tipo": "clube",
-      "destino": "Azul Fidelidade",
-      "titulo": "Ganhe até 600 mil pontos no ano ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 12,81",
-      "link": "https://passageirodeprimeira.com/ganhe-ate-600-mil-pontos-no-ano-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1281/",
-      "fonte": "Passageiro de Primeira"
-    },
-    {
       "em": "2026-11-17T14:30:57.000Z",
       "valor": 13.07,
       "tipo": "clube",
@@ -1753,6 +1781,15 @@
       "titulo": "Compre pontos Livelo com 56,6% de desconto e mais 3% OFF no Pix – milheiro a partir de R$ 29,47",
       "link": "https://www.melhorescartoes.com.br/compra-pontos-livelo-cyber-monday-nov26.html",
       "fonte": "Melhores Cartões"
+    },
+    {
+      "em": "2026-11-30T19:50:23.000Z",
+      "valor": 29.47,
+      "tipo": "compra_pontos",
+      "destino": null,
+      "titulo": "Último dia para comprar pontos Livelo com 56,6% de desconto - milheiro a partir de R$ 29,47",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
