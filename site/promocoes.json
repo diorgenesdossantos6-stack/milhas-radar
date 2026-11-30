@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T13:04:36.773Z",
+  "atualizadoEm": "2026-11-30T13:14:32.603Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -60,13 +60,19 @@
       "percentual": 80,
       "ate": "2026-11-30T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 83,
+      "nota": 88,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
       "titulo": "Smiles oferece até 80% de bônus nas transferências",
       "publicado": "2026-11-27T13:30:51.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-bonys-cm-nov26.html",
+          "titulo": "Últimas horas! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+          "publicado": "2026-11-30T13:09:26.000Z"
+        },
         {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-11/",
@@ -306,6 +312,12 @@
       "publicado": "2026-11-30T12:49:28.000Z",
       "fontes": [
         {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/oferta-relampago-assine-clube-azul-65-porcento-desconto-10-porcento-extra-cartao-azul-itau/",
+          "titulo": "Oferta relâmpago! Assine o Clube Azul com 65% de desconto + 10% extra com o cartão Azul Itaú",
+          "publicado": "2026-11-30T12:58:31.000Z"
+        },
+        {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/so-hoje-clube-azul-65-desconto-nov26.html",
           "titulo": "Só hoje! Assine o Clube Azul com 65% de desconto em todos os planos anuais",
@@ -432,63 +444,6 @@
         "falta": 56,
         "texto": "a próxima costuma demorar mais 56 dias, então esperar tem custo"
       }
-    },
-    {
-      "id": "livelo|40|clube|2026-11-30",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 40,
-      "ate": "2026-11-30T13:14:32.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 24,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 0.46,
-        "origem": "calculado da mensalidade e do total de pontos",
-        "veredito": "vale",
-        "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 0,46 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Portugal por apenas R$ 1.017 ou 25.914 pontos Livelo + taxas com desconto e 40% de pointsback",
-      "publicado": "2026-11-27T13:08:37.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/portugal-por-apenas-r-1-017-ou-25-914-pontos-livelo-taxas-com-desconto-e-40-de-pointsback/",
-          "titulo": "Portugal por apenas R$ 1.017 ou 25.914 pontos Livelo + taxas com desconto e 40% de pointsback",
-          "publicado": "2026-11-27T13:14:32.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/oferta-relampago-na-livelo-voos-para-portugal-com-30-off-e-40-de-points-back/",
-          "titulo": "Oferta relâmpago na Livelo: voos para Portugal com 30% OFF e 40% de Points Back",
-          "publicado": "2026-11-27T13:08:37.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 0,46 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "livelo|30|clube|2026-11-30",
@@ -1026,6 +981,12 @@
           "papel": "transferência",
           "titulo": "Smiles oferece até 80% de bônus nas transferências",
           "fontes": [
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/smiles-bonys-cm-nov26.html",
+              "titulo": "Últimas horas! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+              "publicado": "2026-11-30T13:09:26.000Z"
+            },
             {
               "fonte": "Cartões de Crédito",
               "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-11/",
@@ -1916,6 +1877,27 @@
         "ultima": "2026-11-27"
       }
     },
+    "Esfera -> Smiles": {
+      "maxPercentual": 80,
+      "campanhas": 5,
+      "inicios": [
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-23",
+        "2026-11-27"
+      ],
+      "ultimaEm": "2026-11-27T13:02:40.000Z",
+      "mediaPercentual": 80,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 4,
+        "maiorDias": 4,
+        "ultima": "2026-11-27",
+        "de": "2026-12-01",
+        "ate": "2026-12-01"
+      }
+    },
     "Livelo -> Smiles": {
       "maxPercentual": 80,
       "campanhas": 5,
@@ -1936,27 +1918,6 @@
         "ultima": "2026-11-26",
         "de": "2026-11-27",
         "ate": "2026-12-02"
-      }
-    },
-    "Esfera -> Smiles": {
-      "maxPercentual": 80,
-      "campanhas": 5,
-      "inicios": [
-        "2026-11-17",
-        "2026-11-19",
-        "2026-11-23",
-        "2026-11-27"
-      ],
-      "ultimaEm": "2026-11-27T13:02:40.000Z",
-      "mediaPercentual": 80,
-      "previsao": {
-        "pronta": true,
-        "campanhas": 4,
-        "medianaDias": 4,
-        "maiorDias": 4,
-        "ultima": "2026-11-27",
-        "de": "2026-12-01",
-        "ate": "2026-12-01"
       }
     },
     "Premmia -> Azul Fidelidade": {
