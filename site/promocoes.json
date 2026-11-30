@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T11:34:31.351Z",
+  "atualizadoEm": "2026-11-30T11:44:35.179Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-11-30",
@@ -1049,6 +1049,23 @@
   ],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/voe-para-genebra-partir-de-61-mil-milhas-latam-pass-taxas-o-trecho",
+      "titulo": "Voe para Genebra partir de 61 mil milhas LATAM Pass + taxas o trecho",
+      "link": "https://passageirodeprimeira.com/voe-para-genebra-partir-de-61-mil-milhas-latam-pass-taxas-o-trecho/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-11-30T11:40:35.000Z",
+      "ate": "2026-12-03T11:40:35.000Z",
+      "dinheiro": null,
+      "milhas": 61000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Genebra Partir de",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
       "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
       "link": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
@@ -1429,23 +1446,6 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-52-393-milhas-latam-pass-taxas-o-trecho",
-      "titulo": "Voe para Amsterdam a partir de 52.393 milhas LATAM Pass + taxas o trecho",
-      "link": "https://passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-52-393-milhas-latam-pass-taxas-o-trecho/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-27T16:59:21.000Z",
-      "ate": "2026-11-30T16:59:21.000Z",
-      "dinheiro": null,
-      "milhas": 52393,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Amsterdam",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
