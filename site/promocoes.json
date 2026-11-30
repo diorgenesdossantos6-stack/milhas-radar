@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-30T12:44:39.742Z",
+  "atualizadoEm": "2026-11-30T12:54:30.201Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-11-30",
@@ -279,6 +279,56 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "azul fidelidade|65|clube|2026-11-30",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 65,
+      "ate": "2026-11-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 44,
+      "custoMilheiro": 10.83,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 10.83,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 10,83 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+        "base": "clube",
+        "regua": {
+          "valor": 14.95,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
+        },
+        "programa": "Azul Fidelidade"
+      },
+      "titulo": "Só hoje! Assine o Clube Azul no plano anual com 65% de desconto - milheiro a partir de R$ 10,83",
+      "publicado": "2026-11-30T12:49:28.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/so-hoje-assine-o-clube-azul-no-plano-anual-com-65-de-desconto-milheiro-a-partir-de-r-1083/",
+          "titulo": "Só hoje! Assine o Clube Azul no plano anual com 65% de desconto - milheiro a partir de R$ 10,83",
+          "publicado": "2026-11-30T12:49:28.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 10,83 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "aadvantage|50|compra_pontos|2026-12-02",
@@ -1802,6 +1852,15 @@
       "titulo": "Prorrogado! Assine o Clube Livelo e acumule 105.000 pontos em 1 ano com nosso cupom exclusivo – milheiro a partir de R$ 21,60",
       "link": "https://www.melhoresdestinos.com.br/milhas/prorrogado-clube-livelo-105k-pontos-nov26",
       "fonte": "Melhores Destinos"
+    },
+    {
+      "em": "2026-11-30T12:49:28.000Z",
+      "valor": 10.83,
+      "tipo": "clube",
+      "destino": "Azul Fidelidade",
+      "titulo": "Só hoje! Assine o Clube Azul no plano anual com 65% de desconto - milheiro a partir de R$ 10,83",
+      "link": "https://passageirodeprimeira.com/so-hoje-assine-o-clube-azul-no-plano-anual-com-65-de-desconto-milheiro-a-partir-de-r-1083/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
@@ -2075,18 +2134,19 @@
     },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 76,
-      "campanhas": 3,
+      "campanhas": 4,
       "inicios": [
         "2026-11-23",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-30"
       ],
-      "ultimaEm": "2026-11-26T12:59:51.000Z",
-      "mediaPercentual": 45,
+      "ultimaEm": "2026-11-30T12:49:28.000Z",
+      "mediaPercentual": 50,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-11-26"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-11-30"
       }
     },
     "Livelo -> Latam Pass": {
