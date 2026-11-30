@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-30T20:54:31.632Z",
-  "totalAtivas": 59,
-  "totalCampanhasAtivas": 26,
+  "atualizadoEm": "2026-11-30T21:04:30.549Z",
+  "totalAtivas": 58,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [
     {
       "id": "combo|esfera|55|compra_pontos|2026-11-30|smiles|80|transferencia_bonificada|2026-11-30",
@@ -1785,43 +1785,6 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "azul fidelidade|25|pontos_dinheiro|2026-11-30",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": 25,
-      "ate": "2026-11-30T21:00:17.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 15,
-      "custoMilheiro": 11.67,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Transamerica Resort Comandatuba All Inclusive com mais de 25% de desconto na Azul Viagens",
-      "publicado": "2026-11-27T21:00:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/transamerica-resort-comandatuba-all-inclusive-com-mais-de-25-de-desconto-na-azul-viagens/",
-          "titulo": "Transamerica Resort Comandatuba All Inclusive com mais de 25% de desconto na Azul Viagens",
-          "publicado": "2026-11-27T21:00:17.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Vale a pena",
-      "motivo": "milheiro R$ 11,67 contra R$ 14,95 de referência",
-      "baseVeredito": "cotacao",
-      "teto": null
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
