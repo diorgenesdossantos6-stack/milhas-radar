@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-01T13:54:38.214Z",
-  "totalAtivas": 20,
-  "totalCampanhasAtivas": 16,
+  "atualizadoEm": "2026-12-01T14:04:35.646Z",
+  "totalAtivas": 21,
+  "totalCampanhasAtivas": 17,
   "combinacoes": [],
   "passagens": [
     {
@@ -378,22 +378,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas",
-      "titulo": "LATAM Friday! Resgate passagens a partir de R$ 119 ou 2 mil milhas",
-      "link": "https://pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-28T14:04:05.000Z",
-      "ate": "2026-12-01T14:04:05.000Z",
-      "dinheiro": 119,
-      "milhas": 2000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -716,19 +700,23 @@
     },
     "Accor ALL": {
       "maxPercentual": 50,
-      "campanhas": 3,
+      "campanhas": 4,
       "inicios": [
         "2026-11-23",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-01"
       ],
-      "ultimaEm": "2026-11-28T18:40:12.000Z",
-      "mediaPercentual": 39,
+      "ultimaEm": "2026-12-01T14:01:10.000Z",
+      "mediaPercentual": 36,
       "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-11-28"
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 3,
+        "maiorDias": 4,
+        "ultima": "2026-12-01",
+        "de": "2026-12-04",
+        "ate": "2026-12-05"
       }
     },
     "Itau -> Latam Pass": {
@@ -1434,6 +1422,30 @@
       }
     },
     {
+      "id": "accor all|27|clube|2026-12-02",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Accor ALL",
+      "origens": [],
+      "percentual": 27,
+      "ate": "2026-12-02T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 16,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP",
+      "publicado": "2026-12-01T14:01:10.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/gere-euro-a-partir-de-r-389-ao-assinar-o-all-signature-xp/",
+          "titulo": "Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP",
+          "publicado": "2026-12-01T14:01:10.000Z"
+        }
+      ]
+    },
+    {
       "id": "accor all|27|clube|2026-12-01",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1791,6 +1803,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/gere-euro-a-partir-de-r-389-ao-assinar-o-all-signature-xp",
+      "titulo": "Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP",
+      "link": "https://passageirodeprimeira.com/gere-euro-a-partir-de-r-389-ao-assinar-o-all-signature-xp/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-01T14:01:10.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": 27,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-02T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O ALL Signature XP está com uma promoção imperdível de Black Friday, oferecendo 27% de desconto na assinatura até amanhã (2). Com isso, você pode acumular até 90 mil pontos Reward, gerando euros a partir de R$ 3,89 para usar em hospedagens na rede Accor. Aproveite essa oportunidade para economizar nas suas próximas viagens! O post Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP aparece",
+      "coletadoEm": "2026-12-01T14:04:35.646Z",
+      "nota": 16
+    },
     {
       "id": "melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
       "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
