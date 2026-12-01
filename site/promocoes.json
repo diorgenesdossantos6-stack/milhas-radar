@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T17:54:33.060Z",
+  "atualizadoEm": "2026-12-01T18:04:30.886Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -43,7 +43,7 @@
         "Itau"
       ],
       "percentual": 100,
-      "ate": "2026-12-04T17:00:41.000Z",
+      "ate": "2026-12-04T18:00:33.000Z",
       "confiancaPrazo": "baixa",
       "nota": 85,
       "custoMilheiro": 12.05,
@@ -65,6 +65,12 @@
       "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
       "publicado": "2026-12-01T13:44:30.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/assine-o-clube-azul-com-50-de-desconto-e-ate-100-de-bonus-na-1a-e-12a-mensalidade/",
+          "titulo": "Assine o Clube Azul com 50% de desconto e até 100% de bônus na 1ª e 12ª mensalidade",
+          "publicado": "2026-12-01T18:00:33.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
