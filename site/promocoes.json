@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T16:34:34.008Z",
+  "atualizadoEm": "2026-12-01T16:44:31.783Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -1036,23 +1036,6 @@
       "origem": "Otimo Preco",
       "destino": "Madri",
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo",
-      "titulo": "Voe para Barcelona em Executiva por R$ 3.874 + taxas com a Livelo – confira o passo a passo",
-      "link": "https://passageirodeprimeira.com/voe-para-barcelona-em-executiva-por-r-3-874-taxas-com-a-livelo/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-28T16:40:44.000Z",
-      "ate": "2026-12-01T16:40:44.000Z",
-      "dinheiro": 3874,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Barcelona Em Executiva",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
