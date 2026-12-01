@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-01T15:54:33.094Z",
-  "totalAtivas": 24,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-01T16:04:41.920Z",
+  "totalAtivas": 25,
+  "totalCampanhasAtivas": 21,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|livelo|300|transferencia_bonificada|2026-12-04",
@@ -643,7 +643,7 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 6,
+      "campanhas": 7,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
@@ -651,8 +651,8 @@
         "2026-11-26",
         "2026-12-01"
       ],
-      "ultimaEm": "2026-12-01T14:00:35.000Z",
-      "mediaPercentual": 32,
+      "ultimaEm": "2026-12-01T16:00:24.000Z",
+      "mediaPercentual": 31,
       "previsao": {
         "pronta": true,
         "campanhas": 5,
@@ -1474,6 +1474,46 @@
       }
     },
     {
+      "id": "latam pass|25|transferencia_bonificada|2026-12-04",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 25,
+      "ate": "2026-12-04T16:00:24.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 25,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
+      "publicado": "2026-12-01T16:00:24.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
+          "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
+          "publicado": "2026-12-01T16:00:24.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 40%",
+      "baseVeredito": "teto",
+      "teto": 40,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "latam pass|25|transferencia_bonificada|2026-12-03",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1928,6 +1968,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi",
+      "titulo": "LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi",
+      "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencias-pontos-sicredi/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-01T16:00:24.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": 25,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-04T16:00:24.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O LATAM Pass está oferecendo 25% de bônus nas transferências de pontos do Sicredi! A oferta é válida para transferências realizadas até quinta-feira (3). Confira! O post LATAM Pass oferece 25% de bônus nas transferências de pontos do Sicredi apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-01T16:04:41.920Z",
+      "nota": 25
+    },
     {
       "id": "pontospravoar.com/azul-fidelidade-oferece-ate-10-pontos-real-gasto-renner",
       "titulo": "Azul Fidelidade oferece até 10 pontos por real gasto na Renner",
