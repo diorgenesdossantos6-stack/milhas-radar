@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T14:54:33.200Z",
+  "atualizadoEm": "2026-12-01T15:04:33.895Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -440,6 +440,39 @@
       "motivo": "sai mais caro do que a referência de mercado",
       "baseVeredito": "cotacao",
       "teto": null
+    },
+    {
+      "id": "azul fidelidade|x|acumulo|2026-12-05",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-05T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": "Renner"
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 10 pontos por real gasto na Renner",
+      "publicado": "2026-12-01T15:00:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-10-pontos-real-gasto-renner/",
+          "titulo": "Azul Fidelidade oferece até 10 pontos por real gasto na Renner",
+          "publicado": "2026-12-01T15:00:17.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-12-04",
