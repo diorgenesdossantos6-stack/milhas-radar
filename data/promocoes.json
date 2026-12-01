@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T17:34:35.895Z",
+  "atualizadoEm": "2026-12-01T17:44:31.529Z",
   "totalAtivas": 26,
   "totalCampanhasAtivas": 21,
   "combinacoes": [
@@ -39,6 +39,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-natal-rn-dez26",
+      "titulo": "Nordeste com a Latam! Passagens aéreas para Natal a partir de 11 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-natal-rn-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-01T17:37:03.000Z",
+      "ate": "2026-12-04T17:37:03.000Z",
+      "dinheiro": null,
+      "milhas": 11000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Natal",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-70-mil-milhas-smiles-saindo-do-sudeste",
       "titulo": "5 sugestões de voos em Classe Executiva a partir de 70 mil milhas Smiles saindo do Sudeste",
@@ -362,23 +378,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/otimo-preco-voe-para-madri-a-partir-53-mil-pontos-azul-taxas",
-      "titulo": "Ótimo preço! Voe para Madri a partir 53 mil pontos Azul + taxas",
-      "link": "https://passageirodeprimeira.com/otimo-preco-voe-para-madri-a-partir-53-mil-pontos-azul-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-28T17:40:34.000Z",
-      "ate": "2026-12-01T17:40:34.000Z",
-      "dinheiro": null,
-      "milhas": 53000,
-      "programa": "Azul Fidelidade",
-      "origem": "Otimo Preco",
-      "destino": "Madri",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -1983,6 +1982,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-natal-rn-dez26",
+      "titulo": "Nordeste com a Latam! Passagens aéreas para Natal a partir de 11 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-natal-rn-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-01T17:37:03.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 11000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Natal",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-04T17:37:03.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com boas oportunidades de passagens aéreas para Natal a partir de 11.184 milhas o trecho + taxas aeroportuárias, com saídas de Brasília e São Paulo. São opções de voos para viajar entre os meses de março e junho de 2027. Para resgatar passagens no Latam Pass, clique aqui. Nossa pesquisa não… O post Nordeste com a Latam! Passagens aéreas para Natal a partir de 11 mil milhas o trec",
+      "coletadoEm": "2026-12-01T17:44:31.529Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos",
       "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
