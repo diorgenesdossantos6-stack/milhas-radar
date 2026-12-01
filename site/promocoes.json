@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T20:34:31.877Z",
+  "atualizadoEm": "2026-12-01T20:44:31.541Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -993,23 +993,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas",
-      "titulo": "Smiles tem passagens para Miami a partir de 75 mil milhas + taxas",
-      "link": "https://passageirodeprimeira.com/smiles-tem-trecho-para-miami-a-partir-de-75-mil-milhas-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-28T20:40:23.000Z",
-      "ate": "2026-12-01T20:40:23.000Z",
-      "dinheiro": null,
-      "milhas": 75000,
-      "programa": "Smiles",
-      "origem": "Smiles Tem",
-      "destino": "Miami",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
