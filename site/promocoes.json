@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T19:34:31.329Z",
+  "atualizadoEm": "2026-12-01T19:44:32.469Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -719,6 +719,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-dez26",
+      "titulo": "Muito barato! Voos de São Paulo para Florianópolis a partir de 4 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-01T19:35:29.000Z",
+      "ate": "2026-12-04T19:35:29.000Z",
+      "dinheiro": null,
+      "milhas": 4000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-natal-rn-dez26",
       "titulo": "Nordeste com a Latam! Passagens aéreas para Natal a partir de 11 mil milhas o trecho",
