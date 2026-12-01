@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T19:54:33.126Z",
+  "atualizadoEm": "2026-12-01T20:04:30.665Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -1010,22 +1010,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas",
-      "titulo": "Alerta PPV! Passagens internacionais a partir de 21 mil milhas Smiles + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-21-mil-milhas-smiles-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-28T20:00:42.000Z",
-      "ate": "2026-12-01T20:00:42.000Z",
-      "dinheiro": null,
-      "milhas": 21000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
