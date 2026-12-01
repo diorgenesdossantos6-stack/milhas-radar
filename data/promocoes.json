@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-01T12:44:30.960Z",
-  "totalAtivas": 17,
-  "totalCampanhasAtivas": 13,
+  "atualizadoEm": "2026-12-01T12:54:33.482Z",
+  "totalAtivas": 18,
+  "totalCampanhasAtivas": 14,
   "combinacoes": [],
   "passagens": [
     {
@@ -1515,6 +1515,39 @@
       "teto": null
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-04",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-04T12:51:33.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Renner"
+      },
+      "clube": null,
+      "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
+      "publicado": "2026-12-01T12:51:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-renner-10-pontos-dez26.html",
+          "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
+          "publicado": "2026-12-01T12:51:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|acumulo|2026-12-03",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1662,6 +1695,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-renner-10-pontos-dez26.html",
+      "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
+      "link": "https://www.melhorescartoes.com.br/azul-renner-10-pontos-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-01T12:51:33.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Renner"
+      },
+      "clube": null,
+      "ate": "2026-12-04T12:51:33.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 10 pontos por real para assinantes do Clube Azul em compras nas lojas Renner. Demais clientes recebem até 6 pontos por real. A promoção é válida até sábado, 5 de dezembro. Para garantir a pontuação, é necessário fazer a compra pelo site da parceria (clique aqui). Os pontos serão… O post Ganhe até 12 pontos Azul por real em compras na Renner apareceu primeiro e",
+      "coletadoEm": "2026-12-01T12:54:33.482Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
       "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",

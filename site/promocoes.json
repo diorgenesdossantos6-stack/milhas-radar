@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T12:44:30.960Z",
+  "atualizadoEm": "2026-12-01T12:54:33.482Z",
   "campanhasAtivas": [
     {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
@@ -263,6 +263,39 @@
       "motivo": "sai mais caro do que a referência de mercado",
       "baseVeredito": "cotacao",
       "teto": null
+    },
+    {
+      "id": "azul fidelidade|x|acumulo|2026-12-04",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-04T12:51:33.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Renner"
+      },
+      "clube": null,
+      "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
+      "publicado": "2026-12-01T12:51:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-renner-10-pontos-dez26.html",
+          "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
+          "publicado": "2026-12-01T12:51:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "livelo|x|acumulo|2026-12-03",
