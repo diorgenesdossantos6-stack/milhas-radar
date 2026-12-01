@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T13:24:33.186Z",
+  "atualizadoEm": "2026-12-01T13:34:32.590Z",
   "campanhasAtivas": [
     {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
@@ -477,6 +477,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
+      "titulo": "João Pessoa! Voos saindo de SP e do Rio a partir de 12 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-01T13:34:26.000Z",
+      "ate": "2026-12-04T13:34:26.000Z",
+      "dinheiro": null,
+      "milhas": 12000,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
       "titulo": "2×1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.035 em até 10x sem juros",
       "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
@@ -847,22 +863,6 @@
       "programa": "Latam Pass",
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-lisboa-bagagem-taag-nov26",
-      "titulo": "Portugal! Voos para Lisboa com bagagem por 76 mil pontos Azul o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-lisboa-bagagem-taag-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T13:37:57.000Z",
-      "ate": "2026-12-01T13:37:57.000Z",
-      "dinheiro": null,
-      "milhas": 76000,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Lisboa",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
