@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T19:24:33.620Z",
+  "atualizadoEm": "2026-12-01T19:34:31.329Z",
   "totalAtivas": 26,
   "totalCampanhasAtivas": 20,
   "combinacoes": [
@@ -327,22 +327,6 @@
       "programa": "Smiles",
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-portugal-sp-nov26",
-      "titulo": "Portugal com a Latam! Voos de São Paulo para Lisboa a partir de 52 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-portugal-sp-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T19:28:53.000Z",
-      "ate": "2026-12-01T19:28:53.000Z",
-      "dinheiro": null,
-      "milhas": 52000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Lisboa",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
