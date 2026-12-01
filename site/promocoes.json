@@ -1,6 +1,56 @@
 {
-  "atualizadoEm": "2026-12-01T13:34:32.590Z",
+  "atualizadoEm": "2026-12-01T13:44:39.111Z",
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|clube|2026-12-04",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-04T13:44:30.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 85,
+      "custoMilheiro": 12.05,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 12.05,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 12,05 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+        "base": "clube",
+        "regua": {
+          "valor": 14.95,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
+        },
+        "programa": "Azul Fidelidade"
+      },
+      "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
+      "publicado": "2026-12-01T13:44:30.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
+          "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
+          "publicado": "2026-12-01T13:44:30.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 12,05 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+      "baseVeredito": "clube",
+      "teto": null
+    },
     {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
       "tipo": "compra_pontos",
@@ -946,15 +996,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-17T18:22:39.000Z",
-      "valor": 15.55,
-      "tipo": "transferencia_bonificada",
-      "destino": "Smiles",
-      "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
-      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-17nov26",
-      "fonte": "Melhores Destinos"
-    },
-    {
       "em": "2026-11-17T18:01:10.000Z",
       "valor": 15.79,
       "tipo": "transferencia_bonificada",
@@ -1214,6 +1255,15 @@
       "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",
       "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
       "fonte": "Melhores Cartões"
+    },
+    {
+      "em": "2026-12-01T13:44:30.000Z",
+      "valor": 12.05,
+      "tipo": "clube",
+      "destino": "Azul Fidelidade",
+      "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
+      "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
+      "fonte": "Melhores Cartões"
     }
   ],
   "historico": {
@@ -1361,6 +1411,27 @@
         "ate": "2026-12-02"
       }
     },
+    "Itau -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 5,
+      "inicios": [
+        "2026-11-23",
+        "2026-11-26",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "ultimaEm": "2026-12-01T13:44:30.000Z",
+      "mediaPercentual": 60,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 3,
+        "maiorDias": 4,
+        "ultima": "2026-12-01",
+        "de": "2026-12-04",
+        "ate": "2026-12-05"
+      }
+    },
     "Premmia -> Azul Fidelidade": {
       "maxPercentual": 120,
       "campanhas": 1,
@@ -1493,23 +1564,6 @@
         "ultima": "2026-11-30",
         "de": "2026-12-02",
         "ate": "2026-12-07"
-      }
-    },
-    "Itau -> Azul Fidelidade": {
-      "maxPercentual": 76,
-      "campanhas": 4,
-      "inicios": [
-        "2026-11-23",
-        "2026-11-26",
-        "2026-11-30"
-      ],
-      "ultimaEm": "2026-11-30T12:49:28.000Z",
-      "mediaPercentual": 50,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-11-30"
       }
     },
     "Livelo -> Latam Pass": {

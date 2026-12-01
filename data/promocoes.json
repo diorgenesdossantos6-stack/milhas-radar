@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-01T13:34:32.590Z",
-  "totalAtivas": 19,
-  "totalCampanhasAtivas": 15,
+  "atualizadoEm": "2026-12-01T13:44:39.111Z",
+  "totalAtivas": 20,
+  "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
     {
@@ -542,6 +542,27 @@
         "ate": "2026-12-02"
       }
     },
+    "Itau -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 5,
+      "inicios": [
+        "2026-11-23",
+        "2026-11-26",
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "ultimaEm": "2026-12-01T13:44:30.000Z",
+      "mediaPercentual": 60,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 3,
+        "maiorDias": 4,
+        "ultima": "2026-12-01",
+        "de": "2026-12-04",
+        "ate": "2026-12-05"
+      }
+    },
     "Premmia -> Azul Fidelidade": {
       "maxPercentual": 120,
       "campanhas": 1,
@@ -674,23 +695,6 @@
         "ultima": "2026-11-30",
         "de": "2026-12-02",
         "ate": "2026-12-07"
-      }
-    },
-    "Itau -> Azul Fidelidade": {
-      "maxPercentual": 76,
-      "campanhas": 4,
-      "inicios": [
-        "2026-11-23",
-        "2026-11-26",
-        "2026-11-30"
-      ],
-      "ultimaEm": "2026-11-30T12:49:28.000Z",
-      "mediaPercentual": 50,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-11-30"
       }
     },
     "Livelo -> Latam Pass": {
@@ -1173,6 +1177,17 @@
       "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
       "fonte": "Melhores Cartões",
       "id": "melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html"
+    },
+    {
+      "em": "2026-12-01T13:44:30.000Z",
+      "valor": 12.05,
+      "tipo": "clube",
+      "programa": "Itau",
+      "destino": "Azul Fidelidade",
+      "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
+      "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html"
     }
   ],
   "regua": {
@@ -1252,6 +1267,56 @@
     }
   },
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|clube|2026-12-04",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-04T13:44:30.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 85,
+      "custoMilheiro": 12.05,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 12.05,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 12,05 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+        "base": "clube",
+        "regua": {
+          "valor": 14.95,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
+        },
+        "programa": "Azul Fidelidade"
+      },
+      "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
+      "publicado": "2026-12-01T13:44:30.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
+          "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
+          "publicado": "2026-12-01T13:44:30.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 12,05 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+      "baseVeredito": "clube",
+      "teto": null
+    },
     {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
       "tipo": "compra_pontos",
@@ -1726,6 +1791,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
+      "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
+      "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-01T13:44:30.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Itau -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": 12.05,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-04T13:44:30.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Azul Friday ainda não acabou! E o Azul Fidelidade está com uma nova oferta para adesão do Clube Azul que oferece 50% de desconto em todos os planos, além de 100% de bônus para clientes com cartão Azul Itaú em planos anuais. A promoção vai até o próximo domingo, 6 de dezembro. Para aproveitar,… O post Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05 apareceu",
+      "coletadoEm": "2026-12-01T13:44:39.111Z",
+      "nota": 85
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
       "titulo": "João Pessoa! Voos saindo de SP e do Rio a partir de 12 mil milhas o trecho",
