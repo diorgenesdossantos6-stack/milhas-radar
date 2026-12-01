@@ -1,296 +1,29 @@
 {
-  "atualizadoEm": "2026-12-01T02:54:32.560Z",
-  "lidoEm": "2026-12-01T02:54:32.560Z",
+  "atualizadoEm": "2026-12-01T03:02:03.558Z",
+  "lidoEm": "2026-12-01T03:02:03.558Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": true,
-  "total": 66,
-  "emCampanha": 66,
+  "total": 15,
+  "emCampanha": 15,
   "parceiros": [
     {
-      "id": "KLB",
-      "loja": "Klabin ForYou",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/klabin/KLB",
+      "id": "AMO",
+      "loja": "AMOBELEZA",
+      "link": "https://livelo.com.br/juntar-pontos/parceiros/amobeleza/AMO",
       "categorias": [
-        "infantil",
-        "casaedecoracao"
-      ],
-      "pontosPorReal": 10,
-      "pontosClube": 12,
-      "pontosNormal": 1,
-      "multiplicador": 12,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 12 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 10 pontos por real demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "INS",
-      "loja": "Insider Store",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/insider-store/INS",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 12,
-      "pontosClube": 12,
-      "pontosNormal": 1,
-      "multiplicador": 12,
-      "emCampanha": true,
-      "de": "2026-11-27T15:30:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida a partir das 12h01, horário de Brasília, do dia 27/11 até 30/11/2026. Ganhe 12 pontos por real gasto. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "VMZ",
-      "loja": "Mizuno",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/mizuno/VMZ",
-      "categorias": [
-        "modaebeleza",
-        "modaeacessorios",
-        "esporteelazer",
-        "wellness",
-        "calcados"
-      ],
-      "pontosPorReal": 12,
-      "pontosClube": 12,
-      "pontosNormal": 1,
-      "multiplicador": 12,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 12 pontos por real gasto em compras acima de R$899; 10 pontos por real em compras acima de R$699 e 8 pontos por real em compras acima de R$499. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "OVC",
-      "loja": "Olympikus",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/olympikus/OVC",
-      "categorias": [
-        "calcados",
-        "infantil",
-        "wellness",
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 12,
-      "pontosClube": 12,
-      "pontosNormal": 1,
-      "multiplicador": 12,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 12 pontos por real gasto em compras acima de R$899; 10 pontos por real em compras acima de R$699 e 8 pontos por real em compras acima de R$499. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "VCA",
-      "loja": "Under Armour",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/under-armour/VCA",
-      "categorias": [
-        "calcados",
-        "modaebeleza",
-        "esporteelazer",
-        "modaeacessorios",
-        "wellness"
-      ],
-      "pontosPorReal": 12,
-      "pontosClube": 12,
-      "pontosNormal": 1,
-      "multiplicador": 12,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 12 pontos por real gasto em compras acima de R$899; 10 pontos por real em compras acima de R$699 e 8 pontos por real em compras acima de R$499. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "EUR",
-      "loja": "Euro",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/euro/EUR",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 8,
-      "pontosClube": 11,
-      "pontosNormal": 1,
-      "multiplicador": 11,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 11 pontos por real gasto exclusivo para assinantes Clube Livelo e 8 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "ARA",
-      "loja": "Aramis",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/aramis/ARA",
-      "categorias": [
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 11,
-      "pontosClube": 11,
-      "pontosNormal": 1,
-      "multiplicador": 11,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 11 pontos a cada real gasto. Utilize o cupom LIVELO. Consulte o regulamento"
-    },
-    {
-      "id": "AGE",
-      "loja": "Angeloni",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/angeloni/AGE",
-      "categorias": [
-        "alimentosebebidas",
-        "eletrodomesticos",
-        "casaedecoracao",
-        "eletronicos",
-        "bebes",
-        "eletroportateis"
-      ],
-      "pontosPorReal": 8,
-      "pontosClube": 10,
-      "pontosNormal": 1,
-      "multiplicador": 10,
-      "emCampanha": true,
-      "de": "2026-11-25T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida de 25 a 30/11/2026. Ganhe 10 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo em produtos selecionados; 8 pontos por real demais clientes na lista selecionada e 1 ponto por real demais itens. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "SUP",
-      "loja": "Max Titanium",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/max-titanium/SUP",
-      "categorias": [
+        "perfumariaecosmeticos",
         "saude",
         "wellness",
-        "bemestar"
+        "modaebeleza"
       ],
-      "pontosPorReal": 4,
+      "pontosPorReal": 5,
       "pontosClube": 10,
       "pontosNormal": 1,
       "multiplicador": 10,
       "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 10 pontos por real gasto, exclusivo para assinantes do Clube Livelo e 04 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "PBT",
-      "loja": "Probiótica",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/probiotica/PBT",
-      "categorias": [
-        "wellness",
-        "saude",
-        "bemestar"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 10,
-      "pontosNormal": 1,
-      "multiplicador": 10,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 10 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "LGR",
-      "loja": "Loungerie",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/loungerie/LGR",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 10,
-      "pontosClube": 10,
-      "pontosNormal": 1,
-      "multiplicador": 10,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 10 pontos a cada real gasto. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "BEP",
-      "loja": "Beep",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/beep/BEP",
-      "categorias": [
-        "servicos",
-        "saude"
-      ],
-      "pontosPorReal": 8,
-      "pontosClube": 9,
-      "pontosNormal": 1,
-      "multiplicador": 9,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 9 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 8 pontos por real demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "PVS",
-      "loja": "Petlove Saúde",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/pet-love-saude/PVS",
-      "categorias": [
-        "servicos",
-        "petshop"
-      ],
-      "pontosPorReal": 30,
-      "pontosClube": 50,
-      "pontosNormal": 6,
-      "multiplicador": 8.3,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 50 pontos por real gasto na primeira mensalidade do plano de saúde Petlove exclusivo para assinantes Clube Livelo; 30 pontos por real gasto para demais clientes na primeira mensalidade e 2 pontos por real na recorrência. Consulte o regulamento."
-    },
-    {
-      "id": "MIS",
-      "loja": "Mistral",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/mistral/MIS",
-      "categorias": [
-        "alimentosebebidas"
-      ],
-      "pontosPorReal": 6,
-      "pontosClube": 8,
-      "pontosNormal": 1,
-      "multiplicador": 8,
-      "emCampanha": true,
-      "de": "2026-11-27T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida de 27 a 30/11/2026. Ganhe 8 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 6 pontos por real demais clientes, exceto taças e decanters que pontuam 1 ponto por real demais itens. Consulte o regulamento."
-    },
-    {
-      "id": "IND",
-      "loja": "Individual",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/individual/IND",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 8,
-      "pontosNormal": 1,
-      "multiplicador": 8,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "VVR",
-      "loja": "Vivara",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/vivara/VVR",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 8,
-      "pontosClube": 8,
-      "pontosNormal": 1,
-      "multiplicador": 8,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos por real gasto em relógios da categoria fashion e 1 ponto por real nos demais produtos. Não é válido para categoria premium. Consulte o regulamento."
+      "de": "2026-12-01T03:00:00.000Z",
+      "ate": "2026-12-02T02:59:00.000Z",
+      "regras": "Campanha válida em 01/12/2026. Ganhe 10 pontos por real gasto em produtos da marca Manyo exclusivo para assinantes Clube Livelo; 5 pontos por real gasto para demais clientes na lista selecionada e 1 ponto por real nos demais produtos, válido para vendidos e entregues por Amobeleza. Consulte o regula"
     },
     {
       "id": "HTC",
@@ -299,79 +32,14 @@
       "categorias": [
         "hoteis"
       ],
-      "pontosPorReal": 5,
-      "pontosClube": 7,
+      "pontosPorReal": 4,
+      "pontosClube": 5,
       "pontosNormal": 1,
-      "multiplicador": 7,
+      "multiplicador": 5,
       "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Válido dia 30/11/2026. 7 pontos por real para clientes Clube Livelo e 5 pontos por real para demais clientes, gasto com diárias de hotéis, mediante uso do cupom \"LIVELO57X\", com check-out até 31/03/2027. Consulte condições. Imagem Ilustrativa, taxas não inclusas"
-    },
-    {
-      "id": "KRS",
-      "loja": "Karsten",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/karsten/KRS",
-      "categorias": [],
-      "pontosPorReal": 5,
-      "pontosClube": 6,
-      "pontosNormal": 1,
-      "multiplicador": 6,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 6 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo em produtos selecionados; 5 pontos por real demais clientes na lista selecionada e 1 ponto por real demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "SCS",
-      "loja": "Fóssil",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fossil/SCS",
-      "categorias": [
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 8,
-      "pontosClube": 11,
-      "pontosNormal": 2,
-      "multiplicador": 5.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 11 pontos por real gasto exclusivo para assinantes Clube Livelo e 8 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "TEC",
-      "loja": "Technos",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/technos/TEC",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 8,
-      "pontosClube": 11,
-      "pontosNormal": 2,
-      "multiplicador": 5.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 11 pontos por real gasto exclusivo para assinantes Clube Livelo e 8 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "AMT",
-      "loja": "Tia Sônia",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/tia-sonia/AMT",
-      "categorias": [
-        "alimentosebebidas",
-        "wellness"
-      ],
-      "pontosPorReal": 6,
-      "pontosClube": 16,
-      "pontosNormal": 3,
-      "multiplicador": 5.3,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 16 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 6 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
+      "de": "2026-12-01T03:00:00.000Z",
+      "ate": "2026-12-02T02:59:59.000Z",
+      "regras": "Válido dia 01/12/2026. Até 75% OFF + 5 pontos por real para clientes Clube Livelo e 4 pontos por real para demais clientes, gasto com diárias de hotéis, mediante uso do cupom \"LIVELO45X\", com check-out até 30/04/2027. Consulte condições. Imagem Ilustrativa, taxas não inclusas."
     },
     {
       "id": "CRO",
@@ -381,164 +49,13 @@
         "calcados"
       ],
       "pontosPorReal": 6,
-      "pontosClube": 10,
-      "pontosNormal": 2,
-      "multiplicador": 5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 10 pontos por real gasto, exclusivo para assinantes do Clube Livelo e 6 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "CEA",
-      "loja": "CEA",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/cea/CEA",
-      "categorias": [
-        "saudeebeleza",
-        "modaebeleza",
-        "casa",
-        "modaeacessorios",
-        "infantil",
-        "esporteelazer"
-      ],
-      "pontosPorReal": 10,
-      "pontosClube": 10,
-      "pontosNormal": 2,
-      "multiplicador": 5,
-      "emCampanha": true,
-      "de": "2026-11-27T17:30:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida a partir das 14h00, horário de Brasília, do dia 27/11 até 29/11/2026. Ganhe 10 pontos por real em produtos selecionados e 2 pontos por real nos demais itens. Consulte o regulamento."
-    },
-    {
-      "id": "RNN",
-      "loja": "Renner",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/renner/RNN",
-      "categorias": [
-        "modaebeleza",
-        "modaeacessorios",
-        "bebes",
-        "infantil",
-        "calcados",
-        "perfumariaecosmeticos"
-      ],
-      "pontosPorReal": 10,
-      "pontosClube": 10,
-      "pontosNormal": 2,
-      "multiplicador": 5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 10 pontos por real gasto em produtos coreanos e 2 pontos por real nos demais itens. Consulte o regulamento."
-    },
-    {
-      "id": "BAG",
-      "loja": "Bagaggio",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/bagaggio/BAG",
-      "categorias": [
-        "modaeacessorios",
-        "malas"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 5,
-      "pontosNormal": 1,
-      "multiplicador": 5,
-      "emCampanha": true,
-      "de": "2026-11-12T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida de 12 a 30/11/2026. Ganhe 5 pontos por real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Pontuação válida para compras via App Bagaggio e 1 ponto por real nas demais compras. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "PKT",
-      "loja": "Puket",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/puket/PKT",
-      "categorias": [
-        "modaebeleza",
-        "bebes",
-        "infantil",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 5,
-      "pontosNormal": 1,
-      "multiplicador": 5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 5 pontos por real gasto exclusivo para assinantes Clube Livelo e 4 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "ACS",
-      "loja": "Asics",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/asics/ACS",
-      "categorias": [
-        "modaebeleza",
-        "modaeacessorios",
-        "esporteelazer",
-        "wellness"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 5,
-      "pontosNormal": 1,
-      "multiplicador": 5,
-      "emCampanha": true,
-      "de": "2026-11-02T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Válido de 02 a 30/11/2026. Ganhe 5 pontos por real gasto exclusivo para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "EUD",
-      "loja": "Eudora",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/eudora/EUD",
-      "categorias": [
-        "saude",
-        "perfumariaecosmeticos",
-        "modaebeleza",
-        "wellness"
-      ],
-      "pontosPorReal": 6,
       "pontosClube": 8,
       "pontosNormal": 2,
       "multiplicador": 4,
       "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos por real gasto exclusivo para assinantes Clube Livelo e 6 pontos por real para demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "DDL",
-      "loja": "Dudalina",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/dudalina/DDL",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 8,
-      "pontosNormal": 2,
-      "multiplicador": 4,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos por real gasto exclusivo para assinantes Clube Livelo e 4 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "JOH",
-      "loja": "John John",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/john-john/JOH",
-      "categorias": [
-        "modaeacessorios",
-        "calcados",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 8,
-      "pontosNormal": 2,
-      "multiplicador": 4,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
+      "de": "2026-12-01T03:00:00.000Z",
+      "ate": "2026-12-02T02:59:00.000Z",
+      "regras": "Campanha válida em 01/12/2026. Ganhe 08 pontos por real gasto, exclusivo para assinantes do Clube Livelo e 6 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
     },
     {
       "id": "LLB",
@@ -550,176 +67,14 @@
         "modaeacessorios",
         "modaebeleza"
       ],
-      "pontosPorReal": 4,
+      "pontosPorReal": 2,
       "pontosClube": 8,
       "pontosNormal": 2,
       "multiplicador": 4,
       "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "TLN",
-      "loja": "Telhanorte",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/telhanorte/TLN",
-      "categorias": [],
-      "pontosPorReal": 1,
-      "pontosClube": 4,
-      "pontosNormal": 1,
-      "multiplicador": 4,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 4 pontos por real gasto exclusivo para assinantes Clube Livelo e 1 ponto por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "BBH",
-      "loja": "Bombay Herbs & Spices",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/bombay-herbse-spices/BBH",
-      "categorias": [
-        "alimentosebebidas"
-      ],
-      "pontosPorReal": 5,
-      "pontosClube": 7,
-      "pontosNormal": 2,
-      "multiplicador": 3.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 7 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 5 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "DMC",
-      "loja": "Democrata",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/democrata/DMC",
-      "categorias": [
-        "modaeacessorios",
-        "calcados"
-      ],
-      "pontosPorReal": 5,
-      "pontosClube": 7,
-      "pontosNormal": 2,
-      "multiplicador": 3.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 7 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 5 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "BLZ",
-      "loja": "Beleza na web",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/beleza-na-web/BLZ",
-      "categorias": [
-        "modaebeleza",
-        "saude",
-        "perfumariaecosmeticos"
-      ],
-      "pontosPorReal": 7,
-      "pontosClube": 7,
-      "pontosNormal": 2,
-      "multiplicador": 3.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 7 pontos por real gasto em produtos da marca Truss e 2 pontos por real nos demais produtos, válido para vendidos e entregues por Beleza na Web. Consulte o regulamento."
-    },
-    {
-      "id": "MRN",
-      "loja": "Morana",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/morana/MRN",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 8,
-      "pontosClube": 10,
-      "pontosNormal": 3,
-      "multiplicador": 3.3,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 10 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 8 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "PTO",
-      "loja": "Porto Serviço",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/porto-servico/PTO",
-      "categorias": [],
-      "pontosPorReal": 15,
-      "pontosClube": 16,
-      "pontosNormal": 5,
-      "multiplicador": 3.2,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 16 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 15 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "BCR",
-      "loja": "Clube Bancorbrás",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/clube-bancorbras/BCR",
-      "categorias": [
-        "hoteis"
-      ],
-      "pontosPorReal": 20,
-      "pontosClube": 25,
-      "pontosNormal": 8,
-      "multiplicador": 3.1,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 25 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 20 pontos por real demais clientes. Pontuação válida na primeira mensalidade. Consulte o regulamento."
-    },
-    {
-      "id": "AMN",
-      "loja": "American Tourister",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/american-tourister/AMN",
-      "categorias": [
-        "malas"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 6,
-      "pontosNormal": 2,
-      "multiplicador": 3,
-      "emCampanha": true,
-      "de": "2026-11-27T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida de 27 a 30/11/2026. Ganhe 6 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "XTR",
-      "loja": "XTREM",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/xtrem/XTR",
-      "categorias": [
-        "malas"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 6,
-      "pontosNormal": 2,
-      "multiplicador": 3,
-      "emCampanha": true,
-      "de": "2026-11-27T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida de 27 a 30/11/2026. Ganhe 6 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "IMG",
-      "loja": "Imaginarium",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/imaginarium/IMG",
-      "categorias": [
-        "casaedecoracao",
-        "modaeacessorios",
-        "presentes"
-      ],
-      "pontosPorReal": 2,
-      "pontosClube": 3,
-      "pontosNormal": 1,
-      "multiplicador": 3,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 3 pontos por real gasto exclusivo para assinantes Clube Livelo e 2 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
+      "de": "2026-12-01T03:00:00.000Z",
+      "ate": "2026-12-04T02:59:59.000Z",
+      "regras": "Campanha válida de 01 a 03/12/2026. Ganhe 8 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 2 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
     },
     {
       "id": "ALB",
@@ -745,76 +100,6 @@
       "regras": "São elegíveis para acúmulo de Pontos Livelo, somente as compras das seguintes categorias: telefones celulares e acessórios; notebooks e tablets e acessórios; áudio doméstico; acessórios para decoração; suprimentos para jardinagem; moda feminina e masculina."
     },
     {
-      "id": "CRS",
-      "loja": "Coris",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/coris/CRS",
-      "categorias": [
-        "seguroviagem"
-      ],
-      "pontosPorReal": 5,
-      "pontosClube": 14,
-      "pontosNormal": 5,
-      "multiplicador": 2.8,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 14 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 5 pontos por real demais clientes na contratação do seguro viagem. Consulte o regulamento."
-    },
-    {
-      "id": "OUI",
-      "loja": "O.U.i Paris",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/o.u.i-paris/OUI",
-      "categorias": [
-        "wellness",
-        "modaebeleza",
-        "perfumariaecosmeticos"
-      ],
-      "pontosPorReal": 6,
-      "pontosClube": 8,
-      "pontosNormal": 3,
-      "multiplicador": 2.7,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos por real gasto exclusivo para assinantes Clube Livelo e 6 pontos por real para demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "QDB",
-      "loja": "Quem Disse, Berenice?",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/quem-disse-berenice/QDB",
-      "categorias": [
-        "wellness",
-        "modaebeleza",
-        "perfumariaecosmeticos"
-      ],
-      "pontosPorReal": 6,
-      "pontosClube": 8,
-      "pontosNormal": 3,
-      "multiplicador": 2.7,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos por real gasto exclusivo para assinantes Clube Livelo e 6 pontos por real para demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "TUS",
-      "loja": "Truss",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/truss/TUS",
-      "categorias": [
-        "wellness",
-        "perfumariaecosmeticos",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 6,
-      "pontosClube": 8,
-      "pontosNormal": 3,
-      "multiplicador": 2.7,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos por real gasto exclusivo para assinantes Clube Livelo e 6 pontos por real para demais clientes. Consulte o regulamento."
-    },
-    {
       "id": "RBO",
       "loja": "BO.BÔ",
       "link": "https://livelo.com.br/juntar-pontos/parceiros/bobo/RBO",
@@ -823,118 +108,14 @@
         "modaeacessorios",
         "modaebeleza"
       ],
-      "pontosPorReal": 4,
-      "pontosClube": 8,
-      "pontosNormal": 3,
-      "multiplicador": 2.7,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos por real gasto exclusivo para assinantes Clube Livelo e 4 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "CFF",
-      "loja": "Coffee Mais",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/coffee-mais/CFF",
-      "categorias": [
-        "alimentosebebidas"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 8,
-      "pontosNormal": 3,
-      "multiplicador": 2.7,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 8 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "GAM",
-      "loja": "Colcci",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/colcci/GAM",
-      "categorias": [
-        "calcados",
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 5,
-      "pontosNormal": 2,
-      "multiplicador": 2.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 5 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 4 pontos por real demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "FOC",
-      "loja": "Foco",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/foco/FOC",
-      "categorias": [
-        "alugueldecarros"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 5,
-      "pontosNormal": 2,
-      "multiplicador": 2.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida no dia 30/11/26. 05 pontos por real para assinantes Clube Livelo e 04 pontos por real para demais clientes. Válido no site todo. Consulte condições."
-    },
-    {
-      "id": "LSS",
-      "loja": "Forever Liss",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/forever-liss/LSS",
-      "categorias": [
-        "modaebeleza",
-        "wellness",
-        "perfumariaecosmeticos"
-      ],
-      "pontosPorReal": 4,
-      "pontosClube": 5,
-      "pontosNormal": 2,
-      "multiplicador": 2.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 5 pontos por real gasto exclusivo para assinantes Clube Livelo e 4 pontos por real para demais clientes. Consulte o regulamento."
-    },
-    {
-      "id": "MCV",
-      "loja": "Monte Carlo",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/montecarlo/MCV",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
       "pontosPorReal": 3,
-      "pontosClube": 5,
-      "pontosNormal": 2,
-      "multiplicador": 2.5,
+      "pontosClube": 8,
+      "pontosNormal": 3,
+      "multiplicador": 2.7,
       "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 5 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 3 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "LCT",
-      "loja": "Lacoste",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/lacoste/LCT",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza",
-        "calcados",
-        "infantil"
-      ],
-      "pontosPorReal": 5,
-      "pontosClube": 5,
-      "pontosNormal": 2,
-      "multiplicador": 2.5,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 5 pontos a cada real gasto. Utilize o cupom LIVELO. Consulte o regulamento."
+      "de": "2026-12-01T03:00:00.000Z",
+      "ate": "2026-12-04T02:59:59.000Z",
+      "regras": "Campanha válida de 01 a 03/12/2026. Ganhe 8 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 3 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
     },
     {
       "id": "SUL",
@@ -943,14 +124,14 @@
       "categorias": [
         "seguroviagem"
       ],
-      "pontosPorReal": 16,
+      "pontosPorReal": 18,
       "pontosClube": 20,
       "pontosNormal": 10,
       "multiplicador": 2,
       "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 20 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 16 pontos por real demais clientes na contratação do seguro viagem. Consulte o regulamento."
+      "de": "2026-12-01T03:00:00.000Z",
+      "ate": "2026-12-17T02:59:59.000Z",
+      "regras": "Campanha válida de 01 a 16/12/2026. Ganhe 20 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 18 pontos por real demais clientes na contratação do seguro viagem. Consulte o regulamento."
     },
     {
       "id": "CTS",
@@ -969,25 +150,6 @@
       "de": "2026-11-30T03:00:00.000Z",
       "ate": "2026-12-02T02:59:00.000Z",
       "regras": "Campanha válida de 30/11 a 01/12/2026. Ganhe 6 pontos por real gasto. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "BOT",
-      "loja": "O Boticario",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/o-boticario/BOT",
-      "categorias": [
-        "perfumariaecosmeticos",
-        "saude",
-        "modaebeleza",
-        "wellness"
-      ],
-      "pontosPorReal": 6,
-      "pontosClube": 6,
-      "pontosNormal": 3,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 6 pontos por real gasto em compras exclusivo via App e 3 pontos por real nas demais compras. Consulte o regulamento."
     },
     {
       "id": "RCH",
@@ -1010,95 +172,6 @@
       "de": "2026-11-30T03:00:00.000Z",
       "ate": "2026-12-02T02:59:00.000Z",
       "regras": "Campanha válida de 30/11 a 01/12/2026. Ganhe 6 pontos por real gasto. Utilize o cupom LIVELO. Não válido para categorias de eletrônicos, eletroportáteis, beleza e produtos que não são vendidos e entregues por Riachuelo. Consulte o regulamento"
-    },
-    {
-      "id": "IBB",
-      "loja": "Bobstore",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/bobstore/IBB",
-      "categorias": [
-        "calcados",
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 4,
-      "pontosNormal": 2,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 4 pontos por real gasto exclusivo para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "ELS",
-      "loja": "Ellus",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/ellus/ELS",
-      "categorias": [
-        "calcados",
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 4,
-      "pontosNormal": 2,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 4 pontos por real gasto exclusivo para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "IRC",
-      "loja": "Richards",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/richards/IRC",
-      "categorias": [
-        "modaeacessorios",
-        "calcados",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 4,
-      "pontosNormal": 2,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 4 pontos por real gasto exclusivo para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "SLN",
-      "loja": "Salinas",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/salinas/SLN",
-      "categorias": [
-        "modaeacessorios",
-        "infantil",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 4,
-      "pontosNormal": 2,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 4 pontos por real gasto exclusivo para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "VRC",
-      "loja": "VR Collezioni",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/vr-collezioni/VRC",
-      "categorias": [
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 4,
-      "pontosNormal": 2,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-11-30T03:00:00.000Z",
-      "ate": "2026-12-01T02:59:00.000Z",
-      "regras": "Campanha válida em 30/11/2026. Ganhe 4 pontos por real gasto exclusivo para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
     },
     {
       "id": "ACE",
@@ -1153,6 +226,22 @@
       "regras": "Não acumulam Pontos Livelo: embalagens para presente, frete, valores pagos com Cupom de Desconto, gift card e Vale-Compra; pedidos realizados por pessoa jurídica e compras realizadas fora do Hotsite."
     },
     {
+      "id": "GFL",
+      "loja": "Giuliana Flores",
+      "link": "https://livelo.com.br/juntar-pontos/parceiros/giuliana-flores/GFL",
+      "categorias": [
+        "casa"
+      ],
+      "pontosPorReal": 3,
+      "pontosClube": 5,
+      "pontosNormal": 3,
+      "multiplicador": 1.7,
+      "emCampanha": true,
+      "de": null,
+      "ate": null,
+      "regras": "Se o usuário participante realizar o pagamento de seu pedido através de: Cupom de Desconto, Vale-Compra e Gift Card, estes valores não serão considerados para efeito de acúmulo de Pontos Livelo."
+    },
+    {
       "id": "HPE",
       "loja": "Hope",
       "link": "https://livelo.com.br/juntar-pontos/parceiros/hope/HPE",
@@ -1168,6 +257,22 @@
       "de": null,
       "ate": null,
       "regras": "Se o usuário participante realizar o pagamento de seu pedido através de: Cupom de Desconto, Vale-Compra e Gift Card, estes valores não serão considerados para efeito de acúmulo de Pontos Livelo."
+    },
+    {
+      "id": "CFF",
+      "loja": "Coffee Mais",
+      "link": "https://livelo.com.br/juntar-pontos/parceiros/coffee-mais/CFF",
+      "categorias": [
+        "alimentosebebidas"
+      ],
+      "pontosPorReal": 3,
+      "pontosClube": 4,
+      "pontosNormal": 3,
+      "multiplicador": 1.3,
+      "emCampanha": true,
+      "de": null,
+      "ate": null,
+      "regras": "Ganhe 4 pontos por real para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO."
     }
   ]
 }
