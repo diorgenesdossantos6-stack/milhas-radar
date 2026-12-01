@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-01T18:34:40.729Z",
-  "totalAtivas": 27,
-  "totalCampanhasAtivas": 21,
+  "atualizadoEm": "2026-12-01T18:44:31.593Z",
+  "totalAtivas": 26,
+  "totalCampanhasAtivas": 20,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|livelo|300|transferencia_bonificada|2026-12-04",
@@ -1578,30 +1578,6 @@
           "link": "https://passageirodeprimeira.com/gere-euro-a-partir-de-r-389-ao-assinar-o-all-signature-xp/",
           "titulo": "Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP",
           "publicado": "2026-12-01T14:01:10.000Z"
-        }
-      ]
-    },
-    {
-      "id": "accor all|27|clube|2026-12-01",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Accor ALL",
-      "origens": [],
-      "percentual": 27,
-      "ate": "2026-12-01T18:40:12.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 16,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Black Friday ALL Signature XP: planos oferecem até 90 mil pontos Reward e até 27% off",
-      "publicado": "2026-11-28T18:40:12.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/black-friday-all-signature-xp-planos-oferecem-ate-90-mil-pontos-reward-e-ate-27-off/",
-          "titulo": "Black Friday ALL Signature XP: planos oferecem até 90 mil pontos Reward e até 27% off",
-          "publicado": "2026-11-28T18:40:12.000Z"
         }
       ]
     },
