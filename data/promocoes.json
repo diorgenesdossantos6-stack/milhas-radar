@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T15:04:33.895Z",
+  "atualizadoEm": "2026-12-01T15:14:35.285Z",
   "totalAtivas": 24,
   "totalCampanhasAtivas": 20,
   "combinacoes": [
@@ -381,22 +381,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/rio-selecao-voos-latam-smiles-azul-nov26",
-      "titulo": "Cidade Maravilhosa! Passagens aéreas para o Rio de Janeiro a partir de 2.624 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/rio-selecao-voos-latam-smiles-azul-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T15:06:52.000Z",
-      "ate": "2026-12-01T15:06:52.000Z",
-      "dinheiro": null,
-      "milhas": 2624,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Rio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
