@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T16:04:41.920Z",
+  "atualizadoEm": "2026-12-01T16:14:34.413Z",
   "totalAtivas": 25,
   "totalCampanhasAtivas": 21,
   "combinacoes": [
@@ -360,23 +360,6 @@
       "programa": null,
       "origem": null,
       "destino": "Barcelona Em Executiva",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas",
-      "titulo": "Alerta PPV! Resgate passagens na Smiles a partir de apenas 3.400 milhas + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-smiles-apenas-3400-milhas-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-28T16:05:48.000Z",
-      "ate": "2026-12-01T16:05:48.000Z",
-      "dinheiro": null,
-      "milhas": 3400,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Smiles Apenas",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
