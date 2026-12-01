@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T14:34:33.038Z",
+  "atualizadoEm": "2026-12-01T14:44:33.917Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -1013,22 +1013,6 @@
       "programa": "Smiles",
       "origem": null,
       "destino": "Rio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-genebra-suica-nov26",
-      "titulo": "Suíça na Mega Promo! Novos voos da Latam para Genebra por 61 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-genebra-suica-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T14:39:47.000Z",
-      "ate": "2026-12-01T14:39:47.000Z",
-      "dinheiro": null,
-      "milhas": 61000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Mega Promo",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
