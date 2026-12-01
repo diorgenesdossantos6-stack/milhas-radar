@@ -1,8 +1,43 @@
 {
-  "atualizadoEm": "2026-12-01T14:14:30.406Z",
-  "totalAtivas": 22,
-  "totalCampanhasAtivas": 18,
-  "combinacoes": [],
+  "atualizadoEm": "2026-12-01T14:24:34.178Z",
+  "totalAtivas": 23,
+  "totalCampanhasAtivas": 19,
+  "combinacoes": [
+    {
+      "id": "combo|livelo|6|compra_pontos|2026-12-03|livelo|300|transferencia_bonificada|2026-12-04",
+      "origem": "Livelo",
+      "destino": "Livelo",
+      "descontoCompra": 6,
+      "bonusTransferencia": 300,
+      "ate": "2026-12-03T16:54:08.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Compre pontos Livelo com 56,6% de desconto e mais 3% OFF no Pix – milheiro a partir de R$ 29,47",
+          "fontes": [
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/compra-pontos-livelo-cyber-monday-nov26.html",
+              "titulo": "Compre pontos Livelo com 56,6% de desconto e mais 3% OFF no Pix – milheiro a partir de R$ 29,47",
+              "publicado": "2026-11-30T16:54:08.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+          "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
+              "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+              "publicado": "2026-12-01T14:16:25.000Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "passagens": [
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
@@ -413,6 +448,21 @@
         "campanhas": 3,
         "faltam": 2,
         "ultima": "2026-11-27"
+      }
+    },
+    "Bradesco -> Livelo": {
+      "maxPercentual": 300,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-01"
+      ],
+      "ultimaEm": "2026-12-01T14:16:25.000Z",
+      "mediaPercentual": 300,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-01"
       }
     },
     "Inter -> Azul Fidelidade": {
@@ -1257,6 +1307,39 @@
   },
   "campanhasAtivas": [
     {
+      "id": "livelo|300|transferencia_bonificada|2026-12-04",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo",
+        "Bradesco"
+      ],
+      "percentual": 300,
+      "ate": "2026-12-04T14:16:25.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+      "publicado": "2026-12-01T14:16:25.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
+          "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+          "publicado": "2026-12-01T14:16:25.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|100|clube|2026-12-04",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1844,6 +1927,32 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco",
+      "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+      "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-01T14:16:25.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo",
+        "Bradesco"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 300,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-04T14:16:25.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo lançou o Espaço The Platinum Card para clientes do The Platinum Card do Bradesco, integrando os pontos do cartão com os da Livelo em uma plataforma exclusiva. Os usuários podem acessar 11 parceiros de fidelidade com paridades de transferência específicas e utilizar seus saldos de forma conjunta. Além disso, quem entrar no Clube Livelo pode ganhar até 300% de bônus com o cupom 'PPCLUBE'. O",
+      "coletadoEm": "2026-12-01T14:24:34.178Z",
+      "nota": 95
+    },
     {
       "id": "passageirodeprimeira.com/gere-euro-a-partir-de-r-389-ao-assinar-o-all-signature-xp",
       "titulo": "Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP",
