@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-01T12:04:39.522Z",
-  "totalAtivas": 16,
+  "atualizadoEm": "2026-12-01T12:14:33.880Z",
+  "totalAtivas": 17,
   "totalCampanhasAtivas": 13,
   "combinacoes": [],
   "passagens": [
@@ -1161,6 +1161,17 @@
       "link": "https://passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/ultimo-dia-para-comprar-pontos-livelo-com-566-de-desconto-milheiro-a-partir-de-r-2947"
+    },
+    {
+      "em": "2026-12-01T12:06:54.000Z",
+      "valor": 13.07,
+      "tipo": "clube",
+      "programa": null,
+      "destino": "Smiles",
+      "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",
+      "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html"
     }
   ],
   "regua": {
@@ -1594,14 +1605,14 @@
         },
         "programa": "Smiles"
       },
-      "titulo": "Assine o Clube Smiles e receba até 14.000 milhas na hora – milheiro a partir de R$ 13,07",
+      "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",
       "publicado": "2026-11-26T20:43:03.000Z",
       "fontes": [
         {
           "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/clube-smiles-14k-milhas-hora-cupom-bf-nov26.html",
-          "titulo": "Assine o Clube Smiles e receba até 14.000 milhas na hora – milheiro a partir de R$ 13,07",
-          "publicado": "2026-11-26T20:43:03.000Z"
+          "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
+          "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",
+          "publicado": "2026-12-01T12:06:54.000Z"
         }
       ],
       "referencia": {
@@ -1651,6 +1662,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
+      "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",
+      "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-01T12:06:54.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 13.07,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A promoção do Clube Smiles continua! São até 14.000 milhas na hora para quem assinar o Plano 1.000, o mais básico e barato, na modalidade mensal ou anual, até o próximo dia 10 de dezembro. Nesta oferta, o milheiro sai a partir de R$ 13,07, abaixo do valor-alvo de 2026, que atualmente é de R$… O post Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora apareceu pr",
+      "coletadoEm": "2026-12-01T12:14:33.880Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
       "titulo": "2×1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.035 em até 10x sem juros",
