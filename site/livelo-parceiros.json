@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-01T23:44:35.015Z",
-  "lidoEm": "2026-12-01T23:34:46.342Z",
+  "atualizadoEm": "2026-12-01T23:54:32.264Z",
+  "lidoEm": "2026-12-01T23:54:32.264Z",
   "fonte": "https://www.livelo.com.br/ofertas",
-  "ok": false,
+  "ok": true,
   "total": 15,
   "emCampanha": 15,
   "parceiros": [
@@ -274,6 +274,5 @@
       "ate": null,
       "regras": "Ganhe 4 pontos por real para assinantes Clube Livelo e 3 pontos por real para demais clientes. Utilize o cupom LIVELO."
     }
-  ],
-  "erro": "HTTP 403"
+  ]
 }
