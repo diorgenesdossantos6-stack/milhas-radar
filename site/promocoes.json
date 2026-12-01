@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T21:14:32.096Z",
+  "atualizadoEm": "2026-12-01T21:24:32.824Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -177,6 +177,30 @@
           "link": "https://passageirodeprimeira.com/compre-milhas-aadvantage-com-ate-50-desconto/",
           "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
           "publicado": "2026-11-29T20:44:34.000Z"
+        }
+      ]
+    },
+    {
+      "id": "flying blue|45|compra_pontos|2026-12-21",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Flying Blue",
+      "origens": [],
+      "percentual": 45,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 37,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
+      "publicado": "2026-12-01T21:15:50.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
+          "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
+          "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
     },
@@ -1742,6 +1766,21 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-11-29"
+      }
+    },
+    "Flying Blue": {
+      "maxPercentual": 45,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-01"
+      ],
+      "ultimaEm": "2026-12-01T21:15:50.000Z",
+      "mediaPercentual": 45,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-01"
       }
     },
     "C6 Bank -> Latam Pass": {

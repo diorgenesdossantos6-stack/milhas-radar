@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-01T21:14:32.096Z",
-  "totalAtivas": 26,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-01T21:24:32.824Z",
+  "totalAtivas": 27,
+  "totalCampanhasAtivas": 21,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|livelo|300|transferencia_bonificada|2026-12-04",
@@ -717,6 +717,21 @@
         "ultima": "2026-11-29"
       }
     },
+    "Flying Blue": {
+      "maxPercentual": 45,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-01"
+      ],
+      "ultimaEm": "2026-12-01T21:15:50.000Z",
+      "mediaPercentual": 45,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-01"
+      }
+    },
     "C6 Bank -> Latam Pass": {
       "maxPercentual": 25,
       "campanhas": 1,
@@ -1397,6 +1412,30 @@
       ]
     },
     {
+      "id": "flying blue|45|compra_pontos|2026-12-21",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Flying Blue",
+      "origens": [],
+      "percentual": 45,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 37,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
+      "publicado": "2026-12-01T21:15:50.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
+          "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
+          "publicado": "2026-12-01T21:15:50.000Z"
+        }
+      ]
+    },
+    {
       "id": "latam pass|50|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1899,6 +1938,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas",
+      "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
+      "link": "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-01T21:15:50.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [],
+      "destino": [
+        "Flying Blue"
+      ],
+      "par": "Flying Blue",
+      "percentual": 45,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O Flying Blue, programa de fidelidade do Grupo Air France-KLM, está oferecendo até 45% de desconto na compra de milhas. A oferta é válida até o dia 21 de dezembro. O post Flying Blue oferece até 45% de desconto na compra de milhas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-01T21:24:32.824Z",
+      "nota": 37
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-dez26",
       "titulo": "Muito barato! Voos de São Paulo para Florianópolis a partir de 4 mil milhas o trecho",
