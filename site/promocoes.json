@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T19:14:33.046Z",
+  "atualizadoEm": "2026-12-01T19:24:33.620Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -1023,22 +1023,6 @@
       "programa": "Latam Pass",
       "origem": "São Paulo",
       "destino": "Lisboa",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
-      "titulo": "Califórnia! Passagens aéreas para Los Angeles a partir de 42 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-28T19:19:35.000Z",
-      "ate": "2026-12-01T19:19:35.000Z",
-      "dinheiro": null,
-      "milhas": 42000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Los Angeles",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
