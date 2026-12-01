@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-01T17:04:31.651Z",
-  "totalAtivas": 25,
+  "atualizadoEm": "2026-12-01T17:14:33.595Z",
+  "totalAtivas": 26,
   "totalCampanhasAtivas": 21,
   "combinacoes": [
     {
@@ -54,6 +54,22 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": true
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas",
+      "titulo": "Alerta PPV! Smiles tem voos para os Estados Unidos a partir de 55 mil milhas",
+      "link": "https://pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-01T17:00:03.000Z",
+      "ate": "2026-12-04T17:00:03.000Z",
+      "dinheiro": null,
+      "milhas": 55000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Estados Unidos",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
@@ -1177,6 +1193,17 @@
       "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
       "fonte": "Melhores Cartões",
       "id": "melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html"
+    },
+    {
+      "em": "2026-12-01T17:00:41.000Z",
+      "valor": 13.27,
+      "tipo": "clube",
+      "programa": "Itau",
+      "destino": "Azul Fidelidade",
+      "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
+      "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
+      "fonte": "Pontos pra Voar",
+      "id": "pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos"
     }
   ],
   "regua": {
@@ -1298,7 +1325,7 @@
         "Itau"
       ],
       "percentual": 100,
-      "ate": "2026-12-04T13:44:30.000Z",
+      "ate": "2026-12-04T17:00:41.000Z",
       "confiancaPrazo": "baixa",
       "nota": 85,
       "custoMilheiro": 12.05,
@@ -1320,6 +1347,12 @@
       "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
       "publicado": "2026-12-01T13:44:30.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
+          "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
+          "publicado": "2026-12-01T17:00:41.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
@@ -1951,6 +1984,33 @@
   ],
   "promocoes": [
     {
+      "id": "pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos",
+      "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
+      "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-01T17:00:41.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Itau -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": 13.27,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-04T17:00:41.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade lançou uma nova promoção de adesão ao Clube Azul, oferecendo 50% de desconto em todos os planos mensais e anuais. Além disso, clientes que utilizarem o cartão Azul Itaú como forma de pagamento garantem 10% de desconto adicional e, nas assinaturas anuais, 100% de bônus sobre a pontuação mensal no 1° e…",
+      "coletadoEm": "2026-12-01T17:14:33.595Z",
+      "nota": 85
+    },
+    {
       "id": "passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-70-mil-milhas-smiles-saindo-do-sudeste",
       "titulo": "5 sugestões de voos em Classe Executiva a partir de 70 mil milhas Smiles saindo do Sudeste",
       "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-70-mil-milhas-smiles-saindo-do-sudeste/",
@@ -1982,6 +2042,40 @@
       "confiancaPrazo": "baixa",
       "resumo": "Nesta matéria, sugerimos 5 opções de resgates internacionais a partir de 70.900 milhas Smiles em Classe Executiva. O post 5 sugestões de voos em Classe Executiva a partir de 70 mil milhas Smiles saindo do Sudeste apareceu primeiro em Passageiro de Primeira .",
       "coletadoEm": "2026-12-01T17:04:31.651Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas",
+      "titulo": "Alerta PPV! Smiles tem voos para os Estados Unidos a partir de 55 mil milhas",
+      "link": "https://pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-01T17:00:03.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 55000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Estados Unidos",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-04T17:00:03.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal utilizar suas milhas Smiles para viajar aos Estados Unidos? Nesta edição do alerta de passagens PPV, nossa equipe selecionou diversas oportunidades com trechos a partir de 55 mil milhas Smiles + taxas. Confira os destinos e as datas disponíveis e comece a planejar sua próxima viagem! Passagens internacionais com milhas Smiles Atenção: A…",
+      "coletadoEm": "2026-12-01T17:14:33.595Z",
       "nota": 0
     },
     {

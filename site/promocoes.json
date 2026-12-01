@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T17:04:31.651Z",
+  "atualizadoEm": "2026-12-01T17:14:33.595Z",
   "campanhasAtivas": [
     {
       "id": "livelo|300|transferencia_bonificada|2026-12-04",
@@ -43,7 +43,7 @@
         "Itau"
       ],
       "percentual": 100,
-      "ate": "2026-12-04T13:44:30.000Z",
+      "ate": "2026-12-04T17:00:41.000Z",
       "confiancaPrazo": "baixa",
       "nota": 85,
       "custoMilheiro": 12.05,
@@ -65,6 +65,12 @@
       "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
       "publicado": "2026-12-01T13:44:30.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
+          "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
+          "publicado": "2026-12-01T17:00:41.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
@@ -748,6 +754,22 @@
       "ehLista": true
     },
     {
+      "id": "pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas",
+      "titulo": "Alerta PPV! Smiles tem voos para os Estados Unidos a partir de 55 mil milhas",
+      "link": "https://pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-01T17:00:03.000Z",
+      "ate": "2026-12-04T17:00:03.000Z",
+      "dinheiro": null,
+      "milhas": 55000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Estados Unidos",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
       "titulo": "João Pessoa! Voos saindo de SP e do Rio a partir de 12 mil milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
@@ -1135,15 +1157,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-17T18:01:10.000Z",
-      "valor": 15.79,
-      "tipo": "transferencia_bonificada",
-      "destino": "Smiles",
-      "titulo": "Milheiro Smiles a partir de R$ 15,79 enviando pontos Livelo mais dinheiro com bônus",
-      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-17nov26",
-      "fonte": "Melhores Destinos"
-    },
-    {
       "em": "2026-11-18T13:56:13.000Z",
       "valor": 15.8,
       "tipo": "transferencia_bonificada",
@@ -1403,6 +1416,15 @@
       "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
       "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
       "fonte": "Melhores Cartões"
+    },
+    {
+      "em": "2026-12-01T17:00:41.000Z",
+      "valor": 13.27,
+      "tipo": "clube",
+      "destino": "Azul Fidelidade",
+      "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
+      "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
+      "fonte": "Pontos pra Voar"
     }
   ],
   "historico": {
