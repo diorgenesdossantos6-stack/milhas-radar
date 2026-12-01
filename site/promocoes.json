@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-01T09:04:33.365Z",
+  "atualizadoEm": "2026-12-01T09:14:39.674Z",
   "campanhasAtivas": [
     {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
@@ -414,6 +414,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
+      "titulo": "2×1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.035 em até 10x sem juros",
+      "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-11-30T23:09:17.000Z",
+      "ate": "2026-12-03T23:09:17.000Z",
+      "dinheiro": 4035,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Europa",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/selecao-mega-promo-latam-pass-europa-nov26",
       "titulo": "Especial Europa! Voos da Latam para Amsterdã, Bruxelas, Lisboa, Milão ou Frankfurt a partir de 47 mil milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/selecao-mega-promo-latam-pass-europa-nov26",
@@ -787,23 +803,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/latam-friday-oferece-passagens-promocionais-a-partir-de-2-mil-milhas-taxas",
-      "titulo": "LATAM Friday oferece passagens promocionais a partir de 2 mil milhas + taxas",
-      "link": "https://passageirodeprimeira.com/latam-friday-oferece-passagens-promocionais-a-partir-de-2-mil-milhas-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-28T12:40:20.000Z",
-      "ate": "2026-12-01T12:40:20.000Z",
-      "dinheiro": null,
-      "milhas": 2000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Promocionais",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
