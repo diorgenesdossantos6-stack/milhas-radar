@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T12:14:31.763Z",
-  "totalAtivas": 32,
+  "atualizadoEm": "2026-12-02T12:24:31.566Z",
+  "totalAtivas": 33,
   "totalCampanhasAtivas": 25,
   "combinacoes": [
     {
@@ -27,6 +27,12 @@
           "papel": "transferência",
           "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
           "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
+              "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+              "publicado": "2026-12-02T12:16:17.000Z"
+            },
             {
               "fonte": "Melhores Cartões",
               "link": "https://www.melhorescartoes.com.br/azul-livelo-100-bonus-dez26.html",
@@ -1323,7 +1329,7 @@
         "Livelo"
       ],
       "percentual": 100,
-      "ate": "2026-12-05T12:05:05.000Z",
+      "ate": "2026-12-05T12:16:17.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
@@ -1332,6 +1338,12 @@
       "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
       "publicado": "2026-12-02T12:05:05.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+          "publicado": "2026-12-02T12:16:17.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-livelo-100-bonus-dez26.html",
@@ -2200,6 +2212,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-02T12:16:17.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T12:16:17.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 70% de bônus nas transferências da Livelo + até 30% por tempo de Clube. Para receber a bonificação máxima, é necessário ser assinante do Clube Azul com uma conta ativa. O post Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-02T12:24:31.566Z",
+      "nota": 95
+    },
     {
       "id": "melhorescartoes.com.br/azul-livelo-100-bonus-dez26.html",
       "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
