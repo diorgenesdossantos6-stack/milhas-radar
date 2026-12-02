@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-02T10:54:31.038Z",
-  "totalAtivas": 26,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-02T11:04:33.268Z",
+  "totalAtivas": 27,
+  "totalCampanhasAtivas": 21,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|livelo|300|transferencia_bonificada|2026-12-04",
@@ -476,6 +476,28 @@
         "ate": "2026-12-02"
       }
     },
+    "Livelo": {
+      "maxPercentual": 300,
+      "campanhas": 8,
+      "inicios": [
+        "2026-11-20",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-30",
+        "2026-12-02"
+      ],
+      "ultimaEm": "2026-12-02T11:00:03.000Z",
+      "mediaPercentual": 59,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 5,
+        "medianaDias": 2,
+        "maiorDias": 7,
+        "ultima": "2026-12-02",
+        "de": "2026-12-04",
+        "ate": "2026-12-09"
+      }
+    },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
       "campanhas": 5,
@@ -609,27 +631,6 @@
         "campanhas": 2,
         "faltam": 3,
         "ultima": "2026-11-24"
-      }
-    },
-    "Livelo": {
-      "maxPercentual": 57,
-      "campanhas": 7,
-      "inicios": [
-        "2026-11-20",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-30"
-      ],
-      "ultimaEm": "2026-11-30T16:54:08.000Z",
-      "mediaPercentual": 24,
-      "previsao": {
-        "pronta": true,
-        "campanhas": 4,
-        "medianaDias": 2,
-        "maiorDias": 7,
-        "ultima": "2026-11-30",
-        "de": "2026-12-02",
-        "ate": "2026-12-07"
       }
     },
     "Livelo -> Latam Pass": {
@@ -1256,6 +1257,41 @@
           "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
           "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
           "publicado": "2026-12-01T14:16:25.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|300|acumulo|2026-12-05",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 300,
+      "ate": "2026-12-05T11:00:03.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 85,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
+      "publicado": "2026-12-02T11:00:03.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
+          "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
+          "publicado": "2026-12-02T11:00:03.000Z"
         }
       ],
       "referencia": {
@@ -1908,6 +1944,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros",
+      "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
+      "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-02T11:00:03.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 300,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-05T11:00:03.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo está com uma promoção imperdível, oferecendo até 10 pontos por real gasto em parceiros como L’Occitane e Renner. As ofertas são válidas até dezembro de 2026, e você ainda pode ganhar até 300% de bônus ao assinar o Clube Livelo com o cupom 'PPCLUBE'. Não perca a chance de acumular muitos pontos! O post Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros apareceu p",
+      "coletadoEm": "2026-12-02T11:04:33.268Z",
+      "nota": 85
+    },
     {
       "id": "passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas",
       "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
