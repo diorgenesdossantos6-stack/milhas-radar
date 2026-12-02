@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T17:04:38.994Z",
-  "totalAtivas": 43,
+  "atualizadoEm": "2026-12-02T17:14:32.127Z",
+  "totalAtivas": 44,
   "totalCampanhasAtivas": 30,
   "combinacoes": [
     {
@@ -2169,7 +2169,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-05T15:08:55.000Z",
+      "ate": "2026-12-05T17:00:38.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": 21.56,
@@ -2192,6 +2192,12 @@
       "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
       "publicado": "2026-12-02T15:08:55.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos/",
+          "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
+          "publicado": "2026-12-02T17:00:38.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
@@ -2512,6 +2518,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos",
+      "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
+      "link": "https://pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-02T17:00:38.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T17:00:38.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo está com uma promoção de upgrade para o Clube Especial, permitindo que os assinantes acumulem 104 mil pontos na modalidade anual ou 100 mil pontos na modalidade mensal. Confira os valores, as condições da campanha e veja se vale a pena aproveitar a oferta! Promoção de upgrade para o Clube Especial Esta promoção…",
+      "coletadoEm": "2026-12-02T17:14:32.127Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes",
       "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",

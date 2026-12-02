@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T17:04:38.994Z",
+  "atualizadoEm": "2026-12-02T17:14:32.127Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -781,7 +781,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-05T15:08:55.000Z",
+      "ate": "2026-12-05T17:00:38.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": 21.56,
@@ -804,6 +804,12 @@
       "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
       "publicado": "2026-12-02T15:08:55.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos/",
+          "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
+          "publicado": "2026-12-02T17:00:38.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
