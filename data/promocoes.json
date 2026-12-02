@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T12:44:32.118Z",
-  "totalAtivas": 33,
+  "atualizadoEm": "2026-12-02T12:54:32.371Z",
+  "totalAtivas": 34,
   "totalCampanhasAtivas": 25,
   "combinacoes": [
     {
@@ -1621,6 +1621,12 @@
       "publicado": "2026-11-23T12:00:34.000Z",
       "fontes": [
         {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-para-assinar-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-melhor-oferta-do-ano/",
+          "titulo": "Último dia para assinar o ALL Signature com até 40% de desconto – incluindo ex-assinantes (melhor oferta do ano)",
+          "publicado": "2026-12-02T12:50:52.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/acaba-hoje-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
           "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
@@ -1631,12 +1637,6 @@
           "link": "https://www.melhorescartoes.com.br/all-signature-40-off-cupom-bf-nov26.html",
           "titulo": "Economize no hotel! Assine o ALL Signature com até 40% OFF – o maior desconto do ano!",
           "publicado": "2026-11-28T10:00:00.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/melhor-oferta-do-ano-assine-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-2/",
-          "titulo": "Melhor oferta do ano! Assine o ALL Signature com até 40% de desconto – incluindo ex-assinantes",
-          "publicado": "2026-11-23T12:00:34.000Z"
         }
       ]
     },
@@ -2212,6 +2212,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/ultimo-dia-para-assinar-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-melhor-oferta-do-ano",
+      "titulo": "Último dia para assinar o ALL Signature com até 40% de desconto – incluindo ex-assinantes (melhor oferta do ano)",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-para-assinar-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-melhor-oferta-do-ano/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-02T12:50:52.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": 40,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-02T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "[Oferta] Muito bom! O ALL Accor está oferecendo até 40% de desconto na assinatura do ALL Signature, válida até hoje (2). Ex-assinantes também podem aproveitar descontos de até 30% com o cupom 'VOLTABF26PP'. O post Último dia para assinar o ALL Signature com até 40% de desconto – incluindo ex-assinantes (melhor oferta do ano) apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-02T12:54:32.371Z",
+      "nota": 29
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2",
       "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",

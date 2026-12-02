@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T12:44:32.118Z",
+  "atualizadoEm": "2026-12-02T12:54:32.371Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -302,6 +302,12 @@
       "publicado": "2026-11-23T12:00:34.000Z",
       "fontes": [
         {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-para-assinar-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-melhor-oferta-do-ano/",
+          "titulo": "Último dia para assinar o ALL Signature com até 40% de desconto – incluindo ex-assinantes (melhor oferta do ano)",
+          "publicado": "2026-12-02T12:50:52.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/acaba-hoje-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
           "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
@@ -312,12 +318,6 @@
           "link": "https://www.melhorescartoes.com.br/all-signature-40-off-cupom-bf-nov26.html",
           "titulo": "Economize no hotel! Assine o ALL Signature com até 40% OFF – o maior desconto do ano!",
           "publicado": "2026-11-28T10:00:00.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/melhor-oferta-do-ano-assine-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-2/",
-          "titulo": "Melhor oferta do ano! Assine o ALL Signature com até 40% de desconto – incluindo ex-assinantes",
-          "publicado": "2026-11-23T12:00:34.000Z"
         }
       ]
     },
