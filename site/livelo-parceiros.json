@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-02T07:44:33.443Z",
+  "atualizadoEm": "2026-12-02T07:54:34.809Z",
   "lidoEm": "2026-12-02T07:44:33.443Z",
   "fonte": "https://www.livelo.com.br/ofertas",
-  "ok": true,
+  "ok": false,
   "total": 52,
   "emCampanha": 52,
   "parceiros": [
@@ -907,5 +907,6 @@
       "ate": "2026-12-04T02:59:00.000Z",
       "regras": "Campanha válida de 02 a 03/12/2026. 08 pontos por dólar para Clube e 07 pontos por dólar para demais, na compra de pacotes de viagem com a Decolar. Demais produtos pontuam 6 pontos por dólar, voos pontuam 4 pontos por dólar. Consulte condições. Imagem ilustrativa."
     }
-  ]
+  ],
+  "erro": "HTTP 403"
 }
