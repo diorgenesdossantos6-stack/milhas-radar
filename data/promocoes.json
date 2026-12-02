@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-02T15:54:35.091Z",
-  "totalAtivas": 41,
-  "totalCampanhasAtivas": 29,
+  "atualizadoEm": "2026-12-02T16:05:08.688Z",
+  "totalAtivas": 42,
+  "totalCampanhasAtivas": 30,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -405,22 +405,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
-      "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
-      "link": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-29T16:00:04.000Z",
-      "ate": "2026-12-02T16:00:04.000Z",
-      "dinheiro": null,
-      "milhas": 3400,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -603,7 +587,7 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 8,
+      "campanhas": 9,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
@@ -611,8 +595,8 @@
         "2026-11-30",
         "2026-12-02"
       ],
-      "ultimaEm": "2026-12-02T11:00:03.000Z",
-      "mediaPercentual": 59,
+      "ultimaEm": "2026-12-02T16:00:40.000Z",
+      "mediaPercentual": 86,
       "previsao": {
         "pronta": true,
         "campanhas": 5,
@@ -1502,6 +1486,38 @@
           "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
           "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
           "publicado": "2026-12-01T14:16:25.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|300|clube|2026-12-05",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 300,
+      "ate": "2026-12-05T16:00:40.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 85,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
+      "publicado": "2026-12-02T16:00:40.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
+          "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
+          "publicado": "2026-12-02T16:00:40.000Z"
         }
       ],
       "referencia": {
@@ -2473,6 +2489,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo",
+      "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
+      "link": "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-02T16:00:40.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 300,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T16:00:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Natal está chegando e a Livelo oferece várias oportunidades para acumular pontos enquanto você faz suas compras. Aproveite as ofertas em lojas parceiras e considere usar um cartão de crédito que acumule pontos na Livelo para maximizar seus ganhos. Além disso, quem assinar o Clube Livelo pode receber até 300% de bônus, garantindo um acúmulo ainda mais vantajoso. O post Como garantir um Natal aind",
+      "coletadoEm": "2026-12-02T16:05:08.688Z",
+      "nota": 85
+    },
     {
       "id": "melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
       "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",

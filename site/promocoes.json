@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T15:54:35.091Z",
+  "atualizadoEm": "2026-12-02T16:05:08.688Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -115,6 +115,38 @@
           "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
           "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
           "publicado": "2026-12-01T14:16:25.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|300|clube|2026-12-05",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 300,
+      "ate": "2026-12-05T16:00:40.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 85,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
+      "publicado": "2026-12-02T16:00:40.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
+          "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
+          "publicado": "2026-12-02T16:00:40.000Z"
         }
       ],
       "referencia": {
@@ -1488,22 +1520,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas",
-      "titulo": "Alerta PPV! Orange Friday da Smiles tem passagens nacionais a partir de 3.400 milhas",
-      "link": "https://pontospravoar.com/alerta-ppv-orange-friday-smiles-passagens-nacionais-3400-milhas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-29T16:00:04.000Z",
-      "ate": "2026-12-02T16:00:04.000Z",
-      "dinheiro": null,
-      "milhas": 3400,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -2033,7 +2049,7 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 8,
+      "campanhas": 9,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
@@ -2041,8 +2057,8 @@
         "2026-11-30",
         "2026-12-02"
       ],
-      "ultimaEm": "2026-12-02T11:00:03.000Z",
-      "mediaPercentual": 59,
+      "ultimaEm": "2026-12-02T16:00:40.000Z",
+      "mediaPercentual": 86,
       "previsao": {
         "pronta": true,
         "campanhas": 5,
