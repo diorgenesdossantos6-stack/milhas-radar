@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T11:04:33.268Z",
-  "totalAtivas": 27,
+  "atualizadoEm": "2026-12-02T11:24:33.699Z",
+  "totalAtivas": 28,
   "totalCampanhasAtivas": 21,
   "combinacoes": [
     {
@@ -1400,14 +1400,14 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Ainda dá tempo: assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
+      "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
       "publicado": "2026-11-23T12:00:34.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ainda-da-tempo-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
-          "titulo": "Ainda dá tempo: assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
-          "publicado": "2026-11-29T15:00:39.000Z"
+          "link": "https://pontospravoar.com/acaba-hoje-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
+          "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
+          "publicado": "2026-12-02T11:09:27.000Z"
         },
         {
           "fonte": "Melhores Cartões",
@@ -1944,6 +1944,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/acaba-hoje-assine-all-signature-ate-40-porcento-off-black-friday-all-accor",
+      "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
+      "link": "https://pontospravoar.com/acaba-hoje-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-02T11:09:27.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": 40,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-02T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Aproveite o último dia da Black Friday do ALL Accor! Nesta oferta, é possível garantir sua assinatura do ALL Signature com até 40% de desconto, maior desconto oferecido neste ano. Vamos aos detalhes! Assine o ALL Signature com até 40% desconto Nesta promoções, os associados ALL Accor têm a oportunidade de assinar um dos planos do ALL…",
+      "coletadoEm": "2026-12-02T11:24:33.699Z",
+      "nota": 29
+    },
     {
       "id": "passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros",
       "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
