@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T21:04:36.467Z",
+  "atualizadoEm": "2026-12-02T21:14:32.559Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1396,6 +1396,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Passagens aéreas a partir de 2.800 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-02T21:00:30.000Z",
+      "ate": "2026-12-05T21:00:30.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
       "titulo": "Jalapão bom demais! Voos da Latam para Palmas por 7 mil milhas o trecho saindo de várias cidades",

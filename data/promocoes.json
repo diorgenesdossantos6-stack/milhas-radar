@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T21:04:36.467Z",
+  "atualizadoEm": "2026-12-02T21:14:32.559Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 33,
   "combinacoes": [
@@ -147,6 +147,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Passagens aéreas a partir de 2.800 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-02T21:00:30.000Z",
+      "ate": "2026-12-05T21:00:30.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
       "titulo": "Jalapão bom demais! Voos da Latam para Palmas por 7 mil milhas o trecho saindo de várias cidades",
@@ -2699,6 +2715,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Passagens aéreas a partir de 2.800 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-02T21:00:30.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 2800,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T21:00:30.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Encerramos esta quarta-feira com mais uma edição do Alerta de Passagens PPV, desta vez com ofertas do Azul Fidelidade. Nossa equipe selecionou 10 oportunidades de resgate de passagens aéreas a partir de apenas 2.800 pontos + taxas. Confira os trechos e as datas disponíveis e aproveite antes que os valores mudem! Passagens nacionais com pontos…",
+      "coletadoEm": "2026-12-02T21:14:32.559Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/livelo-oferece-ate-20-off-voos-paris",
       "titulo": "Livelo oferece até 20% OFF em voos para Paris",
