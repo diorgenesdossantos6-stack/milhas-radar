@@ -313,5 +313,10 @@
     "link": "campanha:Itau->Azul Fidelidade:100%",
     "em": "2026-12-01T13:44:39.111Z",
     "trilha": "bonus"
+  },
+  {
+    "link": "campanha:indef->Smiles:100%",
+    "em": "2026-12-02T12:04:31.906Z",
+    "trilha": "bonus"
   }
 ]
