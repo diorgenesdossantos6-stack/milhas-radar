@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T20:54:35.182Z",
+  "atualizadoEm": "2026-12-02T21:04:36.467Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -686,6 +686,38 @@
       }
     },
     {
+      "id": "livelo|20|clube|2026-12-05",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 20,
+      "ate": "2026-12-05T21:00:27.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 12,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo oferece até 20% OFF em voos para Paris",
+      "publicado": "2026-12-02T21:00:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-voos-paris/",
+          "titulo": "Livelo oferece até 20% OFF em voos para Paris",
+          "publicado": "2026-12-02T21:00:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1364,6 +1396,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
+      "titulo": "Jalapão bom demais! Voos da Latam para Palmas por 7 mil milhas o trecho saindo de várias cidades",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-02T20:57:55.000Z",
+      "ate": "2026-12-05T20:57:55.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Palmas",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
       "titulo": "Voos diretos de São Paulo para Salvador por 10 mil milhas o trecho",
@@ -2200,7 +2248,7 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 9,
+      "campanhas": 10,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
@@ -2208,8 +2256,8 @@
         "2026-11-30",
         "2026-12-02"
       ],
-      "ultimaEm": "2026-12-02T16:00:40.000Z",
-      "mediaPercentual": 86,
+      "ultimaEm": "2026-12-02T21:00:27.000Z",
+      "mediaPercentual": 79,
       "previsao": {
         "pronta": true,
         "campanhas": 5,
