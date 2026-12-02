@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T17:14:32.127Z",
-  "totalAtivas": 44,
+  "atualizadoEm": "2026-12-02T17:24:35.410Z",
+  "totalAtivas": 45,
   "totalCampanhasAtivas": 30,
   "combinacoes": [
     {
@@ -2342,6 +2342,12 @@
       "publicado": "2026-12-01T15:00:17.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-camicado-netshoes-16-pontos-dez26.html",
+          "titulo": "Azul Fidelidade oferece até 16 pontos por real em compras na Camicado e Netshoes",
+          "publicado": "2026-12-02T17:18:40.000Z"
+        },
+        {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
           "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",
@@ -2518,6 +2524,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-camicado-netshoes-16-pontos-dez26.html",
+      "titulo": "Azul Fidelidade oferece até 16 pontos por real em compras na Camicado e Netshoes",
+      "link": "https://www.melhorescartoes.com.br/azul-camicado-netshoes-16-pontos-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-02T17:18:40.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": "Camicado"
+      },
+      "clube": null,
+      "ate": "2026-12-05T17:18:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 16 pontos por real em compras na Camicado e Netshoes. A validade das promoções depende de cada parceiro, sendo as melhores condições para assinantes do Clube Azul, mas também há boas oportunidades para demais clientes. Confira os detalhes a seguir. Importante! Para receber a pontuação máxima, a adesão ao… O post Azul Fidelidade oferece até 16 pontos por real e",
+      "coletadoEm": "2026-12-02T17:24:35.410Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos",
       "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
