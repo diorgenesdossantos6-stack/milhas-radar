@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T16:54:35.440Z",
+  "atualizadoEm": "2026-12-02T17:04:38.994Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -940,13 +940,19 @@
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 10,
-        "loja": "Renner"
+        "porReal": 16,
+        "loja": "Camicado"
       },
       "clube": null,
       "titulo": "Ganhe até 16 pontos Azul Fidelidade por real gasto na Netshoes",
       "publicado": "2026-12-01T15:00:17.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
+          "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",
+          "publicado": "2026-12-02T17:00:28.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/ganhe-ate-16-pontos-azul-fidelidade-real-gasto-netshoes/",

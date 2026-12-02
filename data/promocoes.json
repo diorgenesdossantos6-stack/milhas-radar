@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T16:54:35.440Z",
-  "totalAtivas": 42,
+  "atualizadoEm": "2026-12-02T17:04:38.994Z",
+  "totalAtivas": 43,
   "totalCampanhasAtivas": 30,
   "combinacoes": [
     {
@@ -2328,13 +2328,19 @@
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 10,
-        "loja": "Renner"
+        "porReal": 16,
+        "loja": "Camicado"
       },
       "clube": null,
       "titulo": "Ganhe até 16 pontos Azul Fidelidade por real gasto na Netshoes",
       "publicado": "2026-12-01T15:00:17.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
+          "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",
+          "publicado": "2026-12-02T17:00:28.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/ganhe-ate-16-pontos-azul-fidelidade-real-gasto-netshoes/",
@@ -2506,6 +2512,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes",
+      "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-02T17:00:28.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": "Camicado"
+      },
+      "clube": null,
+      "ate": "2026-12-05T17:00:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Oportunidade para quem está pensando em realizar compras 🛍️ O Azul Fidelidade está oferecendo até 16 pontos por real gasto na Camicado e Netshoes. As ofertas contam com validades diferentes. Confira! O post Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-02T17:04:38.994Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo",
       "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
