@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T19:14:38.588Z",
+  "atualizadoEm": "2026-12-02T19:24:34.694Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
@@ -147,6 +147,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
+      "titulo": "Caribe! Voos para Aruba com bagagem por 59 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-02T19:15:03.000Z",
+      "ate": "2026-12-05T19:15:03.000Z",
+      "dinheiro": null,
+      "milhas": 59000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Aruba",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais",
       "titulo": "Alerta PPV! Passagens pelo Brasil na LATAM a partir de R$ 160",
@@ -2619,6 +2635,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
+      "titulo": "Caribe! Voos para Aruba com bagagem por 59 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-02T19:15:03.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 59000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Aruba",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T19:15:03.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com promoção de passagens aéreas para Aruba por 59.200 milhas o trecho + taxas, com direito a bagagem despachada, saindo do Aeroporto de Guarulhos, em São Paulo. São voos com escala em Bogotá, operados pela parceira Avianca, com muitas datas disponíveis para viajar entre fevereiro e agosto de 2027. Para resgatar suas… O post Caribe! Voos para Aruba com bagagem por 59 mil milhas Smile",
+      "coletadoEm": "2026-12-02T19:24:34.694Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/ultimo-dia-all-signature-40-off-dez26.html",
       "titulo": "Último dia do maior desconto do ano! Assine o ALL Signature com até 40% OFF – vale para quem já foi assinante!",
