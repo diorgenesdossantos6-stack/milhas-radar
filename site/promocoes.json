@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T16:05:08.688Z",
+  "atualizadoEm": "2026-12-02T16:24:32.065Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1262,6 +1262,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais",
+      "titulo": "Alerta PPV! Passagens pelo Brasil na LATAM a partir de R$ 160",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-02T16:00:09.000Z",
+      "ate": "2026-12-05T16:00:09.000Z",
+      "dinheiro": 160,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Brasil Latam",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-dez26",
       "titulo": "Muito barato! Voos de São Paulo para Florianópolis a partir de 4 mil milhas o trecho",

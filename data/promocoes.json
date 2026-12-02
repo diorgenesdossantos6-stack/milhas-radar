@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T16:05:08.688Z",
+  "atualizadoEm": "2026-12-02T16:24:32.065Z",
   "totalAtivas": 42,
   "totalCampanhasAtivas": 30,
   "combinacoes": [
@@ -147,6 +147,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais",
+      "titulo": "Alerta PPV! Passagens pelo Brasil na LATAM a partir de R$ 160",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-02T16:00:09.000Z",
+      "ate": "2026-12-05T16:00:09.000Z",
+      "dinheiro": 160,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Brasil Latam",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-dez26",
       "titulo": "Muito barato! Voos de São Paulo para Florianópolis a partir de 4 mil milhas o trecho",
@@ -2513,6 +2530,40 @@
       "resumo": "O Natal está chegando e a Livelo oferece várias oportunidades para acumular pontos enquanto você faz suas compras. Aproveite as ofertas em lojas parceiras e considere usar um cartão de crédito que acumule pontos na Livelo para maximizar seus ganhos. Além disso, quem assinar o Clube Livelo pode receber até 300% de bônus, garantindo um acúmulo ainda mais vantajoso. O post Como garantir um Natal aind",
       "coletadoEm": "2026-12-02T16:05:08.688Z",
       "nota": 85
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais",
+      "titulo": "Alerta PPV! Passagens pelo Brasil na LATAM a partir de R$ 160",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-02T16:00:09.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 160,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T16:00:09.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Quer viajar pelo Brasil, mas não está podendo desembolsar muito dinheiro? Aproveite a edição do alerta de passagens PPV desta quarta-feira, em que nossa equipe encontrou passagens nacionais na LATAM a partir de R$ 160, com opções para diferentes destinos. Veja os detalhes a seguir e prepare suas malas. Como emitir passagens nacionais na LATAM?…",
+      "coletadoEm": "2026-12-02T16:24:32.065Z",
+      "nota": 0
     },
     {
       "id": "melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
