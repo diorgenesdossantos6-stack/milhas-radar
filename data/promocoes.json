@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T19:44:34.024Z",
+  "atualizadoEm": "2026-12-02T19:54:35.217Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
@@ -147,6 +147,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
+      "titulo": "Voos diretos de São Paulo para Salvador por 10 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-02T19:47:10.000Z",
+      "ate": "2026-12-05T19:47:10.000Z",
+      "dinheiro": null,
+      "milhas": 10000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Salvador",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
       "titulo": "Caribe! Voos para Aruba com bagagem por 59 mil milhas Smiles o trecho",
@@ -2635,6 +2651,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
+      "titulo": "Voos diretos de São Paulo para Salvador por 10 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-02T19:47:10.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 10000,
+        "programa": "Latam Pass",
+        "origem": "São Paulo",
+        "destino": "Salvador",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T19:47:10.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta de bom preço de passagens aéreas para a Bahia! Encontramos voos para Salvador saindo de São Paulo por apenas 10.066 milhas Latam Pass o trecho + taxas aeroportuárias.. São opções para viajar entre os meses de fevereiro e maio de 2027. Para resgatar passagens no Latam Pass – clique aqui Nossa pesquisa não foi… O post Voos diretos de São Paulo para Salvador por 10 mil milhas o trecho apareceu",
+      "coletadoEm": "2026-12-02T19:54:35.217Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
       "titulo": "Caribe! Voos para Aruba com bagagem por 59 mil milhas Smiles o trecho",

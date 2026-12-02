@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T19:44:34.024Z",
+  "atualizadoEm": "2026-12-02T19:54:35.217Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1364,6 +1364,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
+      "titulo": "Voos diretos de São Paulo para Salvador por 10 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-02T19:47:10.000Z",
+      "ate": "2026-12-05T19:47:10.000Z",
+      "dinheiro": null,
+      "milhas": 10000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Salvador",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
       "titulo": "Caribe! Voos para Aruba com bagagem por 59 mil milhas Smiles o trecho",
