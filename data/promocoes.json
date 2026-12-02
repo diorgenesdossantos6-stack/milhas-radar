@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-02T15:04:34.459Z",
-  "totalAtivas": 39,
-  "totalCampanhasAtivas": 28,
+  "atualizadoEm": "2026-12-02T15:14:33.941Z",
+  "totalAtivas": 41,
+  "totalCampanhasAtivas": 29,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1298,6 +1298,17 @@
       "link": "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000"
+    },
+    {
+      "em": "2026-12-02T15:08:55.000Z",
+      "valor": 21.56,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+      "link": "https://www.melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html"
     }
   ],
   "regua": {
@@ -2117,6 +2128,57 @@
       "teto": null
     },
     {
+      "id": "livelo|x|clube|2026-12-05",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-05T15:08:55.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 21.56,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 21.56,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+      "publicado": "2026-12-02T15:08:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
+          "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+          "publicado": "2026-12-02T15:08:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "smiles|x|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2196,6 +2258,12 @@
       "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
       "publicado": "2026-12-02T12:00:55.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/voltou-livelo-oferece-ate-25-mil-pontos-adesao-clube-essencial/",
+          "titulo": "Voltou! Livelo oferece até 25 mil pontos na adesão ao Clube Essencial",
+          "publicado": "2026-12-02T15:00:27.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/receba-ate-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
@@ -2405,6 +2473,56 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
+      "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+      "link": "https://www.melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-02T15:08:55.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 21.56,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-05T15:08:55.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Nova oportunidade para assinar ou subir de plano no Clube Livelo! O programa está com duas novas ofertas ativas, para adesão ou upgrade, que oferecem até 104.000 pontos em 1 ano. Ambas as ofertas são válidas até as 23h59 de amanhã, 3 de dezembro. Na assinatura do Clube Essencial, são até 25.000 pontos em 1… O post Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milhe",
+      "coletadoEm": "2026-12-02T15:14:33.941Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/voltou-livelo-oferece-ate-25-mil-pontos-adesao-clube-essencial",
+      "titulo": "Voltou! Livelo oferece até 25 mil pontos na adesão ao Clube Essencial",
+      "link": "https://pontospravoar.com/voltou-livelo-oferece-ate-25-mil-pontos-adesao-clube-essencial/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-02T15:00:27.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-03T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Perdeu a última oferta? A Livelo está novamente com uma promoção de adesão ao Clube Essencial, permitindo que novos assinantes acumulem 25 mil pontos na modalidade anual ou 24 mil pontos na mensal. A campanha é válida somente até amanhã, 3 de dezembro. Confira os valores, as condições da oferta e nossa análise para saber se…",
+      "coletadoEm": "2026-12-02T15:14:33.941Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000",
       "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
