@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-02T18:34:34.020Z",
-  "totalAtivas": 48,
-  "totalCampanhasAtivas": 31,
+  "atualizadoEm": "2026-12-02T18:44:31.948Z",
+  "totalAtivas": 50,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1310,6 +1310,17 @@
       "link": "https://www.melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
       "fonte": "Melhores Cartões",
       "id": "melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html"
+    },
+    {
+      "em": "2026-12-02T18:34:56.000Z",
+      "valor": 29.88,
+      "tipo": "compra_pontos",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro",
+      "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/turbo-livelo-promocao-dez26.html"
     }
   ],
   "regua": {
@@ -1764,6 +1775,12 @@
       "publicado": "2026-11-23T12:00:34.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ultimo-dia-all-signature-40-off-dez26.html",
+          "titulo": "Último dia do maior desconto do ano! Assine o ALL Signature com até 40% OFF – vale para quem já foi assinante!",
+          "publicado": "2026-12-02T18:44:00.000Z"
+        },
+        {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/ultimo-dia-para-assinar-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-melhor-oferta-do-ano/",
           "titulo": "Último dia para assinar o ALL Signature com até 40% de desconto – incluindo ex-assinantes (melhor oferta do ano)",
@@ -1774,12 +1791,6 @@
           "link": "https://pontospravoar.com/acaba-hoje-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
           "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
           "publicado": "2026-12-02T11:09:27.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/all-signature-40-off-cupom-bf-nov26.html",
-          "titulo": "Economize no hotel! Assine o ALL Signature com até 40% OFF – o maior desconto do ano!",
-          "publicado": "2026-11-28T10:00:00.000Z"
         }
       ]
     },
@@ -2152,6 +2163,43 @@
           "link": "https://www.melhorescartoes.com.br/compra-pontos-livelo-cyber-monday-nov26.html",
           "titulo": "Compre pontos Livelo com 56,6% de desconto e mais 3% OFF no Pix – milheiro a partir de R$ 29,47",
           "publicado": "2026-11-30T16:54:08.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null
+    },
+    {
+      "id": "livelo|x|compra_pontos|2026-12-03",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-03T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 0,
+      "custoMilheiro": 29.88,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro",
+      "publicado": "2026-12-02T18:34:56.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-dez26.html",
+          "titulo": "Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro",
+          "publicado": "2026-12-02T18:34:56.000Z"
         }
       ],
       "referencia": {
@@ -2571,6 +2619,56 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/ultimo-dia-all-signature-40-off-dez26.html",
+      "titulo": "Último dia do maior desconto do ano! Assine o ALL Signature com até 40% OFF – vale para quem já foi assinante!",
+      "link": "https://www.melhorescartoes.com.br/ultimo-dia-all-signature-40-off-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-02T18:44:00.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": 40,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-02T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje (02/12) é o último dia para assinar o ALL Signature, clube de pontos da rede de hotéis ALL Accor, com até 40% de desconto! A oferta é válida para novos e ex-assinantes e vai até as 23h59 dessa quarta-feira. Para aproveitar, acesse o link da promoção e use o cupom correspondente antes de finalizar… O post Último dia do maior desconto do ano! Assine o ALL Signature com até 40% OFF – vale para q",
+      "coletadoEm": "2026-12-02T18:44:31.948Z",
+      "nota": 29
+    },
+    {
+      "id": "melhorescartoes.com.br/turbo-livelo-promocao-dez26.html",
+      "titulo": "Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro",
+      "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-02T18:34:56.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 29.88,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-03T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Está precisando aumentar o saldo na Livelo? O programa está com condições especiais para multiplicar seus pontos com o Turbo Livelo e conseguir o milheiro a partir de R$ 29,88. A oferta é válida até amanhã, 3 de dezembro, e é exclusiva para assinantes do Clube Livelo. O desconto varia de acordo com a forma… O post Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro apareceu primeiro em Mel",
+      "coletadoEm": "2026-12-02T18:44:31.948Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay",
       "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
