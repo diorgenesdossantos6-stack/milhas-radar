@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T13:34:32.442Z",
+  "atualizadoEm": "2026-12-02T13:44:39.210Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -402,6 +402,46 @@
       }
     },
     {
+      "id": "latam pass|25|transferencia_bonificada|2026-12-05",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 25,
+      "ate": "2026-12-05T13:40:48.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 25,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Latam Pass oferece 25% de bônus na transferência de pontos do PicPay",
+      "publicado": "2026-12-02T13:40:48.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/latam-pass-picpay-25-bonus-dez26.html",
+          "titulo": "Latam Pass oferece 25% de bônus na transferência de pontos do PicPay",
+          "publicado": "2026-12-02T13:40:48.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 40%",
+      "baseVeredito": "teto",
+      "teto": 40,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "latam pass|25|transferencia_bonificada|2026-12-04",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -437,7 +477,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -477,7 +517,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1931,24 +1971,25 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 7,
+      "campanhas": 8,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
         "2026-11-25",
         "2026-11-26",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "ultimaEm": "2026-12-01T16:00:24.000Z",
-      "mediaPercentual": 31,
+      "ultimaEm": "2026-12-02T13:40:48.000Z",
+      "mediaPercentual": 30,
       "previsao": {
         "pronta": true,
-        "campanhas": 5,
-        "medianaDias": 4,
+        "campanhas": 6,
+        "medianaDias": 2,
         "maiorDias": 5,
-        "ultima": "2026-12-01",
-        "de": "2026-12-05",
-        "ate": "2026-12-06"
+        "ultima": "2026-12-02",
+        "de": "2026-12-04",
+        "ate": "2026-12-07"
       }
     },
     "Esfera": {
