@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02T23:54:31.947Z",
+  "atualizadoEm": "2026-12-03T00:04:31.823Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -289,7 +289,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -358,66 +358,6 @@
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
-    },
-    {
-      "id": "accor all|40|clube|2026-12-02",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Accor ALL",
-      "origens": [],
-      "percentual": 40,
-      "ate": "2026-12-02T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 49,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
-      "publicado": "2026-11-23T12:00:34.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/ultimo-dia-all-signature-40-off-dez26.html",
-          "titulo": "Último dia do maior desconto do ano! Assine o ALL Signature com até 40% OFF – vale para quem já foi assinante!",
-          "publicado": "2026-12-02T18:44:00.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimo-dia-para-assinar-o-all-signature-com-ate-40-de-desconto-incluindo-ex-assinantes-melhor-oferta-do-ano/",
-          "titulo": "Último dia para assinar o ALL Signature com até 40% de desconto – incluindo ex-assinantes (melhor oferta do ano)",
-          "publicado": "2026-12-02T12:50:52.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acaba-hoje-assine-all-signature-ate-40-porcento-off-black-friday-all-accor/",
-          "titulo": "Acaba hoje! Assine o ALL Signature com até 40% OFF na Black Friday do ALL Accor",
-          "publicado": "2026-12-02T11:09:27.000Z"
-        }
-      ]
-    },
-    {
-      "id": "aadvantage|50|compra_pontos|2026-12-02",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "AAdvantage",
-      "origens": [],
-      "percentual": 50,
-      "ate": "2026-12-02T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 40,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
-      "publicado": "2026-11-29T20:44:34.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/compre-milhas-aadvantage-com-ate-50-desconto/",
-          "titulo": "Compre milhas no AAdvantage com até 50% de desconto",
-          "publicado": "2026-11-29T20:44:34.000Z"
-        }
-      ]
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
@@ -600,30 +540,6 @@
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
-    },
-    {
-      "id": "accor all|27|clube|2026-12-02",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Accor ALL",
-      "origens": [],
-      "percentual": 27,
-      "ate": "2026-12-02T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 16,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP",
-      "publicado": "2026-12-01T14:01:10.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/gere-euro-a-partir-de-r-389-ao-assinar-o-all-signature-xp/",
-          "titulo": "Gere euro a partir de R$ 3,89 ao assinar o ALL Signature XP",
-          "publicado": "2026-12-01T14:01:10.000Z"
-        }
-      ]
     },
     {
       "id": "azul fidelidade|25|pontos_dinheiro|2026-12-06",
