@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T16:14:32.815Z",
+  "atualizadoEm": "2026-12-03T16:24:34.930Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1863,22 +1863,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas",
-      "titulo": "Azul oferece passagens nacionais a partir de 3.250 pontos + taxas",
-      "link": "https://passageirodeprimeira.com/azul-oferece-passagens-nacionais-a-partir-de-3-250-pontos-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-30T16:20:46.000Z",
-      "ate": "2026-12-03T16:20:46.000Z",
-      "dinheiro": null,
-      "milhas": 3250,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
