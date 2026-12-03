@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T04:04:31.747Z",
+  "atualizadoEm": "2026-12-03T04:14:29.971Z",
   "totalAtivas": 42,
   "totalCampanhasAtivas": 30,
   "combinacoes": [
@@ -488,9 +488,7 @@
       "trechoDe": "endereco"
     }
   ],
-  "erros": [
-    "This operation was aborted"
-  ],
+  "erros": [],
   "historico": {
     "Caixa -> Azul Fidelidade": {
       "maxPercentual": 120,
