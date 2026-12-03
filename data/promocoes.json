@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-03T21:04:39.492Z",
-  "totalAtivas": 52,
+  "atualizadoEm": "2026-12-03T21:14:34.054Z",
+  "totalAtivas": 53,
   "totalCampanhasAtivas": 34,
   "combinacoes": [],
   "passagens": [
@@ -2223,9 +2223,9 @@
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acumule-ate-14-pontos-azul-fidelidade-real-gasto-magalu/",
-          "titulo": "Acumule até 14 pontos Azul Fidelidade por real gasto no Magalu",
-          "publicado": "2026-12-03T17:00:05.000Z"
+          "link": "https://pontospravoar.com/azul-fidelidade-camicado-receba-ate-16-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Camicado: receba até 16 pontos por real gasto",
+          "publicado": "2026-12-03T21:00:40.000Z"
         },
         {
           "fonte": "Passageiro de Primeira",
@@ -2697,6 +2697,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/azul-fidelidade-camicado-receba-ate-16-pontos-real-gasto",
+      "titulo": "Azul Fidelidade e Camicado: receba até 16 pontos por real gasto",
+      "link": "https://pontospravoar.com/azul-fidelidade-camicado-receba-ate-16-pontos-real-gasto/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-03T21:00:40.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-06T21:00:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Está pensando em renovar a decoração da sua casa? Aproveite a promoção do Azul Fidelidade em parceria com a Camicado, em que oferece até 16 pontos por cada real gasto na loja. Abaixo, confira todos os detalhes! Azul Fidelidade e Camicado Nesta campanha, a bonificação está organizada da seguinte forma: 16 pontos por real gasto…",
+      "coletadoEm": "2026-12-03T21:14:34.054Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
       "titulo": "Voos diretos para Buenos Aires saindo do Rio de Janeiro por 23.500 milhas Smiles o trecho",
