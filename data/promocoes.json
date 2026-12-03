@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-03T16:04:39.393Z",
-  "totalAtivas": 49,
-  "totalCampanhasAtivas": 35,
+  "atualizadoEm": "2026-12-03T16:14:32.815Z",
+  "totalAtivas": 50,
+  "totalCampanhasAtivas": 36,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -515,22 +515,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-colombia-mega-promo-nov26",
-      "titulo": "Colômbia! Voos para Cartagena ou Bogotá a partir de 29 mil milhas Latam Pass o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-colombia-mega-promo-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-30T16:06:41.000Z",
-      "ate": "2026-12-03T16:06:41.000Z",
-      "dinheiro": null,
-      "milhas": 29000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Cartagena",
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     }
@@ -2374,6 +2358,35 @@
       "teto": null
     },
     {
+      "id": "esfera|x|acumulo|2026-12-06",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-06T16:00:36.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
+      "publicado": "2026-12-03T16:00:36.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/esfera-oferece-ate-15-pontos-real-gasto-lojas-parceiras/",
+          "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
+          "publicado": "2026-12-03T16:00:36.000Z"
+        }
+      ]
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-06",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2862,6 +2875,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/esfera-oferece-ate-15-pontos-real-gasto-lojas-parceiras",
+      "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
+      "link": "https://pontospravoar.com/esfera-oferece-ate-15-pontos-real-gasto-lojas-parceiras/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-03T16:00:36.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [],
+      "par": "Esfera",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-06T16:00:36.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "De olho nas ofertas para fazer as compras de Natal? O programa Esfera está com diversas ofertas disponíveis, em que oferece até 15 pontos por real gasto em lojas parceiras. Lembre-se de conferir o regulamento completo na página do parceiro antes de efetuar sua compra. Promoções Esfera Confira na tabela abaixo as promoções em destaque…",
+      "coletadoEm": "2026-12-03T16:14:32.815Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-turbinar-seus-pontos-assinando-clube-livelo",
       "titulo": "Último dia para turbinar seus pontos assinando o Clube Livelo",

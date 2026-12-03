@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T16:04:39.393Z",
+  "atualizadoEm": "2026-12-03T16:14:32.815Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -846,6 +846,35 @@
       "motivo": "sai mais caro do que a referência de mercado",
       "baseVeredito": "cotacao",
       "teto": null
+    },
+    {
+      "id": "esfera|x|acumulo|2026-12-06",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-06T16:00:36.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
+      "publicado": "2026-12-03T16:00:36.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/esfera-oferece-ate-15-pontos-real-gasto-lojas-parceiras/",
+          "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
+          "publicado": "2026-12-03T16:00:36.000Z"
+        }
+      ]
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-12-06",
@@ -1848,22 +1877,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-colombia-mega-promo-nov26",
-      "titulo": "Colômbia! Voos para Cartagena ou Bogotá a partir de 29 mil milhas Latam Pass o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-colombia-mega-promo-nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-30T16:06:41.000Z",
-      "ate": "2026-12-03T16:06:41.000Z",
-      "dinheiro": null,
-      "milhas": 29000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Cartagena",
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     }
