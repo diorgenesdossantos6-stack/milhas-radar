@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T20:04:31.207Z",
+  "atualizadoEm": "2026-12-03T20:14:33.683Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -626,36 +626,6 @@
           "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-25-porcento-off-passagens-pontos-dinheiro/",
           "titulo": "Azul Fidelidade oferece até 25% OFF em passagens com pontos + dinheiro",
           "publicado": "2026-12-01T13:00:39.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|25|pontos_dinheiro|2026-12-03",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-12-03T20:10:47.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 15,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
-      "publicado": "2026-11-30T20:10:47.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
-          "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
-          "publicado": "2026-11-30T20:10:47.000Z"
         }
       ],
       "referencia": {
@@ -1336,6 +1306,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-03T20:00:44.000Z",
+      "ate": "2026-12-06T20:00:44.000Z",
+      "dinheiro": null,
+      "milhas": 4700,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Sao Paulo Partir de",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas",
       "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
       "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
@@ -1712,22 +1699,6 @@
       "destino": "Estados Unidos",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
-      "titulo": "João Pessoa! Voos saindo de SP e do Rio a partir de 12 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-01T13:34:26.000Z",
-      "ate": "2026-12-04T13:34:26.000Z",
-      "dinheiro": null,
-      "milhas": 12000,
-      "programa": null,
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
       "ehLista": false
     }
   ],

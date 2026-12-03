@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-03T20:04:31.207Z",
-  "totalAtivas": 53,
-  "totalCampanhasAtivas": 35,
+  "atualizadoEm": "2026-12-03T20:14:33.683Z",
+  "totalAtivas": 52,
+  "totalCampanhasAtivas": 34,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-03T20:00:44.000Z",
+      "ate": "2026-12-06T20:00:44.000Z",
+      "dinheiro": null,
+      "milhas": 4700,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Sao Paulo Partir de",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas",
       "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
@@ -381,22 +398,6 @@
       "destino": "Estados Unidos",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
-      "titulo": "João Pessoa! Voos saindo de SP e do Rio a partir de 12 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rio-jpa-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-01T13:34:26.000Z",
-      "ate": "2026-12-04T13:34:26.000Z",
-      "dinheiro": null,
-      "milhas": 12000,
-      "programa": null,
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
       "ehLista": false
     }
   ],
@@ -2027,36 +2028,6 @@
       }
     },
     {
-      "id": "azul fidelidade|25|pontos_dinheiro|2026-12-03",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-12-03T20:10:47.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 15,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
-      "publicado": "2026-11-30T20:10:47.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-25-de-desconto-nos-resgates-de-passagens-com-pontos-dinheiro-2/",
-          "titulo": "Azul Fidelidade oferece até 25% de desconto nos resgates de passagens com Pontos + Dinheiro",
-          "publicado": "2026-11-30T20:10:47.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "livelo|20|clube|2026-12-05",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2725,6 +2696,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-03T20:00:44.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 4700,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "São Paulo",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T20:00:44.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "São Paulo é o destaque do Alerta de Passagens PPV de hoje! Nossa equipe selecionou diversas oportunidades de emissões pelo Azul Fidelidade, envolvendo os aeroportos de Guarulhos, Campinas e Congonhas, com passagens a partir de apenas 4.700 pontos + taxas. Confira os trechos e as datas disponíveis e aproveite para planejar sua próxima viagem! Passagens…",
+      "coletadoEm": "2026-12-03T20:14:33.683Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-exclusivas-para-o-carnaval-de-sao-paulo-com-resgate-de-pontos",
       "titulo": "Marriott Bonvoy® oferece experiências exclusivas para o Carnaval de São Paulo com resgate de pontos",
