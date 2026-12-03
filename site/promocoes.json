@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T12:54:34.774Z",
+  "atualizadoEm": "2026-12-03T13:04:35.312Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -789,6 +789,41 @@
       "motivo": "sai mais caro do que a referência de mercado",
       "baseVeredito": "cotacao",
       "teto": null
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-06",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-06T13:00:17.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Natal na Livelo! Ganhe até 10 pontos por real gasto em mais de 50 parceiros",
+      "publicado": "2026-12-03T13:00:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-na-livelo-ganhe-ate-10-pontos-por-real-gasto-em-mais-de-50-parceiros/",
+          "titulo": "Natal na Livelo! Ganhe até 10 pontos por real gasto em mais de 50 parceiros",
+          "publicado": "2026-12-03T13:00:17.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "livelo|x|compra_pontos|2026-12-03",

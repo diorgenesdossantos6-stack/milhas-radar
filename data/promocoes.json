@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-03T12:54:34.774Z",
-  "totalAtivas": 44,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-03T13:04:35.312Z",
+  "totalAtivas": 45,
+  "totalCampanhasAtivas": 33,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -2301,6 +2301,41 @@
       "teto": null
     },
     {
+      "id": "livelo|x|acumulo|2026-12-06",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-06T13:00:17.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Natal na Livelo! Ganhe até 10 pontos por real gasto em mais de 50 parceiros",
+      "publicado": "2026-12-03T13:00:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-na-livelo-ganhe-ate-10-pontos-por-real-gasto-em-mais-de-50-parceiros/",
+          "titulo": "Natal na Livelo! Ganhe até 10 pontos por real gasto em mais de 50 parceiros",
+          "publicado": "2026-12-03T13:00:17.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|compra_pontos|2026-12-03",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -2742,6 +2777,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/natal-na-livelo-ganhe-ate-10-pontos-por-real-gasto-em-mais-de-50-parceiros",
+      "titulo": "Natal na Livelo! Ganhe até 10 pontos por real gasto em mais de 50 parceiros",
+      "link": "https://pontospravoar.com/natal-na-livelo-ganhe-ate-10-pontos-por-real-gasto-em-mais-de-50-parceiros/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-03T13:00:17.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-06T13:00:17.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal aproveitar as compras de Natal para turbinar seu saldo de pontos? A Livelo está com uma nova rodada de ofertas que permite acumular até 10 pontos por real gasto em compras realizadas em mais de 50 lojas parceiras. Confira a lista completa de ofertas abaixo e aproveite para garantir os presentes de Natal…",
+      "coletadoEm": "2026-12-03T13:04:35.312Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
       "titulo": "Argentina! Voos diretos de São Paulo para Mendoza a partir de 42 mil milhas Smiles o trecho",
