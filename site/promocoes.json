@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T21:34:32.500Z",
+  "atualizadoEm": "2026-12-03T21:44:32.562Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1306,6 +1306,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas",
+      "titulo": "Voe para Bogotá a partir de 38 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-03T21:40:48.000Z",
+      "ate": "2026-12-06T21:40:48.000Z",
+      "dinheiro": null,
+      "milhas": 38000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Bogota",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
       "titulo": "Voos diretos para Buenos Aires saindo do Rio de Janeiro por 23.500 milhas Smiles o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
@@ -1682,22 +1699,6 @@
       "programa": "Latam Pass",
       "origem": "São Paulo",
       "destino": "Florianópolis",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-natal-rn-dez26",
-      "titulo": "Nordeste com a Latam! Passagens aéreas para Natal a partir de 11 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-natal-rn-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-01T17:37:03.000Z",
-      "ate": "2026-12-04T17:37:03.000Z",
-      "dinheiro": null,
-      "milhas": 11000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Natal",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
