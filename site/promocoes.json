@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T23:14:30.463Z",
+  "atualizadoEm": "2026-12-03T23:24:33.167Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -340,6 +340,48 @@
           "publicado": "2026-12-03T19:50:53.000Z"
         }
       ]
+    },
+    {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-04",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 70,
+      "ate": "2026-12-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 52,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
+      "publicado": "2026-12-02T14:30:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-livelo-oferecem-ate-70-de-bonus-nas-transferencias-2/",
+          "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-02T14:30:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 1,
+        "texto": "costuma repetir a cada 60 dias"
+      }
     },
     {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-05",
@@ -2088,13 +2130,13 @@
     },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 4,
+      "campanhas": 5,
       "inicios": [
         "2026-11-27",
         "2026-12-02"
       ],
-      "ultimaEm": "2026-12-02T14:20:18.000Z",
-      "mediaPercentual": 73,
+      "ultimaEm": "2026-12-02T14:30:00.000Z",
+      "mediaPercentual": 72,
       "previsao": {
         "pronta": false,
         "campanhas": 2,
