@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-03T20:34:30.589Z",
+  "atualizadoEm": "2026-12-03T20:44:34.014Z",
   "totalAtivas": 52,
   "totalCampanhasAtivas": 34,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas",
+      "titulo": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
+      "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-03T20:39:32.000Z",
+      "ate": "2026-12-06T20:39:32.000Z",
+      "dinheiro": 1230,
+      "milhas": 87000,
+      "programa": "Azul Fidelidade",
+      "origem": "Azul Oferece",
+      "destino": "Porto",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
@@ -383,22 +400,6 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": true
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas",
-      "titulo": "Alerta PPV! Smiles tem voos para os Estados Unidos a partir de 55 mil milhas",
-      "link": "https://pontospravoar.com/alerta-ppv-smiles-voos-estados-unidos-55-mil-milhas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-01T17:00:03.000Z",
-      "ate": "2026-12-04T17:00:03.000Z",
-      "dinheiro": null,
-      "milhas": 55000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Estados Unidos",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2696,6 +2697,42 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas",
+      "titulo": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
+      "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-03T20:39:32.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 1230,
+        "milhas": 87000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Porto",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T20:39:32.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre Recife (REC) e Porto (OPO), em Portugal, a partir de 87.300 pontos Azul Fidelidade + taxas por trecho com a Azul. Além disso, caso você não tenha pontos para realizar a emissão, é possível transferir pontos da Livelo para o programa de fidelidade com até 100% de bônus, e emitir o trecho a parti",
+      "coletadoEm": "2026-12-03T20:44:34.014Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
