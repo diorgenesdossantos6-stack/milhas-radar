@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T16:54:32.005Z",
+  "atualizadoEm": "2026-12-03T17:04:31.900Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -846,8 +846,8 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-06T14:03:21.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
@@ -858,6 +858,12 @@
       "titulo": "Ganhe até 14 pontos Azul por real em compras no Magalu",
       "publicado": "2026-12-03T14:00:29.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/acumule-ate-14-pontos-azul-fidelidade-real-gasto-magalu/",
+          "titulo": "Acumule até 14 pontos Azul Fidelidade por real gasto no Magalu",
+          "publicado": "2026-12-03T17:00:05.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-natura-magalu/",

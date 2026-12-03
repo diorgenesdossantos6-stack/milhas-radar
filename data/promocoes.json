@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-03T16:54:32.005Z",
-  "totalAtivas": 49,
+  "atualizadoEm": "2026-12-03T17:04:31.900Z",
+  "totalAtivas": 50,
   "totalCampanhasAtivas": 35,
   "combinacoes": [],
   "passagens": [
@@ -2197,8 +2197,8 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-06T14:03:21.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
@@ -2209,6 +2209,12 @@
       "titulo": "Ganhe até 14 pontos Azul por real em compras no Magalu",
       "publicado": "2026-12-03T14:00:29.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/acumule-ate-14-pontos-azul-fidelidade-real-gasto-magalu/",
+          "titulo": "Acumule até 14 pontos Azul Fidelidade por real gasto no Magalu",
+          "publicado": "2026-12-03T17:00:05.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-natura-magalu/",
@@ -2679,6 +2685,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/acumule-ate-14-pontos-azul-fidelidade-real-gasto-magalu",
+      "titulo": "Acumule até 14 pontos Azul Fidelidade por real gasto no Magalu",
+      "link": "https://pontospravoar.com/acumule-ate-14-pontos-azul-fidelidade-real-gasto-magalu/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-03T17:00:05.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Já começou a lista de presentes de Natal? O Azul Fidelidade está com uma nova promoção em parceria com o Magalu, oferecendo até 14 pontos por real gasto em compras online. A campanha é válida até o dia 6 de dezembro e é uma ótima oportunidade para garantir os presentes de fim de ano e…",
+      "coletadoEm": "2026-12-03T17:04:31.900Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/esfera-oferece-ate-15-pontos-real-gasto-lojas-parceiras",
       "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
