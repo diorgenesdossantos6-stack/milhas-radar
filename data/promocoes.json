@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T13:24:30.282Z",
+  "atualizadoEm": "2026-12-03T13:34:31.731Z",
   "totalAtivas": 46,
   "totalCampanhasAtivas": 34,
   "combinacoes": [
@@ -147,6 +147,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas",
+      "titulo": "LATAM tem voo direto para Genebra a partir de 72 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-03T13:30:40.000Z",
+      "ate": "2026-12-06T13:30:40.000Z",
+      "dinheiro": null,
+      "milhas": 72000,
+      "programa": "Latam Pass",
+      "origem": "Latam",
+      "destino": "Genebra",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
       "titulo": "Argentina! Voos diretos de São Paulo para Mendoza a partir de 42 mil milhas Smiles o trecho",
@@ -2807,6 +2824,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas",
+      "titulo": "LATAM tem voo direto para Genebra a partir de 72 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-03T13:30:40.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 72000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Genebra",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T13:30:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Genebra (GVA). Os voos são operados pela LATAM a partir de 72.608 milhas LATAM Pass + taxas o trecho. Confira! O post LATAM tem voo direto para Genebra a partir de 72 mil milhas LATAM Pass + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-03T13:34:31.731Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/smiles-compra-milhas-375-bonus-dez26.html",
       "titulo": "Voltou! Ganhe até 375% de bônus na compra de milhas Smiles",
