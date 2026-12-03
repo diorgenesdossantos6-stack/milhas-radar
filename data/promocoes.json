@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-03T20:54:33.401Z",
+  "atualizadoEm": "2026-12-03T21:04:39.492Z",
   "totalAtivas": 52,
   "totalCampanhasAtivas": 34,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
+      "titulo": "Voos diretos para Buenos Aires saindo do Rio de Janeiro por 23.500 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T20:56:52.000Z",
+      "ate": "2026-12-06T20:56:52.000Z",
+      "dinheiro": null,
+      "milhas": 23500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Buenos Aires",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas",
       "titulo": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
@@ -384,22 +400,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-70-mil-milhas-smiles-saindo-do-sudeste",
-      "titulo": "5 sugestões de voos em Classe Executiva a partir de 70 mil milhas Smiles saindo do Sudeste",
-      "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-em-classe-executiva-a-partir-de-70-mil-milhas-smiles-saindo-do-sudeste/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-01T17:00:23.000Z",
-      "ate": "2026-12-04T17:00:23.000Z",
-      "dinheiro": null,
-      "milhas": 70000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": true
     }
   ],
   "erros": [],
@@ -2697,6 +2697,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
+      "titulo": "Voos diretos para Buenos Aires saindo do Rio de Janeiro por 23.500 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-03T20:56:52.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 23500,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Buenos Aires",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T20:56:52.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com passagens aéreas para Buenos Aires por 23.500 milhas o trecho + taxas, com saídas do Rio de Janeiro. São voos DIRETOS da Gol, com datas disponíveis para viajar entre março e abril de 2027. Lembrando que assinantes do Clube Smiles e/ou Smiles Diamante garantem a melhor tarifa. Para resgatar sua passagem… O post Voos diretos para Buenos Aires saindo do Rio de Janeiro por 23.500 mil",
+      "coletadoEm": "2026-12-03T21:04:39.492Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas",
       "titulo": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
