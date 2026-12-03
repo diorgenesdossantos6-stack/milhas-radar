@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-03T19:04:32.538Z",
+  "atualizadoEm": "2026-12-03T19:14:31.505Z",
   "totalAtivas": 52,
   "totalCampanhasAtivas": 35,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas",
+      "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
+      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-03T19:10:26.000Z",
+      "ate": "2026-12-06T19:10:26.000Z",
+      "dinheiro": null,
+      "milhas": 3120,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mco-aa-smiles-dez26",
       "titulo": "Voos de São Paulo para Orlando com bagagem a partir de 72 mil milhas Smiles o trecho",
@@ -379,22 +395,6 @@
       "programa": null,
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
-      "titulo": "2×1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.035 em até 10x sem juros",
-      "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-30T23:09:17.000Z",
-      "ate": "2026-12-03T23:09:17.000Z",
-      "dinheiro": 4035,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Europa",
       "idaEVolta": false,
       "taxas": false,
       "ehLista": false
@@ -2725,6 +2725,42 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas",
+      "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
+      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-03T19:10:26.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3120,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T19:10:26.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta de disponibilidade 🚨 Em nossas buscas, identificamos que a Azul está oferecendo passagens aéreas para vários destinos nacionais a partir de 3.120 pontos + taxas o trecho. Além disso, caso você não tenha pontos para realizar a emissão, é possível transferir pontos da Livelo para o programa de fidelidade com até 100% de bônus e emitir trechos a partir de R$ 43,61 + taxas com a modalidade pon",
+      "coletadoEm": "2026-12-03T19:14:31.505Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mco-aa-smiles-dez26",
       "titulo": "Voos de São Paulo para Orlando com bagagem a partir de 72 mil milhas Smiles o trecho",

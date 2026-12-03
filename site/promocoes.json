@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T19:04:32.538Z",
+  "atualizadoEm": "2026-12-03T19:14:31.505Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1336,6 +1336,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas",
+      "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
+      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-03T19:10:26.000Z",
+      "ate": "2026-12-06T19:10:26.000Z",
+      "dinheiro": null,
+      "milhas": 3120,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mco-aa-smiles-dez26",
       "titulo": "Voos de São Paulo para Orlando com bagagem a partir de 72 mil milhas Smiles o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mco-aa-smiles-dez26",
@@ -1710,22 +1726,6 @@
       "programa": null,
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
-      "titulo": "2×1 da TAP! Voos para a Europa com parada grátis em Portugal a partir de R$ 4.035 em até 10x sem juros",
-      "link": "https://www.melhoresdestinos.com.br/promocao/black-friday-2x1-da-tap-voos-27nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-30T23:09:17.000Z",
-      "ate": "2026-12-03T23:09:17.000Z",
-      "dinheiro": 4035,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Europa",
       "idaEVolta": false,
       "taxas": false,
       "ehLista": false
