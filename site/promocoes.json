@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T17:04:31.900Z",
+  "atualizadoEm": "2026-12-03T17:14:32.638Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1401,6 +1401,56 @@
       "trechoDe": "endereco"
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/aguas-termais-voos-diretos-caldas-novas-480",
+      "titulo": "Relax nas águas termais! Voos diretos para Caldas Novas a partir de R$ 480 ida e volta - incluindo datas nas férias!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/aguas-termais-voos-diretos-caldas-novas-480",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T13:25:05.000Z",
+      "ate": "2026-12-06T13:25:05.000Z",
+      "dinheiro": 480,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Caldas Novas",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
+      "titulo": "Bom demais! Passagens baratas para Cancún ou Punta Cana a partir de R$ 2.266 saindo de São Paulo",
+      "link": "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T13:02:50.000Z",
+      "ate": "2026-12-06T13:02:50.000Z",
+      "dinheiro": 2266,
+      "milhas": null,
+      "programa": null,
+      "origem": "Bom Demais",
+      "destino": "Cancun Punta Cana",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
+      "titulo": "Itália! Seleção de passagens aéreas para Roma, Veneza e Milão a partir de R$ 3.787 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T13:00:23.000Z",
+      "ate": "2026-12-06T13:00:23.000Z",
+      "dinheiro": 3787,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Roma Veneza Milao",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
       "titulo": "Argentina! Voos diretos de São Paulo para Mendoza a partir de 42 mil milhas Smiles o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
@@ -1431,6 +1481,23 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
+      "titulo": "Partiu Disney e Universal! Passagens para Orlando a partir de R$ 2.691 e ingressos com desconto",
+      "link": "https://www.melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T12:13:59.000Z",
+      "ate": "2026-12-06T12:13:59.000Z",
+      "dinheiro": 2691,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Orlando",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
@@ -1656,39 +1723,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-orange-friday-voos-internacionais-21500-milhas-smiles",
-      "titulo": "Alerta PPV! Orange Friday tem voos internacionais a partir de 21.500 milhas Smiles",
-      "link": "https://pontospravoar.com/alerta-ppv-orange-friday-voos-internacionais-21500-milhas-smiles/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-11-30T19:00:42.000Z",
-      "ate": "2026-12-03T19:00:42.000Z",
-      "dinheiro": null,
-      "milhas": 21500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas",
-      "titulo": "Ainda dá tempo de resgatar passagens na Smiles a partir de apenas 3.500 milhas",
-      "link": "https://passageirodeprimeira.com/ainda-da-tempo-de-resgatar-passagens-na-smiles-a-partir-de-apenas-3-500-milhas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-30T17:27:43.000Z",
-      "ate": "2026-12-03T17:27:43.000Z",
-      "dinheiro": null,
-      "milhas": 3500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Na Smiles",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
