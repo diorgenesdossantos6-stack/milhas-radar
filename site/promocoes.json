@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T18:04:31.185Z",
+  "atualizadoEm": "2026-12-03T18:14:34.267Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1336,6 +1336,28 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-passagens-ppv-voe-brasil-3273-milhas-latam-pass-taxas",
+      "titulo": "Alerta de passagens PPV! Voe pelo Brasil a partir de 3.273 milhas LATAM Pass + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-voe-brasil-3273-milhas-latam-pass-taxas/",
+      "fonte": "companhia",
+      "publicado": "2026-12-03T18:00:06.000Z",
+      "ate": "2026-12-06T18:00:06.000Z",
+      "dinheiro": null,
+      "milhas": 3273,
+      "programa": "Latam Pass",
+      "origem": "Macapá",
+      "destino": "Belém",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "companhia",
+      "iataOrigem": "MCP",
+      "iataDestino": "BEL",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy"
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-gol-smiles-promocao-dez26",
       "titulo": "Smiles tem voos promocionais a partir de 5.700 milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-smiles-promocao-dez26",
@@ -1705,22 +1727,6 @@
       "origem": null,
       "destino": "Amsterdã",
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/nova-zelandia-chamando-voe-auckland-a-partir-96-mil-milhas-latam-pass-taxas",
-      "titulo": "Nova Zelândia chamando: voe para Auckland a partir de 96 mil milhas LATAM Pass + taxas",
-      "link": "https://passageirodeprimeira.com/nova-zelandia-chamando-voe-auckland-a-partir-96-mil-milhas-latam-pass-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-11-30T21:30:39.000Z",
-      "ate": "2026-12-03T21:30:39.000Z",
-      "dinheiro": null,
-      "milhas": 96000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Auckland",
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     }
