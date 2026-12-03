@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T22:54:33.860Z",
+  "atualizadoEm": "2026-12-03T23:04:31.260Z",
   "totalAtivas": 53,
   "totalCampanhasAtivas": 34,
   "combinacoes": [],
@@ -1869,7 +1869,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1915,7 +1915,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1955,7 +1955,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1995,7 +1995,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
