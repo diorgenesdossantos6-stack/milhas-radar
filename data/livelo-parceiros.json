@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-03T02:54:33.734Z",
-  "lidoEm": "2026-12-03T02:54:33.734Z",
+  "atualizadoEm": "2026-12-03T03:04:38.525Z",
+  "lidoEm": "2026-12-03T03:04:38.525Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": true,
-  "total": 52,
-  "emCampanha": 52,
+  "total": 53,
+  "emCampanha": 53,
   "parceiros": [
     {
       "id": "AMO",
@@ -165,6 +165,25 @@
       "de": "2026-12-02T03:00:00.000Z",
       "ate": "2026-12-04T02:59:00.000Z",
       "regras": "Campanha válida de 02 a 03/12/2026. Ganhe 10 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 1 ponto por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento"
+    },
+    {
+      "id": "NCC",
+      "loja": "Farmacias App",
+      "link": "https://livelo.com.br/juntar-pontos/parceiros/farmacias-app/NCC",
+      "categorias": [
+        "wellness",
+        "saude",
+        "perfumariaecosmeticos",
+        "modaebeleza"
+      ],
+      "pontosPorReal": 7,
+      "pontosClube": 9,
+      "pontosNormal": 1,
+      "multiplicador": 9,
+      "emCampanha": true,
+      "de": "2026-12-03T03:00:00.000Z",
+      "ate": "2026-12-05T02:59:00.000Z",
+      "regras": "Campanha válida de 03 a 04/12/2026. Ganhe 9 pontos por real gasto exclusivo para assinantes Clube Livelo e 7 pontos por real para demais clientes mediante o uso do cupom LIVELO. Não é válido para medicamentos. Elegível a pontuação compras de até R$500 reais por CPF e quantidade máxima de 3 (três) un"
     },
     {
       "id": "PVS",
