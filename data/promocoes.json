@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T12:24:32.988Z",
+  "atualizadoEm": "2026-12-03T12:34:31.742Z",
   "totalAtivas": 44,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
@@ -147,6 +147,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
+      "titulo": "Ceará! Voos de São Paulo para Fortaleza a partir de 16.900 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T12:29:30.000Z",
+      "ate": "2026-12-06T12:29:30.000Z",
+      "dinheiro": null,
+      "milhas": 16900,
+      "programa": "Smiles",
+      "origem": "São Paulo",
+      "destino": "Fortaleza",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
       "titulo": "Portugal! Voos diretos de Fortaleza para Lisboa por 58 mil milhas Latam Pass o trecho",
@@ -2710,6 +2726,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
+      "titulo": "Ceará! Voos de São Paulo para Fortaleza a partir de 16.900 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-03T12:29:30.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 16900,
+        "programa": "Smiles",
+        "origem": "São Paulo",
+        "destino": "Fortaleza",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T12:29:30.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com bons valores de passagens aéreas da Gol para Fortaleza, no Ceará, saindo de São Paulo a partir de 16.900 milhas o trecho + taxas aeroportuárias, para viajar entre março e outubro de 2027. Vale lembrar que assinantes do Clube Smiles e/ou Smiles Diamante garantem a tarifa mais baixa, mas há boas… O post Ceará! Voos de São Paulo para Fortaleza a partir de 16.900 milhas Smiles o trec",
+      "coletadoEm": "2026-12-03T12:34:31.742Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
       "titulo": "Portugal! Voos diretos de Fortaleza para Lisboa por 58 mil milhas Latam Pass o trecho",
