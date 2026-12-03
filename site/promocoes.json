@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T13:54:31.730Z",
+  "atualizadoEm": "2026-12-03T14:04:35.724Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -791,6 +791,45 @@
       "teto": null
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-06",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-06T14:03:21.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 20,
+        "loja": "Natura"
+      },
+      "clube": null,
+      "titulo": "Ganhe até 14 pontos Azul por real em compras no Magalu",
+      "publicado": "2026-12-03T14:00:29.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-natura-magalu/",
+          "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto na Natura e Magalu",
+          "publicado": "2026-12-03T14:03:21.000Z"
+        },
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-magalu-14-pontos-dez26.html",
+          "titulo": "Ganhe até 14 pontos Azul por real em compras no Magalu",
+          "publicado": "2026-12-03T14:00:29.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-06",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1136,18 +1175,24 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-04T12:51:33.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": null,
-        "loja": "Renner"
+        "porReal": 20,
+        "loja": null
       },
       "clube": null,
       "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
       "publicado": "2026-12-01T12:51:33.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-20-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Natura: receba até 20 pontos por real gasto",
+          "publicado": "2026-12-03T14:00:35.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-renner-10-pontos-dez26.html",
