@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T23:24:33.167Z",
+  "atualizadoEm": "2026-12-03T23:34:31.515Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -495,13 +495,19 @@
       "acumulo": null,
       "clube": null,
       "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
-      "publicado": "2026-12-03T11:00:50.000Z",
+      "publicado": "2026-12-02T16:30:00.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay/",
           "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
           "publicado": "2026-12-03T11:00:50.000Z"
+        },
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/latam-pass-e-picpay-oferecem-25-de-bonus-nas-transferencias-2/",
+          "titulo": "LATAM Pass e PicPay oferecem 25% de bônus nas transferências",
+          "publicado": "2026-12-02T16:30:00.000Z"
         }
       ],
       "referencia": {
@@ -867,9 +873,15 @@
         "loja": "Natura"
       },
       "clube": null,
-      "titulo": "Ganhe até 14 pontos Azul por real em compras no Magalu",
+      "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
       "publicado": "2026-12-03T14:00:29.000Z",
       "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-magalu-oferecem-ate-14-pontos-por-real-gasto-5/",
+          "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
+          "publicado": "2026-12-03T23:29:42.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/azul-fidelidade-camicado-receba-ate-16-pontos-real-gasto/",
@@ -2399,19 +2411,18 @@
         "2026-11-25",
         "2026-11-26",
         "2026-12-01",
-        "2026-12-02",
-        "2026-12-03"
+        "2026-12-02"
       ],
-      "ultimaEm": "2026-12-03T11:00:50.000Z",
+      "ultimaEm": "2026-12-02T16:30:00.000Z",
       "mediaPercentual": 30,
       "previsao": {
         "pronta": true,
-        "campanhas": 7,
+        "campanhas": 6,
         "medianaDias": 2,
         "maiorDias": 5,
-        "ultima": "2026-12-03",
-        "de": "2026-12-05",
-        "ate": "2026-12-08"
+        "ultima": "2026-12-02",
+        "de": "2026-12-04",
+        "ate": "2026-12-07"
       }
     },
     "Esfera": {
