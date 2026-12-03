@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T14:24:32.397Z",
+  "atualizadoEm": "2026-12-03T14:34:33.755Z",
   "totalAtivas": 49,
   "totalCampanhasAtivas": 35,
   "combinacoes": [
@@ -147,6 +147,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto",
+      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
+      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-03T14:32:44.000Z",
+      "ate": "2026-12-04T23:59:00.000Z",
+      "dinheiro": 900,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Portugal",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas",
       "titulo": "LATAM tem voo direto para Genebra a partir de 72 mil milhas LATAM Pass + taxas",
@@ -2853,6 +2869,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto",
+      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
+      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-03T14:32:44.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 900,
+        "milhas": null,
+        "programa": null,
+        "origem": null,
+        "destino": "Portugal",
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-04T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Livelo e a Decolar estão oferecendo um cupom de 15% de desconto em passagens aéreas com destino a Portugal + 4 pontos por dólar gasto. O desconto é limitado a R$ 900, e o valor mínimo da passagem deve ser de R$ 4.000. A oferta é válida até amanhã (4) ou enquanto durar o estoque de 36 cupons. O post Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar ga",
+      "coletadoEm": "2026-12-03T14:34:33.755Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-natura-magalu",
       "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto na Natura e Magalu",

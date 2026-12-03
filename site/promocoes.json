@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T14:24:32.397Z",
+  "atualizadoEm": "2026-12-03T14:34:33.755Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1486,6 +1486,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto",
+      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
+      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-03T14:32:44.000Z",
+      "ate": "2026-12-04T23:59:00.000Z",
+      "dinheiro": 900,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Portugal",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas",
       "titulo": "LATAM tem voo direto para Genebra a partir de 72 mil milhas LATAM Pass + taxas",
