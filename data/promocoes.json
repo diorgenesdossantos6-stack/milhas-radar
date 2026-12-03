@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T12:44:33.765Z",
+  "atualizadoEm": "2026-12-03T12:54:34.774Z",
   "totalAtivas": 44,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
@@ -147,6 +147,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
+      "titulo": "Argentina! Voos diretos de São Paulo para Mendoza a partir de 42 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T12:46:49.000Z",
+      "ate": "2026-12-06T12:46:49.000Z",
+      "dinheiro": null,
+      "milhas": 42000,
+      "programa": "Smiles",
+      "origem": "São Paulo",
+      "destino": "Mendoza",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
       "titulo": "Ceará! Voos de São Paulo para Fortaleza a partir de 16.900 milhas Smiles o trecho",
@@ -2726,6 +2742,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
+      "titulo": "Argentina! Voos diretos de São Paulo para Mendoza a partir de 42 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-03T12:46:49.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 42000,
+        "programa": "Smiles",
+        "origem": "São Paulo",
+        "destino": "Mendoza",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T12:46:49.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com passagens aéreas de São Paulo para Mendoza, na Argentina, a partir de 42 mil milhas o trecho, mais taxas aeroportuárias, em voo direto. Resgate agora clicando aqui. Os menores valores são para clientes Clube Smiles, Smiles Diamante ou Magno, mas tem boas tarifas para todos. A tarifa está disponível para viajar… O post Argentina! Voos diretos de São Paulo para Mendoza a partir de ",
+      "coletadoEm": "2026-12-03T12:54:34.774Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
       "titulo": "Ceará! Voos de São Paulo para Fortaleza a partir de 16.900 milhas Smiles o trecho",
