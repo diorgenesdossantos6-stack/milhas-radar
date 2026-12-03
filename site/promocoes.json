@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T15:04:39.835Z",
+  "atualizadoEm": "2026-12-03T15:14:32.805Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1851,22 +1851,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
-      "titulo": "Vai acabar! Promoção da TAP tem voos para a Europa a partir de R$ 3.930 em até 10x sem juros",
-      "link": "https://www.melhoresdestinos.com.br/promocao/vai-acabar-black-friday-da-tap-30nov26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-11-30T15:13:25.000Z",
-      "ate": "2026-12-03T15:13:25.000Z",
-      "dinheiro": 3930,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Europa",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
