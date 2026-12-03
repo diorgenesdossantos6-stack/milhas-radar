@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T15:54:35.395Z",
+  "atualizadoEm": "2026-12-03T16:04:39.393Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -754,6 +754,63 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-03",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-03T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": 21.55,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 21.55,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
+      "publicado": "2026-12-02T12:00:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-turbinar-seus-pontos-assinando-clube-livelo/",
+          "titulo": "Último dia para turbinar seus pontos assinando o Clube Livelo",
+          "publicado": "2026-12-03T16:00:06.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/voltou-livelo-oferece-ate-25-mil-pontos-adesao-clube-essencial/",
+          "titulo": "Voltou! Livelo oferece até 25 mil pontos na adesão ao Clube Essencial",
+          "publicado": "2026-12-02T15:00:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "livelo|6|compra_pontos|2026-12-03",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -1113,63 +1170,6 @@
       "teto": null
     },
     {
-      "id": "livelo|x|clube|2026-12-03",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-03T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 0,
-      "custoMilheiro": 21.55,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 21.55,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
-      "publicado": "2026-12-02T12:00:55.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/voltou-livelo-oferece-ate-25-mil-pontos-adesao-clube-essencial/",
-          "titulo": "Voltou! Livelo oferece até 25 mil pontos na adesão ao Clube Essencial",
-          "publicado": "2026-12-02T15:00:27.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/receba-ate-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
-          "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
-          "publicado": "2026-12-02T12:00:55.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
-    },
-    {
       "id": "azul fidelidade|x|acumulo|2026-12-05",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1480,6 +1480,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-gol-smiles-promocao-dez26",
+      "titulo": "Smiles tem voos promocionais a partir de 5.700 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-smiles-promocao-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T15:58:40.000Z",
+      "ate": "2026-12-06T15:58:40.000Z",
+      "dinheiro": null,
+      "milhas": 5700,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-cwb-azul-dez26",
       "titulo": "Azul tem voos de São Paulo para Curitiba a partir de 3.500 pontos o trecho",
