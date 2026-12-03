@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T17:54:32.493Z",
+  "atualizadoEm": "2026-12-03T18:04:31.185Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1225,23 +1225,23 @@
       "custoMilheiro": null,
       "acumulo": {
         "porReal": 20,
-        "loja": null
+        "loja": "Natura"
       },
       "clube": null,
       "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
       "publicado": "2026-12-01T12:51:33.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-natura-20-pontos-dez26.html",
+          "titulo": "Azul Fidelidade oferece até 20 pontos por real em compras na Natura",
+          "publicado": "2026-12-03T17:57:34.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-20-pontos-real-gasto/",
           "titulo": "Azul Fidelidade e Natura: receba até 20 pontos por real gasto",
           "publicado": "2026-12-03T14:00:35.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-renner-10-pontos-dez26.html",
-          "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
-          "publicado": "2026-12-01T12:51:33.000Z"
         }
       ],
       "referencia": {
