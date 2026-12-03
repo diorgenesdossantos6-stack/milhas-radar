@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-03T13:14:32.546Z",
-  "totalAtivas": 45,
-  "totalCampanhasAtivas": 33,
+  "atualizadoEm": "2026-12-03T13:24:30.282Z",
+  "totalAtivas": 46,
+  "totalCampanhasAtivas": 34,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -2301,6 +2301,36 @@
       "teto": null
     },
     {
+      "id": "smiles|x|clube|2026-12-06",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-06T13:19:00.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Voltou! Ganhe até 375% de bônus na compra de milhas Smiles",
+      "publicado": "2026-12-03T13:19:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-compra-milhas-375-bonus-dez26.html",
+          "titulo": "Voltou! Ganhe até 375% de bônus na compra de milhas Smiles",
+          "publicado": "2026-12-03T13:19:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|acumulo|2026-12-06",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2777,6 +2807,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/smiles-compra-milhas-375-bonus-dez26.html",
+      "titulo": "Voltou! Ganhe até 375% de bônus na compra de milhas Smiles",
+      "link": "https://www.melhorescartoes.com.br/smiles-compra-milhas-375-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-03T13:19:00.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T13:19:00.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles voltou a oferecer até 375% de bônus na compra de milhas para assinantes do Clube Smiles e/ou clientes Magno/Diamante. A oferta é válida até as 21h de amanhã, 4 de dezembro. Dessa vez, é possível conseguir entre 325% e 375% de bônus, a depender do plano assinado. Clique aqui para comprar milhas Smiles.… O post Voltou! Ganhe até 375% de bônus na compra de milhas Smiles apareceu primeiro em ",
+      "coletadoEm": "2026-12-03T13:24:30.282Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/natal-na-livelo-ganhe-ate-10-pontos-por-real-gasto-em-mais-de-50-parceiros",
       "titulo": "Natal na Livelo! Ganhe até 10 pontos por real gasto em mais de 50 parceiros",
