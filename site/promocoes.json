@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T11:24:37.396Z",
+  "atualizadoEm": "2026-12-03T11:34:33.344Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -358,6 +358,30 @@
         "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
+    },
+    {
+      "id": "marriott bonvoy|45|compra_pontos|2026-12-07",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Marriott Bonvoy",
+      "origens": [],
+      "percentual": 45,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 37,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+      "publicado": "2026-12-03T11:30:50.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/marriott-bonvoy-oferece-ate-45-desconto-compra-pontos/",
+          "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+          "publicado": "2026-12-03T11:30:50.000Z"
+        }
+      ]
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
@@ -2460,6 +2484,21 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-11-29"
+      }
+    },
+    "Marriott Bonvoy": {
+      "maxPercentual": 45,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-03"
+      ],
+      "ultimaEm": "2026-12-03T11:30:50.000Z",
+      "mediaPercentual": 45,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-03"
       }
     },
     "Flying Blue": {

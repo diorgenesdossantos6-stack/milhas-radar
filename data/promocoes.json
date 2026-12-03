@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-03T11:24:37.396Z",
-  "totalAtivas": 43,
-  "totalCampanhasAtivas": 31,
+  "atualizadoEm": "2026-12-03T11:34:33.344Z",
+  "totalAtivas": 44,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [
     {
       "id": "combo|livelo|6|compra_pontos|2026-12-03|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -908,6 +908,21 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-11-29"
+      }
+    },
+    "Marriott Bonvoy": {
+      "maxPercentual": 45,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-03"
+      ],
+      "ultimaEm": "2026-12-03T11:30:50.000Z",
+      "mediaPercentual": 45,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-03"
       }
     },
     "Flying Blue": {
@@ -1824,6 +1839,30 @@
       }
     },
     {
+      "id": "marriott bonvoy|45|compra_pontos|2026-12-07",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Marriott Bonvoy",
+      "origens": [],
+      "percentual": 45,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 37,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+      "publicado": "2026-12-03T11:30:50.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/marriott-bonvoy-oferece-ate-45-desconto-compra-pontos/",
+          "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+          "publicado": "2026-12-03T11:30:50.000Z"
+        }
+      ]
+    },
+    {
       "id": "flying blue|45|compra_pontos|2026-12-21",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -2672,6 +2711,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/marriott-bonvoy-oferece-ate-45-desconto-compra-pontos",
+      "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+      "link": "https://passageirodeprimeira.com/marriott-bonvoy-oferece-ate-45-desconto-compra-pontos/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-03T11:30:50.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [],
+      "destino": [
+        "Marriott Bonvoy"
+      ],
+      "par": "Marriott Bonvoy",
+      "percentual": 45,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O Marriott Bonvoy, programa de fidelidade da rede de hotéis Marriott, está oferecendo até 45% de bônus na compra de pontos. A quantidade mínima que deve ser comprada para receber a bonificação é de 2.000 pontos. A oferta é válida até o dia 7 de dezembro. Confira! O post Marriott Bonvoy oferece até 45% de bônus na compra de pontos apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-03T11:34:33.344Z",
+      "nota": 37
+    },
     {
       "id": "pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay",
       "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
