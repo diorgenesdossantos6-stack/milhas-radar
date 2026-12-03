@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T11:54:33.010Z",
+  "atualizadoEm": "2026-12-03T12:04:34.013Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1376,6 +1376,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
+      "titulo": "Portugal! Voos diretos de Fortaleza para Lisboa por 58 mil milhas Latam Pass o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T11:56:37.000Z",
+      "ate": "2026-12-06T11:56:37.000Z",
+      "dinheiro": null,
+      "milhas": 58000,
+      "programa": "Latam Pass",
+      "origem": "Fortaleza",
+      "destino": "Lisboa",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! Passagens aéreas a partir de 2.800 pontos Azul Fidelidade",

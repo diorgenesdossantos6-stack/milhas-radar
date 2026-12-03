@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T11:54:33.010Z",
+  "atualizadoEm": "2026-12-03T12:04:34.013Z",
   "totalAtivas": 44,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
@@ -147,6 +147,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
+      "titulo": "Portugal! Voos diretos de Fortaleza para Lisboa por 58 mil milhas Latam Pass o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T11:56:37.000Z",
+      "ate": "2026-12-06T11:56:37.000Z",
+      "dinheiro": null,
+      "milhas": 58000,
+      "programa": "Latam Pass",
+      "origem": "Fortaleza",
+      "destino": "Lisboa",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! Passagens aéreas a partir de 2.800 pontos Azul Fidelidade",
@@ -2694,6 +2710,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
+      "titulo": "Portugal! Voos diretos de Fortaleza para Lisboa por 58 mil milhas Latam Pass o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-for-lisboa-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-03T11:56:37.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 58000,
+        "programa": "Latam Pass",
+        "origem": "Fortaleza",
+        "destino": "Lisboa",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T11:56:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com passagens aéreas para Lisboa saindo de Fortaleza a partir de 58.242 milhas Latam Pass o trecho + taxas aeroportuárias. São opções de voos DIRETOS, com datas entre os meses de fevereiro e março de 2027. Para resgatar sua passagem com milhas Latam Pass, clique aqui. Nossa pesquisa não foi exaustiva,… O post Portugal! Voos diretos de Fortaleza para Lisboa por 58 mil milhas Latam",
+      "coletadoEm": "2026-12-03T12:04:34.013Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/marriott-bonvoy-oferece-ate-45-desconto-compra-pontos",
       "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
