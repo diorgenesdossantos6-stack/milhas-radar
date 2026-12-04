@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T17:24:31.047Z",
+  "atualizadoEm": "2026-12-04T17:34:31.816Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -19,6 +19,12 @@
       "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
       "publicado": "2026-12-02T12:01:27.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ultimo-dia-azul-livelo-100-bonus-dez26.html",
+          "titulo": "Último dia! Ganhe até 100% de bônus na transferência de pontos Livelo para o Azul Fidelidade",
+          "publicado": "2026-12-04T17:28:06.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/",
@@ -1441,6 +1447,12 @@
           "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
           "fontes": [
             {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/ultimo-dia-azul-livelo-100-bonus-dez26.html",
+              "titulo": "Último dia! Ganhe até 100% de bônus na transferência de pontos Livelo para o Azul Fidelidade",
+              "publicado": "2026-12-04T17:28:06.000Z"
+            },
+            {
               "fonte": "Passageiro de Primeira",
               "link": "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/",
               "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
@@ -1566,6 +1578,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
+      "titulo": "Voos da Iberia de São Paulo para Madri a partir de 20 mil pontos - confira as datas!",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-04T17:25:39.000Z",
+      "ate": "2026-12-07T17:25:39.000Z",
+      "dinheiro": null,
+      "milhas": 20000,
+      "programa": "Iberia Plus",
+      "origem": "São Paulo",
+      "destino": "Madri",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas",
       "titulo": "Voe para Montevidéu a partir de 7 mil pontos Azul ou R$ 99 + taxas",
@@ -1945,22 +1973,6 @@
       "programa": "Latam Pass",
       "origem": "Fortaleza",
       "destino": "Lisboa",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade",
-      "titulo": "Alerta PPV! Passagens aéreas a partir de 2.800 pontos Azul Fidelidade",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-aereas-a-partir-de-2-800-pontos-azul-fidelidade/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-02T21:00:30.000Z",
-      "ate": "2026-12-05T21:00:30.000Z",
-      "dinheiro": null,
-      "milhas": 2800,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
