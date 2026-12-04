@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-04T11:34:31.029Z",
+  "atualizadoEm": "2026-12-04T11:44:31.942Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas",
+      "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-04T11:40:22.000Z",
+      "ate": "2026-12-07T11:40:22.000Z",
+      "dinheiro": null,
+      "milhas": 23000,
+      "programa": "Smiles",
+      "origem": "Hora de Viajar",
+      "destino": "Buenos Aires",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cnf-slz-azul-dez26",
       "titulo": "Lençóis Maranhenses! Azul tem voos de BH para São Luís a partir de 10 mil pontos o trecho",
@@ -384,23 +401,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais",
-      "titulo": "Alerta PPV! Passagens pelo Brasil na LATAM a partir de R$ 160",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-latam-160-reais/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-02T16:00:09.000Z",
-      "ate": "2026-12-05T16:00:09.000Z",
-      "dinheiro": 160,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Brasil Latam",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -2614,6 +2614,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas",
+      "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-04T11:40:22.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 23000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Buenos Aires",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T11:40:22.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre Rio de Janeiro (GIG) e Buenos Aires (AEP). Os voos são operados pela GOL e a emissão pode ser feita a partir de 23.500 milhas Smiles + taxas o trecho. O post Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-04T11:44:31.942Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo",
       "titulo": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
