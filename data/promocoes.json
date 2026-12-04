@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T12:44:37.843Z",
+  "atualizadoEm": "2026-12-04T12:54:30.748Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
@@ -438,21 +438,35 @@
         "ultima": "2026-11-27"
       }
     },
-    "Livelo -> Azul Fidelidade": {
+    "C6 Bank -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 6,
+      "campanhas": 1,
       "inicios": [
-        "2026-11-27",
-        "2026-12-02",
         "2026-12-04"
       ],
       "ultimaEm": "2026-12-04T11:00:24.000Z",
-      "mediaPercentual": 77,
+      "mediaPercentual": 100,
       "previsao": {
         "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
+        "campanhas": 1,
+        "faltam": 4,
         "ultima": "2026-12-04"
+      }
+    },
+    "Livelo -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 5,
+      "inicios": [
+        "2026-11-27",
+        "2026-12-02"
+      ],
+      "ultimaEm": "2026-12-02T14:30:00.000Z",
+      "mediaPercentual": 72,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 2,
+        "faltam": 3,
+        "ultima": "2026-12-02"
       }
     },
     "Bradesco -> Livelo": {
@@ -1401,18 +1415,25 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
       "origens": [
+        "C6 Bank",
         "Livelo"
       ],
       "percentual": 100,
-      "ate": "2026-12-07T11:00:24.000Z",
+      "ate": "2026-12-07T12:46:12.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+      "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
       "publicado": "2026-12-04T11:00:24.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
+          "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
+          "publicado": "2026-12-04T12:46:12.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
@@ -2230,6 +2251,45 @@
       ]
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-04",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 20,
+        "loja": "Natura"
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade e Natura: receba até 20 pontos por real gasto",
+      "publicado": "2026-12-03T14:00:35.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-natura-20-pontos-dez26.html",
+          "titulo": "Azul Fidelidade oferece até 20 pontos por real em compras na Natura",
+          "publicado": "2026-12-03T17:57:34.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-20-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Natura: receba até 20 pontos por real gasto",
+          "publicado": "2026-12-03T14:00:35.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-06",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2526,45 +2586,6 @@
       }
     },
     {
-      "id": "azul fidelidade|x|acumulo|2026-12-04",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 20,
-        "loja": "Natura"
-      },
-      "clube": null,
-      "titulo": "Ganhe até 12 pontos Azul por real em compras na Renner",
-      "publicado": "2026-12-01T12:51:33.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-natura-20-pontos-dez26.html",
-          "titulo": "Azul Fidelidade oferece até 20 pontos por real em compras na Natura",
-          "publicado": "2026-12-03T17:57:34.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-20-pontos-real-gasto/",
-          "titulo": "Azul Fidelidade e Natura: receba até 20 pontos por real gasto",
-          "publicado": "2026-12-03T14:00:35.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "smiles|x|clube|2026-12-10",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2647,6 +2668,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2",
+      "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
+      "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-04T12:46:12.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "C6 Bank"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "C6 Bank -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T12:46:12.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Oportunidade para os clientes do C6 Bank! Em uma atual oferta, o Azul Fidelidade está oferecendo até 70% de bônus nas transferências de pontos, com mais até 30% de bônus extra para assinantes do Clube Azul. A oferta é válida até a segunda-feira (7). O post Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-04T12:54:30.748Z",
+      "nota": 80
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
       "titulo": "Voos da Azul de Campinas para Salvador a partir de 12 mil pontos o trecho",
