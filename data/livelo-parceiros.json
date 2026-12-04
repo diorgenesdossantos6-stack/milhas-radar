@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-04T12:34:30.036Z",
-  "lidoEm": "2026-12-04T12:34:30.036Z",
+  "atualizadoEm": "2026-12-04T12:44:37.984Z",
+  "lidoEm": "2026-12-04T12:44:37.984Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": true,
-  "total": 47,
-  "emCampanha": 47,
+  "total": 48,
+  "emCampanha": 48,
   "parceiros": [
     {
       "id": "EUR",
@@ -591,6 +591,27 @@
       "regras": "Campanha válida de 04 a 06/12/2026. Ganhe 8 pontos por real gasto na categoria de presentes e 3 pontos por real para demais produtos. Consulte o regulamento."
     },
     {
+      "id": "MZL",
+      "loja": "Magalu",
+      "link": "https://livelo.com.br/juntar-pontos/parceiros/magalu/MZL",
+      "categorias": [
+        "alimentosebebidas",
+        "casaedecoracao",
+        "eletroportateis",
+        "eletronicos",
+        "infantil",
+        "eletrodomesticos"
+      ],
+      "pontosPorReal": 4,
+      "pontosClube": 5,
+      "pontosNormal": 2,
+      "multiplicador": 2.5,
+      "emCampanha": true,
+      "de": "2026-12-04T03:00:00.000Z",
+      "ate": "2026-12-08T02:59:00.000Z",
+      "regras": "Campanha válida de 04 a 07/12/2026. Ganhe 5 pontos por real gasto exclusivo para assinantes Clube Livelo; 4 pontos por real para demais clientes em produtos vendidos e entregues por Magalu e 2 pontos por real para marketplace. Consulte o regulamento."
+    },
+    {
       "id": "NTS",
       "loja": "Netshoes",
       "link": "https://livelo.com.br/juntar-pontos/parceiros/netshoes/NTS",
@@ -657,7 +678,7 @@
       "emCampanha": true,
       "de": "2026-12-04T03:00:00.000Z",
       "ate": "2026-12-10T02:59:00.000Z",
-      "regras": "Campanha válida de 04 a 09/12/2026. Ganhe 6 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 3 pontos por real demais clientes. Use o cupom LIVELO. Consulte o regulamento."
+      "regras": "Campanha válida de 04 a 09/12/2026. Ganhe 6 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 3 pontos por real demais clientes. Use o cupom LIVELO. Ganhe uma Prensa Francesa na primeira compra acima de R$119,90. Consulte o regulamento."
     },
     {
       "id": "OUI",

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T12:34:29.810Z",
+  "atualizadoEm": "2026-12-04T12:44:37.843Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -1255,6 +1255,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
+      "titulo": "Voos da Azul de Campinas para Salvador a partir de 12 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-04T12:40:18.000Z",
+      "ate": "2026-12-07T12:40:18.000Z",
+      "dinheiro": null,
+      "milhas": 12000,
+      "programa": "Azul Fidelidade",
+      "origem": "Campinas",
+      "destino": "Salvador",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas",
       "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
       "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
@@ -1632,22 +1648,6 @@
       "programa": "Latam Pass",
       "origem": "São Paulo",
       "destino": "Salvador",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
-      "titulo": "Caribe! Voos para Aruba com bagagem por 59 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-02T19:15:03.000Z",
-      "ate": "2026-12-05T19:15:03.000Z",
-      "dinheiro": null,
-      "milhas": 59000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Aruba",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false

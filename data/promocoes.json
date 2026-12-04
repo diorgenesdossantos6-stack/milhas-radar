@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-04T12:34:29.810Z",
+  "atualizadoEm": "2026-12-04T12:44:37.843Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
+      "titulo": "Voos da Azul de Campinas para Salvador a partir de 12 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-04T12:40:18.000Z",
+      "ate": "2026-12-07T12:40:18.000Z",
+      "dinheiro": null,
+      "milhas": 12000,
+      "programa": "Azul Fidelidade",
+      "origem": "Campinas",
+      "destino": "Salvador",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas",
       "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
@@ -382,22 +398,6 @@
       "programa": "Latam Pass",
       "origem": "São Paulo",
       "destino": "Salvador",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
-      "titulo": "Caribe! Voos para Aruba com bagagem por 59 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-aruba-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-02T19:15:03.000Z",
-      "ate": "2026-12-05T19:15:03.000Z",
-      "dinheiro": null,
-      "milhas": 59000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Aruba",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
@@ -2647,6 +2647,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
+      "titulo": "Voos da Azul de Campinas para Salvador a partir de 12 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-04T12:40:18.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 12000,
+        "programa": "Azul Fidelidade",
+        "origem": "Campinas",
+        "destino": "Salvador",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T12:40:18.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com voos de Campinas para Salvador a partir de 12.220 pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar entre fevereiro e abril de 2027. Os valores abaixo são para viagens de ida e volta, mais taxas aeroportuárias. Para aproveitar, acesse o site da Azul (clique aqui). O post Voos da Azul de Campinas para Salvador a partir de 12 mil pontos o tre",
+      "coletadoEm": "2026-12-04T12:44:37.843Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-7-parceiros",
       "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
