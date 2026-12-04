@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-03T23:54:34.405Z",
-  "totalAtivas": 56,
-  "totalCampanhasAtivas": 35,
+  "atualizadoEm": "2026-12-04T00:04:37.262Z",
+  "totalAtivas": 49,
+  "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
     {
@@ -1682,7 +1682,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 2,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -2007,46 +2007,6 @@
       }
     },
     {
-      "id": "latam pass|25|transferencia_bonificada|2026-12-03",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-12-03T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 25,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "LATAM Pass e Sicredi oferecem 25% de bônus na transferência de pontos",
-      "publicado": "2026-12-01T14:00:35.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/latam-pass-sicredi-oferecem-25-porcento-bonus-transferencia-pontos/",
-          "titulo": "LATAM Pass e Sicredi oferecem 25% de bônus na transferência de pontos",
-          "publicado": "2026-12-01T14:00:35.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 40%",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 1,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
       "id": "azul fidelidade|25|pontos_dinheiro|2026-12-06",
       "tipo": "pontos_dinheiro",
       "tipoNome": "Pontos + dinheiro",
@@ -2163,63 +2123,6 @@
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-03",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-03T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 5,
-      "custoMilheiro": 21.55,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 21.55,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Receba até 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
-      "publicado": "2026-12-02T12:00:55.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimo-dia-turbinar-seus-pontos-assinando-clube-livelo/",
-          "titulo": "Último dia para turbinar seus pontos assinando o Clube Livelo",
-          "publicado": "2026-12-03T16:00:06.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/voltou-livelo-oferece-ate-25-mil-pontos-adesao-clube-essencial/",
-          "titulo": "Voltou! Livelo oferece até 25 mil pontos na adesão ao Clube Essencial",
-          "publicado": "2026-12-02T15:00:27.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "esfera|x|acumulo|2026-12-06",
@@ -2367,43 +2270,6 @@
       }
     },
     {
-      "id": "livelo|x|compra_pontos|2026-12-03",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-03T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 0,
-      "custoMilheiro": 29.88,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro",
-      "publicado": "2026-12-02T18:34:56.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-dez26.html",
-          "titulo": "Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro",
-          "publicado": "2026-12-02T18:34:56.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Não vale",
-      "motivo": "sai mais caro do que a referência de mercado",
-      "baseVeredito": "cotacao",
-      "teto": null
-    },
-    {
       "id": "smiles|x|compra_pontos|2026-12-05",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -2536,52 +2402,6 @@
       "rotulo": "No limite",
       "motivo": "milheiro a R$ 15,52 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
-      "teto": null
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-03",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-03T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 0,
-      "custoMilheiro": 29.88,
-      "acumulo": {
-        "porReal": 10,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 29,88",
-      "publicado": "2026-12-02T13:32:42.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/multiplique-pontos-ate-15x-turbo-livelo-milheiro-a-partir-r-2988/",
-          "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 29,88",
-          "publicado": "2026-12-02T17:30:17.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/clube-livelo-days-dez26.html",
-          "titulo": "Clube Livelo Days oferece até 10 pontos por real em mais de 40 parceiros",
-          "publicado": "2026-12-02T13:32:42.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Não vale",
-      "motivo": "sai mais caro do que a referência de mercado",
-      "baseVeredito": "cotacao",
       "teto": null
     },
     {
