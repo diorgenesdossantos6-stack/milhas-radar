@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T21:54:30.261Z",
+  "atualizadoEm": "2026-12-04T22:04:31.527Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -1688,6 +1688,22 @@
   ],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-04T22:01:00.000Z",
+      "ate": "2026-12-07T22:01:00.000Z",
+      "dinheiro": null,
+      "milhas": 7120,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia",
       "titulo": "Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho com passagem cortesia",
       "link": "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
@@ -2069,23 +2085,6 @@
       "programa": null,
       "origem": "Bom Demais",
       "destino": "Cancun Punta Cana",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
-      "titulo": "Itália! Seleção de passagens aéreas para Roma, Veneza e Milão a partir de R$ 3.787 ida e volta",
-      "link": "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T13:00:23.000Z",
-      "ate": "2026-12-06T13:00:23.000Z",
-      "dinheiro": 3787,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Roma Veneza Milao",
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false,
