@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-04T16:14:30.634Z",
-  "totalAtivas": 55,
-  "totalCampanhasAtivas": 36,
+  "atualizadoEm": "2026-12-04T16:24:32.061Z",
+  "totalAtivas": 56,
+  "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
-      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-04",
+      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|100|transferencia_bonificada|2026-12-04",
       "origem": "Livelo",
       "destino": "Azul Fidelidade",
       "descontoCompra": 56,
@@ -13,13 +13,13 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
           "fontes": [
             {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-              "publicado": "2026-12-04T14:02:42.000Z"
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
+              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+              "publicado": "2026-12-04T16:20:11.000Z"
             }
           ]
         },
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-05",
+      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|100|transferencia_bonificada|2026-12-05",
       "origem": "Livelo",
       "destino": "Azul Fidelidade",
       "descontoCompra": 56,
@@ -53,13 +53,13 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
           "fontes": [
             {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-              "publicado": "2026-12-04T14:02:42.000Z"
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
+              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+              "publicado": "2026-12-04T16:20:11.000Z"
             }
           ]
         },
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|70|transferencia_bonificada|2026-12-04",
+      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|70|transferencia_bonificada|2026-12-04",
       "origem": "Livelo",
       "destino": "Azul Fidelidade",
       "descontoCompra": 56,
@@ -93,13 +93,13 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
           "fontes": [
             {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-              "publicado": "2026-12-04T14:02:42.000Z"
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
+              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+              "publicado": "2026-12-04T16:20:11.000Z"
             }
           ]
         },
@@ -118,7 +118,7 @@
       ]
     },
     {
-      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|70|transferencia_bonificada|2026-12-05",
+      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|70|transferencia_bonificada|2026-12-05",
       "origem": "Livelo",
       "destino": "Azul Fidelidade",
       "descontoCompra": 56,
@@ -127,13 +127,13 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
           "fontes": [
             {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-              "publicado": "2026-12-04T14:02:42.000Z"
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
+              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+              "publicado": "2026-12-04T16:20:11.000Z"
             }
           ]
         },
@@ -747,7 +747,7 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 11,
+      "campanhas": 12,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
@@ -756,8 +756,8 @@
         "2026-12-02",
         "2026-12-04"
       ],
-      "ultimaEm": "2026-12-04T14:02:42.000Z",
-      "mediaPercentual": 77,
+      "ultimaEm": "2026-12-04T16:20:11.000Z",
+      "mediaPercentual": 75,
       "previsao": {
         "pronta": true,
         "campanhas": 6,
@@ -1502,6 +1502,17 @@
       "link": "https://pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro/",
       "fonte": "Pontos pra Voar",
       "id": "pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro"
+    },
+    {
+      "em": "2026-12-04T16:20:11.000Z",
+      "valor": 29.88,
+      "tipo": "compra_pontos",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+      "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988"
     }
   ],
   "regua": {
@@ -2050,6 +2061,43 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
+    },
+    {
+      "id": "livelo|56|compra_pontos|2026-12-07",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 56,
+      "ate": "2026-12-07T16:20:11.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 34,
+      "custoMilheiro": 29.88,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+      "publicado": "2026-12-04T16:20:11.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
+          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+          "publicado": "2026-12-04T16:20:11.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null
     },
     {
       "id": "livelo|56|compra_pontos|2026-12-06",
@@ -2953,6 +3001,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988",
+      "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+      "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-04T16:20:11.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 56,
+      "passagem": null,
+      "custoMilheiro": 29.88,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T16:20:11.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Oportunidade para quem está precisando completar o saldo na Livelo 💳 Até domingo (6), o programa está oferecendo até 56% de desconto na compra de pontos para assinantes do Clube. A campanha conta com o parcelamento em até 12x sem juros para compras acima de R$ 240,00 e também oferta 3% de desconto extra no pagamento feito via Pix. Confira! O post Livelo oferece até 56% de desconto na compra de po",
+      "coletadoEm": "2026-12-04T16:24:32.061Z",
+      "nota": 34
+    },
     {
       "id": "pontospravoar.com/ultimas-horas-smiles-bonus-ate-375-porcento-compra-milhas",
       "titulo": "Últimas horas! Smiles com bônus de até 375% na compra de milhas",
