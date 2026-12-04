@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T18:14:31.515Z",
+  "atualizadoEm": "2026-12-04T18:24:31.777Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -717,6 +717,32 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "bradesco|x|clube|2026-12-07",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Bradesco",
+      "origens": [
+        "Bradesco"
+      ],
+      "percentual": null,
+      "ate": "2026-12-07T18:17:00.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Semana no CMV: Priority Pass acaba com plano ilimitado, Visa reformula categorias e TPC fica mais caro",
+      "publicado": "2026-12-04T18:17:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/geral/semana-no-cmv-priority-pass-acaba-com-plano-ilimitado-visa-reformula-categorias-e-tpc-fica-mais-caro/",
+          "titulo": "Semana no CMV: Priority Pass acaba com plano ilimitado, Visa reformula categorias e TPC fica mais caro",
+          "publicado": "2026-12-04T18:17:00.000Z"
+        }
+      ]
     },
     {
       "id": "azul fidelidade|x|transferencia_bonificada|2026-12-07",
