@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T23:04:28.739Z",
+  "atualizadoEm": "2026-12-04T23:14:30.734Z",
   "totalAtivas": 61,
   "totalCampanhasAtivas": 40,
   "combinacoes": [
@@ -183,6 +183,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/resgate-passagens-brasil-latam-129-reais",
+      "titulo": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
+      "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-04T23:03:08.000Z",
+      "ate": "2026-12-07T23:03:08.000Z",
+      "dinheiro": 129,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Brasil Latam",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
@@ -568,23 +585,6 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
-      "titulo": "Bom demais! Passagens baratas para Cancún ou Punta Cana a partir de R$ 2.266 saindo de São Paulo",
-      "link": "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T13:02:50.000Z",
-      "ate": "2026-12-06T13:02:50.000Z",
-      "dinheiro": 2266,
-      "milhas": null,
-      "programa": null,
-      "origem": "Bom Demais",
-      "destino": "Cancun Punta Cana",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -3144,6 +3144,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/resgate-passagens-brasil-latam-129-reais",
+      "titulo": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
+      "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-04T23:03:08.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 129,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T23:03:08.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Planejando sua próxima viagem, mas quer dar aquela economizada? Por pouco tempo, é possível resgatar passagens na LATAM para viajar pelo Brasil, gastando a partir de R$ 129. A seguir, confira os trechos disponíveis e aproveite antes que os preços sofram alterações. Como emitir passagens nacionais na LATAM? Para garantir as suas passagens nacionais LATAM,…",
+      "coletadoEm": "2026-12-04T23:14:30.734Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
