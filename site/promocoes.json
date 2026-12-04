@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T19:54:31.026Z",
+  "atualizadoEm": "2026-12-04T20:04:31.765Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -472,15 +472,21 @@
         "Livelo"
       ],
       "percentual": 56,
-      "ate": "2026-12-07T16:20:11.000Z",
+      "ate": "2026-12-07T19:59:51.000Z",
       "confiancaPrazo": "baixa",
       "nota": 34,
       "custoMilheiro": 29.88,
       "acumulo": null,
       "clube": null,
-      "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+      "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
       "publicado": "2026-12-04T16:20:11.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
+          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
+          "publicado": "2026-12-04T19:59:51.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
@@ -1505,8 +1511,14 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
           "fontes": [
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
+              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
+              "publicado": "2026-12-04T19:59:51.000Z"
+            },
             {
               "fonte": "Passageiro de Primeira",
               "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
@@ -1551,8 +1563,14 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
           "fontes": [
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
+              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
+              "publicado": "2026-12-04T19:59:51.000Z"
+            },
             {
               "fonte": "Passageiro de Primeira",
               "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
@@ -1591,8 +1609,14 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
           "fontes": [
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
+              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
+              "publicado": "2026-12-04T19:59:51.000Z"
+            },
             {
               "fonte": "Passageiro de Primeira",
               "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
@@ -1625,8 +1649,14 @@
       "partes": [
         {
           "papel": "compra",
-          "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
+          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
           "fontes": [
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
+              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
+              "publicado": "2026-12-04T19:59:51.000Z"
+            },
             {
               "fonte": "Passageiro de Primeira",
               "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
@@ -2134,15 +2164,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-24T13:40:42.000Z",
-      "valor": 12.23,
-      "tipo": "transferencia_bonificada",
-      "destino": "Azul Fidelidade",
-      "titulo": "Inter e Azul – envie pontos mais dinheiro com bônus e consiga milheiro a partir de R$ 12,23",
-      "link": "https://www.melhorescartoes.com.br/inter-azul-pontos-dinheiro-120-bonus-nov26.html",
-      "fonte": "Melhores Cartões"
-    },
-    {
       "em": "2026-11-25T14:03:23.000Z",
       "valor": 15.3,
       "tipo": "transferencia_bonificada",
@@ -2402,6 +2423,15 @@
       "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
       "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
       "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-04T19:59:51.000Z",
+      "valor": 29.88,
+      "tipo": "compra_pontos",
+      "destino": null,
+      "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
+      "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
+      "fonte": "Melhores Cartões"
     }
   ],
   "historico": {
