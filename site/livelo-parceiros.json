@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-04T14:24:34.541Z",
-  "lidoEm": "2026-12-04T14:24:34.541Z",
+  "atualizadoEm": "2026-12-04T14:34:33.853Z",
+  "lidoEm": "2026-12-04T14:34:33.853Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": true,
-  "total": 48,
-  "emCampanha": 48,
+  "total": 49,
+  "emCampanha": 49,
   "parceiros": [
     {
       "id": "EUR",
@@ -647,6 +647,28 @@
       "de": "2026-12-04T03:00:00.000Z",
       "ate": "2026-12-07T02:59:59.000Z",
       "regras": "Válido de 04 a 06/12/2026. 05 pontos por real para novos usuários Buser ou clientes Clube Livelo, e 02 pontos por real para os demais clientes recorrentes. Imagem ilustrativa. Consulte o regulamento."
+    },
+    {
+      "id": "RCH",
+      "loja": "Riachuelo",
+      "link": "https://livelo.com.br/juntar-pontos/parceiros/riachuelo/RCH",
+      "categorias": [
+        "perfumariaecosmeticos",
+        "infantil",
+        "calcados",
+        "casaedecoracao",
+        "bebes",
+        "modaebeleza",
+        "modaeacessorios"
+      ],
+      "pontosPorReal": 5,
+      "pontosClube": 7,
+      "pontosNormal": 3,
+      "multiplicador": 2.3,
+      "emCampanha": true,
+      "de": "2026-12-04T03:00:00.000Z",
+      "ate": "2026-12-07T02:59:59.000Z",
+      "regras": "Campanha válida de 04 a 06/12/2026. Ganhe 7 por real gasto exclusivo para assinantes Clube Livelo e 5 pontos por real para demais clientes. Utilize o cupom LIVELO. Não válido para categorias de eletrônicos, eletroportáteis, beleza e produtos que não são vendidos e entregues por Riachuelo. Consulte o"
     },
     {
       "id": "SUL",
