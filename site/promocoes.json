@@ -1,6 +1,54 @@
 {
-  "atualizadoEm": "2026-12-04T15:44:31.625Z",
+  "atualizadoEm": "2026-12-04T15:54:32.129Z",
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 100,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+      "publicado": "2026-12-02T12:01:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/",
+          "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+          "publicado": "2026-12-04T15:50:48.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+          "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+          "publicado": "2026-12-02T12:01:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
       "tipo": "transferencia_bonificada",
@@ -85,48 +133,6 @@
           "link": "https://www.melhorescartoes.com.br/azul-livelo-100-bonus-dez26.html",
           "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
           "publicado": "2026-12-02T12:05:05.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 95,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-      "publicado": "2026-12-02T12:01:27.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
-          "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-          "publicado": "2026-12-02T12:01:27.000Z"
         }
       ],
       "referencia": {
@@ -1378,6 +1384,46 @@
   ],
   "combinacoes": [
     {
+      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-04",
+      "origem": "Livelo",
+      "destino": "Azul Fidelidade",
+      "descontoCompra": 56,
+      "bonusTransferencia": 100,
+      "ate": "2026-12-04T23:59:00.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+              "publicado": "2026-12-04T14:02:42.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+          "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/",
+              "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+              "publicado": "2026-12-04T15:50:48.000Z"
+            },
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+              "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+              "publicado": "2026-12-02T12:01:27.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-05",
       "origem": "Livelo",
       "destino": "Azul Fidelidade",
@@ -1412,40 +1458,6 @@
               "link": "https://www.melhorescartoes.com.br/azul-livelo-100-bonus-dez26.html",
               "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
               "publicado": "2026-12-02T12:05:05.000Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-04",
-      "origem": "Livelo",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 56,
-      "bonusTransferencia": 100,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-          "fontes": [
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-              "publicado": "2026-12-04T14:02:42.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-          "fontes": [
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
-              "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-              "publicado": "2026-12-02T12:01:27.000Z"
             }
           ]
         }
@@ -2269,6 +2281,22 @@
     }
   ],
   "historico": {
+    "Livelo -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 5,
+      "inicios": [
+        "2026-11-27",
+        "2026-12-02"
+      ],
+      "ultimaEm": "2026-12-02T14:30:00.000Z",
+      "mediaPercentual": 72,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 2,
+        "faltam": 3,
+        "ultima": "2026-12-02"
+      }
+    },
     "Caixa -> Azul Fidelidade": {
       "maxPercentual": 120,
       "campanhas": 2,
@@ -2315,22 +2343,6 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-12-04"
-      }
-    },
-    "Livelo -> Azul Fidelidade": {
-      "maxPercentual": 100,
-      "campanhas": 5,
-      "inicios": [
-        "2026-11-27",
-        "2026-12-02"
-      ],
-      "ultimaEm": "2026-12-02T14:30:00.000Z",
-      "mediaPercentual": 72,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-12-02"
       }
     },
     "Bradesco -> Livelo": {
