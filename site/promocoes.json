@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T14:14:32.096Z",
+  "atualizadoEm": "2026-12-04T14:24:34.236Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -144,39 +144,6 @@
         "cadencia": 60,
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "livelo|300|transferencia_bonificada|2026-12-04",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo",
-        "Bradesco"
-      ],
-      "percentual": 300,
-      "ate": "2026-12-04T14:16:25.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 95,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
-      "publicado": "2026-12-01T14:16:25.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
-          "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
-          "publicado": "2026-12-01T14:16:25.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
     {
@@ -1367,40 +1334,6 @@
       ]
     },
     {
-      "id": "combo|livelo|56|compra_pontos|2026-12-06|livelo|300|transferencia_bonificada|2026-12-04",
-      "origem": "Livelo",
-      "destino": "Livelo",
-      "descontoCompra": 56,
-      "bonusTransferencia": 300,
-      "ate": "2026-12-04T14:16:25.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-          "fontes": [
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-              "publicado": "2026-12-04T14:02:42.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
-          "fontes": [
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
-              "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
-              "publicado": "2026-12-01T14:16:25.000Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|70|transferencia_bonificada|2026-12-04",
       "origem": "Livelo",
       "destino": "Azul Fidelidade",
@@ -1470,6 +1403,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas",
+      "titulo": "5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-04T14:20:21.000Z",
+      "ate": "2026-12-07T14:20:21.000Z",
+      "dinheiro": null,
+      "milhas": 36000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": true
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
       "titulo": "Voos da Azul de Campinas para Salvador a partir de 12 mil pontos o trecho",
@@ -1849,22 +1798,6 @@
       "origem": null,
       "destino": "Palmas",
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
-      "titulo": "Voos diretos de São Paulo para Salvador por 10 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-salvador-sp-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-02T19:47:10.000Z",
-      "ate": "2026-12-05T19:47:10.000Z",
-      "dinheiro": null,
-      "milhas": 10000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Salvador",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false
     }
