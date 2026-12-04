@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-04T20:54:30.744Z",
-  "totalAtivas": 60,
+  "atualizadoEm": "2026-12-04T21:04:30.098Z",
+  "totalAtivas": 61,
   "totalCampanhasAtivas": 40,
   "combinacoes": [
     {
@@ -2520,18 +2520,24 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-07T17:57:50.000Z",
+      "ate": "2026-12-07T21:00:37.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 12,
-        "loja": "Natura"
+        "porReal": 18,
+        "loja": null
       },
       "clube": null,
-      "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
+      "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
       "publicado": "2026-12-04T17:57:50.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-18-pontos-real-lojas-parceiras/",
+          "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
+          "publicado": "2026-12-04T21:00:37.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais/",
@@ -3139,6 +3145,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/natal-livelo-ganhe-ate-18-pontos-real-lojas-parceiras",
+      "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
+      "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-18-pontos-real-lojas-parceiras/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-04T21:00:37.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 18,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-07T21:00:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo está com uma nova rodada de ofertas para quem deseja aumentar o saldo de pontos por meio das compras online. Desta vez, os clientes podem acumular até 18 pontos por real gasto em mais de 50 lojas parceiras. Confira a lista completa de ofertas, veja as condições de cada parceiro e aproveite para…",
+      "coletadoEm": "2026-12-04T21:04:30.098Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles",
       "titulo": "Alerta PPV! Confira passagens nacionais a partir de 6.500 milhas Smiles",

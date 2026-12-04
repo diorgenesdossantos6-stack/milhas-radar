@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T20:54:30.744Z",
+  "atualizadoEm": "2026-12-04T21:04:30.098Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -882,18 +882,24 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-07T17:57:50.000Z",
+      "ate": "2026-12-07T21:00:37.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 12,
-        "loja": "Natura"
+        "porReal": 18,
+        "loja": null
       },
       "clube": null,
-      "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
+      "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
       "publicado": "2026-12-04T17:57:50.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-18-pontos-real-lojas-parceiras/",
+          "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
+          "publicado": "2026-12-04T21:00:37.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais/",
