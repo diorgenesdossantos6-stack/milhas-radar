@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T18:55:11.815Z",
+  "atualizadoEm": "2026-12-04T19:04:30.055Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -1652,6 +1652,22 @@
   ],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-bahia-dez26",
+      "titulo": "Baixou! Voos da Latam para Salvador a partir de 8.781 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-salvador-bahia-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-04T18:56:35.000Z",
+      "ate": "2026-12-07T18:56:35.000Z",
+      "dinheiro": null,
+      "milhas": 8781,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Salvador",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass",
       "titulo": "Alerta de Passagens PPV: América do Sul a partir de 21 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass/",
@@ -2038,23 +2054,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
-      "titulo": "Partiu Disney e Universal! Passagens para Orlando a partir de R$ 2.691 e ingressos com desconto",
-      "link": "https://www.melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T12:13:59.000Z",
-      "ate": "2026-12-06T12:13:59.000Z",
-      "dinheiro": 2691,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Orlando",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
