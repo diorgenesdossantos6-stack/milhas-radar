@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T13:14:33.527Z",
+  "atualizadoEm": "2026-12-04T13:24:30.506Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -11,7 +11,7 @@
         "Livelo"
       ],
       "percentual": 100,
-      "ate": "2026-12-07T12:46:12.000Z",
+      "ate": "2026-12-07T13:16:19.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
@@ -20,6 +20,12 @@
       "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
       "publicado": "2026-12-04T11:00:24.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-c6-bank-100-bonus-dez26.html",
+          "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+          "publicado": "2026-12-04T13:16:19.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",

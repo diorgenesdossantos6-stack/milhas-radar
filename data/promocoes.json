@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-04T13:14:33.527Z",
-  "totalAtivas": 51,
+  "atualizadoEm": "2026-12-04T13:24:30.506Z",
+  "totalAtivas": 52,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
@@ -1419,7 +1419,7 @@
         "Livelo"
       ],
       "percentual": 100,
-      "ate": "2026-12-07T12:46:12.000Z",
+      "ate": "2026-12-07T13:16:19.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
@@ -1428,6 +1428,12 @@
       "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
       "publicado": "2026-12-04T11:00:24.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-c6-bank-100-bonus-dez26.html",
+          "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+          "publicado": "2026-12-04T13:16:19.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
@@ -2668,6 +2674,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-c6-bank-100-bonus-dez26.html",
+      "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+      "link": "https://www.melhorescartoes.com.br/azul-c6-bank-100-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-04T13:16:19.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "C6 Bank"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "C6 Bank -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T13:16:19.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Mais uma oferta de transferência bonificada para você multiplicar seus pontos! O Azul Fidelidade está oferecendo até 100% de bônus nas transferências de pontos do C6 Bank para o programa até a próxima segunda-feira, 7 de dezembro. Para aproveitar, você precisa se cadastrar na página da promoção (clique aqui) ANTES de fazer a transferência. A… O post Transfira pontos do C6 Bank para o Azul Fidelida",
+      "coletadoEm": "2026-12-04T13:24:30.506Z",
+      "nota": 95
+    },
     {
       "id": "passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2",
       "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
