@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T17:44:31.331Z",
+  "atualizadoEm": "2026-12-04T17:54:37.962Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -318,6 +318,48 @@
           "publicado": "2026-11-22T19:22:41.000Z"
         }
       ]
+    },
+    {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-07",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "C6 Bank"
+      ],
+      "percentual": 70,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 52,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e C6 Bank oferecem até 70% de bônus nas transferências",
+      "publicado": "2026-12-04T16:15:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-c6-bank-oferecem-ate-70-de-bonus-nas-transferencias-2/",
+          "titulo": "Azul e C6 Bank oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-04T16:15:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
     },
     {
       "id": "marriott bonvoy|45|compra_pontos|2026-12-07",
@@ -2378,12 +2420,12 @@
     },
     "C6 Bank -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 1,
+      "campanhas": 2,
       "inicios": [
         "2026-12-04"
       ],
-      "ultimaEm": "2026-12-04T11:00:24.000Z",
-      "mediaPercentual": 100,
+      "ultimaEm": "2026-12-04T16:15:00.000Z",
+      "mediaPercentual": 85,
       "previsao": {
         "pronta": false,
         "campanhas": 1,
