@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-04T10:34:31.699Z",
+  "atualizadoEm": "2026-12-04T10:44:32.565Z",
   "totalAtivas": 49,
   "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-cnf-slz-azul-dez26",
+      "titulo": "Lençóis Maranhenses! Azul tem voos de BH para São Luís a partir de 10 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-slz-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-04T10:42:09.000Z",
+      "ate": "2026-12-07T10:42:09.000Z",
+      "dinheiro": null,
+      "milhas": 10000,
+      "programa": "Azul Fidelidade",
+      "origem": "BH",
+      "destino": "São Luís",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas",
       "titulo": "Voe para Bogotá a partir de 38 mil milhas LATAM Pass + taxas",
@@ -385,22 +401,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-dez26",
-      "titulo": "Muito barato! Voos de São Paulo para Florianópolis a partir de 4 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-01T19:35:29.000Z",
-      "ate": "2026-12-04T19:35:29.000Z",
-      "dinheiro": null,
-      "milhas": 4000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Florianópolis",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2571,6 +2571,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-cnf-slz-azul-dez26",
+      "titulo": "Lençóis Maranhenses! Azul tem voos de BH para São Luís a partir de 10 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-slz-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-04T10:42:09.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 10000,
+        "programa": "Azul Fidelidade",
+        "origem": "BH",
+        "destino": "São Luís",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T10:42:09.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com voos de Belo Horizonte para São Luís a partir de 10.500 pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar entre fevereiro e março de 2027. Os valores abaixo são para viagens de ida e volta, mais taxas aeroportuárias. Para aproveitar, acesse o site da Azul (clique… O post Lençóis Maranhenses! Azul tem voos de BH para São Luís a partir de 10 ",
+      "coletadoEm": "2026-12-04T10:44:32.565Z",
+      "nota": 0
+    },
     {
       "id": "cartoesdecredito.me/noticia/azul-e-magalu-oferecem-ate-14-pontos-por-real-gasto-5",
       "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
