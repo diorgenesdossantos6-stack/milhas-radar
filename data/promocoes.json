@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T21:14:31.403Z",
+  "atualizadoEm": "2026-12-04T21:24:31.021Z",
   "totalAtivas": 61,
   "totalCampanhasAtivas": 40,
   "combinacoes": [
@@ -183,6 +183,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia",
+      "titulo": "Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho com passagem cortesia",
+      "link": "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-04T21:20:34.000Z",
+      "ate": "2026-12-07T21:20:34.000Z",
+      "dinheiro": 2748,
+      "milhas": 192000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles",
       "titulo": "Alerta PPV! Confira passagens nacionais a partir de 6.500 milhas Smiles",
@@ -570,22 +586,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
-      "titulo": "Argentina! Voos diretos de São Paulo para Mendoza a partir de 42 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mdz-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T12:46:49.000Z",
-      "ate": "2026-12-06T12:46:49.000Z",
-      "dinheiro": null,
-      "milhas": 42000,
-      "programa": "Smiles",
-      "origem": "São Paulo",
-      "destino": "Mendoza",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -3145,6 +3145,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia",
+      "titulo": "Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho com passagem cortesia",
+      "link": "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-04T21:20:34.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 2748,
+        "milhas": 192000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T21:20:34.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Partiu Portugal?! 🚨 Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre Campinas (VCP) e Porto (OPO), na Classe Executiva da Azul, a partir de 384.750 pontos + taxas por trecho para quem é cliente nível Diamante. Com a cortesia, a mesma emissão fica por 192.375 pontos por pessoa + R$ 59,17. O post Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho c",
+      "coletadoEm": "2026-12-04T21:24:31.021Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/natal-livelo-ganhe-ate-18-pontos-real-lojas-parceiras",
       "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
