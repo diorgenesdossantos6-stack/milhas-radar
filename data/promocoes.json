@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-04T16:54:32.227Z",
-  "totalAtivas": 56,
+  "atualizadoEm": "2026-12-04T17:04:30.805Z",
+  "totalAtivas": 55,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
@@ -1816,43 +1816,22 @@
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
       "destino": "Azul Fidelidade",
-      "origens": [
-        "Itau"
-      ],
+      "origens": [],
       "percentual": 100,
       "ate": "2026-12-04T18:00:33.000Z",
       "confiancaPrazo": "baixa",
       "nota": 85,
-      "custoMilheiro": 13.27,
+      "custoMilheiro": null,
       "acumulo": null,
-      "clube": {
-        "milheiro": 13.27,
-        "origem": "publicado na matéria",
-        "veredito": "limite",
-        "rotulo": "No limite",
-        "motivo": "milheiro a R$ 13,27 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
-        "base": "clube",
-        "regua": {
-          "valor": 14.95,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
-        },
-        "programa": "Azul Fidelidade"
-      },
-      "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
-      "publicado": "2026-12-01T17:00:41.000Z",
+      "clube": null,
+      "titulo": "Assine o Clube Azul com 50% de desconto e até 100% de bônus na 1ª e 12ª mensalidade",
+      "publicado": "2026-12-01T18:00:33.000Z",
       "fontes": [
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/assine-o-clube-azul-com-50-de-desconto-e-ate-100-de-bonus-na-1a-e-12a-mensalidade/",
           "titulo": "Assine o Clube Azul com 50% de desconto e até 100% de bônus na 1ª e 12ª mensalidade",
           "publicado": "2026-12-01T18:00:33.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-oferece-50-porcento-off-todos-planos-clube-100-porcento-bonus-milheiro-13-reais-27-centavos/",
-          "titulo": "Azul Fidelidade oferece 50% OFF em todos os planos do clube + 100% de bônus - milheiro a partir de R$ 13,27",
-          "publicado": "2026-12-01T17:00:41.000Z"
         }
       ],
       "referencia": {
@@ -1860,12 +1839,7 @@
         "max": 18,
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "milheiro a R$ 13,27 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
-      "baseVeredito": "clube",
-      "teto": null
+      }
     },
     {
       "id": "smiles|100|transferencia_bonificada|2026-12-05",
