@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T20:04:31.765Z",
+  "atualizadoEm": "2026-12-04T20:14:33.121Z",
   "totalAtivas": 60,
   "totalCampanhasAtivas": 40,
   "combinacoes": [
@@ -183,6 +183,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles",
+      "titulo": "Alerta PPV! Confira passagens nacionais a partir de 6.500 milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-04T20:00:55.000Z",
+      "ate": "2026-12-07T20:00:55.000Z",
+      "dinheiro": null,
+      "milhas": 6500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-bahia-dez26",
       "titulo": "Baixou! Voos da Latam para Salvador a partir de 8.781 milhas o trecho",
@@ -567,22 +583,6 @@
       "programa": "Smiles",
       "origem": "São Paulo",
       "destino": "Mendoza",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
-      "titulo": "Ceará! Voos de São Paulo para Fortaleza a partir de 16.900 milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-smiles-fortaleza-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T12:29:30.000Z",
-      "ate": "2026-12-06T12:29:30.000Z",
-      "dinheiro": null,
-      "milhas": 16900,
-      "programa": "Smiles",
-      "origem": "São Paulo",
-      "destino": "Fortaleza",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
@@ -3139,6 +3139,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles",
+      "titulo": "Alerta PPV! Confira passagens nacionais a partir de 6.500 milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-nacionais-6500-milhas-smiles/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-04T20:00:55.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 6500,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T20:00:55.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Na edição do alerta de passagens PPV desta sexta-feira, selecionamos diversas sugestões de emissões nacionais a partir de apenas 6.500 milhas Smiles + taxas. Abaixo, veja os destinos e as datas disponíveis e aproveite antes que os valores sofram alterações! Passagens nacionais com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento da…",
+      "coletadoEm": "2026-12-04T20:14:33.121Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
       "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
