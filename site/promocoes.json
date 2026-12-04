@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T14:44:34.104Z",
+  "atualizadoEm": "2026-12-04T14:54:30.658Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -778,6 +778,57 @@
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-07",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-07T14:50:55.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 22.68,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 22.68,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
+      "publicado": "2026-12-04T14:50:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+          "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
+          "publicado": "2026-12-04T14:50:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-12-07",
@@ -1880,15 +1931,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-23T13:42:33.000Z",
-      "valor": 23.53,
-      "tipo": "transferencia_bonificada",
-      "destino": "Latam Pass",
-      "titulo": "Milheiro por R$ 23,53! Transfira da Livelo para o Latam Pass com bônus usando pontos mais dinheiro",
-      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-latam-livelo-nov26",
-      "fonte": "Melhores Destinos"
-    },
-    {
       "em": "2026-11-23T14:00:52.000Z",
       "valor": 9,
       "tipo": "clube",
@@ -2148,6 +2190,15 @@
       "titulo": "Turbo Livelo: compre pontos a partir de R$ 29,88 o milheiro",
       "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-dez26.html",
       "fonte": "Melhores Cartões"
+    },
+    {
+      "em": "2026-12-04T14:50:55.000Z",
+      "valor": 22.68,
+      "tipo": "clube",
+      "destino": null,
+      "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
+      "link": "https://passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
