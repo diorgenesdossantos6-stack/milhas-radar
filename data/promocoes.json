@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T16:44:31.333Z",
+  "atualizadoEm": "2026-12-04T16:54:32.227Z",
   "totalAtivas": 56,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
@@ -153,6 +153,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas",
+      "titulo": "Voe para Montevidéu a partir de 7 mil pontos Azul ou R$ 99 + taxas",
+      "link": "https://passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-04T16:50:14.000Z",
+      "ate": "2026-12-07T16:50:14.000Z",
+      "dinheiro": 99,
+      "milhas": 7000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Montevideu",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas",
       "titulo": "5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas",
@@ -532,22 +549,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
-      "titulo": "Jalapão bom demais! Voos da Latam para Palmas por 7 mil milhas o trecho saindo de várias cidades",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-02T20:57:55.000Z",
-      "ate": "2026-12-05T20:57:55.000Z",
-      "dinheiro": null,
-      "milhas": 7000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Palmas",
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     }
@@ -3001,6 +3002,42 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas",
+      "titulo": "Voe para Montevidéu a partir de 7 mil pontos Azul ou R$ 99 + taxas",
+      "link": "https://passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-04T16:50:14.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 99,
+        "milhas": 7000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Montevidéu",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T16:50:14.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Encontramos disponibilidade de bilhetes ida e volta entre Porto Alegre (POA) e Montevidéu (MVD). Os voos são operados pela Azul e a emissão pode ser feita a partir de 7.120 pontos Azul Fidelidade + taxas o trecho. Além disso, caso você não tenha pontos para realizar a emissão, é possível transferir pontos Livelo + dinheiro para o programa de fidelidade com até 100% de bônus, e emitir o trecho a pa",
+      "coletadoEm": "2026-12-04T16:54:32.227Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988",
       "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",

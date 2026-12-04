@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T16:44:31.333Z",
+  "atualizadoEm": "2026-12-04T16:54:32.227Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -1561,6 +1561,23 @@
   ],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas",
+      "titulo": "Voe para Montevidéu a partir de 7 mil pontos Azul ou R$ 99 + taxas",
+      "link": "https://passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-04T16:50:14.000Z",
+      "ate": "2026-12-07T16:50:14.000Z",
+      "dinheiro": 99,
+      "milhas": 7000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Montevideu",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas",
       "titulo": "5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas",
       "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
@@ -1939,22 +1956,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
-      "titulo": "Jalapão bom demais! Voos da Latam para Palmas por 7 mil milhas o trecho saindo de várias cidades",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-palmas-tocantins-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-02T20:57:55.000Z",
-      "ate": "2026-12-05T20:57:55.000Z",
-      "dinheiro": null,
-      "milhas": 7000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Palmas",
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     }
