@@ -1,6 +1,48 @@
 {
-  "atualizadoEm": "2026-12-04T10:54:31.806Z",
+  "atualizadoEm": "2026-12-04T11:04:31.447Z",
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-07T11:00:24.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+      "publicado": "2026-12-04T11:00:24.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+          "titulo": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+          "publicado": "2026-12-04T11:00:24.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
       "tipo": "transferencia_bonificada",
@@ -45,7 +87,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -87,7 +129,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -379,7 +421,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -421,7 +463,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1962,18 +2004,19 @@
     },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 5,
+      "campanhas": 6,
       "inicios": [
         "2026-11-27",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-04"
       ],
-      "ultimaEm": "2026-12-02T14:30:00.000Z",
-      "mediaPercentual": 72,
+      "ultimaEm": "2026-12-04T11:00:24.000Z",
+      "mediaPercentual": 77,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-12-02"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-04"
       }
     },
     "Bradesco -> Livelo": {
