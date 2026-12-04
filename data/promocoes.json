@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T17:54:37.962Z",
+  "atualizadoEm": "2026-12-04T18:04:34.176Z",
   "totalAtivas": 58,
   "totalCampanhasAtivas": 39,
   "combinacoes": [
@@ -1824,36 +1824,6 @@
       }
     },
     {
-      "id": "azul fidelidade|100|clube|2026-12-04",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-04T18:00:33.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 85,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Assine o Clube Azul com 50% de desconto e até 100% de bônus na 1ª e 12ª mensalidade",
-      "publicado": "2026-12-01T18:00:33.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/assine-o-clube-azul-com-50-de-desconto-e-ate-100-de-bonus-na-1a-e-12a-mensalidade/",
-          "titulo": "Assine o Clube Azul com 50% de desconto e até 100% de bônus na 1ª e 12ª mensalidade",
-          "publicado": "2026-12-01T18:00:33.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "smiles|100|transferencia_bonificada|2026-12-05",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2470,6 +2440,41 @@
       }
     },
     {
+      "id": "livelo|x|acumulo|2026-12-07",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-07T17:57:50.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": "Natura"
+      },
+      "clube": null,
+      "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
+      "publicado": "2026-12-04T17:57:50.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais/",
+          "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
+          "publicado": "2026-12-04T17:57:50.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-06",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -3062,6 +3067,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais",
+      "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
+      "link": "https://passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-04T17:57:50.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": "Natura"
+      },
+      "clube": null,
+      "ate": "2026-12-07T17:57:50.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo está oferecendo até 12 pontos por real gasto na na Natura, Civitatis, Magalu e mais parceiros para assinantes do Clube Livelo. As ofertas possuem diferentes datas de validade. O post Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-04T18:04:34.176Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/ultimo-dia-azul-livelo-100-bonus-dez26.html",
       "titulo": "Último dia! Ganhe até 100% de bônus na transferência de pontos Livelo para o Azul Fidelidade",
