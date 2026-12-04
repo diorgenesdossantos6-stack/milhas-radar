@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T12:04:32.745Z",
+  "atualizadoEm": "2026-12-04T12:14:30.483Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -770,6 +770,39 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "azul fidelidade|x|acumulo|2026-12-07",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-07T12:01:30.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 20,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
+      "publicado": "2026-12-04T12:01:30.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-7-parceiros/",
+          "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
+          "publicado": "2026-12-04T12:01:30.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },

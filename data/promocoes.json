@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-04T12:04:32.745Z",
-  "totalAtivas": 50,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-04T12:14:30.483Z",
+  "totalAtivas": 51,
+  "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
     {
@@ -2168,6 +2168,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-07",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-07T12:01:30.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 20,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
+      "publicado": "2026-12-04T12:01:30.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-7-parceiros/",
+          "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
+          "publicado": "2026-12-04T12:01:30.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "esfera|x|acumulo|2026-12-06",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2614,6 +2647,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-7-parceiros",
+      "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
+      "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-7-parceiros/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-04T12:01:30.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 20,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-07T12:01:30.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com sete promoções, em que oferece aos seus clientes o possibilidade de ganhar até 20 pontos por real gasto em lojas parceiros. A seguir, veja os principais detalhes de cada uma delas. Promoções no Azul Fidelidade Confira na tabela abaixo todas as promoções: Clique aqui para acessar a página das promoções…",
+      "coletadoEm": "2026-12-04T12:14:30.483Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas",
       "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
