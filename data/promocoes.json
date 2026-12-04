@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-04T15:04:30.384Z",
-  "totalAtivas": 52,
-  "totalCampanhasAtivas": 34,
+  "atualizadoEm": "2026-12-04T15:14:33.191Z",
+  "totalAtivas": 53,
+  "totalCampanhasAtivas": 35,
   "combinacoes": [
     {
       "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1485,6 +1485,17 @@
       "link": "https://passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268"
+    },
+    {
+      "em": "2026-12-04T15:00:40.000Z",
+      "valor": 13.38,
+      "tipo": "transferencia_bonificada",
+      "programa": "Livelo",
+      "destino": "Azul Fidelidade",
+      "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
+      "link": "https://pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro/",
+      "fonte": "Pontos pra Voar",
+      "id": "pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro"
     }
   ],
   "regua": {
@@ -2287,6 +2298,43 @@
       }
     },
     {
+      "id": "azul fidelidade|x|transferencia_bonificada|2026-12-07",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-07T15:00:40.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": 13.38,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
+      "publicado": "2026-12-04T15:00:40.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro/",
+          "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
+          "publicado": "2026-12-04T15:00:40.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "No limite",
+      "motivo": "margem pequena sobre o preço de referência",
+      "baseVeredito": "cotacao",
+      "teto": null
+    },
+    {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2873,6 +2921,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro",
+      "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
+      "link": "https://pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-04T15:00:40.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 13.38,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T15:00:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Nesta sexta-feira, termina a promoção do Azul Fidelidade de transferência bonificada em parceria com a Livelo. Neste artigo, vamos mostrar como é possível gerar o milheiro Livelo a partir de R$ 26,75 usando a opção pontos + dinheiro, o que significa um milheiro Azul a partir de R$ 13,38. Promoção Azul Fidelidade e Livelo Para esta…",
+      "coletadoEm": "2026-12-04T15:14:33.191Z",
+      "nota": 10
+    },
     {
       "id": "passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268",
       "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
