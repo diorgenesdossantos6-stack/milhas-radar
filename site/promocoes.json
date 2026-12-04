@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T14:04:32.138Z",
+  "atualizadoEm": "2026-12-04T14:14:32.096Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -497,6 +497,38 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
+    },
+    {
+      "id": "livelo|56|compra_pontos|2026-12-06",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 56,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 34,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+      "publicado": "2026-12-04T14:02:42.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "publicado": "2026-12-04T14:02:42.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "latam pass|50|clube|2026-12-31",
@@ -1259,7 +1291,184 @@
       }
     }
   ],
-  "combinacoes": [],
+  "combinacoes": [
+    {
+      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-05",
+      "origem": "Livelo",
+      "destino": "Azul Fidelidade",
+      "descontoCompra": 56,
+      "bonusTransferencia": 100,
+      "ate": "2026-12-05T12:16:17.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+              "publicado": "2026-12-04T14:02:42.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
+          "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
+              "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
+              "publicado": "2026-12-02T12:16:17.000Z"
+            },
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/azul-livelo-100-bonus-dez26.html",
+              "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
+              "publicado": "2026-12-02T12:05:05.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-04",
+      "origem": "Livelo",
+      "destino": "Azul Fidelidade",
+      "descontoCompra": 56,
+      "bonusTransferencia": 100,
+      "ate": "2026-12-04T23:59:00.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+              "publicado": "2026-12-04T14:02:42.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
+              "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
+              "publicado": "2026-12-02T12:01:27.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combo|livelo|56|compra_pontos|2026-12-06|livelo|300|transferencia_bonificada|2026-12-04",
+      "origem": "Livelo",
+      "destino": "Livelo",
+      "descontoCompra": 56,
+      "bonusTransferencia": 300,
+      "ate": "2026-12-04T14:16:25.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+              "publicado": "2026-12-04T14:02:42.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+          "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/livelo-lanca-espaco-exclusivo-para-clientes-the-platinum-card-do-bradesco/",
+              "titulo": "Livelo lança espaço exclusivo para clientes The Platinum Card do Bradesco",
+              "publicado": "2026-12-01T14:16:25.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|70|transferencia_bonificada|2026-12-04",
+      "origem": "Livelo",
+      "destino": "Azul Fidelidade",
+      "descontoCompra": 56,
+      "bonusTransferencia": 70,
+      "ate": "2026-12-04T23:59:00.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+              "publicado": "2026-12-04T14:02:42.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
+          "fontes": [
+            {
+              "fonte": "Cartões de Crédito",
+              "link": "https://www.cartoesdecredito.me/noticia/azul-e-livelo-oferecem-ate-70-de-bonus-nas-transferencias-2/",
+              "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
+              "publicado": "2026-12-02T14:30:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|70|transferencia_bonificada|2026-12-05",
+      "origem": "Livelo",
+      "destino": "Azul Fidelidade",
+      "descontoCompra": 56,
+      "bonusTransferencia": 70,
+      "ate": "2026-12-05T14:20:18.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
+              "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
+              "publicado": "2026-12-04T14:02:42.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,98",
+          "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1398/",
+              "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,98",
+              "publicado": "2026-12-02T14:20:18.000Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "passagens": [
     {
       "id": "melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
@@ -2202,24 +2411,25 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 10,
+      "campanhas": 11,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
         "2026-11-28",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-04"
       ],
-      "ultimaEm": "2026-12-02T21:00:27.000Z",
-      "mediaPercentual": 79,
+      "ultimaEm": "2026-12-04T14:02:42.000Z",
+      "mediaPercentual": 77,
       "previsao": {
         "pronta": true,
-        "campanhas": 5,
+        "campanhas": 6,
         "medianaDias": 2,
         "maiorDias": 7,
-        "ultima": "2026-12-02",
-        "de": "2026-12-04",
-        "ate": "2026-12-09"
+        "ultima": "2026-12-04",
+        "de": "2026-12-06",
+        "ate": "2026-12-11"
       }
     },
     "Itau -> Azul Fidelidade": {
