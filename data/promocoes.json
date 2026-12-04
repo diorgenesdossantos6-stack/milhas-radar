@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-04T15:14:33.191Z",
-  "totalAtivas": 53,
-  "totalCampanhasAtivas": 35,
+  "atualizadoEm": "2026-12-04T15:24:38.705Z",
+  "totalAtivas": 54,
+  "totalCampanhasAtivas": 36,
   "combinacoes": [
     {
       "id": "combo|livelo|56|compra_pontos|2026-12-06|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -2391,6 +2391,36 @@
       }
     },
     {
+      "id": "smiles|x|clube|2026-12-14",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+      "publicado": "2026-12-04T15:20:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+          "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+          "publicado": "2026-12-04T15:20:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-07",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2921,6 +2951,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes",
+      "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+      "link": "https://passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-04T15:20:27.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Nomad está oferecendo até 45 mil milhas Smiles para novos clientes que abrirem uma conta e realizarem uma primeira conversão de pelo menos R$ 500,00 para dólares ou euros até o dia 14 de dezembro. Use o cupom \"PP45M\" no cadastro e aproveite a bonificação de 20 milhas por dólar convertido para assinantes do Clube Smiles. Não perca essa oportunidade para acumular milhas e planejar sua próxima viag",
+      "coletadoEm": "2026-12-04T15:24:38.705Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro",
       "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
