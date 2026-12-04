@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04T17:04:30.805Z",
+  "atualizadoEm": "2026-12-04T17:14:39.755Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -820,6 +820,38 @@
         "min": 14,
         "max": 20.77,
         "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-06",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
+      "publicado": "2026-12-04T17:00:15.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-oferece-100-mil-pontos-novos-assinantes-clube-especial/",
+          "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
+          "publicado": "2026-12-04T17:00:15.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },

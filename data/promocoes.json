@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-04T17:04:30.805Z",
-  "totalAtivas": 55,
-  "totalCampanhasAtivas": 37,
+  "atualizadoEm": "2026-12-04T17:14:39.755Z",
+  "totalAtivas": 56,
+  "totalCampanhasAtivas": 38,
   "combinacoes": [
     {
       "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|100|transferencia_bonificada|2026-12-04",
@@ -2416,6 +2416,38 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-06",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
+      "publicado": "2026-12-04T17:00:15.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-oferece-100-mil-pontos-novos-assinantes-clube-especial/",
+          "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
+          "publicado": "2026-12-04T17:00:15.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-14",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2976,6 +3008,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/livelo-oferece-100-mil-pontos-novos-assinantes-clube-especial",
+      "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
+      "link": "https://pontospravoar.com/livelo-oferece-100-mil-pontos-novos-assinantes-clube-especial/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-04T17:00:15.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Livelo lançou uma oferta especial para quem está pensando em entrar para o Clube Especial. Na campanha, novos assinantes podem acumular 100 mil pontos ao longo de 12 meses, tanto na contratação do plano mensal quanto do anual. A promoção é válida até 6 de dezembro. Confira o valor do milheiro, as regras e…",
+      "coletadoEm": "2026-12-04T17:14:39.755Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-montevideu-a-partir-de-7-mil-pontos-azul-ou-r-99-taxas",
       "titulo": "Voe para Montevidéu a partir de 7 mil pontos Azul ou R$ 99 + taxas",
