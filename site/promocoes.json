@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T04:24:28.995Z",
+  "atualizadoEm": "2026-12-05T04:34:31.488Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -517,8 +517,9 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
-        "texto": "costuma repetir a cada 60 dias"
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
@@ -563,8 +564,9 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
-        "texto": "costuma repetir a cada 60 dias"
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
