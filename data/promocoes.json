@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-05T16:54:33.669Z",
-  "totalAtivas": 47,
-  "totalCampanhasAtivas": 31,
+  "atualizadoEm": "2026-12-05T17:04:33.051Z",
+  "totalAtivas": 45,
+  "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
     {
@@ -2361,38 +2361,6 @@
       }
     },
     {
-      "id": "livelo|x|clube|2026-12-05",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-05T17:00:38.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
-      "publicado": "2026-12-02T17:00:38.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos/",
-          "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
-          "publicado": "2026-12-02T17:00:38.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "smiles|x|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2464,12 +2432,6 @@
           "link": "https://www.melhorescartoes.com.br/azul-camicado-netshoes-16-pontos-dez26.html",
           "titulo": "Azul Fidelidade oferece até 16 pontos por real em compras na Camicado e Netshoes",
           "publicado": "2026-12-02T17:18:40.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-camicado-e-netshoes/",
-          "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Camicado e Netshoes",
-          "publicado": "2026-12-02T17:00:28.000Z"
         },
         {
           "fonte": "Pontos pra Voar",
