@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-05T13:34:31.496Z",
-  "totalAtivas": 50,
+  "atualizadoEm": "2026-12-05T13:44:31.156Z",
+  "totalAtivas": 49,
   "totalCampanhasAtivas": 33,
   "combinacoes": [
     {
@@ -1845,6 +1845,47 @@
       }
     },
     {
+      "id": "latam pass|25|transferencia_bonificada|2026-12-05",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 25,
+      "ate": "2026-12-05T18:30:17.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 25,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
+      "publicado": "2026-12-02T18:30:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay/",
+          "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
+          "publicado": "2026-12-02T18:30:17.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 40%",
+      "baseVeredito": "teto",
+      "teto": 40,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
+      }
+    },
+    {
       "id": "latam pass|25|transferencia_bonificada|2026-12-06",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1871,53 +1912,6 @@
           "link": "https://www.cartoesdecredito.me/noticia/latam-pass-e-picpay-oferecem-25-de-bonus-nas-transferencias-2/",
           "titulo": "LATAM Pass e PicPay oferecem 25% de bônus nas transferências",
           "publicado": "2026-12-02T16:30:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 40%",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
-      }
-    },
-    {
-      "id": "latam pass|25|transferencia_bonificada|2026-12-05",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-12-05T18:30:17.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 25,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
-      "publicado": "2026-12-02T13:40:48.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ganhe-25-bonus-latam-pass-transferir-pontos-picpay/",
-          "titulo": "Ganhe 25% de bônus no LATAM Pass ao transferir pontos do PicPay",
-          "publicado": "2026-12-02T18:30:17.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/latam-pass-picpay-25-bonus-dez26.html",
-          "titulo": "Latam Pass oferece 25% de bônus na transferência de pontos do PicPay",
-          "publicado": "2026-12-02T13:40:48.000Z"
         }
       ],
       "referencia": {
