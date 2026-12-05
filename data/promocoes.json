@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-05T22:04:33.022Z",
+  "atualizadoEm": "2026-12-05T22:14:35.282Z",
   "totalAtivas": 41,
   "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-05T22:05:02.000Z",
+      "ate": "2026-12-08T22:05:02.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": null,
+      "origem": null,
+      "destino": "Confira Trechos",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles",
       "titulo": "5 voos nacionais a partir de 6.600 milhas Smiles",
@@ -381,22 +398,6 @@
       "programa": "Azul Fidelidade",
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-mco-aa-smiles-dez26",
-      "titulo": "Voos de São Paulo para Orlando com bagagem a partir de 72 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mco-aa-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T18:50:11.000Z",
-      "ate": "2026-12-06T18:50:11.000Z",
-      "dinheiro": null,
-      "milhas": 72000,
-      "programa": "Smiles",
-      "origem": "São Paulo",
-      "destino": "Orlando",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
@@ -2421,6 +2422,38 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-05T22:05:02.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 2800,
+        "programa": null,
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-08T22:05:02.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Querendo garantir a próxima viagem? Na edição do alerta de passagens deste sábado, nossa equipe reuniu 15 opções de passagens nacionais para você emitir, gastando a partir de 2.800 pontos + taxas. Abaixo, veja as disponibilidades e aproveite antes que os valores sofram alteração. Passagens nacionais com pontos e milhas Na tabela a seguir, mesclamos…",
+      "coletadoEm": "2026-12-05T22:14:35.282Z",
+      "nota": 10
+    },
     {
       "id": "pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus",
       "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
