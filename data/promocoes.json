@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-05T10:54:29.935Z",
-  "totalAtivas": 54,
-  "totalCampanhasAtivas": 36,
+  "atualizadoEm": "2026-12-05T11:04:29.724Z",
+  "totalAtivas": 53,
+  "totalCampanhasAtivas": 35,
   "combinacoes": [
     {
       "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|100|transferencia_bonificada|2026-12-05",
@@ -1672,41 +1672,6 @@
           "link": "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
           "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
           "publicado": "2026-12-02T16:00:40.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|300|acumulo|2026-12-05",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 300,
-      "ate": "2026-12-05T11:00:03.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 85,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 10,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
-      "publicado": "2026-12-02T11:00:03.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros/",
-          "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
-          "publicado": "2026-12-02T11:00:03.000Z"
         }
       ],
       "referencia": {
