@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-05T13:54:31.866Z",
-  "totalAtivas": 49,
+  "atualizadoEm": "2026-12-05T14:04:31.259Z",
+  "totalAtivas": 50,
   "totalCampanhasAtivas": 33,
   "combinacoes": [
     {
@@ -1504,8 +1504,8 @@
         "Livelo"
       ],
       "percentual": 100,
-      "ate": "2026-12-07T13:16:19.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 95,
       "custoMilheiro": null,
       "acumulo": null,
@@ -1513,6 +1513,12 @@
       "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
       "publicado": "2026-12-04T11:00:24.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
+          "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+          "publicado": "2026-12-05T14:00:01.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-c6-bank-100-bonus-dez26.html",
@@ -1524,12 +1530,6 @@
           "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
           "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
           "publicado": "2026-12-04T12:46:12.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
-          "titulo": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-          "publicado": "2026-12-04T11:00:24.000Z"
         }
       ],
       "referencia": {
@@ -2708,6 +2708,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus",
+      "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+      "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-05T14:00:01.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "C6 Bank"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "C6 Bank -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Pensando em enviar seus pontos? O Azul Fidelidade liberou uma nova oferta em parceria com o C6 Bank, oferecendo aos seus clientes até 100% de bônus na transferência de pontos até o dia 7 de dezembro. Abaixo, confira os principais detalhes. Azul Fidelidade e C6 Bank Para esta campanha, a bonificação está estruturada da seguinte…",
+      "coletadoEm": "2026-12-05T14:04:31.259Z",
+      "nota": 95
+    },
     {
       "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles",
       "titulo": "5 voos nacionais a partir de 6.600 milhas Smiles",
