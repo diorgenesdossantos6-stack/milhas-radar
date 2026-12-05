@@ -1,60 +1,6 @@
 {
-  "atualizadoEm": "2026-12-04T23:54:31.587Z",
+  "atualizadoEm": "2026-12-05T00:04:29.604Z",
   "campanhasAtivas": [
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-04",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 100,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-      "publicado": "2026-12-02T12:01:27.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/ultimo-dia-azul-livelo-100-bonus-dez26.html",
-          "titulo": "Último dia! Ganhe até 100% de bônus na transferência de pontos Livelo para o Azul Fidelidade",
-          "publicado": "2026-12-04T17:28:06.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/",
-          "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-          "publicado": "2026-12-04T15:50:48.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
-          "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-          "publicado": "2026-12-02T12:01:27.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
       "tipo": "transferencia_bonificada",
@@ -261,8 +207,9 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 2,
-        "texto": "costuma repetir a cada 90 dias"
+        "desde": 3,
+        "falta": 87,
+        "texto": "a próxima costuma demorar mais 87 dias, então esperar tem custo"
       }
     },
     {
@@ -354,48 +301,6 @@
           "publicado": "2026-12-03T19:50:53.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-04",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 70,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 52,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
-      "publicado": "2026-12-02T14:30:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/azul-e-livelo-oferecem-ate-70-de-bonus-nas-transferencias-2/",
-          "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
-          "publicado": "2026-12-02T14:30:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 100%",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
     },
     {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-05",
@@ -844,36 +749,6 @@
       }
     },
     {
-      "id": "smiles|x|clube|2026-12-04",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Últimas horas! Smiles com bônus de até 375% na compra de milhas",
-      "publicado": "2026-12-04T16:00:05.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ultimas-horas-smiles-bonus-ate-375-porcento-compra-milhas/",
-          "titulo": "Últimas horas! Smiles com bônus de até 375% na compra de milhas",
-          "publicado": "2026-12-04T16:00:05.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "livelo|x|acumulo|2026-12-07",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1088,45 +963,6 @@
           "publicado": "2026-12-03T16:00:36.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-04",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 20,
-        "loja": "Natura"
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade e Natura: receba até 20 pontos por real gasto",
-      "publicado": "2026-12-03T14:00:35.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-natura-20-pontos-dez26.html",
-          "titulo": "Azul Fidelidade oferece até 20 pontos por real em compras na Natura",
-          "publicado": "2026-12-03T17:57:34.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-20-pontos-real-gasto/",
-          "titulo": "Azul Fidelidade e Natura: receba até 20 pontos por real gasto",
-          "publicado": "2026-12-03T14:00:35.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-12-06",
@@ -1508,58 +1344,6 @@
   ],
   "combinacoes": [
     {
-      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|100|transferencia_bonificada|2026-12-04",
-      "origem": "Livelo",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 56,
-      "bonusTransferencia": 100,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-          "fontes": [
-            {
-              "fonte": "Melhores Cartões",
-              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
-              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-              "publicado": "2026-12-04T19:59:51.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
-              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
-              "publicado": "2026-12-04T16:20:11.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-          "fontes": [
-            {
-              "fonte": "Melhores Cartões",
-              "link": "https://www.melhorescartoes.com.br/ultimo-dia-azul-livelo-100-bonus-dez26.html",
-              "titulo": "Último dia! Ganhe até 100% de bônus na transferência de pontos Livelo para o Azul Fidelidade",
-              "publicado": "2026-12-04T17:28:06.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo/",
-              "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-              "publicado": "2026-12-04T15:50:48.000Z"
-            },
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
-              "titulo": "Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-              "publicado": "2026-12-02T12:01:27.000Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|100|transferencia_bonificada|2026-12-05",
       "origem": "Livelo",
       "destino": "Azul Fidelidade",
@@ -1600,46 +1384,6 @@
               "link": "https://www.melhorescartoes.com.br/azul-livelo-100-bonus-dez26.html",
               "titulo": "Azul oferece até 100% de bônus na transferência de pontos Livelo",
               "publicado": "2026-12-02T12:05:05.000Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|70|transferencia_bonificada|2026-12-04",
-      "origem": "Livelo",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 56,
-      "bonusTransferencia": 70,
-      "ate": "2026-12-04T23:59:00.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-          "fontes": [
-            {
-              "fonte": "Melhores Cartões",
-              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
-              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-              "publicado": "2026-12-04T19:59:51.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
-              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
-              "publicado": "2026-12-04T16:20:11.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
-          "fontes": [
-            {
-              "fonte": "Cartões de Crédito",
-              "link": "https://www.cartoesdecredito.me/noticia/azul-e-livelo-oferecem-ate-70-de-bonus-nas-transferencias-2/",
-              "titulo": "Azul e Livelo oferecem até 70% de bônus nas transferências",
-              "publicado": "2026-12-02T14:30:00.000Z"
             }
           ]
         }
@@ -2042,22 +1786,6 @@
       "ehLista": false
     },
     {
-      "id": "passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto",
-      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-03T14:32:44.000Z",
-      "ate": "2026-12-04T23:59:00.000Z",
-      "dinheiro": 900,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Portugal",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
-    },
-    {
       "id": "passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas",
       "titulo": "LATAM tem voo direto para Genebra a partir de 72 mil milhas LATAM Pass + taxas",
       "link": "https://passageirodeprimeira.com/latam-trecho-para-genebra-a-partir-72-mil-milhas-latam-pass-taxas/",
@@ -2089,6 +1817,23 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
+      "titulo": "Bom demais! Passagens baratas para Cancún ou Punta Cana a partir de R$ 2.266 saindo de São Paulo",
+      "link": "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-03T13:02:50.000Z",
+      "ate": "2026-12-06T13:02:50.000Z",
+      "dinheiro": 2266,
+      "milhas": null,
+      "programa": null,
+      "origem": "Bom Demais",
+      "destino": "Cancun Punta Cana",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
     }
   ],
   "regua": {
