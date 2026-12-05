@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T12:14:30.605Z",
+  "atualizadoEm": "2026-12-05T12:24:30.061Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -37,48 +37,6 @@
           "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
           "titulo": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
           "publicado": "2026-12-04T11:00:24.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 1,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-05",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-05T12:16:17.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 95,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-      "publicado": "2026-12-02T12:16:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
-          "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-          "publicado": "2026-12-02T12:16:17.000Z"
         }
       ],
       "referencia": {
@@ -1263,46 +1221,6 @@
     }
   ],
   "combinacoes": [
-    {
-      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|100|transferencia_bonificada|2026-12-05",
-      "origem": "Livelo",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 56,
-      "bonusTransferencia": 100,
-      "ate": "2026-12-05T12:16:17.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-          "fontes": [
-            {
-              "fonte": "Melhores Cartões",
-              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
-              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-              "publicado": "2026-12-04T19:59:51.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
-              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
-              "publicado": "2026-12-04T16:20:11.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-          "fontes": [
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-da-livelo-2/",
-              "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências da Livelo",
-              "publicado": "2026-12-02T12:16:17.000Z"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|70|transferencia_bonificada|2026-12-05",
       "origem": "Livelo",
