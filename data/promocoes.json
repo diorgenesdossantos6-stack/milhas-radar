@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-05T20:54:30.243Z",
-  "totalAtivas": 42,
-  "totalCampanhasAtivas": 28,
+  "atualizadoEm": "2026-12-05T21:04:33.031Z",
+  "totalAtivas": 41,
+  "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
     {
@@ -1803,38 +1803,6 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|20|clube|2026-12-05",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 20,
-      "ate": "2026-12-05T21:00:27.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 12,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Livelo oferece até 20% OFF em voos para Paris",
-      "publicado": "2026-12-02T21:00:27.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-voos-paris/",
-          "titulo": "Livelo oferece até 20% OFF em voos para Paris",
-          "publicado": "2026-12-02T21:00:27.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
