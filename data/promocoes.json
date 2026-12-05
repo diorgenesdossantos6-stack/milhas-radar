@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-05T15:04:30.250Z",
-  "totalAtivas": 49,
+  "atualizadoEm": "2026-12-05T15:14:29.356Z",
+  "totalAtivas": 48,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
@@ -2404,37 +2404,17 @@
       "ate": "2026-12-05T17:00:38.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
-      "custoMilheiro": 21.56,
+      "custoMilheiro": null,
       "acumulo": null,
-      "clube": {
-        "milheiro": 21.56,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
-      "publicado": "2026-12-02T15:08:55.000Z",
+      "clube": null,
+      "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
+      "publicado": "2026-12-02T17:00:38.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/realize-upgrade-clube-livelo-especial-acumule-ate-104-mil-pontos/",
           "titulo": "Realize o upgrade para o Clube Livelo Especial e acumule até 104 mil pontos",
           "publicado": "2026-12-02T17:00:38.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/oferta-clube-livelo-adesao-upgrade-ate-104k-dez26.html",
-          "titulo": "Assine ou faça upgrade no Clube Livelo e acumule até 104.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
-          "publicado": "2026-12-02T15:08:55.000Z"
         }
       ],
       "referencia": {
@@ -2442,12 +2422,7 @@
         "max": 21,
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
+      }
     },
     {
       "id": "smiles|x|clube|2026-12-31",
