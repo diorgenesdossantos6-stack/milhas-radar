@@ -1,49 +1,8 @@
 {
-  "atualizadoEm": "2026-12-05T14:14:29.931Z",
-  "totalAtivas": 50,
-  "totalCampanhasAtivas": 33,
-  "combinacoes": [
-    {
-      "id": "combo|livelo|56|compra_pontos|2026-12-07|azul fidelidade|70|transferencia_bonificada|2026-12-05",
-      "origem": "Livelo",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 56,
-      "bonusTransferencia": 70,
-      "ate": "2026-12-05T14:20:18.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-          "fontes": [
-            {
-              "fonte": "Melhores Cartões",
-              "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
-              "titulo": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
-              "publicado": "2026-12-04T19:59:51.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
-              "titulo": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,88",
-              "publicado": "2026-12-04T16:20:11.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,98",
-          "fontes": [
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1398/",
-              "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,98",
-              "publicado": "2026-12-02T14:20:18.000Z"
-            }
-          ]
-        }
-      ]
-    }
-  ],
+  "atualizadoEm": "2026-12-05T14:24:32.496Z",
+  "totalAtivas": 49,
+  "totalCampanhasAtivas": 32,
+  "combinacoes": [],
   "passagens": [
     {
       "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles",
@@ -1670,48 +1629,6 @@
           "publicado": "2026-12-03T19:50:53.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-05",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 70,
-      "ate": "2026-12-05T14:20:18.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 52,
-      "custoMilheiro": 13.98,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,98",
-      "publicado": "2026-12-02T14:20:18.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1398/",
-          "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,98",
-          "publicado": "2026-12-02T14:20:18.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "margem pequena sobre o preço de referência",
-      "baseVeredito": "cotacao",
-      "teto": null,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 1,
-        "texto": "costuma repetir a cada 60 dias"
-      }
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
