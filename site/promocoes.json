@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T11:54:32.053Z",
+  "atualizadoEm": "2026-12-05T12:04:30.258Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -134,47 +134,6 @@
         "max": 21,
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "smiles|100|transferencia_bonificada|2026-12-05",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-05T11:57:00.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 70,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Smiles: é o fim das transferências com 100% de bônus?",
-      "publicado": "2026-12-02T11:57:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/milhas/smiles-e-o-fim-das-transferencias-com-100-de-bonus/",
-          "titulo": "Smiles: é o fim das transferências com 100% de bônus?",
-          "publicado": "2026-12-02T11:57:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 3,
-        "falta": 87,
-        "texto": "a próxima costuma demorar mais 87 dias, então esperar tem custo"
       }
     },
     {
@@ -1399,6 +1358,22 @@
   ],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles",
+      "titulo": "5 voos nacionais a partir de 6.600 milhas Smiles",
+      "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-05T12:00:00.000Z",
+      "ate": "2026-12-08T12:00:00.000Z",
+      "dinheiro": null,
+      "milhas": 6600,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": true
+    },
+    {
       "id": "pontospravoar.com/resgate-passagens-brasil-latam-129-reais",
       "titulo": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
       "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
@@ -1778,28 +1753,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-voe-brasil-3273-milhas-latam-pass-taxas",
-      "titulo": "Alerta de passagens PPV! Voe pelo Brasil a partir de 3.273 milhas LATAM Pass + taxas",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-voe-brasil-3273-milhas-latam-pass-taxas/",
-      "fonte": "companhia",
-      "publicado": "2026-12-03T18:00:06.000Z",
-      "ate": "2026-12-06T18:00:06.000Z",
-      "dinheiro": null,
-      "milhas": 3273,
-      "programa": "Latam Pass",
-      "origem": "Macapá",
-      "destino": "Belém",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "MCP",
-      "iataDestino": "BEL",
-      "data": "2027-02-15",
-      "comMilhas": true,
-      "cabine": "Economy"
     }
   ],
   "regua": {
