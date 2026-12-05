@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-05T15:54:32.132Z",
-  "totalAtivas": 48,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-05T16:04:30.473Z",
+  "totalAtivas": 47,
+  "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
     {
@@ -1506,38 +1506,6 @@
         "cadencia": 60,
         "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "livelo|300|clube|2026-12-05",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 300,
-      "ate": "2026-12-05T16:00:40.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 85,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
-      "publicado": "2026-12-02T16:00:40.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/como-garantir-um-natal-ainda-melhor-acumulando-pontos-livelo/",
-          "titulo": "Como garantir um Natal ainda melhor acumulando pontos Livelo",
-          "publicado": "2026-12-02T16:00:40.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
     {
