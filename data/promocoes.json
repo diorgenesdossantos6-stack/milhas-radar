@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T21:34:29.805Z",
+  "atualizadoEm": "2026-12-06T21:44:30.202Z",
   "totalAtivas": 35,
   "totalCampanhasAtivas": 25,
   "combinacoes": [],
@@ -382,23 +382,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas",
-      "titulo": "Voe para Bogotá a partir de 38 mil milhas LATAM Pass + taxas",
-      "link": "https://passageirodeprimeira.com/voe-para-bogota-a-partir-38-mil-milhas-latam-pass-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-03T21:40:48.000Z",
-      "ate": "2026-12-06T21:40:48.000Z",
-      "dinheiro": null,
-      "milhas": 38000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Bogota",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
