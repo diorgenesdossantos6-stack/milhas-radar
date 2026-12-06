@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T23:54:31.297Z",
+  "atualizadoEm": "2026-12-06T00:04:31.232Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -852,39 +852,6 @@
       "motivo": "milheiro a R$ 15,52 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-05",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-05T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 10,
-        "loja": "Renner"
-      },
-      "clube": null,
-      "titulo": "Ganhe até 16 pontos Azul Fidelidade por real gasto na Netshoes",
-      "publicado": "2026-12-01T15:00:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ganhe-ate-16-pontos-azul-fidelidade-real-gasto-netshoes/",
-          "titulo": "Ganhe até 16 pontos Azul Fidelidade por real gasto na Netshoes",
-          "publicado": "2026-12-02T14:00:39.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "smiles|x|clube|2026-12-10",
