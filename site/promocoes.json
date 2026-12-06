@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T13:54:30.095Z",
+  "atualizadoEm": "2026-12-06T14:04:30.561Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -750,6 +750,45 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-06",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
+      "publicado": "2026-12-03T17:00:05.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-magalu-oferecem-ate-14-pontos-por-real-gasto-5/",
+          "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
+          "publicado": "2026-12-03T23:29:42.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-camicado-receba-ate-16-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Camicado: receba até 16 pontos por real gasto",
+          "publicado": "2026-12-03T21:00:40.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "esfera|x|acumulo|2026-12-06",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -777,57 +816,6 @@
           "publicado": "2026-12-03T16:00:36.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-06",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 20,
-        "loja": "Natura"
-      },
-      "clube": null,
-      "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
-      "publicado": "2026-12-03T14:00:29.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/azul-e-magalu-oferecem-ate-14-pontos-por-real-gasto-5/",
-          "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
-          "publicado": "2026-12-03T23:29:42.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-camicado-receba-ate-16-pontos-real-gasto/",
-          "titulo": "Azul Fidelidade e Camicado: receba até 16 pontos por real gasto",
-          "publicado": "2026-12-03T21:00:40.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-natura-magalu/",
-          "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto na Natura e Magalu",
-          "publicado": "2026-12-03T14:03:21.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-magalu-14-pontos-dez26.html",
-          "titulo": "Ganhe até 14 pontos Azul por real em compras no Magalu",
-          "publicado": "2026-12-03T14:00:29.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "smiles|x|clube|2026-12-31",
