@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T13:14:32.088Z",
+  "atualizadoEm": "2026-12-06T13:24:34.067Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -826,36 +826,6 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "smiles|x|clube|2026-12-06",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-06T13:19:00.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Voltou! Ganhe até 375% de bônus na compra de milhas Smiles",
-      "publicado": "2026-12-03T13:19:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/smiles-compra-milhas-375-bonus-dez26.html",
-          "titulo": "Voltou! Ganhe até 375% de bônus na compra de milhas Smiles",
-          "publicado": "2026-12-03T13:19:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
