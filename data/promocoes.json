@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-06T15:34:29.499Z",
+  "atualizadoEm": "2026-12-06T15:44:30.645Z",
   "totalAtivas": 37,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
+      "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-06T15:37:29.000Z",
+      "ate": "2026-12-09T15:37:29.000Z",
+      "dinheiro": null,
+      "milhas": 92000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
       "titulo": "Balneário Camboriú e Beto Carrero! Voos para Navegantes a partir de 6 mil milhas Smiles o trecho saindo de SP",
@@ -383,23 +399,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas",
-      "titulo": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
-      "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-03T20:39:32.000Z",
-      "ate": "2026-12-06T20:39:32.000Z",
-      "dinheiro": 1230,
-      "milhas": 87000,
-      "programa": "Azul Fidelidade",
-      "origem": "Azul Oferece",
-      "destino": "Porto",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -2412,6 +2411,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
+      "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-06T15:37:29.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 92000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T15:37:29.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com voos diretos de São Paulo para Joanesburgo, na África do Sul, a partir de 92 mil milhas o trecho, mais taxas aeroportuárias. Os voos são operados pela parceira South African Airways e já incluem duas bagagens despachadas de até 23 kg. Resgate agora clicando aqui. O post Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho apareceu primeiro em Melhores C",
+      "coletadoEm": "2026-12-06T15:44:30.645Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
       "titulo": "Balneário Camboriú e Beto Carrero! Voos para Navegantes a partir de 6 mil milhas Smiles o trecho saindo de SP",

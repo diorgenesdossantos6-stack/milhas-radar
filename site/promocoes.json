@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T15:34:29.499Z",
+  "atualizadoEm": "2026-12-06T15:44:30.645Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -950,6 +950,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
+      "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-06T15:37:29.000Z",
+      "ate": "2026-12-09T15:37:29.000Z",
+      "dinheiro": null,
+      "milhas": 92000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
       "titulo": "Balneário Camboriú e Beto Carrero! Voos para Navegantes a partir de 6 mil milhas Smiles o trecho saindo de SP",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
@@ -1328,23 +1344,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas",
-      "titulo": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
-      "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-03T20:39:32.000Z",
-      "ate": "2026-12-06T20:39:32.000Z",
-      "dinheiro": 1230,
-      "milhas": 87000,
-      "programa": "Azul Fidelidade",
-      "origem": "Azul Oferece",
-      "destino": "Porto",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
