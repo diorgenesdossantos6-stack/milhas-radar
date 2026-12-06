@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T18:54:32.162Z",
+  "atualizadoEm": "2026-12-06T19:04:31.174Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -559,6 +559,54 @@
       "veredito": "nao vale",
       "rotulo": "Caro",
       "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
+      "id": "smiles|x|clube|2026-12-09",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-09T19:00:28.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 13.07,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 13.07,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+        "base": "clube",
+        "regua": {
+          "valor": 17.54,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Smiles"
+        },
+        "programa": "Smiles"
+      },
+      "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+      "publicado": "2026-12-06T19:00:28.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
+          "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+          "publicado": "2026-12-06T19:00:28.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
     },
@@ -1363,15 +1411,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-25T14:49:10.000Z",
-      "valor": 24.06,
-      "tipo": "transferencia_bonificada",
-      "destino": "Latam Pass",
-      "titulo": "Latam Pass oferece 60% de bônus na transferência de pontos Premmia – milheiro a partir de R$ 24,06",
-      "link": "https://www.melhorescartoes.com.br/latam-pass-premmia-60-bonus-nov26.html",
-      "fonte": "Melhores Cartões"
-    },
-    {
       "em": "2026-11-25T16:46:38.000Z",
       "valor": 29,
       "tipo": "compra_pontos",
@@ -1631,6 +1670,15 @@
       "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
       "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
       "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-06T19:00:28.000Z",
+      "valor": 13.07,
+      "tipo": "clube",
+      "destino": "Smiles",
+      "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+      "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
+      "fonte": "Pontos pra Voar"
     }
   ],
   "historico": {

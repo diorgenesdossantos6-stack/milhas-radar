@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-06T18:54:32.162Z",
-  "totalAtivas": 35,
-  "totalCampanhasAtivas": 24,
+  "atualizadoEm": "2026-12-06T19:04:31.174Z",
+  "totalAtivas": 36,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
     {
@@ -1385,6 +1385,17 @@
       "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268"
+    },
+    {
+      "em": "2026-12-06T19:00:28.000Z",
+      "valor": 13.07,
+      "tipo": "clube",
+      "programa": null,
+      "destino": "Smiles",
+      "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+      "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
+      "fonte": "Pontos pra Voar",
+      "id": "pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao"
     }
   ],
   "regua": {
@@ -2026,6 +2037,54 @@
       "teto": null
     },
     {
+      "id": "smiles|x|clube|2026-12-09",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-09T19:00:28.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 13.07,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 13.07,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+        "base": "clube",
+        "regua": {
+          "valor": 17.54,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Smiles"
+        },
+        "programa": "Smiles"
+      },
+      "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+      "publicado": "2026-12-06T19:00:28.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
+          "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+          "publicado": "2026-12-06T19:00:28.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "livelo|x|acumulo|2026-12-07",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2350,6 +2409,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao",
+      "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
+      "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-06T19:00:28.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 13.07,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T19:00:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Ainda dá tempo de aproveitar a promoção da Smiles, permitindo que novos assinantes do Clube 1.000 acumulem até 14 mil milhas logo no primeiro mês de assinatura. A promoção contempla as modalidades mensal e anual, com o custo do milheiro a partir de R$ 13,07. Adesão ao Clube 1.000 Smiles O bônus será creditado na…",
+      "coletadoEm": "2026-12-06T19:04:31.174Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas",
       "titulo": "Alerta PPV! Resgate passagens internacionais a partir de 7.120 pontos + taxas",
