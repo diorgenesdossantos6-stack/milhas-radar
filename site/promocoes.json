@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T14:54:30.670Z",
+  "atualizadoEm": "2026-12-06T15:04:30.349Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -950,6 +950,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
+      "titulo": "Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-06T14:59:45.000Z",
+      "ate": "2026-12-09T14:59:45.000Z",
+      "dinheiro": null,
+      "milhas": 3000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
@@ -1330,22 +1346,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas",
-      "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
-      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-03T19:10:26.000Z",
-      "ate": "2026-12-06T19:10:26.000Z",
-      "dinheiro": null,
-      "milhas": 3120,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {

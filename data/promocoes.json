@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-06T14:54:30.670Z",
+  "atualizadoEm": "2026-12-06T15:04:30.349Z",
   "totalAtivas": 37,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
+      "titulo": "Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-06T14:59:45.000Z",
+      "ate": "2026-12-09T14:59:45.000Z",
+      "dinheiro": null,
+      "milhas": 3000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
@@ -385,22 +401,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas",
-      "titulo": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
-      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-03T19:10:26.000Z",
-      "ate": "2026-12-06T19:10:26.000Z",
-      "dinheiro": null,
-      "milhas": 3120,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2413,6 +2413,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
+      "titulo": "Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-06T14:59:45.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T14:59:45.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com voos de São Paulo para Florianópolis (e vice-versa) a partir de 3 mil milhas o trecho, mais taxas aeroportuárias. Os voos estão disponíveis para viajar entre fevereiro e junho de 2027. Para aproveitar, clique aqui. Os valores abaixo são para viagens de ida e volta com taxas aeroportuárias a incluir.… O post Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil",
+      "coletadoEm": "2026-12-06T15:04:30.349Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/ultimo-dia-clube-azul-magalu-dez26.html",
       "titulo": "Último dia! Assine o Clube Azul com 50% de desconto e até 100% de pontos bônus",
