@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-06T15:54:33.682Z",
-  "totalAtivas": 37,
-  "totalCampanhasAtivas": 26,
+  "atualizadoEm": "2026-12-06T16:04:32.764Z",
+  "totalAtivas": 36,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
     {
@@ -2250,35 +2250,6 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "esfera|x|acumulo|2026-12-06",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Esfera",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": null,
-      "ate": "2026-12-06T16:00:36.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 15,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
-      "publicado": "2026-12-03T16:00:36.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/esfera-oferece-ate-15-pontos-real-gasto-lojas-parceiras/",
-          "titulo": "É Natal! Esfera oferece até 15 pontos por real gasto em lojas parceiras",
-          "publicado": "2026-12-03T16:00:36.000Z"
-        }
-      ]
     },
     {
       "id": "smiles|x|clube|2026-12-31",
