@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T06:14:29.825Z",
+  "atualizadoEm": "2026-12-06T06:24:29.380Z",
   "totalAtivas": 39,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
@@ -403,9 +403,7 @@
       "ehLista": false
     }
   ],
-  "erros": [
-    "HTTP 503"
-  ],
+  "erros": [],
   "historico": {
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
