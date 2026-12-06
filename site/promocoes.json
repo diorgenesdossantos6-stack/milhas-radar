@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-06T18:04:35.692Z",
+  "atualizadoEm": "2026-12-06T18:14:29.426Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -889,6 +889,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas",
+      "titulo": "Alerta PPV! Resgate passagens internacionais a partir de 7.120 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-06T18:06:07.000Z",
+      "ate": "2026-12-09T18:06:07.000Z",
+      "dinheiro": null,
+      "milhas": 7120,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
       "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
@@ -1267,22 +1283,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
-      "titulo": "Voos diretos para Buenos Aires saindo do Rio de Janeiro por 23.500 milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T20:56:52.000Z",
-      "ate": "2026-12-06T20:56:52.000Z",
-      "dinheiro": null,
-      "milhas": 23500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Buenos Aires",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {

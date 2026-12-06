@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-06T18:04:35.692Z",
+  "atualizadoEm": "2026-12-06T18:14:29.426Z",
   "totalAtivas": 35,
   "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas",
+      "titulo": "Alerta PPV! Resgate passagens internacionais a partir de 7.120 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-06T18:06:07.000Z",
+      "ate": "2026-12-09T18:06:07.000Z",
+      "dinheiro": null,
+      "milhas": 7120,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
       "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
@@ -383,22 +399,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
-      "titulo": "Voos diretos para Buenos Aires saindo do Rio de Janeiro por 23.500 milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-gol-smiles-rj-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-03T20:56:52.000Z",
-      "ate": "2026-12-06T20:56:52.000Z",
-      "dinheiro": null,
-      "milhas": 23500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Buenos Aires",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2350,6 +2350,38 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas",
+      "titulo": "Alerta PPV! Resgate passagens internacionais a partir de 7.120 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-06T18:06:07.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 7120,
+        "programa": null,
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T18:06:07.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Planejando a próxima viagem? Na edição do alerta de passagens PPV deste domingo, trouxemos 15 sugestões de passagens internacionais a partir de 7.120 pontos + taxas para viajar nos próximos meses. Vamos aos detalhes! Passagens internacionais Nessa tabela, mesclamos algumas emissões dos três programas de companhias aéreas nacionais para você aproveitar e emitir sua próxima…",
+      "coletadoEm": "2026-12-06T18:14:29.426Z",
+      "nota": 10
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
       "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
