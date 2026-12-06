@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-06T11:54:30.933Z",
-  "totalAtivas": 39,
+  "atualizadoEm": "2026-12-06T12:04:31.912Z",
+  "totalAtivas": 40,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
@@ -1375,6 +1375,17 @@
       "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
       "fonte": "Melhores Cartões",
       "id": "melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html"
+    },
+    {
+      "em": "2026-12-06T12:00:43.000Z",
+      "valor": 22.68,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268"
     }
   ],
   "regua": {
@@ -1927,6 +1938,63 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-06",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": 22.68,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 22.68,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
+      "publicado": "2026-12-04T17:00:15.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+          "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
+          "publicado": "2026-12-06T12:00:43.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-oferece-100-mil-pontos-novos-assinantes-clube-especial/",
+          "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
+          "publicado": "2026-12-04T17:00:15.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "livelo|x|acumulo|2026-12-07",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1958,38 +2026,6 @@
           "link": "https://passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais/",
           "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
           "publicado": "2026-12-04T17:57:50.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-06",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
-      "publicado": "2026-12-04T17:00:15.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/livelo-oferece-100-mil-pontos-novos-assinantes-clube-especial/",
-          "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
-          "publicado": "2026-12-04T17:00:15.000Z"
         }
       ],
       "referencia": {
@@ -2389,6 +2425,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268",
+      "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-06T12:00:43.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 22.68,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-06T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "[Oferta] Último dia para garantir até 100.000 pontos ao assinar o Clube Livelo Especial. A promoção oferece 40.000 pontos bônus em novas assinaturas, com milheiro a partir de R$ 22,68. Não perca essa chance, a campanha é válida até hoje (6)! O post Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68 apareceu primeiro em Passageiro de Primei",
+      "coletadoEm": "2026-12-06T12:04:31.912Z",
+      "nota": 5
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
