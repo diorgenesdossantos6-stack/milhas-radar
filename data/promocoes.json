@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-06T15:14:32.743Z",
+  "atualizadoEm": "2026-12-06T15:24:32.268Z",
   "totalAtivas": 37,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
+      "titulo": "Balneário Camboriú e Beto Carrero! Voos para Navegantes a partir de 6 mil milhas Smiles o trecho saindo de SP",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-06T15:20:00.000Z",
+      "ate": "2026-12-09T15:20:00.000Z",
+      "dinheiro": null,
+      "milhas": 6000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Navegantes",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
       "titulo": "Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil milhas o trecho",
@@ -381,23 +397,6 @@
       "origem": "Azul Oferece",
       "destino": "Porto",
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade",
-      "titulo": "Alerta PPV! Passagens para São Paulo partir de 4.700 pontos Azul Fidelidade",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-sao-paulo-partir-de-4-700-pontos-azul-fidelidade/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-03T20:00:44.000Z",
-      "ate": "2026-12-06T20:00:44.000Z",
-      "dinheiro": null,
-      "milhas": 4700,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Sao Paulo Partir de",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
@@ -2413,6 +2412,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
+      "titulo": "Balneário Camboriú e Beto Carrero! Voos para Navegantes a partir de 6 mil milhas Smiles o trecho saindo de SP",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-06T15:20:00.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 6000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Navegantes",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T15:20:00.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com ótimos preços para viajar de São Paulo para Navegantes, onde fica Balneário Camboriú e o parque Beto Carrero. Encontramos passagens aéreas nessa rota a partir de 6.200 milhas Smiles o trecho, mais taxas aeroportuárias. Resgate agora clicando aqui. O post Balneário Camboriú e Beto Carrero! Voos para Navegantes a partir de 6 mil milhas Smiles o trecho saindo de SP apareceu primeiro",
+      "coletadoEm": "2026-12-06T15:24:32.268Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
       "titulo": "Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil milhas o trecho",
