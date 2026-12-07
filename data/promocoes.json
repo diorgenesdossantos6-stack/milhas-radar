@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T11:34:31.918Z",
+  "atualizadoEm": "2026-12-07T11:44:30.132Z",
   "totalAtivas": 26,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
@@ -349,23 +349,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas",
-      "titulo": "Hora de viajar! Trecho para Buenos Aires a partir de 23 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/hora-de-viajar-trecho-para-buenos-aires-a-partir-de-23-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-04T11:40:22.000Z",
-      "ate": "2026-12-07T11:40:22.000Z",
-      "dinheiro": null,
-      "milhas": 23000,
-      "programa": "Smiles",
-      "origem": "Hora de Viajar",
-      "destino": "Buenos Aires",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
