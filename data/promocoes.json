@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-07T20:04:31.599Z",
+  "atualizadoEm": "2026-12-07T20:14:30.574Z",
   "totalAtivas": 33,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-07T20:00:38.000Z",
+      "ate": "2026-12-10T20:00:38.000Z",
+      "dinheiro": null,
+      "milhas": 35500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-rio-mvd-smiles-dez26",
       "titulo": "Smiles tem voos do Rio de Janeiro para Montevidéu a partir de 29 mil milhas o trecho",
@@ -2244,6 +2260,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-07T20:00:38.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 35500,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T20:00:38.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "No alerta de passagens PPV de hoje, reunimos diversas oportunidades de resgate para destinos internacionais a partir de apenas 35.500 milhas Smiles + taxas. Abaixo, veja as opções e as datas disponíveis! Passagens internacionais com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento da produção do artigo, podendo haver alteração no valor…",
+      "coletadoEm": "2026-12-07T20:14:30.574Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/multiplique-pontos-em-ate-15x-turbo-livelo-milheiro-a-partir-r-3018",
       "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 30,18",

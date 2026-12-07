@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T20:04:31.599Z",
+  "atualizadoEm": "2026-12-07T20:14:30.574Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -882,6 +882,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-07T20:00:38.000Z",
+      "ate": "2026-12-10T20:00:38.000Z",
+      "dinheiro": null,
+      "milhas": 35500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-rio-mvd-smiles-dez26",
       "titulo": "Smiles tem voos do Rio de Janeiro para Montevidéu a partir de 29 mil milhas o trecho",
