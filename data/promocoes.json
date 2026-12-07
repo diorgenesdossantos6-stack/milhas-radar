@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T14:54:34.836Z",
+  "atualizadoEm": "2026-12-07T15:04:34.140Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
@@ -559,25 +559,26 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 12,
+      "campanhas": 13,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
         "2026-11-28",
         "2026-11-30",
         "2026-12-02",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
-      "ultimaEm": "2026-12-04T16:20:11.000Z",
-      "mediaPercentual": 75,
+      "ultimaEm": "2026-12-07T14:56:05.000Z",
+      "mediaPercentual": 71,
       "previsao": {
         "pronta": true,
-        "campanhas": 6,
+        "campanhas": 7,
         "medianaDias": 2,
         "maiorDias": 7,
-        "ultima": "2026-12-04",
-        "de": "2026-12-06",
-        "ate": "2026-12-11"
+        "ultima": "2026-12-07",
+        "de": "2026-12-09",
+        "ate": "2026-12-14"
       }
     },
     "Premmia -> Azul Fidelidade": {
@@ -1921,6 +1922,38 @@
       }
     },
     {
+      "id": "livelo|20|pontos_dinheiro|2026-12-10",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 20,
+      "ate": "2026-12-10T14:56:05.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 12,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo oferece até 20% OFF em voos para Navegantes",
+      "publicado": "2026-12-07T14:56:05.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-em-voos-para-navegantes/",
+          "titulo": "Livelo oferece até 20% OFF em voos para Navegantes",
+          "publicado": "2026-12-07T14:56:05.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "bradesco|x|clube|2026-12-07",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1945,43 +1978,6 @@
           "publicado": "2026-12-04T18:17:00.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|x|transferencia_bonificada|2026-12-07",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-07T15:00:40.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 10,
-      "custoMilheiro": 13.38,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
-      "publicado": "2026-12-04T15:00:40.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro/",
-          "titulo": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
-          "publicado": "2026-12-04T15:00:40.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "margem pequena sobre o preço de referência",
-      "baseVeredito": "cotacao",
-      "teto": null
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
@@ -2289,6 +2285,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/livelo-oferece-ate-20-off-em-voos-para-navegantes",
+      "titulo": "Livelo oferece até 20% OFF em voos para Navegantes",
+      "link": "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-em-voos-para-navegantes/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-07T14:56:05.000Z",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 20,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T14:56:05.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo está oferecendo até 20% de desconto na emissão de passagens aéreas para Navegantes com o cupom \"BETOCAR20\", exclusivo para assinantes do Clube Livelo. A promoção é válida até 23h59 de quarta-feira (9) e se aplica tanto para resgates em pontos quanto na opção de 'Pontos + Dinheiro'. Não perca essa chance de garantir sua viagem com um super desconto! O post Livelo oferece até 20% OFF em voo",
+      "coletadoEm": "2026-12-07T15:04:34.140Z",
+      "nota": 12
+    },
     {
       "id": "cartoesdecredito.me/noticia/azul-e-inter-oferecem-ate-70-de-bonus-nas-transferencias-3",
       "titulo": "Azul e Inter oferecem até 70% de bônus nas transferências",
