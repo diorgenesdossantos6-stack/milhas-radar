@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T19:44:31.883Z",
-  "totalAtivas": 33,
-  "totalCampanhasAtivas": 23,
+  "atualizadoEm": "2026-12-07T19:54:30.329Z",
+  "totalAtivas": 34,
+  "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
     {
@@ -284,22 +284,6 @@
       "destino": null,
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/muito-bom-voos-cabo-frio-macae-419",
-      "titulo": "Muito bom! Voos Latam para Cabo Frio ou Macaé a partir de R$ 380 ida e volta, na melhor época para curtir Búzios e Arraial do Cabo",
-      "link": "https://www.melhoresdestinos.com.br/promocao/muito-bom-voos-cabo-frio-macae-419",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T19:46:27.000Z",
-      "ate": "2026-12-07T19:46:27.000Z",
-      "dinheiro": 380,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Cabo Frio",
-      "idaEVolta": true,
-      "taxas": false,
       "ehLista": false
     }
   ],
@@ -2033,6 +2017,43 @@
       }
     },
     {
+      "id": "livelo|x|acumulo|2026-12-13",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": 30.18,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 30,18",
+      "publicado": "2026-12-07T19:50:05.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/multiplique-pontos-em-ate-15x-turbo-livelo-milheiro-a-partir-r-3018/",
+          "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 30,18",
+          "publicado": "2026-12-07T19:50:05.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null
+    },
+    {
       "id": "smiles|x|clube|2026-12-09",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2276,6 +2297,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/multiplique-pontos-em-ate-15x-turbo-livelo-milheiro-a-partir-r-3018",
+      "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 30,18",
+      "link": "https://passageirodeprimeira.com/multiplique-pontos-em-ate-15x-turbo-livelo-milheiro-a-partir-r-3018/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-07T19:50:05.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 30.18,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Turbo Livelo: turbine em até 15 vezes os pontos adquiridos nos últimos 12 meses e o CPM [Custo para cada mil pontos] pode ser obtido a partir de R$ 30,18 para pagamento no Pix ou R$ 30,80 para pagamento no cartão de crédito, com parcelamento em até 12x sem juros. A campanha é válida até 13 de dezembro. O post Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 30,18 apa",
+      "coletadoEm": "2026-12-07T19:54:30.329Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-exclusivas-para-o-carnaval-do-rio-com-resgate-de-pontos",
       "titulo": "Marriott Bonvoy® oferece experiências exclusivas para o Carnaval do Rio com resgate de pontos",
