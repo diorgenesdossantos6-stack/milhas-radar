@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T13:54:31.094Z",
-  "totalAtivas": 27,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-07T14:04:32.871Z",
+  "totalAtivas": 30,
+  "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
     {
@@ -417,6 +417,29 @@
         "ultima": "2026-11-27"
       }
     },
+    "Itau -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 7,
+      "inicios": [
+        "2026-11-23",
+        "2026-11-26",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-06",
+        "2026-12-07"
+      ],
+      "ultimaEm": "2026-12-07T13:59:07.000Z",
+      "mediaPercentual": 72,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 6,
+        "medianaDias": 3,
+        "maiorDias": 5,
+        "ultima": "2026-12-07",
+        "de": "2026-12-10",
+        "ate": "2026-12-12"
+      }
+    },
     "Inter -> Azul Fidelidade": {
       "maxPercentual": 120,
       "campanhas": 3,
@@ -450,41 +473,23 @@
     },
     "Smiles": {
       "maxPercentual": 130,
-      "campanhas": 4,
+      "campanhas": 5,
       "inicios": [
         "2026-11-18",
         "2026-11-25",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-07"
       ],
-      "ultimaEm": "2026-12-02T11:57:00.000Z",
-      "mediaPercentual": 108,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-12-02"
-      }
-    },
-    "Itau -> Azul Fidelidade": {
-      "maxPercentual": 100,
-      "campanhas": 6,
-      "inicios": [
-        "2026-11-23",
-        "2026-11-26",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-06"
-      ],
-      "ultimaEm": "2026-12-06T13:00:00.000Z",
-      "mediaPercentual": 67,
+      "ultimaEm": "2026-12-07T13:56:33.000Z",
+      "mediaPercentual": 100,
       "previsao": {
         "pronta": true,
-        "campanhas": 5,
-        "medianaDias": 4,
-        "maiorDias": 5,
-        "ultima": "2026-12-06",
-        "de": "2026-12-10",
-        "ate": "2026-12-11"
+        "campanhas": 4,
+        "medianaDias": 7,
+        "maiorDias": 7,
+        "ultima": "2026-12-07",
+        "de": "2026-12-14",
+        "ate": "2026-12-14"
       }
     },
     "Azul Fidelidade": {
@@ -1476,6 +1481,48 @@
       }
     },
     {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-08T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos",
+      "publicado": "2026-12-07T13:59:07.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-itau-100-bonus-dez26.html",
+          "titulo": "Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos",
+          "publicado": "2026-12-07T13:59:07.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-10",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1588,6 +1635,52 @@
           "publicado": "2026-11-22T19:22:41.000Z"
         }
       ]
+    },
+    {
+      "id": "smiles|70|transferencia_bonificada|2026-12-08",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": 70,
+      "ate": "2026-12-08T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 52,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles e Sicredi: até 70% de bônus na transferência de pontos",
+      "publicado": "2026-12-07T13:56:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/smiles-sicredi-ate-70-porcento-bonus-transferencia-pontos/",
+          "titulo": "Smiles e Sicredi: até 70% de bônus na transferência de pontos",
+          "publicado": "2026-12-07T14:00:23.000Z"
+        },
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus/",
+          "titulo": "Transfira pontos Sicredi para a Smiles com até 70% de bônus",
+          "publicado": "2026-12-07T13:56:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
     },
     {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-07",
@@ -2174,6 +2267,83 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/smiles-sicredi-ate-70-porcento-bonus-transferencia-pontos",
+      "titulo": "Smiles e Sicredi: até 70% de bônus na transferência de pontos",
+      "link": "https://pontospravoar.com/smiles-sicredi-ate-70-porcento-bonus-transferencia-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-07T14:00:23.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": 70,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-08T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Smiles liberou uma nova promoção, oferecendo aos seus clientes até 70% de bônus na transferência de pontos da Sicredi. Esta oferta é válida até amanhã, dia 8 de dezembro, e você confere os detalhes a seguir. Promoção Smiles e Sicredi A bonificação para esta campanha está estruturada da seguinte maneira: 70% de bônus – assinantes…",
+      "coletadoEm": "2026-12-07T14:04:32.871Z",
+      "nota": 52
+    },
+    {
+      "id": "melhorescartoes.com.br/azul-itau-100-bonus-dez26.html",
+      "titulo": "Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos",
+      "link": "https://www.melhorescartoes.com.br/azul-itau-100-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-07T13:59:07.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Itau -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-08T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O Azul Fidelidade está oferecendo até 100% de bônus na transferência de pontos dos cartões do Itaú para o programa. A oferta é válida até amanhã, 8 de dezembro. Para aproveitar, não é necessário fazer cadastro antes de transferir os pontos. É só acessar o app do Itaú, transferir os pontos no período da promoção… O post Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos aparece",
+      "coletadoEm": "2026-12-07T14:04:32.871Z",
+      "nota": 95
+    },
+    {
+      "id": "passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus",
+      "titulo": "Transfira pontos Sicredi para a Smiles com até 70% de bônus",
+      "link": "https://passageirodeprimeira.com/transfira-pontos-sicredi-para-smiles-com-ate-70-bonus/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-07T13:56:33.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": 70,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-08T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Smiles está oferecendo até 70% de bônus nas transferências de pontos do Sicredi. A oferta é válida até amanhã (8). Confira! O post Transfira pontos Sicredi para a Smiles com até 70% de bônus apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-07T14:04:32.871Z",
+      "nota": 52
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3",
       "titulo": "Azul Fidelidade oferece até 120% de bônus nas transferências de pontos do Inter Loop",
