@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T19:04:36.054Z",
+  "atualizadoEm": "2026-12-07T19:34:39.291Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -214,6 +214,30 @@
       ]
     },
     {
+      "id": "marriott bonvoy|45|compra_pontos|2026-12-07",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Marriott Bonvoy",
+      "origens": [],
+      "percentual": 45,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 57,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
+      "publicado": "2026-12-03T11:30:50.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-exclusivas-para-o-carnaval-do-rio-com-resgate-de-pontos/",
+          "titulo": "Marriott Bonvoy® oferece experiências exclusivas para o Carnaval do Rio com resgate de pontos",
+          "publicado": "2026-12-07T19:08:35.000Z"
+        }
+      ]
+    },
+    {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-09",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -388,30 +412,6 @@
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
-    },
-    {
-      "id": "marriott bonvoy|45|compra_pontos|2026-12-07",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Marriott Bonvoy",
-      "origens": [],
-      "percentual": 45,
-      "ate": "2026-12-07T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 52,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
-      "publicado": "2026-12-03T11:30:50.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-exclusivas-para-o-carnaval-de-sao-paulo-com-resgate-de-pontos/",
-          "titulo": "Marriott Bonvoy® oferece experiências exclusivas para o Carnaval de São Paulo com resgate de pontos",
-          "publicado": "2026-12-03T19:50:53.000Z"
-        }
-      ]
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
@@ -1179,22 +1179,6 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/porto-de-galinhas-pacotes-voos-hotel-1093",
-      "titulo": "Porto de Galinhas com tudo! Pacotes com voos mais hotel a partir de R$ 1.093 ida e volta e cupom de desconto",
-      "link": "https://www.melhoresdestinos.com.br/promocao/porto-de-galinhas-pacotes-voos-hotel-1093",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T19:08:19.000Z",
-      "ate": "2026-12-07T19:08:19.000Z",
-      "dinheiro": 1093,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -1905,6 +1889,21 @@
         "ultima": "2026-11-24"
       }
     },
+    "Marriott Bonvoy": {
+      "maxPercentual": 45,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-03"
+      ],
+      "ultimaEm": "2026-12-03T11:30:50.000Z",
+      "mediaPercentual": 45,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-03"
+      }
+    },
     "Livelo -> Latam Pass": {
       "maxPercentual": 27,
       "campanhas": 4,
@@ -1957,21 +1956,6 @@
         "campanhas": 2,
         "faltam": 3,
         "ultima": "2026-11-26"
-      }
-    },
-    "Marriott Bonvoy": {
-      "maxPercentual": 45,
-      "campanhas": 1,
-      "inicios": [
-        "2026-12-03"
-      ],
-      "ultimaEm": "2026-12-03T11:30:50.000Z",
-      "mediaPercentual": 45,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
-        "ultima": "2026-12-03"
       }
     },
     "Inter -> Latam Pass": {
