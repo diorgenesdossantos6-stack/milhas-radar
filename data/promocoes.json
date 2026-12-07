@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T21:44:30.857Z",
+  "atualizadoEm": "2026-12-07T21:54:32.348Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
@@ -269,23 +269,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/ofertas-nacionais-passagens-azul-gol-latam-286",
-      "titulo": "Ofertas nacionais! Passagens da Azul, Gol e Latam a partir de R$ 259 ida e volta para 61 destinos",
-      "link": "https://www.melhoresdestinos.com.br/promocao/ofertas-nacionais-passagens-azul-gol-latam-286",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T21:52:15.000Z",
-      "ate": "2026-12-07T21:52:15.000Z",
-      "dinheiro": 259,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Azul Gol Latam",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": true,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
