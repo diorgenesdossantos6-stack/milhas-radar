@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T20:24:34.316Z",
-  "totalAtivas": 33,
-  "totalCampanhasAtivas": 23,
+  "atualizadoEm": "2026-12-07T20:34:32.014Z",
+  "totalAtivas": 34,
+  "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
     {
@@ -1980,6 +1980,36 @@
       }
     },
     {
+      "id": "smiles|x|compra_pontos|2027-01-04",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2027-01-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube",
+      "publicado": "2026-12-07T20:30:16.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/smiles-oferece-ate-350-bonus-compra-milhas-para-assinantes-clube/",
+          "titulo": "Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube",
+          "publicado": "2026-12-07T20:30:16.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|acumulo|2026-12-13",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2260,6 +2290,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/smiles-oferece-ate-350-bonus-compra-milhas-para-assinantes-clube",
+      "titulo": "Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube",
+      "link": "https://passageirodeprimeira.com/smiles-oferece-ate-350-bonus-compra-milhas-para-assinantes-clube/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-07T20:30:16.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Smiles está oferecendo até 350% de bônus na compra de milhas! Com a campanha, o CPM [custo para cada mil milhas] varia conforme o plano do Clube Smiles assinado, podendo chegar a R$ 17,77. A oferta é válida até as 21h do dia 4 de janeiro de 2027. Confira! O post Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-07T20:34:32.014Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
