@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T18:14:32.495Z",
-  "totalAtivas": 33,
-  "totalCampanhasAtivas": 24,
+  "atualizadoEm": "2026-12-07T18:24:39.052Z",
+  "totalAtivas": 32,
+  "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
     {
@@ -1991,32 +1991,6 @@
       "motivo": "milheiro a R$ 44,64 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "bradesco|x|clube|2026-12-07",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Bradesco",
-      "origens": [
-        "Bradesco"
-      ],
-      "percentual": null,
-      "ate": "2026-12-07T18:17:00.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 10,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Semana no CMV: Priority Pass acaba com plano ilimitado, Visa reformula categorias e TPC fica mais caro",
-      "publicado": "2026-12-04T18:17:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/geral/semana-no-cmv-priority-pass-acaba-com-plano-ilimitado-visa-reformula-categorias-e-tpc-fica-mais-caro/",
-          "titulo": "Semana no CMV: Priority Pass acaba com plano ilimitado, Visa reformula categorias e TPC fica mais caro",
-          "publicado": "2026-12-04T18:17:00.000Z"
-        }
-      ]
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
