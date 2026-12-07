@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T14:14:32.298Z",
+  "atualizadoEm": "2026-12-07T14:24:31.973Z",
   "totalAtivas": 30,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
@@ -333,22 +333,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas",
-      "titulo": "5 sugestões de voos internacionais a partir de 36 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-36-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-04T14:20:21.000Z",
-      "ate": "2026-12-07T14:20:21.000Z",
-      "dinheiro": null,
-      "milhas": 36000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": true
     }
   ],
   "erros": [],
