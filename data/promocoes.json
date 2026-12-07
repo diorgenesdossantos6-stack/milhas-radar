@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-07T12:14:37.032Z",
-  "totalAtivas": 26,
+  "atualizadoEm": "2026-12-07T12:24:30.983Z",
+  "totalAtivas": 27,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
@@ -267,23 +267,18 @@
       "id": "pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass",
       "titulo": "Alerta de Passagens PPV: América do Sul a partir de 21 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-04T18:00:55.000Z",
       "ate": "2026-12-07T18:00:55.000Z",
       "dinheiro": null,
       "milhas": 21000,
       "programa": "Latam Pass",
-      "origem": "Rio de Janeiro",
-      "destino": "Buenos Aires",
-      "idaEVolta": true,
+      "origem": null,
+      "destino": "America do Sul",
+      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "GIG",
-      "iataDestino": "EZE",
-      "data": "2027-03-04",
-      "comMilhas": true,
-      "cabine": "Economy"
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
@@ -1489,15 +1484,21 @@
         "Inter"
       ],
       "percentual": 100,
-      "ate": "2026-12-10T12:08:34.000Z",
+      "ate": "2026-12-10T12:21:46.000Z",
       "confiancaPrazo": "baixa",
       "nota": 70,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Receba até 100% de bônus na transferência de pontos do Inter Loop para o Azul Fidelidade",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Inter Loop",
       "publicado": "2026-12-07T12:08:34.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-inter-100-bonus-dez26.html",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Inter Loop",
+          "publicado": "2026-12-07T12:21:46.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/",
@@ -2131,6 +2132,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-inter-100-bonus-dez26.html",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Inter Loop",
+      "link": "https://www.melhorescartoes.com.br/azul-inter-100-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-07T12:21:46.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Inter"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Inter -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T12:21:46.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 100% de bônus nas transferências de pontos do Inter Loop para o programa. Quem fizer a primeira transferência entre os programas durante a promoção recebe mais 1.000 pontos extras. A oferta é válida até quarta-feira, 9 de dezembro. Para aproveitar e garantir a bonificação, é necessário se cadastrar na… O post Azul Fidelidade oferece até 100% de bônus na transf",
+      "coletadoEm": "2026-12-07T12:24:30.983Z",
+      "nota": 70
+    },
     {
       "id": "pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade",
       "titulo": "Receba até 100% de bônus na transferência de pontos do Inter Loop para o Azul Fidelidade",
