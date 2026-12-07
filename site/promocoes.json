@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T11:54:30.132Z",
+  "atualizadoEm": "2026-12-07T12:04:30.861Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -534,39 +534,6 @@
       "teto": null
     },
     {
-      "id": "azul fidelidade|x|acumulo|2026-12-07",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-07T12:01:30.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 20,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
-      "publicado": "2026-12-04T12:01:30.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-7-parceiros/",
-          "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
-          "publicado": "2026-12-04T12:01:30.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "smiles|x|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -961,23 +928,18 @@
       "id": "pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass",
       "titulo": "Alerta de Passagens PPV: América do Sul a partir de 21 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-04T18:00:55.000Z",
       "ate": "2026-12-07T18:00:55.000Z",
       "dinheiro": null,
       "milhas": 21000,
       "programa": "Latam Pass",
-      "origem": "Rio de Janeiro",
-      "destino": "Buenos Aires",
-      "idaEVolta": true,
+      "origem": null,
+      "destino": "America do Sul",
+      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "GIG",
-      "iataDestino": "EZE",
-      "data": "2027-03-04",
-      "comMilhas": true,
-      "cabine": "Economy"
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
