@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T14:44:32.501Z",
+  "atualizadoEm": "2026-12-07T14:54:34.836Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
@@ -478,24 +478,25 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 90,
-      "campanhas": 5,
+      "campanhas": 6,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-07"
       ],
-      "ultimaEm": "2026-12-01T13:00:39.000Z",
-      "mediaPercentual": 50,
+      "ultimaEm": "2026-12-07T14:50:00.000Z",
+      "mediaPercentual": 53,
       "previsao": {
         "pronta": true,
-        "campanhas": 5,
+        "campanhas": 6,
         "medianaDias": 3,
-        "maiorDias": 5,
-        "ultima": "2026-12-01",
-        "de": "2026-12-04",
-        "ate": "2026-12-06"
+        "maiorDias": 6,
+        "ultima": "2026-12-07",
+        "de": "2026-12-10",
+        "ate": "2026-12-13"
       }
     },
     "Esfera -> ConnectMiles": {
@@ -1621,6 +1622,46 @@
       ]
     },
     {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-09",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 70,
+      "ate": "2026-12-09T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 52,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e Inter oferecem até 70% de bônus nas transferências",
+      "publicado": "2026-12-07T14:50:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-inter-oferecem-ate-70-de-bonus-nas-transferencias-3/",
+          "titulo": "Azul e Inter oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-07T14:50:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-08",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2118,57 +2159,6 @@
       }
     },
     {
-      "id": "livelo|x|clube|2026-12-07",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-07T14:50:55.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 22.68,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 22.68,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
-      "publicado": "2026-12-04T14:50:55.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
-          "titulo": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
-          "publicado": "2026-12-04T14:50:55.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
-    },
-    {
       "id": "smiles|x|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2299,6 +2289,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "cartoesdecredito.me/noticia/azul-e-inter-oferecem-ate-70-de-bonus-nas-transferencias-3",
+      "titulo": "Azul e Inter oferecem até 70% de bônus nas transferências",
+      "link": "https://www.cartoesdecredito.me/noticia/azul-e-inter-oferecem-ate-70-de-bonus-nas-transferencias-3/",
+      "fonte": "cartoesdecredito",
+      "fonteNome": "Cartões de Crédito",
+      "publicado": "2026-12-07T14:50:00.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 70,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A promoção é valida até o dia 09 de dezembro de 2026 The post Azul e Inter oferecem até 70% de bônus nas transferências appeared first on Cartões, Milhas e Viagens .",
+      "coletadoEm": "2026-12-07T14:54:34.836Z",
+      "nota": 52
+    },
     {
       "id": "cartoesdecredito.me/noticia/azul-e-itau-oferecem-ate-70-de-bonus-nas-transferencias-2",
       "titulo": "Azul e Itaú oferecem até 70% de bônus nas transferências",
