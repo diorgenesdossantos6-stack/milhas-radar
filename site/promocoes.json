@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T18:54:30.486Z",
+  "atualizadoEm": "2026-12-07T19:04:36.054Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -1194,22 +1194,6 @@
       "destino": null,
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-salvador-bahia-dez26",
-      "titulo": "Baixou! Voos da Latam para Salvador a partir de 8.781 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-salvador-bahia-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T18:56:35.000Z",
-      "ate": "2026-12-07T18:56:35.000Z",
-      "dinheiro": null,
-      "milhas": 8781,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Salvador",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],
