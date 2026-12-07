@@ -1,9 +1,47 @@
 {
-  "atualizadoEm": "2026-12-07T18:04:41.528Z",
+  "atualizadoEm": "2026-12-07T18:14:32.495Z",
   "totalAtivas": 33,
   "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
+      "titulo": "Azul tem voos diretos entre Belo Horizonte e Fortaleza a partir de 17 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-07T18:10:32.000Z",
+      "ate": "2026-12-10T18:10:32.000Z",
+      "dinheiro": null,
+      "milhas": 17000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
+      "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
+      "fonte": "companhia",
+      "publicado": "2026-12-07T18:00:14.000Z",
+      "ate": "2026-12-10T18:00:14.000Z",
+      "dinheiro": null,
+      "milhas": 3273,
+      "programa": "Latam Pass",
+      "origem": "Macapá",
+      "destino": "Belém",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "MCP",
+      "iataDestino": "BEL",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
       "titulo": "Voe para a Cidade do Cabo a partir de 77 mil milhas Smiles + taxas - confira as datas!",
@@ -2280,6 +2318,74 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
+      "titulo": "Azul tem voos diretos entre Belo Horizonte e Fortaleza a partir de 17 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-07T18:10:32.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 17000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T18:10:32.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O post Azul tem voos diretos entre Belo Horizonte e Fortaleza a partir de 17 mil pontos o trecho apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-07T18:14:32.495Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
+      "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-07T18:00:14.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3273,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T18:00:14.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Alerta PPV está no ar com novas oportunidades para quem deseja viajar usando milhas LATAM Pass. Encontramos passagens a partir de 3.273 milhas + taxas em diferentes trechos. Confira a seleção e veja onde é possível aproveitar. Passagens nacionais no LATAM Pass Para garantir as suas passagens nacionais no LATAM Pass, siga estes passos: Acesse…",
+      "coletadoEm": "2026-12-07T18:14:32.495Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
       "titulo": "Voe para a Cidade do Cabo a partir de 77 mil milhas Smiles + taxas - confira as datas!",
