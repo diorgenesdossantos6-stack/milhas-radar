@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T17:54:33.676Z",
+  "atualizadoEm": "2026-12-07T18:04:41.528Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -730,19 +730,13 @@
       },
       "clube": null,
       "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
-      "publicado": "2026-12-04T17:57:50.000Z",
+      "publicado": "2026-12-04T21:00:37.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-18-pontos-real-lojas-parceiras/",
           "titulo": "Natal na Livelo! Ganhe até 18 pontos por real em lojas parceiras",
           "publicado": "2026-12-04T21:00:37.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/pay-day-livelo-oferece-ate-12-pontos-por-real-gasto-na-natura-civitatis-magalu-e-mais/",
-          "titulo": "Pay Day: Livelo oferece até 12 pontos por real gasto na Natura, Civitatis, Magalu e mais",
-          "publicado": "2026-12-04T17:57:50.000Z"
         }
       ],
       "referencia": {
@@ -1189,44 +1183,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/partiu-bahia-voos-salvador-583",
-      "titulo": "Partiu Bahia! Voos baratos para Salvador a partir de R$ 583 ida e volta saindo de São Paulo e mais cidades",
-      "link": "https://www.melhoresdestinos.com.br/promocao/partiu-bahia-voos-salvador-583",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T18:01:41.000Z",
-      "ate": "2026-12-07T18:01:41.000Z",
-      "dinheiro": 583,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Salvador",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass",
-      "titulo": "Alerta de Passagens PPV: América do Sul a partir de 21 mil milhas LATAM Pass",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass/",
-      "fonte": "companhia",
-      "publicado": "2026-12-04T18:00:55.000Z",
-      "ate": "2026-12-07T18:00:55.000Z",
-      "dinheiro": null,
-      "milhas": 21000,
-      "programa": "Latam Pass",
-      "origem": "Rio de Janeiro",
-      "destino": "Buenos Aires",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "GIG",
-      "iataDestino": "EZE",
-      "data": "2027-03-04",
-      "comMilhas": true,
-      "cabine": "Economy"
     }
   ],
   "regua": {
