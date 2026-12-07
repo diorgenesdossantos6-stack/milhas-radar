@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T14:24:31.973Z",
+  "atualizadoEm": "2026-12-07T14:34:31.257Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -219,9 +219,15 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Smiles e Sicredi: até 70% de bônus na transferência de pontos",
+      "titulo": "Smiles e Sicredi oferecem até 70% de bônus nas transferências",
       "publicado": "2026-12-07T13:56:33.000Z",
       "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/smiles-e-sicredi-oferecem-ate-70-de-bonus-nas-transferencias-4/",
+          "titulo": "Smiles e Sicredi oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-07T14:32:00.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/smiles-sicredi-ate-70-porcento-bonus-transferencia-pontos/",
