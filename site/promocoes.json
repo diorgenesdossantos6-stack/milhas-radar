@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T14:34:31.257Z",
+  "atualizadoEm": "2026-12-07T14:44:32.501Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -205,6 +205,48 @@
           "publicado": "2026-11-22T19:22:41.000Z"
         }
       ]
+    },
+    {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-08",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 70,
+      "ate": "2026-12-08T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 52,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e Itaú oferecem até 70% de bônus nas transferências",
+      "publicado": "2026-12-07T14:40:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-itau-oferecem-ate-70-de-bonus-nas-transferencias-2/",
+          "titulo": "Azul e Itaú oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-07T14:40:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
     },
     {
       "id": "smiles|70|transferencia_bonificada|2026-12-08",
@@ -1590,7 +1632,7 @@
     },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 7,
+      "campanhas": 8,
       "inicios": [
         "2026-11-23",
         "2026-11-26",
@@ -1599,8 +1641,8 @@
         "2026-12-06",
         "2026-12-07"
       ],
-      "ultimaEm": "2026-12-07T13:59:07.000Z",
-      "mediaPercentual": 72,
+      "ultimaEm": "2026-12-07T14:40:00.000Z",
+      "mediaPercentual": 71,
       "previsao": {
         "pronta": true,
         "campanhas": 6,
