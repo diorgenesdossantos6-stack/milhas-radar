@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T22:24:31.725Z",
+  "atualizadoEm": "2026-12-07T22:34:29.807Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -1103,22 +1103,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/bom-preco-voos-dubai-4860-qatar",
-      "titulo": "Bom preço! Voos para Dubai com a Qatar Airways a partir de R$ 4.708 ida e volta, com bagagem despachada",
-      "link": "https://www.melhoresdestinos.com.br/promocao/bom-preco-voos-dubai-4860-qatar",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T22:30:20.000Z",
-      "ate": "2026-12-07T22:30:20.000Z",
-      "dinheiro": 4708,
-      "milhas": null,
-      "programa": "Qatar Privilege",
-      "origem": null,
-      "destino": "Dubai",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
