@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-07T17:04:32.559Z",
-  "totalAtivas": 33,
+  "atualizadoEm": "2026-12-07T17:14:31.954Z",
+  "totalAtivas": 34,
   "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
+      "titulo": "Voe para a Cidade do Cabo a partir de 77 mil milhas Smiles + taxas - confira as datas!",
+      "link": "https://passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-07T17:10:01.000Z",
+      "ate": "2026-12-10T17:10:01.000Z",
+      "dinheiro": null,
+      "milhas": 77000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Cidade do Cabo",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/flying-blue-oferece-resgate-passagens-4000-milhas",
       "titulo": "Flying Blue oferece resgate de passagens a partir de 4.000 milhas",
@@ -386,7 +403,7 @@
     },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 8,
+      "campanhas": 9,
       "inicios": [
         "2026-11-23",
         "2026-11-26",
@@ -396,7 +413,7 @@
         "2026-12-07"
       ],
       "ultimaEm": "2026-12-07T14:40:00.000Z",
-      "mediaPercentual": 71,
+      "mediaPercentual": 75,
       "previsao": {
         "pronta": true,
         "campanhas": 6,
@@ -409,13 +426,13 @@
     },
     "Inter -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 3,
+      "campanhas": 2,
       "inicios": [
         "2026-11-24",
         "2026-12-07"
       ],
       "ultimaEm": "2026-12-07T13:25:29.000Z",
-      "mediaPercentual": 113,
+      "mediaPercentual": 120,
       "previsao": {
         "pronta": false,
         "campanhas": 2,
@@ -1556,12 +1573,13 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
       "origens": [
+        "Itau",
         "Inter"
       ],
       "percentual": 100,
-      "ate": "2026-12-10T12:21:46.000Z",
+      "ate": "2026-12-10T17:00:22.000Z",
       "confiancaPrazo": "baixa",
-      "nota": 70,
+      "nota": 95,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
@@ -1569,16 +1587,16 @@
       "publicado": "2026-12-07T12:08:34.000Z",
       "fontes": [
         {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/transfira-pontos-itau-azul-fidelidade-ganhe-ate-100-porcento-bonus/",
+          "titulo": "Transfira pontos do Itaú para o Azul Fidelidade e ganhe até 100% de bônus",
+          "publicado": "2026-12-07T17:00:22.000Z"
+        },
+        {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-inter-100-bonus-dez26.html",
           "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Inter Loop",
           "publicado": "2026-12-07T12:21:46.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/",
-          "titulo": "Receba até 100% de bônus na transferência de pontos do Inter Loop para o Azul Fidelidade",
-          "publicado": "2026-12-07T12:08:34.000Z"
         }
       ],
       "referencia": {
@@ -1587,11 +1605,11 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "100% contra um teto de 120% nessa rota",
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
       "baseVeredito": "teto",
-      "teto": 120,
+      "teto": 100,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -2322,6 +2340,67 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
+      "titulo": "Voe para a Cidade do Cabo a partir de 77 mil milhas Smiles + taxas - confira as datas!",
+      "link": "https://passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-07T17:10:01.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 77000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Cidade",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T17:10:01.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Cidade do Cabo (CPT). Os voos são operados pela South African e a emissão pode ser feita a partir de 77.000 milhas Smiles + taxas o trecho. O post Voe para a Cidade do Cabo a partir de 77 mil milhas Smiles + taxas - confira as datas! apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-07T17:14:31.954Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/transfira-pontos-itau-azul-fidelidade-ganhe-ate-100-porcento-bonus",
+      "titulo": "Transfira pontos do Itaú para o Azul Fidelidade e ganhe até 100% de bônus",
+      "link": "https://pontospravoar.com/transfira-pontos-itau-azul-fidelidade-ganhe-ate-100-porcento-bonus/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-07T17:00:22.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Itau -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T17:00:22.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade lançou uma nova oportunidade para quem deseja turbinar o saldo de milhas. Desta vez, os clientes podem garantir até 100% de bônus na transferência de pontos do Itaú. Confira os detalhes da campanha e saiba como participar! Azul Fidelidade e Itaú Para esta campanha, a bonificação está estruturada da seguinte forma: 70%…",
+      "coletadoEm": "2026-12-07T17:14:31.954Z",
+      "nota": 95
+    },
     {
       "id": "passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464",
       "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
