@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T22:54:30.703Z",
+  "atualizadoEm": "2026-12-07T23:04:31.374Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -1118,23 +1118,6 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": true
-    },
-    {
-      "id": "pontospravoar.com/resgate-passagens-brasil-latam-129-reais",
-      "titulo": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
-      "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-04T23:03:08.000Z",
-      "ate": "2026-12-07T23:03:08.000Z",
-      "dinheiro": 129,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Brasil Latam",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
