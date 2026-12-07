@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T21:34:32.803Z",
+  "atualizadoEm": "2026-12-07T21:42:56.524Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -870,6 +870,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-2800-pontos-azul-fidelidade-taxas",
+      "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 2.800 pontos Azul Fidelidade + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-2800-pontos-azul-fidelidade-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-07T21:37:56.000Z",
+      "ate": "2026-12-10T21:37:56.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
