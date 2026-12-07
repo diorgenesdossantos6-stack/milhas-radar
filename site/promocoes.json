@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T21:54:32.348Z",
+  "atualizadoEm": "2026-12-07T22:04:31.408Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -1118,22 +1118,6 @@
       "destino": "Dubai",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas",
-      "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-azul-fidelidade-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-04T22:01:00.000Z",
-      "ate": "2026-12-07T22:01:00.000Z",
-      "dinheiro": null,
-      "milhas": 7120,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],
