@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T11:04:32.310Z",
+  "atualizadoEm": "2026-12-07T11:14:30.487Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -12,7 +12,7 @@
       "percentual": 100,
       "ate": "2026-12-07T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 95,
+      "nota": 100,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
@@ -21,9 +21,9 @@
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
-          "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
-          "publicado": "2026-12-05T14:00:01.000Z"
+          "link": "https://pontospravoar.com/acaba-hoje-transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
+          "titulo": "Acaba hoje! Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+          "publicado": "2026-12-07T11:02:18.000Z"
         },
         {
           "fonte": "Melhores Cartões",
@@ -1411,6 +1411,21 @@
     }
   ],
   "historico": {
+    "C6 Bank -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 2,
+      "inicios": [
+        "2026-12-04"
+      ],
+      "ultimaEm": "2026-12-04T16:15:00.000Z",
+      "mediaPercentual": 85,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-04"
+      }
+    },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
       "campanhas": 5,
@@ -1458,21 +1473,6 @@
         "campanhas": 3,
         "faltam": 2,
         "ultima": "2026-11-27"
-      }
-    },
-    "C6 Bank -> Azul Fidelidade": {
-      "maxPercentual": 100,
-      "campanhas": 2,
-      "inicios": [
-        "2026-12-04"
-      ],
-      "ultimaEm": "2026-12-04T16:15:00.000Z",
-      "mediaPercentual": 85,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
-        "ultima": "2026-12-04"
       }
     },
     "Bradesco -> Livelo": {

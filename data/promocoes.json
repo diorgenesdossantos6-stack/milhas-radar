@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-07T11:04:32.310Z",
-  "totalAtivas": 25,
+  "atualizadoEm": "2026-12-07T11:14:30.487Z",
+  "totalAtivas": 26,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
@@ -370,6 +370,21 @@
   ],
   "erros": [],
   "historico": {
+    "C6 Bank -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 2,
+      "inicios": [
+        "2026-12-04"
+      ],
+      "ultimaEm": "2026-12-04T16:15:00.000Z",
+      "mediaPercentual": 85,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-04"
+      }
+    },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
       "campanhas": 5,
@@ -417,21 +432,6 @@
         "campanhas": 3,
         "faltam": 2,
         "ultima": "2026-11-27"
-      }
-    },
-    "C6 Bank -> Azul Fidelidade": {
-      "maxPercentual": 100,
-      "campanhas": 2,
-      "inicios": [
-        "2026-12-04"
-      ],
-      "ultimaEm": "2026-12-04T16:15:00.000Z",
-      "mediaPercentual": 85,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
-        "ultima": "2026-12-04"
       }
     },
     "Bradesco -> Livelo": {
@@ -1453,7 +1453,7 @@
       "percentual": 100,
       "ate": "2026-12-07T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 95,
+      "nota": 100,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
@@ -1462,9 +1462,9 @@
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
-          "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
-          "publicado": "2026-12-05T14:00:01.000Z"
+          "link": "https://pontospravoar.com/acaba-hoje-transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
+          "titulo": "Acaba hoje! Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+          "publicado": "2026-12-07T11:02:18.000Z"
         },
         {
           "fonte": "Melhores Cartões",
@@ -2138,6 +2138,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/acaba-hoje-transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus",
+      "titulo": "Acaba hoje! Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+      "link": "https://pontospravoar.com/acaba-hoje-transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-07T11:02:18.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "C6 Bank"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "C6 Bank -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje é o último dia da promoção do Azul Fidelidade em parceria com o C6 Bank, oferecendo aos seus clientes até 100% de bônus na transferência de pontos. A seguir, veja os principais detalhes. Azul Fidelidade e C6 Bank Para esta campanha, a bonificação está estruturada da seguinte forma: 70% de bônus – assinantes do Clube…",
+      "coletadoEm": "2026-12-07T11:14:30.487Z",
+      "nota": 100
+    },
     {
       "id": "pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao",
       "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
