@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T10:34:30.607Z",
+  "atualizadoEm": "2026-12-07T10:44:30.634Z",
   "totalAtivas": 26,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
@@ -366,22 +366,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-cnf-slz-azul-dez26",
-      "titulo": "Lençóis Maranhenses! Azul tem voos de BH para São Luís a partir de 10 mil pontos o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-slz-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T10:42:09.000Z",
-      "ate": "2026-12-07T10:42:09.000Z",
-      "dinheiro": null,
-      "milhas": 10000,
-      "programa": "Azul Fidelidade",
-      "origem": "BH",
-      "destino": "São Luís",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
