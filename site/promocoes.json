@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T12:24:30.983Z",
+  "atualizadoEm": "2026-12-07T12:34:30.793Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -976,18 +976,23 @@
       "id": "pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass",
       "titulo": "Alerta de Passagens PPV: América do Sul a partir de 21 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-04T18:00:55.000Z",
       "ate": "2026-12-07T18:00:55.000Z",
       "dinheiro": null,
       "milhas": 21000,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": "America do Sul",
-      "idaEVolta": false,
+      "origem": "Rio de Janeiro",
+      "destino": "Buenos Aires",
+      "idaEVolta": true,
       "taxas": true,
       "ehLista": false,
-      "trechoDe": "endereco"
+      "trechoDe": "companhia",
+      "iataOrigem": "GIG",
+      "iataDestino": "EZE",
+      "data": "2027-03-04",
+      "comMilhas": true,
+      "cabine": "Economy"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
