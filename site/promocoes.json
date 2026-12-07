@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T12:34:30.793Z",
+  "atualizadoEm": "2026-12-07T12:44:35.591Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -7,7 +7,8 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
       "origens": [
-        "C6 Bank"
+        "C6 Bank",
+        "Livelo"
       ],
       "percentual": 100,
       "ate": "2026-12-07T23:59:00.000Z",
@@ -26,16 +27,16 @@
           "publicado": "2026-12-07T11:02:18.000Z"
         },
         {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ida-volta-executiva-para-porto-a-partir-r-5-382-ou-384-mil-pontos-azul-taxas/",
+          "titulo": "Ida e volta na Executiva para Porto a partir de R$ 5.382 ou 384 mil pontos Azul + taxas",
+          "publicado": "2026-12-04T21:20:34.000Z"
+        },
+        {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-c6-bank-100-bonus-dez26.html",
           "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
           "publicado": "2026-12-04T13:16:19.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
-          "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
-          "publicado": "2026-12-04T12:46:12.000Z"
         }
       ],
       "referencia": {
@@ -1042,22 +1043,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": true
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
-      "titulo": "Voos da Azul de Campinas para Salvador a partir de 12 mil pontos o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-vcp-ssa-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T12:40:18.000Z",
-      "ate": "2026-12-07T12:40:18.000Z",
-      "dinheiro": null,
-      "milhas": 12000,
-      "programa": "Azul Fidelidade",
-      "origem": "Campinas",
-      "destino": "Salvador",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
