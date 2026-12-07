@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T13:04:33.287Z",
+  "atualizadoEm": "2026-12-07T13:14:30.520Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -714,6 +714,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/flying-blue-oferece-resgate-passagens-4000-milhas",
+      "titulo": "Flying Blue oferece resgate de passagens a partir de 4.000 milhas",
+      "link": "https://pontospravoar.com/flying-blue-oferece-resgate-passagens-4000-milhas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-07T13:01:07.000Z",
+      "ate": "2026-12-10T13:01:07.000Z",
+      "dinheiro": null,
+      "milhas": 4000,
+      "programa": "Flying Blue",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas",
       "titulo": "Alerta PPV! Resgate passagens internacionais a partir de 7.120 pontos + taxas",
