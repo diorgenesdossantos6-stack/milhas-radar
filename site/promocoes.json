@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T16:24:29.648Z",
+  "atualizadoEm": "2026-12-07T16:34:29.882Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -536,6 +536,49 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "tap miles&go|x|clube|2026-12-16",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "TAP Miles&Go",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 10,
+      "custoMilheiro": 44.64,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 44.64,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 44,64 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "TAP Miles&Go"
+      },
+      "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
+      "publicado": "2026-12-07T16:30:47.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
+          "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
+          "publicado": "2026-12-07T16:30:47.000Z"
+        }
+      ],
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 44,64 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "bradesco|x|clube|2026-12-07",
@@ -1279,15 +1322,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-25T16:46:38.000Z",
-      "valor": 29,
-      "tipo": "compra_pontos",
-      "destino": null,
-      "titulo": "Só hoje! Compre pontos a partir de R$ 29 com o Turbo Livelo",
-      "link": "https://www.melhorescartoes.com.br/turbo-livelo-29-milheiro-25nov26.html",
-      "fonte": "Melhores Cartões"
-    },
-    {
       "em": "2026-11-26T20:43:03.000Z",
       "valor": 13.07,
       "tipo": "clube",
@@ -1547,6 +1581,15 @@
       "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
       "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
       "fonte": "Pontos pra Voar"
+    },
+    {
+      "em": "2026-12-07T16:30:47.000Z",
+      "valor": 44.64,
+      "tipo": "clube",
+      "destino": "TAP Miles&Go",
+      "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
+      "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {

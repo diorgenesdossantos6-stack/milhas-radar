@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T16:24:29.648Z",
-  "totalAtivas": 32,
-  "totalCampanhasAtivas": 23,
+  "atualizadoEm": "2026-12-07T16:34:29.882Z",
+  "totalAtivas": 33,
+  "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
     {
@@ -1338,6 +1338,17 @@
       "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
       "fonte": "Pontos pra Voar",
       "id": "pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao"
+    },
+    {
+      "em": "2026-12-07T16:30:47.000Z",
+      "valor": 44.64,
+      "tipo": "clube",
+      "programa": null,
+      "destino": "TAP Miles&Go",
+      "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
+      "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464"
     }
   ],
   "regua": {
@@ -1954,6 +1965,49 @@
       }
     },
     {
+      "id": "tap miles&go|x|clube|2026-12-16",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "TAP Miles&Go",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 10,
+      "custoMilheiro": 44.64,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 44.64,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 44,64 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "TAP Miles&Go"
+      },
+      "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
+      "publicado": "2026-12-07T16:30:47.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
+          "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
+          "publicado": "2026-12-07T16:30:47.000Z"
+        }
+      ],
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 44,64 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "bradesco|x|clube|2026-12-07",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2285,6 +2339,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464",
+      "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
+      "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-07T16:30:47.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "TAP Miles&Go"
+      ],
+      "par": "TAP Miles&Go",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 44.64,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O Club TAP Miles&Go está oferecendo até 170 mil milhas ao longo de 12 meses na assinatura ou renovação dos planos Top, Platinum e Platinum+. Na oferta, que é válida até o dia 16 de dezembro, é possível gerar o milheiro a partir de R$ 44,64. O post Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64 apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-07T16:34:29.882Z",
+      "nota": 10
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3",
       "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Itaú",
