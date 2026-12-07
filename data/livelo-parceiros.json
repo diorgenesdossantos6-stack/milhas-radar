@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-07T18:24:39.168Z",
-  "lidoEm": "2026-12-07T18:14:33.032Z",
+  "atualizadoEm": "2026-12-07T18:34:30.785Z",
+  "lidoEm": "2026-12-07T18:34:30.785Z",
   "fonte": "https://www.livelo.com.br/ofertas",
-  "ok": false,
+  "ok": true,
   "total": 24,
   "emCampanha": 24,
   "parceiros": [
@@ -443,6 +443,5 @@
       "ate": "2026-12-12T02:59:00.000Z",
       "regras": "Campanha válida de 07 a 11/12/2026. Ganhe 3 pontos por real gasto. Consulte o regulamento."
     }
-  ],
-  "erro": "HTTP 403"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T18:24:39.052Z",
+  "atualizadoEm": "2026-12-07T18:34:30.428Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -882,6 +882,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-rio-mvd-smiles-dez26",
+      "titulo": "Smiles tem voos do Rio de Janeiro para Montevidéu a partir de 29 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-mvd-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-07T18:24:34.000Z",
+      "ate": "2026-12-10T18:24:34.000Z",
+      "dinheiro": null,
+      "milhas": 29000,
+      "programa": "Smiles",
+      "origem": "Janeiro",
+      "destino": "Montevidéu",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
       "titulo": "Azul tem voos diretos entre Belo Horizonte e Fortaleza a partir de 17 mil pontos o trecho",
