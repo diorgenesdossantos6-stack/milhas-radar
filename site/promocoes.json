@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T12:04:30.861Z",
+  "atualizadoEm": "2026-12-07T12:14:37.032Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -51,7 +51,49 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-10",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Inter"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-10T12:08:34.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 70,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Receba até 100% de bônus na transferência de pontos do Inter Loop para o Azul Fidelidade",
+      "publicado": "2026-12-07T12:08:34.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/receba-ate-100-porcento-bonus-transferencia-pontos-inter-loop-azul-fidelidade/",
+          "titulo": "Receba até 100% de bônus na transferência de pontos do Inter Loop para o Azul Fidelidade",
+          "publicado": "2026-12-07T12:08:34.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "100% contra um teto de 120% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -117,7 +159,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -928,18 +970,23 @@
       "id": "pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass",
       "titulo": "Alerta de Passagens PPV: América do Sul a partir de 21 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-america-do-sul-21-mil-milhas-latam-pass/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-04T18:00:55.000Z",
       "ate": "2026-12-07T18:00:55.000Z",
       "dinheiro": null,
       "milhas": 21000,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": "America do Sul",
-      "idaEVolta": false,
+      "origem": "Rio de Janeiro",
+      "destino": "Buenos Aires",
+      "idaEVolta": true,
       "taxas": true,
       "ehLista": false,
-      "trechoDe": "endereco"
+      "trechoDe": "companhia",
+      "iataOrigem": "GIG",
+      "iataDestino": "EZE",
+      "data": "2027-03-04",
+      "comMilhas": true,
+      "cabine": "Economy"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
@@ -1437,17 +1484,18 @@
     },
     "Inter -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 1,
+      "campanhas": 2,
       "inicios": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-07"
       ],
-      "ultimaEm": "2026-11-24T12:16:45.000Z",
-      "mediaPercentual": 120,
+      "ultimaEm": "2026-12-07T12:08:34.000Z",
+      "mediaPercentual": 110,
       "previsao": {
         "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
-        "ultima": "2026-11-24"
+        "campanhas": 2,
+        "faltam": 3,
+        "ultima": "2026-12-07"
       }
     },
     "Smiles": {
