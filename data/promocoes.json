@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T22:34:29.807Z",
-  "totalAtivas": 32,
-  "totalCampanhasAtivas": 23,
+  "atualizadoEm": "2026-12-07T22:44:30.156Z",
+  "totalAtivas": 33,
+  "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
     {
@@ -1925,6 +1925,38 @@
       }
     },
     {
+      "id": "livelo|x|compra_pontos|2026-12-10",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-10T22:30:12.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Turbo Livelo: multiplique em até 15x seus pontos com desconto",
+      "publicado": "2026-12-07T22:30:12.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/turbo-livelo-multiplique-ate-15x-pontos-desconto/",
+          "titulo": "Turbo Livelo: multiplique em até 15x seus pontos com desconto",
+          "publicado": "2026-12-07T22:30:12.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|compra_pontos|2027-01-04",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -2200,6 +2232,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/turbo-livelo-multiplique-ate-15x-pontos-desconto",
+      "titulo": "Turbo Livelo: multiplique em até 15x seus pontos com desconto",
+      "link": "https://pontospravoar.com/turbo-livelo-multiplique-ate-15x-pontos-desconto/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-07T22:30:12.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T22:30:12.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo liberou uma nova oferta no Turbo Livelo! Desta vez, oferece a possibilidade de multiplicar seus pontos em até 15x. Além disso, se optar pelo pagamento via Pix, consegue um desconto extra. Confira os detalhes a seguir. Turbo Livelo A Livelo oferece a seus clientes a possibilidade de multiplicar os seus pontos acumulados mediante…",
+      "coletadoEm": "2026-12-07T22:44:30.156Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-brasil-2800-pontos-azul-fidelidade-taxas",
       "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 2.800 pontos Azul Fidelidade + taxas",

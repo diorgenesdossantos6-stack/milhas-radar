@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T22:34:29.807Z",
+  "atualizadoEm": "2026-12-07T22:44:30.156Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -590,6 +590,38 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|compra_pontos|2026-12-10",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-10T22:30:12.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Turbo Livelo: multiplique em até 15x seus pontos com desconto",
+      "publicado": "2026-12-07T22:30:12.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/turbo-livelo-multiplique-ate-15x-pontos-desconto/",
+          "titulo": "Turbo Livelo: multiplique em até 15x seus pontos com desconto",
+          "publicado": "2026-12-07T22:30:12.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
