@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-06T23:54:32.060Z",
-  "totalAtivas": 35,
-  "totalCampanhasAtivas": 25,
+  "atualizadoEm": "2026-12-07T00:04:36.280Z",
+  "totalAtivas": 26,
+  "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
     {
@@ -1514,38 +1514,6 @@
       }
     },
     {
-      "id": "azul fidelidade|100|clube|2026-12-06",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Itau"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 90,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Último dia! Assine o Clube Azul com 50% de desconto e até 100% de pontos bônus",
-      "publicado": "2026-12-06T13:00:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/ultimo-dia-clube-azul-magalu-dez26.html",
-          "titulo": "Último dia! Assine o Clube Azul com 50% de desconto e até 100% de pontos bônus",
-          "publicado": "2026-12-06T13:00:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -1703,38 +1671,6 @@
       "teto": null
     },
     {
-      "id": "livelo|56|compra_pontos|2026-12-06",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 56,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 34,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-      "publicado": "2026-12-04T14:02:42.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-          "titulo": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-          "publicado": "2026-12-04T14:02:42.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "latam pass|50|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1763,83 +1699,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "latam pass|25|transferencia_bonificada|2026-12-06",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 25,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
-      "publicado": "2026-12-02T16:30:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/latam-pass-oferece-25-porcento-bonus-transferencias-picpay/",
-          "titulo": "LATAM Pass oferece 25% de bônus nas transferências do PicPay",
-          "publicado": "2026-12-03T11:00:50.000Z"
-        },
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/latam-pass-e-picpay-oferecem-25-de-bonus-nas-transferencias-2/",
-          "titulo": "LATAM Pass e PicPay oferecem 25% de bônus nas transferências",
-          "publicado": "2026-12-02T16:30:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 40%",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 4,
-        "falta": 56,
-        "texto": "a próxima costuma demorar mais 56 dias, então esperar tem custo"
-      }
-    },
-    {
-      "id": "azul fidelidade|25|pontos_dinheiro|2026-12-06",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 15,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 25% OFF em passagens com pontos + dinheiro",
-      "publicado": "2026-12-01T13:00:39.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-25-porcento-off-passagens-pontos-dinheiro/",
-          "titulo": "Azul Fidelidade oferece até 25% OFF em passagens com pontos + dinheiro",
-          "publicado": "2026-12-01T13:00:39.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1961,63 +1820,6 @@
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-06",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 5,
-      "custoMilheiro": 22.68,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 22.68,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
-      "publicado": "2026-12-04T17:00:15.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
-          "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
-          "publicado": "2026-12-06T12:00:43.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/livelo-oferece-100-mil-pontos-novos-assinantes-clube-especial/",
-          "titulo": "Livelo oferece 100 mil pontos para novos assinantes do Clube Especial",
-          "publicado": "2026-12-04T17:00:15.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 22,68 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "smiles|x|clube|2026-12-09",
@@ -2213,45 +2015,6 @@
           "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-20-pontos-real-gasto-7-parceiros/",
           "titulo": "Azul Fidelidade oferece até 20 pontos por real gasto em 7 parceiros",
           "publicado": "2026-12-04T12:01:30.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-06",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-06T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 14,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
-      "publicado": "2026-12-03T17:00:05.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/azul-e-magalu-oferecem-ate-14-pontos-por-real-gasto-5/",
-          "titulo": "Azul e Magalu oferecem até 14 pontos por real gasto",
-          "publicado": "2026-12-03T23:29:42.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acumule-ate-14-pontos-azul-fidelidade-real-gasto-magalu/",
-          "titulo": "Acumule até 14 pontos Azul Fidelidade por real gasto no Magalu",
-          "publicado": "2026-12-03T17:00:05.000Z"
         }
       ],
       "referencia": {
