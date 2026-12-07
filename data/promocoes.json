@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-07T23:44:30.006Z",
+  "atualizadoEm": "2026-12-07T23:54:30.358Z",
   "totalAtivas": 33,
   "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
+      "titulo": "Latam Pass tem voos de São Paulo para Miami a partir de 43 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-07T23:44:44.000Z",
+      "ate": "2026-12-10T23:44:44.000Z",
+      "dinheiro": null,
+      "milhas": 43000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Miami",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-brasil-2800-pontos-azul-fidelidade-taxas",
       "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 2.800 pontos Azul Fidelidade + taxas",
@@ -2215,6 +2231,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
+      "titulo": "Latam Pass tem voos de São Paulo para Miami a partir de 43 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-07T23:44:44.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 43000,
+        "programa": "Latam Pass",
+        "origem": "São Paulo",
+        "destino": "Miami",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T23:44:44.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com voos de São Paulo para Nova York a partir de 43 mil milhas o trecho, mais taxas aeroportuárias, com opção de voo direto. A tarifa está disponível para viajar em fevereiro de 2027. Resgate agora no site da Latam. Nossa pesquisa não foi exaustiva, então pode haver outras origens e… O post Latam Pass tem voos de São Paulo para Miami a partir de 43 mil milhas o trecho apareceu pr",
+      "coletadoEm": "2026-12-07T23:54:30.358Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/turbo-livelo-multiplique-ate-15x-pontos-desconto",
       "titulo": "Turbo Livelo: multiplique em até 15x seus pontos com desconto",

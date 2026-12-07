@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T23:44:30.006Z",
+  "atualizadoEm": "2026-12-07T23:54:30.358Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -902,6 +902,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
+      "titulo": "Latam Pass tem voos de São Paulo para Miami a partir de 43 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-07T23:44:44.000Z",
+      "ate": "2026-12-10T23:44:44.000Z",
+      "dinheiro": null,
+      "milhas": 43000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Miami",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-brasil-2800-pontos-azul-fidelidade-taxas",
       "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 2.800 pontos Azul Fidelidade + taxas",
