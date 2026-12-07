@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-07T13:24:30.897Z",
-  "totalAtivas": 26,
-  "totalCampanhasAtivas": 19,
+  "atualizadoEm": "2026-12-07T13:34:34.900Z",
+  "totalAtivas": 27,
+  "totalCampanhasAtivas": 20,
   "combinacoes": [],
   "passagens": [
     {
@@ -417,6 +417,22 @@
         "ultima": "2026-11-27"
       }
     },
+    "Inter -> Azul Fidelidade": {
+      "maxPercentual": 120,
+      "campanhas": 3,
+      "inicios": [
+        "2026-11-24",
+        "2026-12-07"
+      ],
+      "ultimaEm": "2026-12-07T13:25:29.000Z",
+      "mediaPercentual": 113,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 2,
+        "faltam": 3,
+        "ultima": "2026-12-07"
+      }
+    },
     "Bradesco -> Livelo": {
       "maxPercentual": 300,
       "campanhas": 1,
@@ -430,22 +446,6 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-12-01"
-      }
-    },
-    "Inter -> Azul Fidelidade": {
-      "maxPercentual": 120,
-      "campanhas": 2,
-      "inicios": [
-        "2026-11-24",
-        "2026-12-07"
-      ],
-      "ultimaEm": "2026-12-07T12:08:34.000Z",
-      "mediaPercentual": 110,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-12-07"
       }
     },
     "Smiles": {
@@ -1476,6 +1476,48 @@
       }
     },
     {
+      "id": "azul fidelidade|120|transferencia_bonificada|2026-12-10",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Inter"
+      ],
+      "percentual": 120,
+      "ate": "2026-12-10T13:25:29.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 120% de bônus nas transferências de pontos do Inter Loop",
+      "publicado": "2026-12-07T13:25:29.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
+          "titulo": "Azul Fidelidade oferece até 120% de bônus nas transferências de pontos do Inter Loop",
+          "publicado": "2026-12-07T13:25:29.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "120% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-10",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2132,6 +2174,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3",
+      "titulo": "Azul Fidelidade oferece até 120% de bônus nas transferências de pontos do Inter Loop",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-de-pontos-do-inter-loop-3/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-07T13:25:29.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Inter"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Inter -> Azul Fidelidade",
+      "percentual": 120,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T13:25:29.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 70% de bônus nas transferências de pontos Inter Loop + até 30% de bônus adicional, dependendo do seu tempo de permanência no Clube Azul. A campanha é válida somente até quarta-feira (9). O post Azul Fidelidade oferece até 120% de bônus nas transferências de pontos do Inter Loop apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-07T13:34:34.900Z",
+      "nota": 95
+    },
     {
       "id": "pontospravoar.com/flying-blue-oferece-resgate-passagens-4000-milhas",
       "titulo": "Flying Blue oferece resgate de passagens a partir de 4.000 milhas",
