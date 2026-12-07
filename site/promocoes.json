@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T17:24:32.676Z",
+  "atualizadoEm": "2026-12-07T17:34:31.762Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -1227,22 +1227,6 @@
       "data": "2027-03-04",
       "comMilhas": true,
       "cabine": "Economy"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
-      "titulo": "Voos da Iberia de São Paulo para Madri a partir de 20 mil pontos - confira as datas!",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mad-iberia-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-04T17:25:39.000Z",
-      "ate": "2026-12-07T17:25:39.000Z",
-      "dinheiro": null,
-      "milhas": 20000,
-      "programa": "Iberia Plus",
-      "origem": "São Paulo",
-      "destino": "Madri",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
