@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07T10:54:32.319Z",
+  "atualizadoEm": "2026-12-07T11:04:32.310Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
@@ -7,8 +7,7 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
       "origens": [
-        "C6 Bank",
-        "Livelo"
+        "C6 Bank"
       ],
       "percentual": 100,
       "ate": "2026-12-07T23:59:00.000Z",
@@ -18,7 +17,7 @@
       "acumulo": null,
       "clube": null,
       "titulo": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
-      "publicado": "2026-12-04T11:00:24.000Z",
+      "publicado": "2026-12-04T12:46:12.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
