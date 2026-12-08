@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T15:44:33.307Z",
+  "atualizadoEm": "2026-12-08T15:54:39.470Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-11",
@@ -526,6 +526,35 @@
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "esfera|x|acumulo|2026-12-11",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-11T15:45:03.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 24,
+        "loja": "Concha"
+      },
+      "clube": null,
+      "titulo": "Turbina saldo! Esfera oferece até 24 pontos por real gasto na Concha Y Toro, Insider e mais",
+      "publicado": "2026-12-08T15:45:03.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/turbina-saldo-esfera-oferece-ate-24-pontos-real-gasto-concha-y-toro-insider-mais/",
+          "titulo": "Turbina saldo! Esfera oferece até 24 pontos por real gasto na Concha Y Toro, Insider e mais",
+          "publicado": "2026-12-08T15:45:03.000Z"
+        }
+      ]
     },
     {
       "id": "banco do brasil|x|acumulo|2026-12-11",
