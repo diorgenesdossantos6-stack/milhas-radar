@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T12:24:32.379Z",
+  "atualizadoEm": "2026-12-08T12:34:32.950Z",
   "totalAtivas": 27,
   "totalCampanhasAtivas": 21,
   "combinacoes": [],
@@ -2123,6 +2123,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/cartao-bb-visa-infinite-private-aumento-pontuacao-dez26.html",
+      "titulo": "11 pontos por dólar! Banco do Brasil aumenta pontuação do cartão Visa Infinite Private em compras internacionais",
+      "link": "https://www.melhorescartoes.com.br/cartao-bb-visa-infinite-private-aumento-pontuacao-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-08T12:29:58.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Banco do Brasil"
+      ],
+      "destino": [],
+      "par": "Banco do Brasil",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-07T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O Banco do Brasil Visa Infinite Private foi lançado oficialmente no último dia 7 de dezembro e já estreou com pontuação turbinada. Por tempo limitado, o cartão vai oferecer até 11 pontos por dólar em compras no exterior, acima dos 9 pontos por dólar anunciados no lançamento. O cartão mantém 5,5 pontos por dólar em… O post 11 pontos por dólar! Banco do Brasil aumenta pontuação do cartão Visa Infini",
+      "coletadoEm": "2026-12-08T12:34:32.950Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sa0-cpt-smiles-dez26",
       "titulo": "Cidade do Cabo! Voos diretos com bagagem a partir de 77 mil milhas Smiles o trecho",
