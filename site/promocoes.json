@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T17:54:30.678Z",
+  "atualizadoEm": "2026-12-08T18:04:30.737Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -570,6 +570,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-18",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 10 pontos por real em reservas de hotéis e ingressos da Universal Orlando",
+      "publicado": "2026-12-08T18:00:10.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-universal-orlando-resort-oferecem-ate-10-pontos-por-real-gasto/",
+          "titulo": "Azul Fidelidade oferece até 10 pontos por real em reservas de hotéis e ingressos da Universal Orlando",
+          "publicado": "2026-12-08T18:00:10.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "esfera|x|acumulo|2026-12-11",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1104,17 +1137,23 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
       "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-07T18:00:14.000Z",
       "ate": "2026-12-10T18:00:14.000Z",
       "dinheiro": null,
       "milhas": 3273,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
+      "origem": "Macapá",
+      "destino": "Belém",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
+      "ehLista": false,
+      "iataOrigem": "MCP",
+      "iataDestino": "BEL",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
     },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
