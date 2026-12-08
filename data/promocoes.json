@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T22:04:29.928Z",
+  "atualizadoEm": "2026-12-08T22:14:32.005Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
@@ -306,23 +306,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas",
-      "titulo": "Alerta de passagens PPV! Confira trechos nacionais a partir de 2.800 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-confira-trechos-nacionais-2800-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-05T22:05:02.000Z",
-      "ate": "2026-12-08T22:05:02.000Z",
-      "dinheiro": null,
-      "milhas": 2800,
-      "programa": null,
-      "origem": null,
-      "destino": "Confira Trechos",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
