@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T14:34:30.128Z",
+  "atualizadoEm": "2026-12-08T14:44:31.031Z",
   "totalAtivas": 28,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
@@ -249,7 +249,7 @@
     }
   ],
   "erros": [
-    "This operation was aborted"
+    "HTTP 504"
   ],
   "historico": {
     "C6 Bank -> Azul Fidelidade": {
