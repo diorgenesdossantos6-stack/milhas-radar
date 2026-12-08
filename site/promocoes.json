@@ -1,48 +1,6 @@
 {
-  "atualizadoEm": "2026-12-07T23:54:30.358Z",
+  "atualizadoEm": "2026-12-08T00:04:38.908Z",
   "campanhasAtivas": [
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-07",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "C6 Bank"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-07T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 100,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
-      "publicado": "2026-12-05T14:00:01.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acaba-hoje-transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
-          "titulo": "Acaba hoje! Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
-          "publicado": "2026-12-07T11:02:18.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
       "tipo": "transferencia_bonificada",
@@ -207,30 +165,6 @@
       ]
     },
     {
-      "id": "marriott bonvoy|45|compra_pontos|2026-12-07",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Marriott Bonvoy",
-      "origens": [],
-      "percentual": 45,
-      "ate": "2026-12-07T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 57,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Marriott Bonvoy oferece até 45% de bônus na compra de pontos",
-      "publicado": "2026-12-03T11:30:50.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/marriott-bonvoy-oferece-experiencias-exclusivas-para-o-carnaval-do-rio-com-resgate-de-pontos/",
-          "titulo": "Marriott Bonvoy® oferece experiências exclusivas para o Carnaval do Rio com resgate de pontos",
-          "publicado": "2026-12-07T19:08:35.000Z"
-        }
-      ]
-    },
-    {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-09",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -362,48 +296,6 @@
         "cadencia": 90,
         "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-07",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "C6 Bank"
-      ],
-      "percentual": 70,
-      "ate": "2026-12-07T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 52,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul e C6 Bank oferecem até 70% de bônus nas transferências",
-      "publicado": "2026-12-04T16:15:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/azul-e-c6-bank-oferecem-ate-70-de-bonus-nas-transferencias-2/",
-          "titulo": "Azul e C6 Bank oferecem até 70% de bônus nas transferências",
-          "publicado": "2026-12-04T16:15:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 100%",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
       }
     },
     {
