@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-08T16:04:30.358Z",
-  "totalAtivas": 30,
-  "totalCampanhasAtivas": 24,
+  "atualizadoEm": "2026-12-08T16:14:30.878Z",
+  "totalAtivas": 31,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
     {
@@ -322,12 +322,12 @@
     },
     "Premmia -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-11-23",
         "2026-12-08"
       ],
-      "ultimaEm": "2026-12-08T15:15:06.000Z",
+      "ultimaEm": "2026-12-08T16:00:54.000Z",
       "mediaPercentual": 120,
       "previsao": {
         "pronta": false,
@@ -1349,6 +1349,48 @@
   },
   "campanhasAtivas": [
     {
+      "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Premmia"
+      ],
+      "percentual": 120,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
+      "publicado": "2026-12-08T16:00:54.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/",
+          "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
+          "publicado": "2026-12-08T16:00:54.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "120% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-11",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2237,6 +2279,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia",
+      "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
+      "link": "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-08T16:00:54.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Premmia"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Premmia -> Azul Fidelidade",
+      "percentual": 120,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A oferta voltou! O Azul Fidelidade, em parceria com o Premmia, programa de fidelidade da Petrobras, está oferecendo novamente até 120% de bônus nas transferências de pontos. Além da bonificação, a campanha conta com descontos em passagens aéreas, resgates de Vale-Premmia e outros benefícios. A promoção é válida até o dia 15 de dezembro. Confira…",
+      "coletadoEm": "2026-12-08T16:14:30.878Z",
+      "nota": 95
+    },
     {
       "id": "passageirodeprimeira.com/turbina-saldo-esfera-oferece-ate-24-pontos-real-gasto-concha-y-toro-insider-mais",
       "titulo": "Turbina saldo! Esfera oferece até 24 pontos por real gasto na Concha Y Toro, Insider e mais",
