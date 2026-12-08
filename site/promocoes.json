@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T17:14:32.562Z",
+  "atualizadoEm": "2026-12-08T17:24:31.867Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -934,6 +934,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas",
+      "titulo": "5 sugestões de voos internacionais a partir de 29 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-08T17:17:04.000Z",
+      "ate": "2026-12-11T17:17:04.000Z",
+      "dinheiro": null,
+      "milhas": 29000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": true
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-43-mil-milhas-latam-pass",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-43-mil-milhas-latam-pass/",
@@ -1088,17 +1104,23 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
       "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-07T18:00:14.000Z",
       "ate": "2026-12-10T18:00:14.000Z",
       "dinheiro": null,
       "milhas": 3273,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
+      "origem": "Macapá",
+      "destino": "Belém",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
+      "ehLista": false,
+      "iataOrigem": "MCP",
+      "iataDestino": "BEL",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
     },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
