@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-08T16:54:32.844Z",
+  "atualizadoEm": "2026-12-08T17:04:33.697Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas",
+      "titulo": "De malas prontas? LATAM tem passagens nacionais a partir de 4.152 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-08T16:55:14.000Z",
+      "ate": "2026-12-11T16:55:14.000Z",
+      "dinheiro": null,
+      "milhas": 4152,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26",
       "titulo": "Voando pro Pará! Voos de São Paulo para Belém a partir de 8 mil milhas o trecho",
@@ -2279,6 +2295,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas",
+      "titulo": "De malas prontas? LATAM tem passagens nacionais a partir de 4.152 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-08T16:55:14.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 4152,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-11T16:55:14.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta de disponibilidade ✈️ Nesta terça-feira (8), a LATAM está oferecendo passagens aéreas nacionais a partir de 4.152 milhas + taxas por trecho. Confira! O post De malas prontas? LATAM tem passagens nacionais a partir de 4.152 milhas + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-08T17:04:33.697Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh",
       "titulo": "Assine o Clube Smiles e ganhe milhas suficientes para voar a Floripa, BC ou BH",
