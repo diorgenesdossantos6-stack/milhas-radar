@@ -1,6 +1,60 @@
 {
-  "atualizadoEm": "2026-12-08T19:54:30.808Z",
+  "atualizadoEm": "2026-12-08T20:04:30.014Z",
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-08T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 100,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos",
+      "publicado": "2026-12-07T13:59:07.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-itau/",
+          "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Itaú",
+          "publicado": "2026-12-08T20:00:22.000Z"
+        },
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Itaú",
+          "publicado": "2026-12-07T15:26:09.000Z"
+        },
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-itau-100-bonus-dez26.html",
+          "titulo": "Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos",
+          "publicado": "2026-12-07T13:59:07.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
       "tipo": "transferencia_bonificada",
@@ -79,54 +133,6 @@
       "motivo": "120% é o topo do que essa rota costuma dar",
       "baseVeredito": "teto",
       "teto": 120,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Itau"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-08T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 95,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos",
-      "publicado": "2026-12-07T13:59:07.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-itau-3/",
-          "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos do Itaú",
-          "publicado": "2026-12-07T15:26:09.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-itau-100-bonus-dez26.html",
-          "titulo": "Azul e Itaú: ganhe oferece até 100% de bônus na transferência de pontos",
-          "publicado": "2026-12-07T13:59:07.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -1152,23 +1158,17 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
       "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-07T18:00:14.000Z",
       "ate": "2026-12-10T18:00:14.000Z",
       "dinheiro": null,
       "milhas": 3273,
       "programa": "Latam Pass",
-      "origem": "Macapá",
-      "destino": "Belém",
+      "origem": null,
+      "destino": null,
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "MCP",
-      "iataDestino": "BEL",
-      "data": "2027-02-15",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
+      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
@@ -1634,6 +1634,29 @@
     }
   ],
   "historico": {
+    "Itau -> Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 9,
+      "inicios": [
+        "2026-11-23",
+        "2026-11-26",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-06",
+        "2026-12-07"
+      ],
+      "ultimaEm": "2026-12-07T14:40:00.000Z",
+      "mediaPercentual": 75,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 6,
+        "medianaDias": 3,
+        "maiorDias": 5,
+        "ultima": "2026-12-07",
+        "de": "2026-12-10",
+        "ate": "2026-12-12"
+      }
+    },
     "C6 Bank -> Azul Fidelidade": {
       "maxPercentual": 100,
       "campanhas": 2,
@@ -1712,29 +1735,6 @@
         "campanhas": 2,
         "faltam": 3,
         "ultima": "2026-12-08"
-      }
-    },
-    "Itau -> Azul Fidelidade": {
-      "maxPercentual": 100,
-      "campanhas": 9,
-      "inicios": [
-        "2026-11-23",
-        "2026-11-26",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-06",
-        "2026-12-07"
-      ],
-      "ultimaEm": "2026-12-07T14:40:00.000Z",
-      "mediaPercentual": 75,
-      "previsao": {
-        "pronta": true,
-        "campanhas": 6,
-        "medianaDias": 3,
-        "maiorDias": 5,
-        "ultima": "2026-12-07",
-        "de": "2026-12-10",
-        "ate": "2026-12-12"
       }
     },
     "Inter -> Azul Fidelidade": {
