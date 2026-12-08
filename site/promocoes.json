@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T18:54:30.048Z",
+  "atualizadoEm": "2026-12-08T19:04:30.253Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -611,7 +611,7 @@
         "Esfera"
       ],
       "percentual": null,
-      "ate": "2026-12-11T15:45:03.000Z",
+      "ate": "2026-12-11T19:00:14.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -620,9 +620,15 @@
         "loja": "Concha"
       },
       "clube": null,
-      "titulo": "Turbina saldo! Esfera oferece até 24 pontos por real gasto na Concha Y Toro, Insider e mais",
+      "titulo": "Operação Turbina Saldo! Esfera oferece até 14 pontos por real em lojas parceiras",
       "publicado": "2026-12-08T15:45:03.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/turbine-seu-saldo-esfera-com-ate-14-pontos-por-real-em-lojas-parceiras/",
+          "titulo": "Operação Turbina Saldo! Esfera oferece até 14 pontos por real em lojas parceiras",
+          "publicado": "2026-12-08T19:00:14.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/turbina-saldo-esfera-oferece-ate-24-pontos-real-gasto-concha-y-toro-insider-mais/",
