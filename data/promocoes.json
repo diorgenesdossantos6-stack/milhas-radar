@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-08T18:24:33.098Z",
-  "totalAtivas": 33,
+  "atualizadoEm": "2026-12-08T18:34:40.406Z",
+  "totalAtivas": 34,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
@@ -2041,15 +2041,24 @@
         "Banco do Brasil"
       ],
       "percentual": null,
-      "ate": "2026-12-11T12:50:58.000Z",
+      "ate": "2026-12-11T18:30:37.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
-      "acumulo": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
       "clube": null,
       "titulo": "Banco do Brasil Altus estreia como primeiro Visa Infinite II do mercado brasileiro",
       "publicado": "2026-12-08T12:50:58.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/banco-do-brasil-lanca-bb-visa-infinite-private-com-ate-11-pontos-por-dolar-e-iof-zero/",
+          "titulo": "Banco do Brasil lança BB Visa Infinite Private com até 11 pontos por dólar e IOF zero",
+          "publicado": "2026-12-08T18:30:37.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/banco-do-brasil-altus-estreia-como-primeiro-visa-infinite-ii-do-mercado-brasileiro/",
@@ -2366,6 +2375,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/banco-do-brasil-lanca-bb-visa-infinite-private-com-ate-11-pontos-por-dolar-e-iof-zero",
+      "titulo": "Banco do Brasil lança BB Visa Infinite Private com até 11 pontos por dólar e IOF zero",
+      "link": "https://pontospravoar.com/banco-do-brasil-lanca-bb-visa-infinite-private-com-ate-11-pontos-por-dolar-e-iof-zero/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-08T18:30:37.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Banco do Brasil"
+      ],
+      "destino": [],
+      "par": "Banco do Brasil",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-11T18:30:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O BB Visa Infinite Private chega com uma pontuação promocional superior à anunciada inicialmente e benefícios que incluem transporte executivo, acesso a salas VIP, experiências gastronômicas e serviços de concierge. BB Visa Infinite Private O Banco do Brasil e a Visa começaram a comercializar, em 7 de dezembro, o BB Visa Infinite Private, cartão voltado…",
+      "coletadoEm": "2026-12-08T18:34:40.406Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/azul-fidelidade-e-universal-orlando-resort-oferecem-ate-10-pontos-por-real-gasto",
       "titulo": "Azul Fidelidade oferece até 10 pontos por real em reservas de hotéis e ingressos da Universal Orlando",
