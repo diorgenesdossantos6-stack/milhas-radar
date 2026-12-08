@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T14:04:31.050Z",
+  "atualizadoEm": "2026-12-08T14:14:33.639Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
@@ -820,6 +820,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26",
+      "titulo": "Voando pro Pará! Voos de São Paulo para Belém a partir de 8 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-08T14:11:59.000Z",
+      "ate": "2026-12-11T14:11:59.000Z",
+      "dinheiro": null,
+      "milhas": 8000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Belém",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sa0-cpt-smiles-dez26",
       "titulo": "Cidade do Cabo! Voos diretos com bagagem a partir de 77 mil milhas Smiles o trecho",

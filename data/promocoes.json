@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-08T14:04:31.050Z",
+  "atualizadoEm": "2026-12-08T14:14:33.639Z",
   "totalAtivas": 28,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26",
+      "titulo": "Voando pro Pará! Voos de São Paulo para Belém a partir de 8 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-08T14:11:59.000Z",
+      "ate": "2026-12-11T14:11:59.000Z",
+      "dinheiro": null,
+      "milhas": 8000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Belém",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sa0-cpt-smiles-dez26",
       "titulo": "Cidade do Cabo! Voos diretos com bagagem a partir de 77 mil milhas Smiles o trecho",
@@ -232,9 +248,7 @@
       "trechoDe": "endereco"
     }
   ],
-  "erros": [
-    "This operation was aborted"
-  ],
+  "erros": [],
   "historico": {
     "C6 Bank -> Azul Fidelidade": {
       "maxPercentual": 100,
@@ -2145,6 +2159,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26",
+      "titulo": "Voando pro Pará! Voos de São Paulo para Belém a partir de 8 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-08T14:11:59.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 8000,
+        "programa": "Latam Pass",
+        "origem": "São Paulo",
+        "destino": "Belém",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-11T14:11:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com voos de São Paulo para Belém a partir de 8 mil milhas o trecho, mais taxas aeroportuárias, em voo direto. A tarifa está disponível para viajar nos meses de fevereiro, março, abril, maio, junho e outubro de 2027. Resgate agora no site da Latam. O post Voando pro Pará! Voos de São Paulo para Belém a partir de 8 mil milhas o trecho apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-08T14:14:33.639Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/banco-do-brasil-altus-estreia-como-primeiro-visa-infinite-ii-do-mercado-brasileiro",
       "titulo": "Banco do Brasil Altus estreia como primeiro Visa Infinite II do mercado brasileiro",
