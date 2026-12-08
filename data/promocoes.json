@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-08T21:04:33.423Z",
+  "atualizadoEm": "2026-12-08T21:14:48.979Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Voos para Maceió a partir de 8.400 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-08T21:00:45.000Z",
+      "ate": "2026-12-11T21:00:45.000Z",
+      "dinheiro": null,
+      "milhas": 8400,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Maceio",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas",
       "titulo": "5 sugestões de voos internacionais a partir de 29 mil milhas Smiles + taxas",
@@ -2387,6 +2404,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Voos para Maceió a partir de 8.400 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-08T21:00:45.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 8400,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Maceió",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-11T21:00:45.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Maceió é o destaque do Alerta de Passagens PPV de hoje! Nossa equipe selecionou diversas oportunidades de emissões pelo Azul Fidelidade envolvendo a capital alagoana, com passagens a partir de apenas 8.400 pontos + taxas. Confira os trechos e as datas disponíveis e aproveite para planejar sua próxima viagem! Passagens para Maceió com pontos Azul…",
+      "coletadoEm": "2026-12-08T21:14:48.979Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-itau",
       "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Itaú",

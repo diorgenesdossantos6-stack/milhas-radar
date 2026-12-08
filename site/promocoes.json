@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T21:04:33.423Z",
+  "atualizadoEm": "2026-12-08T21:14:48.979Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
@@ -987,6 +987,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Voos para Maceió a partir de 8.400 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-08T21:00:45.000Z",
+      "ate": "2026-12-11T21:00:45.000Z",
+      "dinheiro": null,
+      "milhas": 8400,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Maceio",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas",
       "titulo": "5 sugestões de voos internacionais a partir de 29 mil milhas Smiles + taxas",
