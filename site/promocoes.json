@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T12:44:34.727Z",
+  "atualizadoEm": "2026-12-08T12:54:34.623Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
@@ -486,6 +486,32 @@
       }
     },
     {
+      "id": "banco do brasil|x|acumulo|2026-12-11",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Banco do Brasil",
+      "origens": [
+        "Banco do Brasil"
+      ],
+      "percentual": null,
+      "ate": "2026-12-11T12:50:58.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Banco do Brasil Altus estreia como primeiro Visa Infinite II do mercado brasileiro",
+      "publicado": "2026-12-08T12:50:58.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/banco-do-brasil-altus-estreia-como-primeiro-visa-infinite-ii-do-mercado-brasileiro/",
+          "titulo": "Banco do Brasil Altus estreia como primeiro Visa Infinite II do mercado brasileiro",
+          "publicado": "2026-12-08T12:50:58.000Z"
+        }
+      ]
+    },
+    {
       "id": "livelo|x|compra_pontos|2026-12-10",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -895,17 +921,23 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
       "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-07T18:00:14.000Z",
       "ate": "2026-12-10T18:00:14.000Z",
       "dinheiro": null,
       "milhas": 3273,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
+      "origem": "Macapá",
+      "destino": "Belém",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
+      "ehLista": false,
+      "iataOrigem": "MCP",
+      "iataDestino": "BEL",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
     },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
