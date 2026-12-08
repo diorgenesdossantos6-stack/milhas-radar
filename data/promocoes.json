@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T13:24:30.491Z",
+  "atualizadoEm": "2026-12-08T13:34:35.886Z",
   "totalAtivas": 28,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
@@ -238,7 +238,9 @@
       "trechoDe": "endereco"
     }
   ],
-  "erros": [],
+  "erros": [
+    "HTTP 504"
+  ],
   "historico": {
     "C6 Bank -> Azul Fidelidade": {
       "maxPercentual": 100,
