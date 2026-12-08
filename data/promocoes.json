@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-08T16:14:30.878Z",
-  "totalAtivas": 31,
+  "atualizadoEm": "2026-12-08T16:24:32.521Z",
+  "totalAtivas": 32,
   "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
@@ -2179,9 +2179,9 @@
       "fontes": [
         {
           "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000/",
-          "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
-          "publicado": "2026-12-02T14:40:44.000Z"
+          "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh/",
+          "titulo": "Assine o Clube Smiles e ganhe milhas suficientes para voar a Floripa, BC ou BH",
+          "publicado": "2026-12-08T16:15:14.000Z"
         }
       ],
       "referencia": {
@@ -2279,6 +2279,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh",
+      "titulo": "Assine o Clube Smiles e ganhe milhas suficientes para voar a Floripa, BC ou BH",
+      "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-08T16:15:14.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Smiles está oferecendo até 10 mil milhas bônus para quem realizar a contratação do Clube no Plano 1.000. Com a oferta, que é válida até 21h do dia 31 de dezembro, é possível ganha milhas extras suficientes para emitir voos de São Paulo para Florianópolis, Balneário Camboriú ou Belo Horizonte. O post Assine o Clube Smiles e ganhe milhas suficientes para voar a Floripa, BC ou BH apareceu primeiro ",
+      "coletadoEm": "2026-12-08T16:24:32.521Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia",
       "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
