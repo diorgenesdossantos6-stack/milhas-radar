@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-08T11:54:32.680Z",
+  "atualizadoEm": "2026-12-08T12:04:31.671Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-08",
@@ -1026,22 +1026,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles",
-      "titulo": "5 voos nacionais a partir de 6.600 milhas Smiles",
-      "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-6-600-milhas-smiles/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-05T12:00:00.000Z",
-      "ate": "2026-12-08T12:00:00.000Z",
-      "dinheiro": null,
-      "milhas": 6600,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": true
     }
   ],
   "regua": {
