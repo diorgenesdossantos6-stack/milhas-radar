@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-09T22:24:29.993Z",
-  "totalAtivas": 42,
+  "atualizadoEm": "2026-12-09T22:34:31.063Z",
+  "totalAtivas": 43,
   "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
@@ -1814,6 +1814,12 @@
       "publicado": "2026-12-09T22:00:58.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-fidelidade-inter-loop-dez26.html",
+          "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos Inter Loop",
+          "publicado": "2026-12-09T22:30:19.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
           "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
@@ -2637,6 +2643,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-fidelidade-inter-loop-dez26.html",
+      "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos Inter Loop",
+      "link": "https://www.melhorescartoes.com.br/azul-fidelidade-inter-loop-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-09T22:30:19.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Inter"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Inter -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Últimas horas para aproveitar a promoção do Azul Fidelidade, que está oferecendo até 100% de bônus nas transferências de pontos do Inter Loop para o programa. Quem fizer a primeira transferência entre os programas durante a promoção ainda recebe mais 1.000 pontos extras. A oferta é válida até às 23h59 de hoje, 9 de dezembro.… O post Últimas horas! Azul Fidelidade oferece até 100% de bônus na trans",
+      "coletadoEm": "2026-12-09T22:34:31.063Z",
+      "nota": 75
+    },
     {
       "id": "pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop",
       "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
