@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T18:04:40.032Z",
+  "atualizadoEm": "2026-12-09T18:14:31.748Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -1463,22 +1463,6 @@
       "destino": null,
       "idaEVolta": false,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas",
-      "titulo": "Alerta PPV! Resgate passagens internacionais a partir de 7.120 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-internacionais-7120-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-06T18:06:07.000Z",
-      "ate": "2026-12-09T18:06:07.000Z",
-      "dinheiro": null,
-      "milhas": 7120,
-      "programa": null,
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],
