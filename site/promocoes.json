@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T21:24:33.766Z",
+  "atualizadoEm": "2026-12-09T21:34:30.622Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -231,18 +231,25 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
-        "Esfera"
+        "Esfera",
+        "Caixa"
       ],
       "percentual": 80,
       "ate": "2026-12-10T23:59:00.000Z",
       "confiancaPrazo": "alta",
       "nota": 83,
-      "custoMilheiro": null,
+      "custoMilheiro": 15.55,
       "acumulo": null,
       "clube": null,
       "titulo": "Smiles oferece até 80% de bônus nas transferências",
       "publicado": "2026-12-09T13:14:33.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
+          "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
+          "publicado": "2026-12-09T21:32:11.000Z"
+        },
         {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-12/",
@@ -269,10 +276,10 @@
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
       "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "80% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
+      "rotulo": "No limite",
+      "motivo": "margem pequena sobre o preço de referência",
+      "baseVeredito": "cotacao",
+      "teto": null,
       "esperar": {
         "cadencia": 90,
         "desde": 0,
@@ -1534,15 +1541,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-27T03:08:04.000Z",
-      "valor": 21.6,
-      "tipo": "clube",
-      "destino": null,
-      "titulo": "Pink Friday Livelo! Assine o Clube e acumule 105.000 pontos em um ano com nosso cupom exclusivo - milheiro a partir de R$ 21,60",
-      "link": "https://www.melhoresdestinos.com.br/milhas/black-friday-clube-livelo-especial-105k-nov26",
-      "fonte": "Melhores Destinos"
-    },
-    {
       "em": "2026-11-27T03:23:13.000Z",
       "valor": 29.13,
       "tipo": "compra_pontos",
@@ -1802,6 +1800,15 @@
       "titulo": "Gere o milheiro Smiles a partir de R$ 16,34 transferindo pontos Livelo + dinheiro",
       "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
       "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-09T21:32:11.000Z",
+      "valor": 15.55,
+      "tipo": "transferencia_bonificada",
+      "destino": "Smiles",
+      "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
+      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
+      "fonte": "Melhores Destinos"
     }
   ],
   "historico": {

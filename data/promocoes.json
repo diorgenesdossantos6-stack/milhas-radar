@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-09T21:24:33.766Z",
-  "totalAtivas": 40,
+  "atualizadoEm": "2026-12-09T21:34:30.622Z",
+  "totalAtivas": 41,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
@@ -1419,6 +1419,17 @@
       "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro"
+    },
+    {
+      "em": "2026-12-09T21:32:11.000Z",
+      "valor": 15.55,
+      "tipo": "transferencia_bonificada",
+      "programa": "Esfera",
+      "destino": "Smiles",
+      "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
+      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
+      "fonte": "Melhores Destinos",
+      "id": "melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26"
     }
   ],
   "regua": {
@@ -1728,18 +1739,25 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
-        "Esfera"
+        "Esfera",
+        "Caixa"
       ],
       "percentual": 80,
       "ate": "2026-12-10T23:59:00.000Z",
       "confiancaPrazo": "alta",
       "nota": 83,
-      "custoMilheiro": null,
+      "custoMilheiro": 15.55,
       "acumulo": null,
       "clube": null,
       "titulo": "Smiles oferece até 80% de bônus nas transferências",
       "publicado": "2026-12-09T13:14:33.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
+          "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
+          "publicado": "2026-12-09T21:32:11.000Z"
+        },
         {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-12/",
@@ -1766,10 +1784,10 @@
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
       "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "80% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
+      "rotulo": "No limite",
+      "motivo": "margem pequena sobre o preço de referência",
+      "baseVeredito": "cotacao",
+      "teto": null,
       "esperar": {
         "cadencia": 90,
         "desde": 0,
@@ -2576,6 +2594,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
+      "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
+      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-09T21:32:11.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera",
+        "Caixa"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": 15.55,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Smiles está com uma promoção válida até amanhã, 10 de dezembro, que oferece até 80% de bônus na transferência de pontos do cartão de crédito, exceto Esfera (confira aqui). E uma forma de gerar pontos baratos é utilizando a estratégia de pontos mais dinheiro do programa UAU Caixa. O post Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus apareceu primeiro em Me",
+      "coletadoEm": "2026-12-09T21:34:30.622Z",
+      "nota": 83
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/promo-latam-9dez26",
       "titulo": "Só hoje! Latam Pass tem voos com até 30% OFF - trechos a partir de 3.332 milhas",
