@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T16:14:31.215Z",
+  "atualizadoEm": "2026-12-09T16:24:32.213Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -437,18 +437,29 @@
       "tipoNome": "Acúmulo em loja parceira",
       "destino": "Itau",
       "origens": [
-        "Itau"
+        "Itau",
+        "Santander",
+        "Banco do Brasil"
       ],
       "percentual": null,
-      "ate": "2026-12-12T15:30:08.000Z",
+      "ate": "2026-12-12T16:20:38.000Z",
       "confiancaPrazo": "baixa",
       "nota": 10,
       "custoMilheiro": null,
-      "acumulo": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Brasil"
+      },
       "clube": null,
       "titulo": "Itaú muda critérios para pontuação e acesso às salas VIP do The World Legend",
       "publicado": "2026-12-09T15:30:08.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/visa-infinite-private-qual-cartao-acumula-mais-pontos-no-brasil-e-no-exterior/",
+          "titulo": "Visa Infinite Private: qual cartão acumula mais pontos no Brasil e no exterior?",
+          "publicado": "2026-12-09T16:20:38.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/itau-muda-criterios-para-pontuacao-e-acesso-as-salas-vip-do-the-world-legend/",
