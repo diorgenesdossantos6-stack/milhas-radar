@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T03:14:35.519Z",
+  "atualizadoEm": "2026-12-09T03:24:32.039Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -1027,17 +1027,23 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
       "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-07T18:00:14.000Z",
       "ate": "2026-12-10T18:00:14.000Z",
       "dinheiro": null,
       "milhas": 3273,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
+      "origem": "Macapá",
+      "destino": "Belém",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
+      "ehLista": false,
+      "iataOrigem": "MCP",
+      "iataDestino": "BEL",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
     },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
