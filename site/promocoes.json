@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T21:04:37.811Z",
+  "atualizadoEm": "2026-12-09T21:14:32.957Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -1080,6 +1080,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-latam-9dez26",
+      "titulo": "Só hoje! Latam Pass tem voos com até 30% OFF - trechos a partir de 3.332 milhas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-9dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-09T21:05:35.000Z",
+      "ate": "2026-12-09T23:59:00.000Z",
+      "dinheiro": null,
+      "milhas": 3332,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas",
       "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",

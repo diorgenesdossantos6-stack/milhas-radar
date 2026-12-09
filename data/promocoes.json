@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-09T21:04:37.811Z",
+  "atualizadoEm": "2026-12-09T21:14:32.957Z",
   "totalAtivas": 40,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-latam-9dez26",
+      "titulo": "Só hoje! Latam Pass tem voos com até 30% OFF - trechos a partir de 3.332 milhas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-9dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-09T21:05:35.000Z",
+      "ate": "2026-12-09T23:59:00.000Z",
+      "dinheiro": null,
+      "milhas": 3332,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas",
       "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
@@ -2560,6 +2576,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-latam-9dez26",
+      "titulo": "Só hoje! Latam Pass tem voos com até 30% OFF - trechos a partir de 3.332 milhas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-9dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-09T21:05:35.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3332,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-09T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Latam está com uma promoção que oferece voos com até 30% de desconto. Encontramos trechos a partir de 3.332 milhas mais taxas aeroportuárias. O menor valor é para viajar entre Fortaleza e Juazeiro do Norte, mas tem muitos outros trechos em promoção, vale a pena pesquisar! O post Só hoje! Latam Pass tem voos com até 30% OFF - trechos a partir de 3.332 milhas apareceu primeiro em Melhores Cartões ",
+      "coletadoEm": "2026-12-09T21:14:32.957Z",
+      "nota": 5
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas",
       "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
