@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T13:34:32.424Z",
+  "atualizadoEm": "2026-12-09T13:44:32.862Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -177,6 +177,48 @@
       }
     },
     {
+      "id": "smiles|80|transferencia_bonificada|2026-12-12",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-12T13:41:33.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+      "publicado": "2026-12-09T13:41:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-80-bonus-cartoes-dez26.html",
+          "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+          "publicado": "2026-12-09T13:41:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
       "id": "smiles|80|transferencia_bonificada|2026-12-10",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -191,9 +233,15 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
+      "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros + 77,5% OFF na compra de milhas",
       "publicado": "2026-12-09T13:14:33.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-na-transferencia-de-pontos-de-parceiros-775-off-na-compra-de-milhas/",
+          "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros + 77,5% OFF na compra de milhas",
+          "publicado": "2026-12-09T13:34:50.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
@@ -1893,7 +1941,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 6,
+      "campanhas": 7,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -1901,7 +1949,7 @@
         "2026-11-27",
         "2026-12-09"
       ],
-      "ultimaEm": "2026-12-09T13:14:33.000Z",
+      "ultimaEm": "2026-12-09T13:41:33.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
