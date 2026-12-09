@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T18:54:31.328Z",
+  "atualizadoEm": "2026-12-09T19:04:32.798Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -919,54 +919,6 @@
       "teto": null
     },
     {
-      "id": "smiles|x|clube|2026-12-09",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-09T19:00:28.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 13.07,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 13.07,
-        "origem": "publicado na matéria",
-        "veredito": "vale",
-        "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-        "base": "clube",
-        "regua": {
-          "valor": 17.54,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Smiles"
-        },
-        "programa": "Smiles"
-      },
-      "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
-      "publicado": "2026-12-06T19:00:28.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
-          "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
-          "publicado": "2026-12-06T19:00:28.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-      "baseVeredito": "clube",
-      "teto": null
-    },
-    {
       "id": "smiles|x|clube|2026-12-14",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1128,6 +1080,28 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas",
+      "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas/",
+      "fonte": "companhia",
+      "publicado": "2026-12-09T19:00:24.000Z",
+      "ate": "2026-12-12T19:00:24.000Z",
+      "dinheiro": null,
+      "milhas": 3332,
+      "programa": "Latam Pass",
+      "origem": "Fortaleza",
+      "destino": "Juazeiro do Norte",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "FOR",
+      "iataDestino": "JDO",
+      "data": "2027-02-16",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
       "titulo": "Pé na areia na Bahia! Voos + diárias no Patachocas Resort, em Morro de São Paulo, a partir de R$ 1.620 por pessoa",
