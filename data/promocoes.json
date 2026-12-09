@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-09T17:04:40.417Z",
-  "totalAtivas": 39,
+  "atualizadoEm": "2026-12-09T17:14:32.327Z",
+  "totalAtivas": 40,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
@@ -2109,14 +2109,14 @@
         "loja": null
       },
       "clube": null,
-      "titulo": "Azul Fidelidade e Magalu oferecem até 14 pontos por real gasto em compras online",
+      "titulo": "Ganhe até 12 pontos Azul Fidelidade por real gasto na Renner",
       "publicado": "2026-12-09T13:00:33.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-e-magalu-oferecem-ate-14-pontos-por-real-gasto-em-compras-online/",
-          "titulo": "Azul Fidelidade e Magalu oferecem até 14 pontos por real gasto em compras online",
-          "publicado": "2026-12-09T13:00:33.000Z"
+          "link": "https://pontospravoar.com/ganhe-ate-12-pontos-azul-fidelidade-por-real-gasto-na-renner/",
+          "titulo": "Ganhe até 12 pontos Azul Fidelidade por real gasto na Renner",
+          "publicado": "2026-12-09T17:00:02.000Z"
         }
       ],
       "referencia": {
@@ -2570,6 +2570,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ganhe-ate-12-pontos-azul-fidelidade-por-real-gasto-na-renner",
+      "titulo": "Ganhe até 12 pontos Azul Fidelidade por real gasto na Renner",
+      "link": "https://pontospravoar.com/ganhe-ate-12-pontos-azul-fidelidade-por-real-gasto-na-renner/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-09T17:00:02.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Renner"
+      },
+      "clube": null,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Que tal aproveitar as compras de Natal para turbinar seu saldo de pontos? Até o dia 13 de dezembro, o Azul Fidelidade, em parceria com a Renner, está oferecendo até 12 pontos por real gasto. Uma oportunidade para renovar o guarda-roupa, garantir os presentes de fim de ano e ainda acumular pontos para suas próximas…",
+      "coletadoEm": "2026-12-09T17:14:32.327Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/visa-infinite-private-qual-cartao-acumula-mais-pontos-no-brasil-e-no-exterior",
       "titulo": "Visa Infinite Private: qual cartão acumula mais pontos no Brasil e no exterior?",
