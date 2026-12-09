@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T13:04:33.417Z",
+  "atualizadoEm": "2026-12-09T13:14:36.817Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -174,6 +174,48 @@
         "cadencia": 60,
         "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
+      "id": "smiles|80|transferencia_bonificada|2026-12-10",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-10T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
+      "publicado": "2026-12-09T13:14:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
+          "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
+          "publicado": "2026-12-09T13:14:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
       }
     },
     {
@@ -424,6 +466,39 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "azul fidelidade|x|acumulo|2026-12-13",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 14,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade e Magalu oferecem até 14 pontos por real gasto em compras online",
+      "publicado": "2026-12-09T13:00:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-magalu-oferecem-ate-14-pontos-por-real-gasto-em-compras-online/",
+          "titulo": "Azul Fidelidade e Magalu oferecem até 14 pontos por real gasto em compras online",
+          "publicado": "2026-12-09T13:00:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1060,23 +1135,17 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
       "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-07T18:00:14.000Z",
       "ate": "2026-12-10T18:00:14.000Z",
       "dinheiro": null,
       "milhas": 3273,
       "programa": "Latam Pass",
-      "origem": "Macapá",
-      "destino": "Belém",
+      "origem": null,
+      "destino": null,
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "MCP",
-      "iataDestino": "BEL",
-      "data": "2027-02-15",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
+      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
@@ -1720,23 +1789,24 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 5,
+      "campanhas": 6,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
         "2026-11-23",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-09"
       ],
-      "ultimaEm": "2026-11-27T13:02:40.000Z",
+      "ultimaEm": "2026-12-09T13:14:33.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 4,
+        "campanhas": 5,
         "medianaDias": 4,
-        "maiorDias": 4,
-        "ultima": "2026-11-27",
-        "de": "2026-12-01",
-        "ate": "2026-12-01"
+        "maiorDias": 12,
+        "ultima": "2026-12-09",
+        "de": "2026-12-13",
+        "ate": "2026-12-21"
       }
     },
     "Livelo -> Smiles": {
