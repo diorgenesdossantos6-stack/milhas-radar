@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T20:24:32.737Z",
+  "atualizadoEm": "2026-12-09T20:34:33.155Z",
   "totalAtivas": 40,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
@@ -364,7 +364,9 @@
       "ehLista": false
     }
   ],
-  "erros": [],
+  "erros": [
+    "HTTP 504"
+  ],
   "historico": {
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
