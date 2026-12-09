@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-09T17:54:31.683Z",
-  "totalAtivas": 40,
-  "totalCampanhasAtivas": 29,
+  "atualizadoEm": "2026-12-09T18:04:40.032Z",
+  "totalAtivas": 41,
+  "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
     {
@@ -358,7 +358,9 @@
       "ehLista": false
     }
   ],
-  "erros": [],
+  "erros": [
+    "fetch failed"
+  ],
   "historico": {
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
@@ -2043,6 +2045,38 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-11",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-11T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
+      "publicado": "2026-12-09T18:00:30.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
+          "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
+          "publicado": "2026-12-09T18:00:30.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-12",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2570,6 +2604,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial",
+      "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
+      "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-09T18:00:30.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-11T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Voltou a oferta de adesão ao Clube Livelo Essencial! Até o dia 11 de dezembro, novos assinantes podem acumular 24 mil pontos Livelo, tanto na modalidade mensal quanto na anual. Confira os valores de cada modalidade, o custo do milheiro e veja se vale a pena aproveitar a campanha! Clube Livelo Essencial Esta promoção de…",
+      "coletadoEm": "2026-12-09T18:04:40.032Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/ganhe-ate-12-pontos-azul-fidelidade-por-real-gasto-na-renner",
       "titulo": "Ganhe até 12 pontos Azul Fidelidade por real gasto na Renner",

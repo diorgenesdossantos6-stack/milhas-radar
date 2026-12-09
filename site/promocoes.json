@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T17:54:31.683Z",
+  "atualizadoEm": "2026-12-09T18:04:40.032Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -564,6 +564,38 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-11",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-11T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
+      "publicado": "2026-12-09T18:00:30.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
+          "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
+          "publicado": "2026-12-09T18:00:30.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
