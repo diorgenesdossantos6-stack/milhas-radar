@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-09T13:44:32.862Z",
-  "totalAtivas": 34,
-  "totalCampanhasAtivas": 27,
+  "atualizadoEm": "2026-12-09T13:54:30.368Z",
+  "totalAtivas": 35,
+  "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
     {
@@ -1422,6 +1422,17 @@
       "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464"
+    },
+    {
+      "em": "2026-12-09T13:49:32.000Z",
+      "valor": 22.45,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+      "link": "https://passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245"
     }
   ],
   "regua": {
@@ -2018,6 +2029,57 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-12",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-12T13:49:32.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 22.45,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 22.45,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 22,45 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+      "publicado": "2026-12-09T13:49:32.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
+          "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+          "publicado": "2026-12-09T13:49:32.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 22,45 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-13",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2494,6 +2556,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245",
+      "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+      "link": "https://passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-09T13:49:32.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 22.45,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-12T13:49:32.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "[Oferta] Muito bom! O Clube Livelo Essencial está oferecendo 12.000 pontos bônus em novas assinaturas, totalizando 24.000 pontos ao longo de 12 meses, com milheiro a partir de R$ 22,45. A promoção é válida até sexta-feira (11) e abrange planos mensais e anuais. O post Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45 apareceu primeiro em Passageiro de Primeir",
+      "coletadoEm": "2026-12-09T13:54:30.368Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/smiles-80-bonus-cartoes-dez26.html",
       "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
