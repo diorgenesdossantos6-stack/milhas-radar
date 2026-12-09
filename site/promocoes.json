@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T14:44:31.520Z",
+  "atualizadoEm": "2026-12-09T14:54:32.149Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -182,18 +182,25 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
+        "Livelo",
         "Esfera"
       ],
       "percentual": 80,
-      "ate": "2026-12-12T13:41:33.000Z",
+      "ate": "2026-12-12T14:50:32.000Z",
       "confiancaPrazo": "baixa",
       "nota": 83,
-      "custoMilheiro": null,
+      "custoMilheiro": 16.34,
       "acumulo": null,
       "clube": null,
       "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
       "publicado": "2026-12-09T13:41:33.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
+          "titulo": "Gere o milheiro Smiles a partir de R$ 16,34 transferindo pontos Livelo + dinheiro",
+          "publicado": "2026-12-09T14:50:32.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/smiles-80-bonus-cartoes-dez26.html",
@@ -208,10 +215,10 @@
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
       "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "80% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
+      "rotulo": "No limite",
+      "motivo": "margem pequena sobre o preço de referência",
+      "baseVeredito": "cotacao",
+      "teto": null,
       "esperar": {
         "cadencia": 90,
         "desde": 0,
@@ -228,14 +235,20 @@
       ],
       "percentual": 80,
       "ate": "2026-12-10T23:59:00.000Z",
-      "confiancaPrazo": "media",
+      "confiancaPrazo": "alta",
       "nota": 83,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros + 77,5% OFF na compra de milhas",
+      "titulo": "Smiles oferece até 80% de bônus nas transferências",
       "publicado": "2026-12-09T13:14:33.000Z",
       "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-12/",
+          "titulo": "Smiles oferece até 80% de bônus nas transferências",
+          "publicado": "2026-12-09T14:51:29.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-na-transferencia-de-pontos-de-parceiros-775-off-na-compra-de-milhas/",
@@ -1526,15 +1539,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-27T03:04:00.000Z",
-      "valor": 23.92,
-      "tipo": "clube",
-      "destino": null,
-      "titulo": "Receba até 392.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 23,92",
-      "link": "https://passageirodeprimeira.com/receba-ate-392-000-pontos-ao-assinar-o-clube-livelo-premium-milheiro-a-partir-de-r-2392/",
-      "fonte": "Passageiro de Primeira"
-    },
-    {
       "em": "2026-11-27T03:08:04.000Z",
       "valor": 21.6,
       "tipo": "clube",
@@ -1794,6 +1798,15 @@
       "titulo": "Receba 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
       "link": "https://passageirodeprimeira.com/receba-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
       "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-09T14:50:32.000Z",
+      "valor": 16.34,
+      "tipo": "transferencia_bonificada",
+      "destino": "Smiles",
+      "titulo": "Gere o milheiro Smiles a partir de R$ 16,34 transferindo pontos Livelo + dinheiro",
+      "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
@@ -1992,7 +2005,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 7,
+      "campanhas": 6,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -2000,7 +2013,7 @@
         "2026-11-27",
         "2026-12-09"
       ],
-      "ultimaEm": "2026-12-09T13:41:33.000Z",
+      "ultimaEm": "2026-12-09T13:14:33.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
@@ -2014,24 +2027,25 @@
     },
     "Livelo -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 5,
+      "campanhas": 6,
       "inicios": [
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-09"
       ],
-      "ultimaEm": "2026-11-26T10:54:46.000Z",
+      "ultimaEm": "2026-12-09T13:41:33.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 5,
+        "campanhas": 6,
         "medianaDias": 1,
-        "maiorDias": 6,
-        "ultima": "2026-11-26",
-        "de": "2026-11-27",
-        "ate": "2026-12-02"
+        "maiorDias": 13,
+        "ultima": "2026-12-09",
+        "de": "2026-12-10",
+        "ate": "2026-12-22"
       }
     },
     "Livelo": {
