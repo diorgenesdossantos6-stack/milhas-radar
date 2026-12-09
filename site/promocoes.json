@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T21:54:37.576Z",
+  "atualizadoEm": "2026-12-09T22:04:34.007Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -39,7 +39,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -81,7 +81,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -123,7 +123,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -172,7 +172,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -287,6 +287,48 @@
       }
     },
     {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-09",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Inter"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-09T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 75,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
+      "publicado": "2026-12-09T22:00:58.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
+          "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
+          "publicado": "2026-12-09T22:00:58.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "100% contra um teto de 120% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -346,7 +388,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1917,18 +1959,19 @@
     },
     "Inter -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-11-24",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-09"
       ],
-      "ultimaEm": "2026-12-07T13:25:29.000Z",
-      "mediaPercentual": 120,
+      "ultimaEm": "2026-12-09T22:00:58.000Z",
+      "mediaPercentual": 113,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-12-07"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-09"
       }
     },
     "Bradesco -> Livelo": {
