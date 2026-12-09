@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T02:54:32.306Z",
+  "atualizadoEm": "2026-12-09T03:04:36.226Z",
   "totalAtivas": 29,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
@@ -41,23 +41,18 @@
       "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-43-mil-milhas-latam-pass",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-43-mil-milhas-latam-pass/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-08T17:00:45.000Z",
       "ate": "2026-12-11T17:00:45.000Z",
       "dinheiro": null,
       "milhas": 43000,
       "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Miami",
-      "idaEVolta": true,
+      "origem": null,
+      "destino": "Estados Unidos",
+      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "GRU",
-      "iataDestino": "MIA",
-      "data": "2027-02-19",
-      "comMilhas": true,
-      "cabine": "Economy"
+      "trechoDe": "endereco"
     },
     {
       "id": "passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas",
@@ -308,9 +303,7 @@
       "ehLista": false
     }
   ],
-  "erros": [
-    "This operation was aborted"
-  ],
+  "erros": [],
   "historico": {
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
