@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-09T15:34:31.970Z",
-  "totalAtivas": 37,
-  "totalCampanhasAtivas": 28,
+  "atualizadoEm": "2026-12-09T15:44:37.886Z",
+  "totalAtivas": 38,
+  "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
     {
@@ -351,22 +351,6 @@
       "dinheiro": null,
       "milhas": 7120,
       "programa": null,
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
-      "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-06T15:37:29.000Z",
-      "ate": "2026-12-09T15:37:29.000Z",
-      "dinheiro": null,
-      "milhas": 92000,
-      "programa": "Smiles",
       "origem": null,
       "destino": null,
       "idaEVolta": false,
@@ -1923,6 +1907,32 @@
       }
     },
     {
+      "id": "itau|x|acumulo|2026-12-12",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Itau",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": null,
+      "ate": "2026-12-12T15:30:08.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Itaú muda critérios para pontuação e acesso às salas VIP do The World Legend",
+      "publicado": "2026-12-09T15:30:08.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/itau-muda-criterios-para-pontuacao-e-acesso-as-salas-vip-do-the-world-legend/",
+          "titulo": "Itaú muda critérios para pontuação e acesso às salas VIP do The World Legend",
+          "publicado": "2026-12-09T15:30:08.000Z"
+        }
+      ]
+    },
+    {
       "id": "tap miles&go|x|clube|2026-12-16",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2549,6 +2559,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/itau-muda-criterios-para-pontuacao-e-acesso-as-salas-vip-do-the-world-legend",
+      "titulo": "Itaú muda critérios para pontuação e acesso às salas VIP do The World Legend",
+      "link": "https://pontospravoar.com/itau-muda-criterios-para-pontuacao-e-acesso-as-salas-vip-do-the-world-legend/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-09T15:30:08.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [],
+      "par": "Itau",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-12T15:30:08.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Itaú vai alterar as condições de pontuação e acesso às salas VIP do Personnalité The World Legend a partir de janeiro de 2027. Os benefícios passarão a depender do volume de compras acumulado nas três últimas faturas fechadas. Para manter a pontuação de até 5 pontos por dólar e o acesso ilimitado à rede…",
+      "coletadoEm": "2026-12-09T15:44:37.886Z",
+      "nota": 10
+    },
     {
       "id": "cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-12",
       "titulo": "Smiles oferece até 80% de bônus nas transferências",

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T15:34:31.970Z",
+  "atualizadoEm": "2026-12-09T15:44:37.886Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -430,6 +430,32 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "itau|x|acumulo|2026-12-12",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Itau",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": null,
+      "ate": "2026-12-12T15:30:08.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Itaú muda critérios para pontuação e acesso às salas VIP do The World Legend",
+      "publicado": "2026-12-09T15:30:08.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/itau-muda-criterios-para-pontuacao-e-acesso-as-salas-vip-do-the-world-legend/",
+          "titulo": "Itaú muda critérios para pontuação e acesso às salas VIP do The World Legend",
+          "publicado": "2026-12-09T15:30:08.000Z"
+        }
+      ]
     },
     {
       "id": "tap miles&go|x|clube|2026-12-16",
@@ -1406,22 +1432,6 @@
       "dinheiro": null,
       "milhas": 7120,
       "programa": null,
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
-      "titulo": "Joanesburgo! Voos diretos com bagagem a partir de 92 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jnb-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-06T15:37:29.000Z",
-      "ate": "2026-12-09T15:37:29.000Z",
-      "dinheiro": null,
-      "milhas": 92000,
-      "programa": "Smiles",
       "origem": null,
       "destino": null,
       "idaEVolta": false,
