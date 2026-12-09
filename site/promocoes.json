@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T12:44:32.273Z",
+  "atualizadoEm": "2026-12-09T12:54:44.918Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -424,6 +424,39 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "azul fidelidade|x|acumulo|2026-12-12",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-12T12:46:38.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 14,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 14 pontos por real gasto no Magalu e Renner",
+      "publicado": "2026-12-09T12:46:38.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-14-pontos-por-real-gasto-magalu-renner/",
+          "titulo": "Azul Fidelidade oferece até 14 pontos por real gasto no Magalu e Renner",
+          "publicado": "2026-12-09T12:46:38.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
