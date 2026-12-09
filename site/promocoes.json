@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-09T15:14:31.687Z",
+  "atualizadoEm": "2026-12-09T15:24:33.470Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -1424,22 +1424,6 @@
       "programa": "Smiles",
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
-      "titulo": "Balneário Camboriú e Beto Carrero! Voos para Navegantes a partir de 6 mil milhas Smiles o trecho saindo de SP",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-nvt-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-06T15:20:00.000Z",
-      "ate": "2026-12-09T15:20:00.000Z",
-      "dinheiro": null,
-      "milhas": 6000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Navegantes",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
