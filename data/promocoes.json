@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-10T13:54:32.875Z",
-  "totalAtivas": 43,
-  "totalCampanhasAtivas": 30,
+  "atualizadoEm": "2026-12-10T14:14:33.853Z",
+  "totalAtivas": 45,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
     {
@@ -439,7 +439,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 7,
+      "campanhas": 8,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -449,8 +449,8 @@
         "2026-12-07",
         "2026-12-10"
       ],
-      "ultimaEm": "2026-12-10T13:00:11.000Z",
-      "mediaPercentual": 60,
+      "ultimaEm": "2026-12-10T13:54:58.000Z",
+      "mediaPercentual": 61,
       "previsao": {
         "pronta": true,
         "campanhas": 7,
@@ -1787,6 +1787,46 @@
       ]
     },
     {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-13",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 70,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 52,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e Banrisul oferecem até 70% de bônus nas transferências",
+      "publicado": "2026-12-10T13:54:58.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-banrisul-oferecem-ate-70-de-bonus-nas-transferencias/",
+          "titulo": "Azul e Banrisul oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-10T13:54:58.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "flying blue|45|compra_pontos|2026-12-21",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -2088,6 +2128,39 @@
         "min": 21,
         "max": 21,
         "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "azul fidelidade|x|acumulo|2026-12-14",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
+      "publicado": "2026-12-10T14:00:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online/",
+          "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
+          "publicado": "2026-12-10T14:00:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2612,6 +2685,59 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online",
+      "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
+      "link": "https://pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-10T14:00:33.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Se você está de olho em roupas, tênis ou acessórios esportivos para presentear neste Natal, vale conferir a nova oferta do Azul Fidelidade em parceria com a Netshoes. Até o dia 14 de dezembro, é possível acumular até 16 pontos por real gasto em produtos vendidos e entregues pela própria loja. Confira os detalhes da…",
+      "coletadoEm": "2026-12-10T14:14:33.853Z",
+      "nota": 0
+    },
+    {
+      "id": "cartoesdecredito.me/noticia/azul-e-banrisul-oferecem-ate-70-de-bonus-nas-transferencias",
+      "titulo": "Azul e Banrisul oferecem até 70% de bônus nas transferências",
+      "link": "https://www.cartoesdecredito.me/noticia/azul-e-banrisul-oferecem-ate-70-de-bonus-nas-transferencias/",
+      "fonte": "cartoesdecredito",
+      "fonteNome": "Cartões de Crédito",
+      "publicado": "2026-12-10T13:54:58.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 70,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A promoção é válida até o dia 13 de dezembro de 2026 The post Azul e Banrisul oferecem até 70% de bônus nas transferências appeared first on Cartões, Milhas e Viagens .",
+      "coletadoEm": "2026-12-10T14:14:33.853Z",
+      "nota": 52
+    },
     {
       "id": "cartoesdecredito.me/noticia/latam-pass-e-porto-bank-oferecem-25-de-bonus-nas-transferencias-3",
       "titulo": "LATAM Pass e Porto Bank oferecem 25% de bônus nas transferências",
