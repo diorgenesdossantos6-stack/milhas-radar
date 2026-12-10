@@ -1,25 +1,9 @@
 {
-  "atualizadoEm": "2026-12-09T23:54:30.371Z",
-  "totalAtivas": 43,
-  "totalCampanhasAtivas": 30,
+  "atualizadoEm": "2026-12-10T00:04:33.587Z",
+  "totalAtivas": 40,
+  "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
-    {
-      "id": "melhoresdestinos.com.br/milhas/promo-latam-9dez26",
-      "titulo": "Só hoje! Latam Pass tem voos com até 30% OFF - trechos a partir de 3.332 milhas",
-      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-9dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-09T21:05:35.000Z",
-      "ate": "2026-12-09T23:59:00.000Z",
-      "dinheiro": null,
-      "milhas": 3332,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
     {
       "id": "pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas",
       "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
@@ -1796,54 +1780,6 @@
       }
     },
     {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-09",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Inter"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-09T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 75,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
-      "publicado": "2026-12-09T22:00:58.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-fidelidade-inter-loop-dez26.html",
-          "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos Inter Loop",
-          "publicado": "2026-12-09T22:30:19.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ultimo-dia-azul-fidelidade-oferece-ate-100-de-bonus-nas-transferencias-do-inter-loop/",
-          "titulo": "Último dia! Azul Fidelidade oferece até 100% de bônus nas transferências do Inter Loop",
-          "publicado": "2026-12-09T22:00:58.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "100% contra um teto de 120% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 120,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
       "id": "aeroplan|100|compra_pontos|2026-12-10",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -1866,46 +1802,6 @@
           "publicado": "2026-11-22T19:22:41.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-09",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 70,
-      "ate": "2026-12-09T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 52,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul e Inter oferecem até 70% de bônus nas transferências",
-      "publicado": "2026-12-07T14:50:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/azul-e-inter-oferecem-ate-70-de-bonus-nas-transferencias-3/",
-          "titulo": "Azul e Inter oferecem até 70% de bônus nas transferências",
-          "publicado": "2026-12-07T14:50:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 100%",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
