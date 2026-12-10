@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T15:34:34.191Z",
+  "atualizadoEm": "2026-12-10T15:44:31.500Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -174,6 +174,48 @@
       }
     },
     {
+      "id": "smiles|80|transferencia_bonificada|2026-12-13",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-13T15:42:42.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 83,
+      "custoMilheiro": 15.46,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Milheiro Smiles a partir de R$ 15,46 enviando pontos Livelo mais dinheiro com bônus",
+      "publicado": "2026-12-10T15:42:42.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/smiles-livelo-pontos-dinheiro-dez26",
+          "titulo": "Milheiro Smiles a partir de R$ 15,46 enviando pontos Livelo mais dinheiro com bônus",
+          "publicado": "2026-12-10T15:42:42.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Vale a pena",
+      "motivo": "milheiro R$ 15,46 contra R$ 17,54 de referência",
+      "baseVeredito": "cotacao",
+      "teto": null,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
       "id": "smiles|80|transferencia_bonificada|2026-12-12",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -218,7 +260,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -279,7 +321,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -387,6 +429,12 @@
       "titulo": "LATAM Pass e Porto Bank oferecem 25% de bônus nas transferências",
       "publicado": "2026-12-10T13:51:58.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/so-hoje-latam-pass-oferece-25-de-bonus-nas-transferencias-do-porto-bank/",
+          "titulo": "Só hoje! LATAM Pass oferece 25% de bônus nas transferências do Porto Bank",
+          "publicado": "2026-12-10T15:30:32.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/",
@@ -1609,15 +1657,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-27T03:23:13.000Z",
-      "valor": 29.13,
-      "tipo": "compra_pontos",
-      "destino": null,
-      "titulo": "Só até as 4h! Compre pontos Livelo com até 57% de desconto e mais 3% OFF no Pix – milheiro a partir de R$ 29,13",
-      "link": "https://www.melhorescartoes.com.br/compra-pontos-livelo-57-3-off-pix-nov26.html",
-      "fonte": "Melhores Cartões"
-    },
-    {
       "em": "2026-11-27T03:40:55.000Z",
       "valor": 29.13,
       "tipo": "compra_pontos",
@@ -1877,6 +1916,15 @@
       "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
       "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
       "fonte": "Melhores Destinos"
+    },
+    {
+      "em": "2026-12-10T15:42:42.000Z",
+      "valor": 15.46,
+      "tipo": "transferencia_bonificada",
+      "destino": "Smiles",
+      "titulo": "Milheiro Smiles a partir de R$ 15,46 enviando pontos Livelo mais dinheiro com bônus",
+      "link": "https://www.melhoresdestinos.com.br/milhas/smiles-livelo-pontos-dinheiro-dez26",
+      "fonte": "Melhores Destinos"
     }
   ],
   "historico": {
@@ -2099,25 +2147,26 @@
     },
     "Livelo -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 6,
+      "campanhas": 7,
       "inicios": [
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-25",
         "2026-11-26",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "ultimaEm": "2026-12-09T13:41:33.000Z",
+      "ultimaEm": "2026-12-10T15:42:42.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 6,
+        "campanhas": 7,
         "medianaDias": 1,
         "maiorDias": 13,
-        "ultima": "2026-12-09",
-        "de": "2026-12-10",
-        "ate": "2026-12-22"
+        "ultima": "2026-12-10",
+        "de": "2026-12-11",
+        "ate": "2026-12-23"
       }
     },
     "Livelo": {
