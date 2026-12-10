@@ -1,6 +1,46 @@
 {
-  "atualizadoEm": "2026-12-10T12:54:32.339Z",
+  "atualizadoEm": "2026-12-10T13:04:36.998Z",
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-13T13:00:11.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus",
+      "publicado": "2026-12-10T13:00:11.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/transfira-pontos-do-banrisul-para-o-azul-fidelidade-com-ate-100-de-bonus/",
+          "titulo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus",
+          "publicado": "2026-12-10T13:00:11.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
       "tipo": "transferencia_bonificada",
@@ -39,7 +79,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -81,7 +121,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -123,7 +163,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -165,7 +205,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1432,22 +1472,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/flying-blue-oferece-resgate-passagens-4000-milhas",
-      "titulo": "Flying Blue oferece resgate de passagens a partir de 4.000 milhas",
-      "link": "https://pontospravoar.com/flying-blue-oferece-resgate-passagens-4000-milhas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-07T13:01:07.000Z",
-      "ate": "2026-12-10T13:01:07.000Z",
-      "dinheiro": null,
-      "milhas": 4000,
-      "programa": "Flying Blue",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -1886,6 +1910,30 @@
         "ultima": "2026-11-27"
       }
     },
+    "Azul Fidelidade": {
+      "maxPercentual": 100,
+      "campanhas": 7,
+      "inicios": [
+        "2026-11-19",
+        "2026-11-24",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-07",
+        "2026-12-10"
+      ],
+      "ultimaEm": "2026-12-10T13:00:11.000Z",
+      "mediaPercentual": 60,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 7,
+        "medianaDias": 3,
+        "maiorDias": 6,
+        "ultima": "2026-12-10",
+        "de": "2026-12-13",
+        "ate": "2026-12-16"
+      }
+    },
     "Premmia -> Azul Fidelidade": {
       "maxPercentual": 120,
       "campanhas": 3,
@@ -1953,29 +2001,6 @@
         "ultima": "2026-12-07",
         "de": "2026-12-14",
         "ate": "2026-12-14"
-      }
-    },
-    "Azul Fidelidade": {
-      "maxPercentual": 90,
-      "campanhas": 6,
-      "inicios": [
-        "2026-11-19",
-        "2026-11-24",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-07"
-      ],
-      "ultimaEm": "2026-12-07T14:50:00.000Z",
-      "mediaPercentual": 53,
-      "previsao": {
-        "pronta": true,
-        "campanhas": 6,
-        "medianaDias": 3,
-        "maiorDias": 6,
-        "ultima": "2026-12-07",
-        "de": "2026-12-10",
-        "ate": "2026-12-13"
       }
     },
     "Esfera -> ConnectMiles": {
