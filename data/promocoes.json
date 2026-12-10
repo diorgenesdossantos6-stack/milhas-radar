@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-10T13:14:30.811Z",
-  "totalAtivas": 42,
+  "atualizadoEm": "2026-12-10T13:24:36.398Z",
+  "totalAtivas": 43,
   "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
@@ -1486,15 +1486,21 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": 100,
-      "ate": "2026-12-13T13:00:11.000Z",
+      "ate": "2026-12-13T13:16:04.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus",
+      "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
       "publicado": "2026-12-10T13:00:11.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade/",
+          "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
+          "publicado": "2026-12-10T13:16:04.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/transfira-pontos-do-banrisul-para-o-azul-fidelidade-com-ate-100-de-bonus/",
@@ -2607,6 +2613,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade",
+      "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
+      "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-10T13:16:04.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T13:16:04.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 100% de bônus nas transferências de pontos do Banrisul. Além disso, o programa está ofertando 3.000 pontos para quem realizar a transferência pela primeira vez. A oferta é válida até domingo (13). Aproveite! O post Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-10T13:24:36.398Z",
+      "nota": 95
+    },
     {
       "id": "pontospravoar.com/transfira-pontos-do-banrisul-para-o-azul-fidelidade-com-ate-100-de-bonus",
       "titulo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus",

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T13:14:30.811Z",
+  "atualizadoEm": "2026-12-10T13:24:36.398Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -8,15 +8,21 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": 100,
-      "ate": "2026-12-13T13:00:11.000Z",
+      "ate": "2026-12-13T13:16:04.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Transfira pontos do Banrisul para o Azul Fidelidade com até 100% de bônus",
+      "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
       "publicado": "2026-12-10T13:00:11.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-banrisul-para-azul-fidelidade/",
+          "titulo": "Ganhe até 100% de bônus na transferência do Banrisul para o Azul Fidelidade",
+          "publicado": "2026-12-10T13:16:04.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/transfira-pontos-do-banrisul-para-o-azul-fidelidade-com-ate-100-de-bonus/",
