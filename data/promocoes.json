@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-10T11:04:30.406Z",
-  "totalAtivas": 40,
+  "atualizadoEm": "2026-12-10T11:14:32.562Z",
+  "totalAtivas": 41,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
@@ -2354,11 +2354,20 @@
       "confiancaPrazo": "alta",
       "nota": 0,
       "custoMilheiro": 30.18,
-      "acumulo": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
       "clube": null,
       "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 30,18",
       "publicado": "2026-12-07T19:50:05.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-na-livelo-acumule-ate-15-pontos-por-real-em-60-lojas-parceiras/",
+          "titulo": "Natal é na Livelo! Acumule até 15 pontos por real em 60 lojas parceiras",
+          "publicado": "2026-12-10T11:00:02.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/multiplique-pontos-em-ate-15x-turbo-livelo-milheiro-a-partir-r-3018/",
@@ -2539,6 +2548,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/natal-na-livelo-acumule-ate-15-pontos-por-real-em-60-lojas-parceiras",
+      "titulo": "Natal é na Livelo! Acumule até 15 pontos por real em 60 lojas parceiras",
+      "link": "https://pontospravoar.com/natal-na-livelo-acumule-ate-15-pontos-por-real-em-60-lojas-parceiras/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-10T11:00:02.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-13T11:00:02.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Já começou a preparar as compras de Natal? Hoje é dia de 10 pontos por real gasto na Livelo! O programa está com uma nova rodada de ofertas em lojas parceiras, permitindo que os clientes acumulem pontos extras nas compras de fim de ano. Confira os estabelecimentos participantes, veja as condições de cada oferta e…",
+      "coletadoEm": "2026-12-10T11:14:32.562Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/azul-fidelidade-inter-loop-dez26.html",
       "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos Inter Loop",
