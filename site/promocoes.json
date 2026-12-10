@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T21:04:29.499Z",
+  "atualizadoEm": "2026-12-10T21:24:33.192Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1327,6 +1327,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
+      "titulo": "Beto Carrero e BC! Voos diretos para Navegantes a partir de R$ 320 ida e volta, com datas no verão!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T19:36:44.000Z",
+      "ate": "2026-12-13T19:36:44.000Z",
+      "dinheiro": 320,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Navegantes",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
       "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
@@ -1343,6 +1359,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
+      "titulo": "Poucas datas! Uruguai: voos diretos para Punta del Este desde R$ 1.142 ida e volta saindo de São Paulo e Porto Alegre",
+      "link": "https://www.melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T17:31:40.000Z",
+      "ate": "2026-12-13T17:31:40.000Z",
+      "dinheiro": 1142,
+      "milhas": null,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Punta",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
       "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
       "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
@@ -1355,6 +1387,22 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
+      "titulo": "Conheça Machu Picchu! Pacotes com voos e hotel em Cusco a partir de R$ 2.579 por pessoa + cupom de desconto",
+      "link": "https://www.melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T14:19:26.000Z",
+      "ate": "2026-12-13T14:19:26.000Z",
+      "dinheiro": 2579,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     },

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T21:04:29.499Z",
+  "atualizadoEm": "2026-12-10T21:24:33.192Z",
   "totalAtivas": 52,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
@@ -37,6 +37,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
+      "titulo": "Beto Carrero e BC! Voos diretos para Navegantes a partir de R$ 320 ida e volta, com datas no verão!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T19:36:44.000Z",
+      "ate": "2026-12-13T19:36:44.000Z",
+      "dinheiro": 320,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Navegantes",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
       "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
@@ -53,6 +69,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
+      "titulo": "Poucas datas! Uruguai: voos diretos para Punta del Este desde R$ 1.142 ida e volta saindo de São Paulo e Porto Alegre",
+      "link": "https://www.melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T17:31:40.000Z",
+      "ate": "2026-12-13T17:31:40.000Z",
+      "dinheiro": 1142,
+      "milhas": null,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Punta",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
       "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
       "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
@@ -65,6 +97,22 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
+      "titulo": "Conheça Machu Picchu! Pacotes com voos e hotel em Cusco a partir de R$ 2.579 por pessoa + cupom de desconto",
+      "link": "https://www.melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T14:19:26.000Z",
+      "ate": "2026-12-13T14:19:26.000Z",
+      "dinheiro": 2579,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     },
@@ -2852,6 +2900,41 @@
       "nota": 0
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
+      "titulo": "Beto Carrero e BC! Voos diretos para Navegantes a partir de R$ 320 ida e volta, com datas no verão!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-10T19:36:44.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass",
+        "Azul Fidelidade"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 320,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Navegantes",
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T19:36:44.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Bora curtir o litoral catarinense? Encontramos passagens aéreas para Navegantes a partir de R$ 320 ida e volta em voos diretos saindo de São Paulo, além de opções partindo de várias cidades brasileiras com a Latam, Azul e Gol. Há datas até outubro de 2027, com os melhores preços concentrados no primeiro semestre, inclusive nos…",
+      "coletadoEm": "2026-12-10T21:24:33.192Z",
+      "nota": 0
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
       "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
@@ -2936,6 +3019,40 @@
       "resumo": "O Azul Fidelidade está com uma nova oportunidade de acúmulo de pontos em parceria com a Alloyal. Até amanhã, 11 de dezembro, os clientes podem garantir até 100% de bônus nas transferências de pontos do parceiro. Confira os detalhes da campanha e saiba como aproveitar a bonificação para planejar suas próximas viagens! Azul Fidelidade e…",
       "coletadoEm": "2026-12-10T18:14:32.020Z",
       "nota": 95
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
+      "titulo": "Poucas datas! Uruguai: voos diretos para Punta del Este desde R$ 1.142 ida e volta saindo de São Paulo e Porto Alegre",
+      "link": "https://www.melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-10T17:31:40.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 1142,
+        "milhas": null,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Punta",
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T17:31:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal curtir o verão em um dos destinos mais badalados do Uruguai? Encontramos passagens aéreas em voos diretos da Azul para Punta del Este a partir de R$ 1.142 ida e volta saindo de Porto Alegre, R$ 1.302 de São Paulo (Guarulhos) ou R$ 1.456 de Campinas. Há opções para viajar entre janeiro e…",
+      "coletadoEm": "2026-12-10T21:24:33.192Z",
+      "nota": 0
     },
     {
       "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
@@ -3132,6 +3249,38 @@
       "resumo": "Alerta de oportunidade! O LATAM Pass está oferecendo 25% de milhas bônus nas transferências do Porto Bank. A campanha é válida somente hoje (10). Confira! O post LATAM Pass oferece 25% de bônus na transferência de pontos do Porto Bank apareceu primeiro em Passageiro de Primeira .",
       "coletadoEm": "2026-12-10T14:54:32.831Z",
       "nota": 30
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
+      "titulo": "Conheça Machu Picchu! Pacotes com voos e hotel em Cusco a partir de R$ 2.579 por pessoa + cupom de desconto",
+      "link": "https://www.melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-10T14:19:26.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 2579,
+        "milhas": null,
+        "programa": null,
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T14:19:26.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Resumo da oferta: ✅ Preço: a partir de R$ 2.579 por pessoa + taxas 💰 Pagamento: em até 12 vezes sem juros ✈️ O que inclui: voos de ida e volta + hotel 🛏️ Duração: 5 a 8 dias 📅 Quando: de janeiro a junho, saindo de todo o Brasil 🏷 Cupom de desconto: use…",
+      "coletadoEm": "2026-12-10T21:24:33.192Z",
+      "nota": 10
     },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-netshoes-3",
