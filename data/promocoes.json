@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T17:54:31.703Z",
+  "atualizadoEm": "2026-12-10T18:04:33.487Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
@@ -323,28 +323,6 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass",
-      "titulo": "Alerta PPV: encontre passagens a partir de 3.273 milhas LATAM Pass",
-      "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-3273-milhas-latam-pass/",
-      "fonte": "companhia",
-      "publicado": "2026-12-07T18:00:14.000Z",
-      "ate": "2026-12-10T18:00:14.000Z",
-      "dinheiro": null,
-      "milhas": 3273,
-      "programa": "Latam Pass",
-      "origem": "Macapá",
-      "destino": "Belém",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "MCP",
-      "iataDestino": "BEL",
-      "data": "2027-02-15",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
     }
   ],
   "erros": [],
