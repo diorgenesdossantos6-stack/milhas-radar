@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T14:54:32.831Z",
+  "atualizadoEm": "2026-12-10T15:04:33.458Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -446,38 +446,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|20|pontos_dinheiro|2026-12-10",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 20,
-      "ate": "2026-12-10T14:56:05.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 12,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Livelo oferece até 20% OFF em voos para Navegantes",
-      "publicado": "2026-12-07T14:56:05.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/livelo-oferece-ate-20-off-em-voos-para-navegantes/",
-          "titulo": "Livelo oferece até 20% OFF em voos para Navegantes",
-          "publicado": "2026-12-07T14:56:05.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
