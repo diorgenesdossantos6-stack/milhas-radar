@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T20:54:33.937Z",
+  "atualizadoEm": "2026-12-10T21:04:29.499Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1294,6 +1294,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-voe-pelo-brasil-a-partir-de-apenas-2-800-pontos-azul-fidelidade",
+      "titulo": "Alerta PPV! Voe pelo Brasil a partir de apenas 2.800 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-ppv-voe-pelo-brasil-a-partir-de-apenas-2-800-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-10T21:00:30.000Z",
+      "ate": "2026-12-13T21:00:30.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26",
       "titulo": "Bom demais! Voos da Latam para Navegantes a partir de 3.952 milhas o trecho - datas nas férias de janeiro!",
