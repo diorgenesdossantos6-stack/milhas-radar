@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T20:04:32.175Z",
+  "atualizadoEm": "2026-12-10T20:14:34.783Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1294,6 +1294,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26",
+      "titulo": "Bom demais! Voos da Latam para Navegantes a partir de 3.952 milhas o trecho - datas nas férias de janeiro!",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T20:06:25.000Z",
+      "ate": "2026-12-13T20:06:25.000Z",
+      "dinheiro": null,
+      "milhas": 3952,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Navegantes",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
       "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",

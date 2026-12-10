@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-10T20:04:32.175Z",
+  "atualizadoEm": "2026-12-10T20:14:34.783Z",
   "totalAtivas": 52,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26",
+      "titulo": "Bom demais! Voos da Latam para Navegantes a partir de 3.952 milhas o trecho - datas nas férias de janeiro!",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T20:06:25.000Z",
+      "ate": "2026-12-13T20:06:25.000Z",
+      "dinheiro": null,
+      "milhas": 3952,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Navegantes",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
       "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
@@ -2751,6 +2767,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26",
+      "titulo": "Bom demais! Voos da Latam para Navegantes a partir de 3.952 milhas o trecho - datas nas férias de janeiro!",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-10T20:06:25.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3952,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Navegantes",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T20:06:25.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Ótimo preço para visitar as praias badaladas de Balneário Camboriú e ainda se divertir muito no Beto Carrero! Encontramos passagens aéreas para Navegantes, em Santa Catarina, a partir de 3.952 milhas Latam Pass o trecho + taxas aeroportuárias. São voos com saídas de São Paulo, para viajar entre janeiro e junho de 2027 - inclusive… O post Bom demais! Voos da Latam para Navegantes a partir de 3.952 ",
+      "coletadoEm": "2026-12-10T20:14:34.783Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
       "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
