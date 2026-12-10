@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T13:44:32.047Z",
+  "atualizadoEm": "2026-12-10T13:54:32.875Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -330,6 +330,46 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
+    },
+    {
+      "id": "latam pass|25|transferencia_bonificada|2026-12-10",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 25,
+      "ate": "2026-12-10T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 30,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "LATAM Pass e Porto Bank oferecem 25% de bônus nas transferências",
+      "publicado": "2026-12-10T13:51:58.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/latam-pass-e-porto-bank-oferecem-25-de-bonus-nas-transferencias-3/",
+          "titulo": "LATAM Pass e Porto Bank oferecem 25% de bônus nas transferências",
+          "publicado": "2026-12-10T13:51:58.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 40%",
+      "baseVeredito": "teto",
+      "teto": 40,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
     },
     {
       "id": "latam pass|50|clube|2026-12-31",
@@ -2114,25 +2154,26 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 9,
+      "campanhas": 10,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
         "2026-11-25",
         "2026-11-26",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-10"
       ],
-      "ultimaEm": "2026-12-02T16:30:00.000Z",
-      "mediaPercentual": 30,
+      "ultimaEm": "2026-12-10T13:51:58.000Z",
+      "mediaPercentual": 29,
       "previsao": {
         "pronta": true,
-        "campanhas": 6,
-        "medianaDias": 2,
-        "maiorDias": 5,
-        "ultima": "2026-12-02",
-        "de": "2026-12-04",
-        "ate": "2026-12-07"
+        "campanhas": 7,
+        "medianaDias": 4,
+        "maiorDias": 8,
+        "ultima": "2026-12-10",
+        "de": "2026-12-14",
+        "ate": "2026-12-18"
       }
     },
     "Esfera": {
