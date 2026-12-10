@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T23:44:31.693Z",
+  "atualizadoEm": "2026-12-10T23:54:32.007Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1593,22 +1593,6 @@
       "programa": "Smiles",
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
-      "titulo": "Latam Pass tem voos de São Paulo para Miami a partir de 43 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-07T23:44:44.000Z",
-      "ate": "2026-12-10T23:44:44.000Z",
-      "dinheiro": null,
-      "milhas": 43000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Miami",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
