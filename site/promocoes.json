@@ -1,6 +1,46 @@
 {
-  "atualizadoEm": "2026-12-10T18:04:33.487Z",
+  "atualizadoEm": "2026-12-10T18:14:32.020Z",
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-11T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
+      "publicado": "2026-12-10T18:00:22.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos/",
+          "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
+          "publicado": "2026-12-10T18:00:22.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
       "tipo": "transferencia_bonificada",
@@ -59,12 +99,18 @@
       "ate": "2026-12-15T23:59:00.000Z",
       "confiancaPrazo": "alta",
       "nota": 95,
-      "custoMilheiro": null,
+      "custoMilheiro": 15.32,
       "acumulo": null,
       "clube": null,
-      "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
+      "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
       "publicado": "2026-12-08T16:00:54.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-premmia-dez26.html",
+          "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
+          "publicado": "2026-12-10T18:14:16.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/",
@@ -78,11 +124,11 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "120% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 120,
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -1551,22 +1597,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
-      "titulo": "Azul tem voos diretos entre Belo Horizonte e Fortaleza a partir de 17 mil pontos o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-07T18:10:32.000Z",
-      "ate": "2026-12-10T18:10:32.000Z",
-      "dinheiro": null,
-      "milhas": 17000,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -1646,15 +1676,6 @@
     }
   },
   "observacoes": [
-    {
-      "em": "2026-11-27T13:00:34.000Z",
-      "valor": 29.47,
-      "tipo": "compra_pontos",
-      "destino": null,
-      "titulo": "Livelo oferece até 56,6% de desconto na compra de pontos para assinantes do Clube - milheiro a partir de R$ 29,47",
-      "link": "https://passageirodeprimeira.com/livelo-oferece-ate-566-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2947/",
-      "fonte": "Passageiro de Primeira"
-    },
     {
       "em": "2026-11-27T14:30:08.000Z",
       "valor": 13.07,
@@ -1915,6 +1936,15 @@
       "titulo": "Baixou! Gere o milheiro Smiles a partir de R$ 15,47 transferindo pontos Livelo + dinheiro",
       "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro/",
       "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-10T18:14:16.000Z",
+      "valor": 15.32,
+      "tipo": "transferencia_bonificada",
+      "destino": "Azul Fidelidade",
+      "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
+      "link": "https://www.melhorescartoes.com.br/azul-premmia-dez26.html",
+      "fonte": "Melhores Cartões"
     }
   ],
   "historico": {
@@ -2007,7 +2037,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 8,
+      "campanhas": 9,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -2017,8 +2047,8 @@
         "2026-12-07",
         "2026-12-10"
       ],
-      "ultimaEm": "2026-12-10T13:54:58.000Z",
-      "mediaPercentual": 61,
+      "ultimaEm": "2026-12-10T18:00:22.000Z",
+      "mediaPercentual": 66,
       "previsao": {
         "pronta": true,
         "campanhas": 7,

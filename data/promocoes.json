@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-10T18:04:33.487Z",
-  "totalAtivas": 50,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-10T18:14:32.020Z",
+  "totalAtivas": 52,
+  "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
     {
@@ -307,22 +307,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
-      "titulo": "Azul tem voos diretos entre Belo Horizonte e Fortaleza a partir de 17 mil pontos o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-for-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-07T18:10:32.000Z",
-      "ate": "2026-12-10T18:10:32.000Z",
-      "dinheiro": null,
-      "milhas": 17000,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -416,7 +400,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 8,
+      "campanhas": 9,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -426,8 +410,8 @@
         "2026-12-07",
         "2026-12-10"
       ],
-      "ultimaEm": "2026-12-10T13:54:58.000Z",
-      "mediaPercentual": 61,
+      "ultimaEm": "2026-12-10T18:00:22.000Z",
+      "mediaPercentual": 66,
       "previsao": {
         "pronta": true,
         "campanhas": 7,
@@ -1401,6 +1385,17 @@
       "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro"
+    },
+    {
+      "em": "2026-12-10T18:14:16.000Z",
+      "valor": 15.32,
+      "tipo": "transferencia_bonificada",
+      "programa": "Premmia",
+      "destino": "Azul Fidelidade",
+      "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
+      "link": "https://www.melhorescartoes.com.br/azul-premmia-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/azul-premmia-dez26.html"
     }
   ],
   "regua": {
@@ -1481,6 +1476,46 @@
   },
   "campanhasAtivas": [
     {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-11T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
+      "publicado": "2026-12-10T18:00:22.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos/",
+          "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
+          "publicado": "2026-12-10T18:00:22.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1538,12 +1573,18 @@
       "ate": "2026-12-15T23:59:00.000Z",
       "confiancaPrazo": "alta",
       "nota": 95,
-      "custoMilheiro": null,
+      "custoMilheiro": 15.32,
       "acumulo": null,
       "clube": null,
-      "titulo": "Voltou! Azul Fidelidade oferece até 120% de bônus nas transferências do Premmia",
+      "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
       "publicado": "2026-12-08T16:00:54.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-premmia-dez26.html",
+          "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
+          "publicado": "2026-12-10T18:14:16.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/voltou-azul-fidelidade-oferece-ate-120-de-bonus-nas-transferencias-do-premmia/",
@@ -1557,11 +1598,11 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "120% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 120,
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -2726,6 +2767,58 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-premmia-dez26.html",
+      "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
+      "link": "https://www.melhorescartoes.com.br/azul-premmia-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-10T18:14:16.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Premmia"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Premmia -> Azul Fidelidade",
+      "percentual": 120,
+      "passagem": null,
+      "custoMilheiro": 15.32,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A promoção entre Azul Fidelidade e Premmia voltou! O programa está oferecendo até 120% de bônus na troca de pontos Premmia por pontos Azul Fidelidade. A promoção oferece três opções de resgate, com milheiro a partir de R$ 15,32 para assinantes do Clube Azul. A promoção é válida até 15 de dezembro. Além da transferência… O post Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - mi",
+      "coletadoEm": "2026-12-10T18:14:32.020Z",
+      "nota": 95
+    },
+    {
+      "id": "pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos",
+      "titulo": "Azul Fidelidade e Alloyal com até 100% de bônus na transferência de pontos",
+      "link": "https://pontospravoar.com/azul-fidelidade-e-alloyal-com-ate-100-de-bonus-na-transferencia-de-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-10T18:00:22.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-11T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O Azul Fidelidade está com uma nova oportunidade de acúmulo de pontos em parceria com a Alloyal. Até amanhã, 11 de dezembro, os clientes podem garantir até 100% de bônus nas transferências de pontos do parceiro. Confira os detalhes da campanha e saiba como aproveitar a bonificação para planejar suas próximas viagens! Azul Fidelidade e…",
+      "coletadoEm": "2026-12-10T18:14:32.020Z",
+      "nota": 95
+    },
     {
       "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
       "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
