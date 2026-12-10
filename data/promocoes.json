@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-10T14:44:31.236Z",
-  "totalAtivas": 46,
+  "atualizadoEm": "2026-12-10T14:54:32.831Z",
+  "totalAtivas": 47,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
@@ -1867,6 +1867,12 @@
       "publicado": "2026-12-10T13:51:58.000Z",
       "fontes": [
         {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/",
+          "titulo": "LATAM Pass oferece 25% de bônus na transferência de pontos do Porto Bank",
+          "publicado": "2026-12-10T14:45:43.000Z"
+        },
+        {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/latam-pass-e-porto-bank-oferecem-25-de-bonus-nas-transferencias-3/",
           "titulo": "LATAM Pass e Porto Bank oferecem 25% de bônus nas transferências",
@@ -2691,6 +2697,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank",
+      "titulo": "LATAM Pass oferece 25% de bônus na transferência de pontos do Porto Bank",
+      "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-10T14:45:43.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": 25,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-10T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Alerta de oportunidade! O LATAM Pass está oferecendo 25% de milhas bônus nas transferências do Porto Bank. A campanha é válida somente hoje (10). Confira! O post LATAM Pass oferece 25% de bônus na transferência de pontos do Porto Bank apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-10T14:54:32.831Z",
+      "nota": 30
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-netshoes-3",
       "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Netshoes",
