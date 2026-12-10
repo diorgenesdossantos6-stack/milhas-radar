@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T19:54:32.550Z",
+  "atualizadoEm": "2026-12-10T20:04:32.175Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1581,22 +1581,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas",
-      "titulo": "Alerta PPV! Passagens internacionais a partir de 35.500 milhas Smiles + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-35500-milhas-smiles-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-07T20:00:38.000Z",
-      "ate": "2026-12-10T20:00:38.000Z",
-      "dinheiro": null,
-      "milhas": 35500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
