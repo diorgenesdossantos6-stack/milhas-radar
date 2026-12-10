@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-10T11:54:33.826Z",
-  "totalAtivas": 41,
-  "totalCampanhasAtivas": 28,
+  "atualizadoEm": "2026-12-10T12:04:31.214Z",
+  "totalAtivas": 42,
+  "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
     {
@@ -2028,6 +2028,41 @@
       }
     },
     {
+      "id": "livelo|x|acumulo|2026-12-10",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-10T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Dia 10! Livelo oferece até 10 pontos por real em mais de 40 parceiros",
+      "publicado": "2026-12-10T11:58:34.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/dia-10-livelo-dez26.html",
+          "titulo": "Dia 10! Livelo oferece até 10 pontos por real em mais de 40 parceiros",
+          "publicado": "2026-12-10T11:58:34.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-11",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2548,6 +2583,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/dia-10-livelo-dez26.html",
+      "titulo": "Dia 10! Livelo oferece até 10 pontos por real em mais de 40 parceiros",
+      "link": "https://www.melhorescartoes.com.br/dia-10-livelo-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-10T11:58:34.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 10,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-10T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Dia 10 chegou e, com ele, as ofertas especiais de Natal para ganhar pontos Livelo! Somente HOJE (10/12), o programa está oferecendo até 10 pontos por real em mais de 40 parceiros. A maior pontuação é para assinantes do Clube Livelo, enquanto demais clientes recebem 8 pontos por real. Para aproveitar, acesse a página da… O post Dia 10! Livelo oferece até 10 pontos por real em mais de 40 parceiros a",
+      "coletadoEm": "2026-12-10T12:04:31.214Z",
+      "nota": 5
+    },
     {
       "id": "pontospravoar.com/natal-na-livelo-acumule-ate-15-pontos-por-real-em-60-lojas-parceiras",
       "titulo": "Natal é na Livelo! Acumule até 15 pontos por real em 60 lojas parceiras",
