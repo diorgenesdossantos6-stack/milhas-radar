@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-10T17:04:32.246Z",
-  "totalAtivas": 49,
+  "atualizadoEm": "2026-12-10T17:14:30.550Z",
+  "totalAtivas": 50,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
+      "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-10T17:10:28.000Z",
+      "ate": "2026-12-13T17:10:28.000Z",
+      "dinheiro": 100,
+      "milhas": 6500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas",
       "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
@@ -329,23 +345,6 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas",
-      "titulo": "Voe para a Cidade do Cabo a partir de 77 mil milhas Smiles + taxas - confira as datas!",
-      "link": "https://passageirodeprimeira.com/voe-para-a-cidade-do-cabo-a-partir-de-77-mil-milhas-smiles-taxas-confira-as-datas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-07T17:10:01.000Z",
-      "ate": "2026-12-10T17:10:01.000Z",
-      "dinheiro": null,
-      "milhas": 77000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Cidade do Cabo",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -2319,6 +2318,12 @@
       "publicado": "2026-12-09T13:00:33.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-netshoes-16-pontos-dez26.html",
+          "titulo": "Azul Fidelidade oferece até 16 pontos por real em compras na Netshoes",
+          "publicado": "2026-12-10T17:04:45.000Z"
+        },
+        {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-16-pontos-por-real-gasto-na-netshoes-3/",
           "titulo": "Azul Fidelidade oferece até 16 pontos por real gasto na Netshoes",
@@ -2743,6 +2748,71 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
+      "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-10T17:10:28.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo",
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Livelo -> Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 100,
+        "milhas": 6500,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": 15.47,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T17:10:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Em nossas buscas, encontramos voos da Smiles a partir de 5.800 milhas. Além disso, o programa está oferecendo até 80% de bônus nas transferências de pontos dos parceiros bancários, exceto Esfera. Assim, transferindo pontos Livelo + dinheiro, você pode gerar o milheiro Smiles a partir de R$ 15,47 e emitir as passagens a partir de R$ 100,55. Lembre-se que o melhor cenário é para assinantes do Clube ",
+      "coletadoEm": "2026-12-10T17:14:30.550Z",
+      "nota": 0
+    },
+    {
+      "id": "melhorescartoes.com.br/azul-netshoes-16-pontos-dez26.html",
+      "titulo": "Azul Fidelidade oferece até 16 pontos por real em compras na Netshoes",
+      "link": "https://www.melhorescartoes.com.br/azul-netshoes-16-pontos-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-10T17:04:45.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 16,
+        "loja": "Netshoes"
+      },
+      "clube": null,
+      "ate": "2026-12-13T17:04:45.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 16 pontos por real em compras na Netshoes. Os assinantes do Clube Azul recebem a maior pontuação, enquanto os demais clientes recebem 12 pontos por real. A oferta é válida até segunda-feira, 14 de dezembro. Aproveite a promoção fazendo suas compras pelo hotsite da parceria. A oferta é exclusiva… O post Azul Fidelidade oferece até 16 pontos por real em compras ",
+      "coletadoEm": "2026-12-10T17:14:30.550Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro",
       "titulo": "Baixou! Gere o milheiro Smiles a partir de R$ 15,47 transferindo pontos Livelo + dinheiro",
