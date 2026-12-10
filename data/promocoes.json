@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-10T18:14:32.020Z",
+  "atualizadoEm": "2026-12-10T18:24:30.625Z",
   "totalAtivas": 52,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
+      "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T18:18:21.000Z",
+      "ate": "2026-12-13T18:18:21.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Punta",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
       "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
@@ -2767,6 +2783,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
+      "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-10T18:18:21.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 7000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Punta",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T18:18:21.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Tá barato viajar para o Uruguai! Encontramos passagens aéreas para a Punta del Este a partir de 7.120 pontos Azul o trecho + taxas, saindo de Porto Alegre e São Paulo. Encontramos poucas datas disponíveis para viajar entre os meses de janeiro e abril de 2027. Para aproveitar, confira a lista com as melhores tarifas… O post Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul",
+      "coletadoEm": "2026-12-10T18:24:30.625Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/azul-premmia-dez26.html",
       "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-10T18:14:32.020Z",
+  "atualizadoEm": "2026-12-10T18:24:30.625Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1294,6 +1294,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
+      "titulo": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-10T18:18:21.000Z",
+      "ate": "2026-12-13T18:18:21.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Punta",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
       "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
