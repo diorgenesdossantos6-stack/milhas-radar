@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T00:04:32.239Z",
+  "atualizadoEm": "2026-12-11T00:14:32.601Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1353,22 +1353,6 @@
       "destino": "Brasil",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sa0-cpt-smiles-dez26",
-      "titulo": "Cidade do Cabo! Voos diretos com bagagem a partir de 77 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sa0-cpt-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-08T00:05:39.000Z",
-      "ate": "2026-12-11T00:05:39.000Z",
-      "dinheiro": null,
-      "milhas": 77000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],
