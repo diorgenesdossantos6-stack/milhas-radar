@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-11T17:44:34.167Z",
+  "atualizadoEm": "2026-12-11T17:54:31.093Z",
   "totalAtivas": 48,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas",
+      "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-11T17:50:49.000Z",
+      "ate": "2026-12-14T17:50:49.000Z",
+      "dinheiro": null,
+      "milhas": 4602,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Latam",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas",
       "titulo": "Alerta de Passagens PPV! Voos nacionais a partir de 3.273 milhas LATAM Pass",
@@ -2786,6 +2803,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas",
+      "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-11T17:50:49.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 4602,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T17:50:49.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta de disponibilidade ✈️ Nesta sexta-feira (11), a LATAM está oferecendo passagens aéreas nacionais a partir de 4.602 milhas + taxas por trecho. Confira! O post Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-11T17:54:31.093Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas",
       "titulo": "Alerta de Passagens PPV! Voos nacionais a partir de 3.273 milhas LATAM Pass",

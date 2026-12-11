@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T17:44:34.167Z",
+  "atualizadoEm": "2026-12-11T17:54:31.093Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1289,6 +1289,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas",
+      "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-11T17:50:49.000Z",
+      "ate": "2026-12-14T17:50:49.000Z",
+      "dinheiro": null,
+      "milhas": 4602,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Latam",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas",
       "titulo": "Alerta de Passagens PPV! Voos nacionais a partir de 3.273 milhas LATAM Pass",
