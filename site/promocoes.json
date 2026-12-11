@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T19:04:39.320Z",
+  "atualizadoEm": "2026-12-11T19:14:32.049Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1263,6 +1263,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
+      "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-11T19:10:55.000Z",
+      "ate": "2026-12-14T19:10:55.000Z",
+      "dinheiro": null,
+      "milhas": 63000,
+      "programa": "Smiles",
+      "origem": "Bom",
+      "destino": "Nova York",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
       "titulo": "12.12 da Smiles tem voos a partir de 5.800 milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
@@ -1277,6 +1294,23 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos",
+      "titulo": "Alerta PPV! Azul Fidelidade tem voos para Porto Alegre a partir de 3.670 pontos",
+      "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-11T19:00:40.000Z",
+      "ate": "2026-12-14T19:00:40.000Z",
+      "dinheiro": null,
+      "milhas": 3670,
+      "programa": "Azul Fidelidade",
+      "origem": "Azul Fidelidade Tem",
+      "destino": "Porto Alegre",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",

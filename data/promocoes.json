@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-11T19:04:39.320Z",
+  "atualizadoEm": "2026-12-11T19:14:32.049Z",
   "totalAtivas": 48,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
+      "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-11T19:10:55.000Z",
+      "ate": "2026-12-14T19:10:55.000Z",
+      "dinheiro": null,
+      "milhas": 63000,
+      "programa": "Smiles",
+      "origem": "Bom",
+      "destino": "Nova York",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
       "titulo": "12.12 da Smiles tem voos a partir de 5.800 milhas o trecho",
@@ -19,6 +36,23 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos",
+      "titulo": "Alerta PPV! Azul Fidelidade tem voos para Porto Alegre a partir de 3.670 pontos",
+      "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-11T19:00:40.000Z",
+      "ate": "2026-12-14T19:00:40.000Z",
+      "dinheiro": null,
+      "milhas": 3670,
+      "programa": "Azul Fidelidade",
+      "origem": "Azul Fidelidade Tem",
+      "destino": "Porto Alegre",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
@@ -2793,6 +2827,41 @@
   ],
   "promocoes": [
     {
+      "id": "passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
+      "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-11T19:10:55.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "AAdvantage"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 63000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Nova York",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T19:10:55.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Nova York (JFK). Os voos são operados pela American Airlines e a emissão pode ser feita a partir de 63.500 milhas Smiles + taxas por trecho. O post Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-11T19:14:32.049Z",
+      "nota": 0
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
       "titulo": "12.12 da Smiles tem voos a partir de 5.800 milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
@@ -2824,6 +2893,40 @@
       "confiancaPrazo": "baixa",
       "resumo": "A Smiles antecipou as ofertas da data dupla 12.12 e está com passagens aéreas a partir de apenas 5.800 milhas o trecho, mais taxas aeroportuárias. O menor valor é para viajar entre Vitória e o Rio de Janeiro, mas tem muitas outras rotas com preços promocionais, vale a pena pesquisar! Resgate agora clicando aqui. O post 12.12 da Smiles tem voos a partir de 5.800 milhas o trecho apareceu primeiro em",
       "coletadoEm": "2026-12-11T19:04:39.320Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos",
+      "titulo": "Alerta PPV! Azul Fidelidade tem voos para Porto Alegre a partir de 3.670 pontos",
+      "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-11T19:00:40.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3670,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Porto Alegre",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T19:00:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Porto Alegre é o destaque do Alerta de Passagens PPV de hoje! Nossa equipe reuniu diversas oportunidades de emissões pelo Azul Fidelidade envolvendo a capital gaúcha, com passagens a partir de apenas 3.670 pontos + taxas. Confira os trechos e as datas disponíveis e aproveite para planejar sua próxima viagem! Passagens para Porto Alegre com…",
+      "coletadoEm": "2026-12-11T19:14:32.049Z",
       "nota": 0
     },
     {
