@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T18:04:31.952Z",
-  "totalAtivas": 48,
-  "totalCampanhasAtivas": 33,
+  "atualizadoEm": "2026-12-11T18:14:31.809Z",
+  "totalAtivas": 49,
+  "totalCampanhasAtivas": 34,
   "combinacoes": [],
   "passagens": [
     {
@@ -2362,6 +2362,36 @@
       "teto": null
     },
     {
+      "id": "smiles|x|clube|2027-01-04",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2027-01-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ganhe até 350% de bônus na compra de milhas Smiles",
+      "publicado": "2026-12-11T18:00:04.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ganhe-ate-350-porcento-bonus-compra-milhas-smiles/",
+          "titulo": "Ganhe até 350% de bônus na compra de milhas Smiles",
+          "publicado": "2026-12-11T18:00:04.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-14",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2803,6 +2833,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ganhe-ate-350-porcento-bonus-compra-milhas-smiles",
+      "titulo": "Ganhe até 350% de bônus na compra de milhas Smiles",
+      "link": "https://pontospravoar.com/ganhe-ate-350-porcento-bonus-compra-milhas-smiles/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-11T18:00:04.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Smiles está oferecendo até 350% de bônus na compra de milhas, com percentuais de bonificação que variam de acordo com o plano do Clube Smiles. A campanha é válida até as 21h do dia 4 de janeiro. Confira as condições, o custo do milheiro e nossa análise para saber se vale a pena aproveitar!…",
+      "coletadoEm": "2026-12-11T18:14:31.809Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
       "titulo": "Gramado e Canela! Seleção de voos para Porto Alegre a partir de 3.500 milhas o trecho saindo de várias cidades",
