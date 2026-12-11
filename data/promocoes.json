@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-11T15:34:33.797Z",
-  "totalAtivas": 47,
+  "atualizadoEm": "2026-12-11T15:44:30.891Z",
+  "totalAtivas": 48,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
+      "titulo": "Portugal! Voos da Latam para Lisboa a partir de 59 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T15:42:30.000Z",
+      "ate": "2026-12-14T15:42:30.000Z",
+      "dinheiro": null,
+      "milhas": 59000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Lisboa",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
       "titulo": "Muitas datas! Azul tem voos diretos entre São Paulo e o Recife a partir de 14 mil pontos o trecho",
@@ -2113,15 +2129,21 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": 20,
-      "ate": "2026-12-14T12:51:38.000Z",
+      "ate": "2026-12-14T15:40:20.000Z",
       "confiancaPrazo": "baixa",
       "nota": 12,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",
+      "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
       "publicado": "2026-12-11T12:51:38.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
+          "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
+          "publicado": "2026-12-11T15:40:20.000Z"
+        },
         {
           "fonte": "Melhores Destinos",
           "link": "https://www.melhoresdestinos.com.br/milhas/azul-desconto-20-passagens-nacionais-dez26",
@@ -2777,6 +2799,65 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
+      "titulo": "Portugal! Voos da Latam para Lisboa a partir de 59 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T15:42:30.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 59000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Lisboa",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T15:42:30.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Partiu Portugal? Encontramos voos da Latam para Lisboa a partir de 59.733 milhas Latam Pass o trecho + taxas aeroportuárias, para viajar entre os meses de fevereiro e abril de 2027. O menor valor é com saída de Fortaleza, mas também há boas tarifas saindo de São Paulo, por 141.767 milhas ida e volta. Para… O post Portugal! Voos da Latam para Lisboa a partir de 59 mil milhas o trecho apareceu prime",
+      "coletadoEm": "2026-12-11T15:44:30.891Z",
+      "nota": 0
+    },
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais",
+      "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-11T15:40:20.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 20,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T15:40:20.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Azul está oferecendo até 20% de desconto na emissão de passagens nacionais com pontos para assinantes do Clube Azul. As oportunidades contemplam a classe tarifária ‘W’ e a campanha é válida até 23h59 de domingo (13). Confira! O post Azul Fidelidade oferece até 20% de desconto em passagens nacionais apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-11T15:44:30.891Z",
+      "nota": 12
+    },
     {
       "id": "passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad",
       "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",

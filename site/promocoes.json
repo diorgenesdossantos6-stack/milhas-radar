@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T15:34:33.797Z",
+  "atualizadoEm": "2026-12-11T15:44:30.891Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -582,15 +582,21 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": 20,
-      "ate": "2026-12-14T12:51:38.000Z",
+      "ate": "2026-12-14T15:40:20.000Z",
       "confiancaPrazo": "baixa",
       "nota": 12,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",
+      "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
       "publicado": "2026-12-11T12:51:38.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
+          "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
+          "publicado": "2026-12-11T15:40:20.000Z"
+        },
         {
           "fonte": "Melhores Destinos",
           "link": "https://www.melhoresdestinos.com.br/milhas/azul-desconto-20-passagens-nacionais-dez26",
@@ -1247,6 +1253,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
+      "titulo": "Portugal! Voos da Latam para Lisboa a partir de 59 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T15:42:30.000Z",
+      "ate": "2026-12-14T15:42:30.000Z",
+      "dinheiro": null,
+      "milhas": 59000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Lisboa",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
       "titulo": "Muitas datas! Azul tem voos diretos entre São Paulo e o Recife a partir de 14 mil pontos o trecho",
