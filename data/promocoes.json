@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T14:34:32.944Z",
-  "totalAtivas": 45,
-  "totalCampanhasAtivas": 31,
+  "atualizadoEm": "2026-12-11T14:44:32.078Z",
+  "totalAtivas": 46,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
     {
@@ -627,14 +627,14 @@
     },
     "Premmia -> Latam Pass": {
       "maxPercentual": 60,
-      "campanhas": 3,
+      "campanhas": 4,
       "inicios": [
         "2026-11-25",
         "2026-11-26",
         "2026-12-11"
       ],
-      "ultimaEm": "2026-12-11T14:15:07.000Z",
-      "mediaPercentual": 57,
+      "ultimaEm": "2026-12-11T14:40:43.000Z",
+      "mediaPercentual": 55,
       "previsao": {
         "pronta": false,
         "campanhas": 3,
@@ -1979,6 +1979,48 @@
       }
     },
     {
+      "id": "latam pass|50|transferencia_bonificada|2026-12-14",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [
+        "Premmia"
+      ],
+      "percentual": 50,
+      "ate": "2026-12-14T14:40:43.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 40,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia - CPM a partir de R$ 25,67",
+      "publicado": "2026-12-11T14:40:43.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/",
+          "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia - CPM a partir de R$ 25,67",
+          "publicado": "2026-12-11T14:40:43.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "50% contra um teto de 60% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 60,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "latam pass|50|transferencia_bonificada|2026-12-15",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2747,6 +2789,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567",
+      "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia - CPM a partir de R$ 25,67",
+      "link": "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-11T14:40:43.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Premmia"
+      ],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Premmia -> Latam Pass",
+      "percentual": 50,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T14:40:43.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O LATAM Pass está oferecendo 50% de bônus nas transferências de pontos do Premmia. A oferta é válida até terça-feira (15). O post LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia - CPM a partir de R$ 25,67 apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-11T14:44:32.078Z",
+      "nota": 40
+    },
     {
       "id": "melhorescartoes.com.br/latam-pass-premmia-50-bonus-dez26.html",
       "titulo": "Latam Pass oferece 50% de milhas bônus na troca de pontos Premmia – milheiro a partir de R$ 25,67",
