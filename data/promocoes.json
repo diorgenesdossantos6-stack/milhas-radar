@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-11T11:04:30.835Z",
-  "totalAtivas": 39,
+  "atualizadoEm": "2026-12-11T11:14:33.143Z",
+  "totalAtivas": 40,
   "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
@@ -2067,18 +2067,18 @@
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 16,
+        "porReal": 20,
         "loja": null
       },
       "clube": null,
-      "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
+      "titulo": "Confira 7 promoções com até 20 pontos por real gasto no Azul Fidelidade",
       "publicado": "2026-12-10T14:00:33.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online/",
-          "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
-          "publicado": "2026-12-10T14:00:33.000Z"
+          "link": "https://pontospravoar.com/confira-7-promocoes-ate-20-pontos-real-gasto-azul-fidelidade/",
+          "titulo": "Confira 7 promoções com até 20 pontos por real gasto no Azul Fidelidade",
+          "publicado": "2026-12-11T11:00:29.000Z"
         }
       ],
       "referencia": {
@@ -2541,6 +2541,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/confira-7-promocoes-ate-20-pontos-real-gasto-azul-fidelidade",
+      "titulo": "Confira 7 promoções com até 20 pontos por real gasto no Azul Fidelidade",
+      "link": "https://pontospravoar.com/confira-7-promocoes-ate-20-pontos-real-gasto-azul-fidelidade/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-11T11:00:29.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 20,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-14T11:00:29.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Ainda tem presentes de Natal para comprar? O Azul Fidelidade está com sete promoções em lojas parceiras, que permitem acumular até 20 pontos por real gasto. Uma ótima oportunidade para economizar nas compras de fim de ano e aumentar seu saldo de pontos para as próximas viagens. Confira os detalhes de cada oferta e saiba…",
+      "coletadoEm": "2026-12-11T11:14:33.143Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
       "titulo": "Baixou! Passagens para Aruba ou Cancún a partir de R$ 2.253 saindo de São Paulo ida e volta",
