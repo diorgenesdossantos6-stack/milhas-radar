@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T18:14:31.809Z",
+  "atualizadoEm": "2026-12-11T18:24:32.096Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -232,30 +232,31 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
+        "Caixa",
         "Livelo",
         "Esfera"
       ],
       "percentual": 80,
-      "ate": "2026-12-12T14:50:32.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
       "nota": 83,
       "custoMilheiro": 16.34,
       "acumulo": null,
       "clube": null,
-      "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+      "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
       "publicado": "2026-12-09T13:41:33.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-uau-caixa-80-bonus-dez26.html",
+          "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-11T18:22:42.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
           "titulo": "Gere o milheiro Smiles a partir de R$ 16,34 transferindo pontos Livelo + dinheiro",
           "publicado": "2026-12-09T14:50:32.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/smiles-80-bonus-cartoes-dez26.html",
-          "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-          "publicado": "2026-12-09T13:41:33.000Z"
         }
       ],
       "referencia": {
@@ -2210,26 +2211,25 @@
     },
     "Livelo -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 8,
+      "campanhas": 7,
       "inicios": [
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-25",
         "2026-11-26",
-        "2026-12-09",
         "2026-12-10"
       ],
       "ultimaEm": "2026-12-10T16:00:13.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 7,
+        "campanhas": 6,
         "medianaDias": 1,
-        "maiorDias": 13,
+        "maiorDias": 14,
         "ultima": "2026-12-10",
         "de": "2026-12-11",
-        "ate": "2026-12-23"
+        "ate": "2026-12-24"
       }
     },
     "Livelo": {
@@ -2254,6 +2254,22 @@
         "ultima": "2026-12-07",
         "de": "2026-12-09",
         "ate": "2026-12-14"
+      }
+    },
+    "Caixa -> Smiles": {
+      "maxPercentual": 80,
+      "campanhas": 2,
+      "inicios": [
+        "2026-11-17",
+        "2026-12-09"
+      ],
+      "ultimaEm": "2026-12-09T13:41:33.000Z",
+      "mediaPercentual": 80,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 2,
+        "faltam": 3,
+        "ultima": "2026-12-09"
       }
     },
     "Premmia -> Smiles": {
@@ -2301,21 +2317,6 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-11-22"
-      }
-    },
-    "Caixa -> Smiles": {
-      "maxPercentual": 80,
-      "campanhas": 1,
-      "inicios": [
-        "2026-11-17"
-      ],
-      "ultimaEm": "2026-11-17T18:22:39.000Z",
-      "mediaPercentual": 80,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
-        "ultima": "2026-11-17"
       }
     },
     "Latam Pass": {
