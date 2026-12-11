@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T12:34:30.558Z",
+  "atualizadoEm": "2026-12-11T12:44:30.932Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -592,6 +592,63 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-11",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-11T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": 22.45,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 22.45,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 22,45 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Último dia para receber 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+      "publicado": "2026-12-09T18:00:30.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
+          "titulo": "Último dia para receber 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+          "publicado": "2026-12-11T12:40:00.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
+          "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
+          "publicado": "2026-12-09T18:00:30.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 22,45 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-14",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -621,38 +678,6 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-11",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-11T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
-      "publicado": "2026-12-09T18:00:30.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/livelo-volta-a-oferecer-24-mil-pontos-na-adesao-ao-clube-essencial/",
-          "titulo": "Livelo volta a oferecer 24 mil pontos na adesão ao Clube Essencial",
-          "publicado": "2026-12-09T18:00:30.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1493,15 +1518,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-27T14:30:08.000Z",
-      "valor": 13.07,
-      "tipo": "clube",
-      "destino": "Smiles",
-      "titulo": "Orange Friday! Clube Smiles 1.000 oferece 14 mil milhas na adesão com milheiro a partir de R$ 13,07",
-      "link": "https://pontospravoar.com/orange-friday-clube-smiles-1000-oferece-14-mil-milhas-adesao-milheiro-13-reais-07-centavos/",
-      "fonte": "Pontos pra Voar"
-    },
-    {
       "em": "2026-11-27T17:09:45.000Z",
       "valor": 12.21,
       "tipo": "transferencia_bonificada",
@@ -1761,6 +1777,15 @@
       "titulo": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
       "link": "https://www.melhorescartoes.com.br/azul-premmia-dez26.html",
       "fonte": "Melhores Cartões"
+    },
+    {
+      "em": "2026-12-11T12:40:00.000Z",
+      "valor": 22.45,
+      "tipo": "clube",
+      "destino": null,
+      "titulo": "Último dia para receber 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
