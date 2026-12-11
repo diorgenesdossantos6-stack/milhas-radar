@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T12:04:30.653Z",
-  "totalAtivas": 40,
-  "totalCampanhasAtivas": 27,
+  "atualizadoEm": "2026-12-11T12:14:31.154Z",
+  "totalAtivas": 41,
+  "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
     {
@@ -399,18 +399,19 @@
     },
     "Caixa -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-11-27",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-11"
       ],
-      "ultimaEm": "2026-11-30T12:03:53.000Z",
-      "mediaPercentual": 105,
+      "ultimaEm": "2026-12-11T12:13:37.000Z",
+      "mediaPercentual": 103,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-11-30"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-11"
       }
     },
     "Esfera -> Azul Fidelidade": {
@@ -1543,7 +1544,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1589,7 +1590,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1637,7 +1638,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1679,7 +1680,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1824,6 +1825,48 @@
       }
     },
     {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-12",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Caixa"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 70,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 100% de bônus no envio de pontos UAU Caixa",
+      "publicado": "2026-12-11T12:13:37.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-caixa-100-bonus-dez26.html",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus no envio de pontos UAU Caixa",
+          "publicado": "2026-12-11T12:13:37.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "100% contra um teto de 120% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-13",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1859,7 +1902,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -2541,6 +2584,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-caixa-100-bonus-dez26.html",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus no envio de pontos UAU Caixa",
+      "link": "https://www.melhorescartoes.com.br/azul-caixa-100-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-11T12:13:37.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Caixa"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Caixa -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O Azul Fidelidade está oferecendo até 100% de bônus nas transferências de pontos Uau Caixa para o programa. A oferta é válida até amanhã, 12 de dezembro. Para aproveitar e garantir a bonificação, você precisa se cadastrar na página da promoção ANTES de fazer a transferência. Veja como vai funcionar o bônus nesta oferta: O… O post Azul Fidelidade oferece até 100% de bônus no envio de pontos UAU Cai",
+      "coletadoEm": "2026-12-11T12:14:31.154Z",
+      "nota": 70
+    },
     {
       "id": "pontospravoar.com/confira-7-promocoes-ate-20-pontos-real-gasto-azul-fidelidade",
       "titulo": "Confira 7 promoções com até 20 pontos por real gasto no Azul Fidelidade",
