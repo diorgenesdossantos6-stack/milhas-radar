@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T15:54:35.518Z",
+  "atualizadoEm": "2026-12-11T16:04:29.665Z",
   "totalAtivas": 47,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
@@ -338,28 +338,9 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/passagens-de-ida-e-volta-para-nova-york-08dez26",
-      "titulo": "Big Apple! Passagens de ida e volta para Nova York a partir de R$ 2.749 saindo do Rio e mais cidades",
-      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-de-ida-e-volta-para-nova-york-08dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-08T16:03:43.000Z",
-      "ate": "2026-12-11T16:03:43.000Z",
-      "dinheiro": 2749,
-      "milhas": null,
-      "programa": null,
-      "origem": "Ida e Volta",
-      "destino": "Nova York",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
-  "erros": [
-    "HTTP 403"
-  ],
+  "erros": [],
   "historico": {
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
