@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-11T17:54:31.093Z",
+  "atualizadoEm": "2026-12-11T17:57:54.857Z",
   "totalAtivas": 48,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
+      "titulo": "Gramado e Canela! Seleção de voos para Porto Alegre a partir de 3.500 milhas o trecho saindo de várias cidades",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T17:54:51.000Z",
+      "ate": "2026-12-14T17:54:51.000Z",
+      "dinheiro": null,
+      "milhas": 3500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Porto Alegre",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas",
       "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
@@ -307,22 +323,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/voos-brasilia-jericoacoara-latam.html",
-      "titulo": "Confirmado! Latam terá voos diretos de Brasília para Jericoacoara - passagens já estão à venda a partir de R$ 1.684",
-      "link": "https://www.melhoresdestinos.com.br/voos-brasilia-jericoacoara-latam.html",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-08T17:55:16.000Z",
-      "ate": "2026-12-11T17:55:16.000Z",
-      "dinheiro": 1684,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": "Brasília",
-      "destino": "Jericoacoara",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2803,6 +2803,42 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
+      "titulo": "Gramado e Canela! Seleção de voos para Porto Alegre a partir de 3.500 milhas o trecho saindo de várias cidades",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T17:54:51.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "Latam Pass",
+        "Azul Fidelidade"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3500,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Porto Alegre",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T17:54:51.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Bom preço para curtir Gramado e Canela! Preparamos uma seleção de voos para Porto Alegre a partir de 3.500 pontos o trecho + taxas, com opções de resgate no Latam Pass, Azul Fidelidade e Smiles. O menor preço é para voar com a Azul saindo de Curitiba (a partir de 7.000 pontos ida e volta).… O post Gramado e Canela! Seleção de voos para Porto Alegre a partir de 3.500 milhas o trecho saindo de vária",
+      "coletadoEm": "2026-12-11T17:57:54.857Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-4-602-milhas-taxas",
       "titulo": "Emita passagens nacionais na LATAM a partir de 4.602 milhas + taxas",
