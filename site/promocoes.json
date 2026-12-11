@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T19:44:31.739Z",
+  "atualizadoEm": "2026-12-11T19:54:33.289Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -561,6 +561,36 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
+    },
+    {
+      "id": "azul fidelidade|50|clube|2026-12-14",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 50,
+      "ate": "2026-12-14T19:50:27.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 30,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
+      "publicado": "2026-12-11T19:50:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-hoteis-do-ano/",
+          "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
+          "publicado": "2026-12-11T19:50:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "latam pass|50|clube|2026-12-31",
@@ -2094,7 +2124,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 11,
+      "campanhas": 12,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -2105,7 +2135,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "ultimaEm": "2026-12-11T15:00:36.000Z",
+      "ultimaEm": "2026-12-11T19:50:27.000Z",
       "mediaPercentual": 57,
       "previsao": {
         "pronta": true,

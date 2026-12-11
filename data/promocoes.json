@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T19:44:31.739Z",
-  "totalAtivas": 49,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-11T19:54:33.289Z",
+  "totalAtivas": 50,
+  "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
     {
@@ -483,7 +483,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 11,
+      "campanhas": 12,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -494,7 +494,7 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "ultimaEm": "2026-12-11T15:00:36.000Z",
+      "ultimaEm": "2026-12-11T19:50:27.000Z",
       "mediaPercentual": 57,
       "previsao": {
         "pronta": true,
@@ -2145,6 +2145,36 @@
       ]
     },
     {
+      "id": "azul fidelidade|50|clube|2026-12-14",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 50,
+      "ate": "2026-12-14T19:50:27.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 30,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
+      "publicado": "2026-12-11T19:50:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-hoteis-do-ano/",
+          "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
+          "publicado": "2026-12-11T19:50:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "latam pass|50|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2849,6 +2879,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-hoteis-do-ano",
+      "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
+      "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-hoteis-do-ano/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-11T19:50:27.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 50,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T19:50:27.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "2026 está chegando ao fim e é hora de relembrar as melhores ofertas de hotéis do ano. Tivemos promoções incríveis, como até 40% de desconto na assinatura do ALL Signature e cupons de até 50% na Azul Viagens. Não perca a chance de aproveitar essas oportunidades para suas próximas viagens! O post Retrospectiva 2026! As melhores ofertas de hotéis do ano apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-11T19:54:33.289Z",
+      "nota": 30
+    },
     {
       "id": "melhorescartoes.com.br/ultimas-horas-smiles-80-bonus-dez26.html",
       "titulo": "Últimas horas! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
