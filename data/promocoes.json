@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T03:54:31.540Z",
+  "atualizadoEm": "2026-12-11T04:04:35.300Z",
   "totalAtivas": 39,
   "totalCampanhasAtivas": 27,
   "combinacoes": [],
@@ -1711,7 +1711,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -1753,7 +1753,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -1802,7 +1802,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
