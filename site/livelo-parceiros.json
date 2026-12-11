@@ -1,59 +1,11 @@
 {
-  "atualizadoEm": "2026-12-11T02:54:32.227Z",
+  "atualizadoEm": "2026-12-11T03:04:30.772Z",
   "lidoEm": "2026-12-10T02:14:32.634Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": false,
-  "total": 14,
-  "emCampanha": 14,
+  "total": 10,
+  "emCampanha": 10,
   "parceiros": [
-    {
-      "id": "INS",
-      "loja": "Insider Store",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/insider-store/INS",
-      "categorias": [
-        "modaeacessorios",
-        "modaebeleza"
-      ],
-      "pontosPorReal": 12,
-      "pontosClube": 12,
-      "pontosNormal": 1,
-      "multiplicador": 12,
-      "emCampanha": true,
-      "de": "2026-12-08T03:00:00.000Z",
-      "ate": "2026-12-11T02:59:00.000Z",
-      "regras": "Campanha válida de 08 a 10/12/2026. Ganhe 12 pontos por real gasto em produtos selecionados e 1 ponto por real nos demais produtos. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "ABC",
-      "loja": "ABC da Construcao",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/abc-da-construcao/ABC",
-      "categorias": [
-        "construcaoeferramentas",
-        "casaedecoracao"
-      ],
-      "pontosPorReal": 1,
-      "pontosClube": 5,
-      "pontosNormal": 1,
-      "multiplicador": 5,
-      "emCampanha": true,
-      "de": "2026-12-09T03:00:00.000Z",
-      "ate": "2026-12-11T02:59:00.000Z",
-      "regras": "Campanha váldia de 09 a 10/12/2026. Ganhe 5 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo em produtos selecionados e 1 ponto por real demais clientes e itens. Utilize o cupom LIVELO. Consulte o regulamento."
-    },
-    {
-      "id": "KRS",
-      "loja": "Karsten",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/karsten/KRS",
-      "categorias": [],
-      "pontosPorReal": 2,
-      "pontosClube": 4,
-      "pontosNormal": 1,
-      "multiplicador": 4,
-      "emCampanha": true,
-      "de": "2026-12-07T03:00:00.000Z",
-      "ate": "2026-12-11T02:59:00.000Z",
-      "regras": "Campanha válida de 07 a 10/12/2026. Ganhe 4 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo em produtos selecionados; 2 pontos por real demais clientes na lista selecionada e 1 ponto por real demais itens. Consulte o regulamento."
-    },
     {
       "id": "MOB",
       "loja": "Mobifácil",
@@ -108,20 +60,6 @@
       "de": "2026-12-01T03:00:00.000Z",
       "ate": "2026-12-17T02:59:59.000Z",
       "regras": "Campanha válida de 01 a 16/12/2026. Ganhe 20 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 18 pontos por real demais clientes na contratação do seguro viagem. Consulte o regulamento."
-    },
-    {
-      "id": "PTO",
-      "loja": "Porto Serviço",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/porto-servico/PTO",
-      "categorias": [],
-      "pontosPorReal": 8,
-      "pontosClube": 10,
-      "pontosNormal": 5,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-12-09T03:00:00.000Z",
-      "ate": "2026-12-11T02:59:00.000Z",
-      "regras": "Campanha válida de 09 a 10/12/2026. Ganhe 10 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 8 pontos por real demais clientes. Utilize o cupom LIVELO. Consulte o regulamento."
     },
     {
       "id": "ACE",
