@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-11T13:34:31.570Z",
+  "atualizadoEm": "2026-12-11T13:44:36.028Z",
   "totalAtivas": 43,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
+      "titulo": "Muitas datas! Azul tem voos diretos entre São Paulo e o Recife a partir de 14 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T13:41:06.000Z",
+      "ate": "2026-12-14T13:41:06.000Z",
+      "dinheiro": null,
+      "milhas": 14000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
       "titulo": "Baixou mais! Voos da Latam para Salvador a partir de 7 mil milhas o trecho",
@@ -2667,6 +2683,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
+      "titulo": "Muitas datas! Azul tem voos diretos entre São Paulo e o Recife a partir de 14 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T13:41:06.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 14000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T13:41:06.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com voos de São Paulo para o Recife (e vice-versa) a partir de 14 mil pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar entre fevereiro e maio de 2027. Os valores abaixo são para viagens de ida e volta, mais taxas aeroportuárias. Para aproveitar, acesse o site… O post Muitas datas! Azul tem voos diretos entre São Paulo e o Recife a partir de 14",
+      "coletadoEm": "2026-12-11T13:44:36.028Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade",
       "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",

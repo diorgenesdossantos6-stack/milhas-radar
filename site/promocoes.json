@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T13:34:31.570Z",
+  "atualizadoEm": "2026-12-11T13:44:36.028Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1133,6 +1133,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
+      "titulo": "Muitas datas! Azul tem voos diretos entre São Paulo e o Recife a partir de 14 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T13:41:06.000Z",
+      "ate": "2026-12-14T13:41:06.000Z",
+      "dinheiro": null,
+      "milhas": 14000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
       "titulo": "Baixou mais! Voos da Latam para Salvador a partir de 7 mil milhas o trecho",
