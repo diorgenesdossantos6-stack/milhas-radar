@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T15:04:32.214Z",
+  "atualizadoEm": "2026-12-11T15:14:33.505Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -588,6 +588,36 @@
       }
     },
     {
+      "id": "azul fidelidade|20|clube|2026-12-13",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 20,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 12,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais para membros do Clube Azul",
+      "publicado": "2026-12-11T15:00:36.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-20-de-desconto-em-passagens-nacionais-para-membros-do-clube-azul/",
+          "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais para membros do Clube Azul",
+          "publicado": "2026-12-11T15:00:36.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|20|clube|2026-12-14",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1163,9 +1193,9 @@
       "fontes": [
         {
           "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
-          "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
-          "publicado": "2026-12-04T15:20:27.000Z"
+          "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad/",
+          "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",
+          "publicado": "2026-12-11T15:10:55.000Z"
         }
       ],
       "referencia": {
@@ -2035,7 +2065,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 10,
+      "campanhas": 11,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -2046,8 +2076,8 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "ultimaEm": "2026-12-11T12:51:38.000Z",
-      "mediaPercentual": 61,
+      "ultimaEm": "2026-12-11T15:00:36.000Z",
+      "mediaPercentual": 57,
       "previsao": {
         "pronta": true,
         "campanhas": 8,
