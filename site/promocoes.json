@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T17:14:30.971Z",
+  "atualizadoEm": "2026-12-11T17:24:37.626Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1591,22 +1591,6 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas",
-      "titulo": "5 sugestões de voos internacionais a partir de 29 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-29-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-08T17:17:04.000Z",
-      "ate": "2026-12-11T17:17:04.000Z",
-      "dinheiro": null,
-      "milhas": 29000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": true
     }
   ],
   "regua": {
