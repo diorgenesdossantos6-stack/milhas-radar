@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T09:54:30.097Z",
+  "atualizadoEm": "2026-12-11T10:04:31.632Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1037,6 +1037,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
+      "titulo": "Baixou! Passagens para Aruba ou Cancún a partir de R$ 2.253 saindo de São Paulo ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T09:00:24.000Z",
+      "ate": "2026-12-14T09:00:24.000Z",
+      "dinheiro": 2253,
+      "milhas": null,
+      "programa": null,
+      "origem": "Baixou",
+      "destino": "Aruba Cancun",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-voe-pelo-brasil-a-partir-de-apenas-2-800-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! Voe pelo Brasil a partir de apenas 2.800 pontos Azul Fidelidade",
       "link": "https://pontospravoar.com/alerta-ppv-voe-pelo-brasil-a-partir-de-apenas-2-800-pontos-azul-fidelidade/",
@@ -1266,18 +1283,23 @@
       "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-43-mil-milhas-latam-pass",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-43-mil-milhas-latam-pass/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-08T17:00:45.000Z",
       "ate": "2026-12-11T17:00:45.000Z",
       "dinheiro": null,
       "milhas": 43000,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Estados Unidos",
-      "idaEVolta": false,
+      "origem": "São Paulo",
+      "destino": "Miami",
+      "idaEVolta": true,
       "taxas": true,
       "ehLista": false,
-      "trechoDe": "endereco"
+      "trechoDe": "companhia",
+      "iataOrigem": "GRU",
+      "iataDestino": "MIA",
+      "data": "2027-02-19",
+      "comMilhas": true,
+      "cabine": "Economy"
     },
     {
       "id": "passageirodeprimeira.com/de-malas-prontas-latam-passagens-nacionais-a-partir-4-152-milhas-taxas",
