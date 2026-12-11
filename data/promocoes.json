@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-11T13:04:36.457Z",
-  "totalAtivas": 42,
+  "atualizadoEm": "2026-12-11T13:14:35.502Z",
+  "totalAtivas": 43,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
+      "titulo": "Baixou mais! Voos da Latam para Salvador a partir de 7 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T13:08:34.000Z",
+      "ate": "2026-12-14T13:08:34.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Salvador",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
       "titulo": "Baixou! Passagens para Aruba ou Cancún a partir de R$ 2.253 saindo de São Paulo ida e volta",
@@ -1851,9 +1867,15 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Azul Fidelidade oferece até 100% de bônus no envio de pontos UAU Caixa",
+      "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
       "publicado": "2026-12-11T12:13:37.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
+          "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
+          "publicado": "2026-12-11T13:10:30.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-caixa-100-bonus-dez26.html",
@@ -2645,6 +2667,67 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade",
+      "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
+      "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-11T13:10:30.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Caixa"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Caixa -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O Azul Fidelidade está oferecendo até 70% de bônus nas transferências de pontos do UAU Caixa. Além disso, o programa está ofertando mais até 30% de bônus extra para assinantes do Clube Azul. A oferta é válida até amanhã (12). Confira! O post Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-11T13:14:35.502Z",
+      "nota": 70
+    },
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
+      "titulo": "Baixou mais! Voos da Latam para Salvador a partir de 7 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T13:08:34.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 7000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Salvador",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T13:08:34.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Baixou ainda mais o preço das passagens aéreas para a Bahia com a Latam! Encontramos voos para Salvador saindo de São Paulo a partir de 7.465 milhas Latam Pass o trecho + taxas. As menores tarifas são para viajar entre fevereiro e junho de 2027, mas também tem bons preços entre os meses de agosto… O post Baixou mais! Voos da Latam para Salvador a partir de 7 mil milhas o trecho apareceu primeiro e",
+      "coletadoEm": "2026-12-11T13:14:35.502Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/azul-desconto-20-passagens-nacionais-dez26",
       "titulo": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",

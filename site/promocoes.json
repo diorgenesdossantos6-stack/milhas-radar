@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T13:04:36.457Z",
+  "atualizadoEm": "2026-12-11T13:14:35.502Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -332,9 +332,15 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Azul Fidelidade oferece até 100% de bônus no envio de pontos UAU Caixa",
+      "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
       "publicado": "2026-12-11T12:13:37.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
+          "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
+          "publicado": "2026-12-11T13:10:30.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-caixa-100-bonus-dez26.html",
@@ -1127,6 +1133,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
+      "titulo": "Baixou mais! Voos da Latam para Salvador a partir de 7 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T13:08:34.000Z",
+      "ate": "2026-12-14T13:08:34.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Salvador",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
       "titulo": "Baixou! Passagens para Aruba ou Cancún a partir de R$ 2.253 saindo de São Paulo ida e volta",
