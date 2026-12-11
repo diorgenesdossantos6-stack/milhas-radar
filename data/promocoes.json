@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-11T20:04:30.448Z",
-  "totalAtivas": 50,
+  "atualizadoEm": "2026-12-11T20:14:29.443Z",
+  "totalAtivas": 51,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
@@ -615,25 +615,24 @@
     },
     "Livelo -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 6,
+      "campanhas": 5,
       "inicios": [
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-25",
-        "2026-11-26",
-        "2026-12-10"
+        "2026-11-26"
       ],
-      "ultimaEm": "2026-12-10T15:42:42.000Z",
+      "ultimaEm": "2026-11-26T10:54:46.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 6,
+        "campanhas": 5,
         "medianaDias": 1,
-        "maiorDias": 14,
-        "ultima": "2026-12-10",
-        "de": "2026-12-11",
-        "ate": "2026-12-24"
+        "maiorDias": 6,
+        "ultima": "2026-11-26",
+        "de": "2026-11-27",
+        "ate": "2026-12-02"
       }
     },
     "Livelo": {
@@ -662,18 +661,19 @@
     },
     "Caixa -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-11-17",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "ultimaEm": "2026-12-09T13:41:33.000Z",
+      "ultimaEm": "2026-12-10T15:42:42.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-12-09"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-10"
       }
     },
     "Premmia -> Smiles": {
@@ -1778,18 +1778,25 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
+        "Caixa",
         "Livelo"
       ],
       "percentual": 80,
-      "ate": "2026-12-13T15:42:42.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 83,
       "custoMilheiro": 15.46,
       "acumulo": null,
       "clube": null,
-      "titulo": "Milheiro Smiles a partir de R$ 15,46 enviando pontos Livelo mais dinheiro com bônus",
+      "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
       "publicado": "2026-12-10T15:42:42.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa/",
+          "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
+          "publicado": "2026-12-11T20:00:42.000Z"
+        },
         {
           "fonte": "Melhores Destinos",
           "link": "https://www.melhoresdestinos.com.br/milhas/smiles-livelo-pontos-dinheiro-dez26",
@@ -2879,6 +2886,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa",
+      "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
+      "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-11T20:00:42.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Caixa"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Caixa -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-13T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Quem possui pontos no Uau CAIXA já pode aproveitar mais uma oportunidade de acúmulo de milhas! A Smiles lançou uma campanha que oferece até 80% de bônus nas transferências de pontos do parceiro, válida até o dia 13 de dezembro. Confira as condições da promoção e saiba como garantir a bonificação! Smiles e Uau CAIXA…",
+      "coletadoEm": "2026-12-11T20:14:29.443Z",
+      "nota": 83
+    },
     {
       "id": "passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-hoteis-do-ano",
       "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
