@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T17:04:38.653Z",
+  "atualizadoEm": "2026-12-11T17:14:30.971Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1289,6 +1289,28 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas",
+      "titulo": "Alerta de Passagens PPV! Voos nacionais a partir de 3.273 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas/",
+      "fonte": "companhia",
+      "publicado": "2026-12-11T17:00:28.000Z",
+      "ate": "2026-12-14T17:00:28.000Z",
+      "dinheiro": null,
+      "milhas": 3273,
+      "programa": "Latam Pass",
+      "origem": "Belém",
+      "destino": "Macapá",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "BEL",
+      "iataDestino": "MCP",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
       "titulo": "Portugal! Voos da Latam para Lisboa a partir de 59 mil milhas o trecho",

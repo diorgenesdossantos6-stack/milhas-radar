@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-11T17:04:38.653Z",
+  "atualizadoEm": "2026-12-11T17:14:30.971Z",
   "totalAtivas": 48,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas",
+      "titulo": "Alerta de Passagens PPV! Voos nacionais a partir de 3.273 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas/",
+      "fonte": "companhia",
+      "publicado": "2026-12-11T17:00:28.000Z",
+      "ate": "2026-12-14T17:00:28.000Z",
+      "dinheiro": null,
+      "milhas": 3273,
+      "programa": "Latam Pass",
+      "origem": "Belém",
+      "destino": "Macapá",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "BEL",
+      "iataDestino": "MCP",
+      "data": "2027-02-15",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
       "titulo": "Portugal! Voos da Latam para Lisboa a partir de 59 mil milhas o trecho",
@@ -302,9 +324,7 @@
       "ehLista": true
     }
   ],
-  "erros": [
-    "HTTP 504"
-  ],
+  "erros": [],
   "historico": {
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
@@ -2782,6 +2802,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas",
+      "titulo": "Alerta de Passagens PPV! Voos nacionais a partir de 3.273 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-11T17:00:28.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3273,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T17:00:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal aproveitar as oportunidades para planejar sua próxima viagem pelo Brasil usando milhas? O Alerta de Passagens PPV traz uma seleção de voos nacionais da LATAM, com passagens a partir de 3.273 milhas LATAM Pass + taxas. Confira os destinos, consulte as datas disponíveis e comece a organizar sua próxima viagem! Passagens nacionais no LATAM…",
+      "coletadoEm": "2026-12-11T17:14:30.971Z",
+      "nota": 0
+    },
     {
       "id": "cartoesdecredito.me/noticia/azul-e-caixa-oferecem-ate-70-de-bonus-nas-transferencias-2",
       "titulo": "Azul e CAIXA oferecem até 70% de bônus nas transferências",
