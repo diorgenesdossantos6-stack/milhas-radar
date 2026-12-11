@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-10T23:54:32.007Z",
-  "totalAtivas": 51,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-11T00:04:32.239Z",
+  "totalAtivas": 39,
+  "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
     {
@@ -1823,91 +1823,6 @@
       }
     },
     {
-      "id": "smiles|80|transferencia_bonificada|2026-12-10",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [
-        "Esfera",
-        "Caixa"
-      ],
-      "percentual": 80,
-      "ate": "2026-12-10T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 83,
-      "custoMilheiro": 15.55,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Smiles oferece até 80% de bônus nas transferências",
-      "publicado": "2026-12-09T13:14:33.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Destinos",
-          "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
-          "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
-          "publicado": "2026-12-09T21:32:11.000Z"
-        },
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-12/",
-          "titulo": "Smiles oferece até 80% de bônus nas transferências",
-          "publicado": "2026-12-09T14:51:29.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-na-transferencia-de-pontos-de-parceiros-775-off-na-compra-de-milhas/",
-          "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros + 77,5% OFF na compra de milhas",
-          "publicado": "2026-12-09T13:34:50.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
-          "titulo": "Smiles oferece até 80% de bônus nas transferências de pontos dos bancos + 77,5% de desconto na compra de milhas",
-          "publicado": "2026-12-09T13:14:33.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "margem pequena sobre o preço de referência",
-      "baseVeredito": "cotacao",
-      "teto": null,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 0,
-        "texto": "costuma repetir a cada 90 dias"
-      }
-    },
-    {
-      "id": "aeroplan|100|compra_pontos|2026-12-10",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Aeroplan",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-10T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 70,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Compre milhas Aeroplan da Air Canada com até 100% de bônus",
-      "publicado": "2026-11-22T19:22:41.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/milhas/compre-milhas-aeroplan-da-air-canada-com-ate-100-de-bonus-6/",
-          "titulo": "Compre milhas Aeroplan da Air Canada com até 100% de bônus",
-          "publicado": "2026-11-22T19:22:41.000Z"
-        }
-      ]
-    },
-    {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-13",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1970,58 +1885,6 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
-    },
-    {
-      "id": "latam pass|25|transferencia_bonificada|2026-12-10",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 25,
-      "ate": "2026-12-10T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 30,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "LATAM Pass e Porto Bank oferecem 25% de bônus nas transferências",
-      "publicado": "2026-12-10T13:51:58.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/so-hoje-latam-pass-oferece-25-de-bonus-nas-transferencias-do-porto-bank/",
-          "titulo": "Só hoje! LATAM Pass oferece 25% de bônus nas transferências do Porto Bank",
-          "publicado": "2026-12-10T15:30:32.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/latam-pass-oferece-25-bonus-transferencia-pontos-porto-bank/",
-          "titulo": "LATAM Pass oferece 25% de bônus na transferência de pontos do Porto Bank",
-          "publicado": "2026-12-10T14:45:43.000Z"
-        },
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/latam-pass-e-porto-bank-oferecem-25-de-bonus-nas-transferencias-3/",
-          "titulo": "LATAM Pass e Porto Bank oferecem 25% de bônus nas transferências",
-          "publicado": "2026-12-10T13:51:58.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 40%",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
     },
     {
       "id": "latam pass|50|clube|2026-12-31",
@@ -2188,47 +2051,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-10",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-10T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 10,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
-      "publicado": "2026-12-10T11:58:34.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/clube-livelo-days-acumule-ate-10-pontos-por-real-gasto-em-diversos-parceiros-2/",
-          "titulo": "Clube Livelo Days! Acumule até 10 pontos por real gasto em diversos parceiros",
-          "publicado": "2026-12-10T12:45:09.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/dia-10-livelo-dez26.html",
-          "titulo": "Dia 10! Livelo oferece até 10 pontos por real em mais de 40 parceiros",
-          "publicado": "2026-12-10T11:58:34.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2680,54 +2502,6 @@
       "veredito": "limite",
       "rotulo": "No limite",
       "motivo": "milheiro a R$ 15,52 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-      "baseVeredito": "clube",
-      "teto": null
-    },
-    {
-      "id": "smiles|x|clube|2026-12-10",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-10T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": 13.07,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 13.07,
-        "origem": "publicado na matéria",
-        "veredito": "vale",
-        "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-        "base": "clube",
-        "regua": {
-          "valor": 17.54,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Smiles"
-        },
-        "programa": "Smiles"
-      },
-      "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",
-      "publicado": "2026-11-26T20:43:03.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-cupom-14k-dez26.html",
-          "titulo": "Milheiro a partir de R$ 13,07! Assine o Clube Smiles e receba até 14.000 milhas na hora",
-          "publicado": "2026-12-01T12:06:54.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
     },
