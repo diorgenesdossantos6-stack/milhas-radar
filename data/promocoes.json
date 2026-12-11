@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T12:44:30.932Z",
+  "atualizadoEm": "2026-12-11T12:54:32.817Z",
   "totalAtivas": 42,
-  "totalCampanhasAtivas": 28,
+  "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
     {
@@ -433,7 +433,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 9,
+      "campanhas": 10,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -441,18 +441,19 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-07",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "ultimaEm": "2026-12-10T18:00:22.000Z",
-      "mediaPercentual": 66,
+      "ultimaEm": "2026-12-11T12:51:38.000Z",
+      "mediaPercentual": 61,
       "previsao": {
         "pronta": true,
-        "campanhas": 7,
+        "campanhas": 8,
         "medianaDias": 3,
         "maiorDias": 6,
-        "ultima": "2026-12-10",
-        "de": "2026-12-13",
-        "ate": "2026-12-16"
+        "ultima": "2026-12-11",
+        "de": "2026-12-14",
+        "ate": "2026-12-17"
       }
     },
     "Premmia -> Azul Fidelidade": {
@@ -1974,6 +1975,36 @@
       }
     },
     {
+      "id": "azul fidelidade|20|clube|2026-12-14",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 20,
+      "ate": "2026-12-14T12:51:38.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 12,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",
+      "publicado": "2026-12-11T12:51:38.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/azul-desconto-20-passagens-nacionais-dez26",
+          "titulo": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",
+          "publicado": "2026-12-11T12:51:38.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "itau|x|acumulo|2026-12-12",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2329,6 +2360,35 @@
       }
     },
     {
+      "id": "banco do brasil|x|acumulo|2026-12-11",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Banco do Brasil",
+      "origens": [
+        "Banco do Brasil"
+      ],
+      "percentual": null,
+      "ate": "2026-12-11T18:30:37.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Banco do Brasil lança BB Visa Infinite Private com até 11 pontos por dólar e IOF zero",
+      "publicado": "2026-12-08T18:30:37.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/banco-do-brasil-lanca-bb-visa-infinite-private-com-ate-11-pontos-por-dolar-e-iof-zero/",
+          "titulo": "Banco do Brasil lança BB Visa Infinite Private com até 11 pontos por dólar e IOF zero",
+          "publicado": "2026-12-08T18:30:37.000Z"
+        }
+      ]
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-18",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2393,41 +2453,6 @@
           "link": "https://passageirodeprimeira.com/turbina-saldo-esfera-oferece-ate-24-pontos-real-gasto-concha-y-toro-insider-mais/",
           "titulo": "Turbina saldo! Esfera oferece até 24 pontos por real gasto na Concha Y Toro, Insider e mais",
           "publicado": "2026-12-08T15:45:03.000Z"
-        }
-      ]
-    },
-    {
-      "id": "banco do brasil|x|acumulo|2026-12-11",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Banco do Brasil",
-      "origens": [
-        "Banco do Brasil"
-      ],
-      "percentual": null,
-      "ate": "2026-12-11T18:30:37.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 11,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Banco do Brasil Altus estreia como primeiro Visa Infinite II do mercado brasileiro",
-      "publicado": "2026-12-08T12:50:58.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/banco-do-brasil-lanca-bb-visa-infinite-private-com-ate-11-pontos-por-dolar-e-iof-zero/",
-          "titulo": "Banco do Brasil lança BB Visa Infinite Private com até 11 pontos por dólar e IOF zero",
-          "publicado": "2026-12-08T18:30:37.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/banco-do-brasil-altus-estreia-como-primeiro-visa-infinite-ii-do-mercado-brasileiro/",
-          "titulo": "Banco do Brasil Altus estreia como primeiro Visa Infinite II do mercado brasileiro",
-          "publicado": "2026-12-08T12:50:58.000Z"
         }
       ]
     },
@@ -2620,6 +2645,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/azul-desconto-20-passagens-nacionais-dez26",
+      "titulo": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",
+      "link": "https://www.melhoresdestinos.com.br/milhas/azul-desconto-20-passagens-nacionais-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T12:51:38.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 20,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T12:51:38.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Azul está oferecendo até 20% de desconto em passagens nacionais com pontos, conforme o plano do Clube Azul assinado. O desconto máximo vale para quem assina o Clube 20.000 e resgata passagens na classe tarifária W. O post Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-11T12:54:32.817Z",
+      "nota": 12
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-para-receber-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245",
       "titulo": "Último dia para receber 24 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 22,45",
