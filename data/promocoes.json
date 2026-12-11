@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T20:44:30.039Z",
+  "atualizadoEm": "2026-12-11T21:04:33.023Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
@@ -354,39 +354,6 @@
       "destino": "Miami",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/turquia-muito-bom-voos-air-france-istambul-3-655",
-      "titulo": "Turquia muito bom! Voos da Air France para Istambul a partir de R$ 3.655 ida e volta saindo de Salvador",
-      "link": "https://www.melhoresdestinos.com.br/promocao/turquia-muito-bom-voos-air-france-istambul-3-655",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-08T21:04:17.000Z",
-      "ate": "2026-12-11T21:04:17.000Z",
-      "dinheiro": 3655,
-      "milhas": null,
-      "programa": "Flying Blue",
-      "origem": null,
-      "destino": "Istambul",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade",
-      "titulo": "Alerta PPV! Voos para Maceió a partir de 8.400 pontos Azul Fidelidade",
-      "link": "https://pontospravoar.com/alerta-ppv-voos-para-maceio-a-partir-de-8-400-pontos-azul-fidelidade/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-08T21:00:45.000Z",
-      "ate": "2026-12-11T21:00:45.000Z",
-      "dinheiro": null,
-      "milhas": 8400,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Maceio",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
     }
