@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-11T14:14:31.892Z",
-  "totalAtivas": 44,
-  "totalCampanhasAtivas": 30,
+  "atualizadoEm": "2026-12-11T14:24:41.495Z",
+  "totalAtivas": 45,
+  "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
     {
@@ -627,18 +627,19 @@
     },
     "Premmia -> Latam Pass": {
       "maxPercentual": 60,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-11"
       ],
-      "ultimaEm": "2026-11-26T20:00:46.000Z",
-      "mediaPercentual": 60,
+      "ultimaEm": "2026-12-11T14:15:07.000Z",
+      "mediaPercentual": 57,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-11-26"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-11"
       }
     },
     "Aeroplan": {
@@ -1441,6 +1442,17 @@
       "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/ultimo-dia-para-receber-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245"
+    },
+    {
+      "em": "2026-12-11T14:15:07.000Z",
+      "valor": 25.67,
+      "tipo": "transferencia_bonificada",
+      "programa": "Premmia",
+      "destino": "Latam Pass",
+      "titulo": "Latam Pass oferece 50% de milhas bônus na troca de pontos Premmia – milheiro a partir de R$ 25,67",
+      "link": "https://www.melhorescartoes.com.br/latam-pass-premmia-50-bonus-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/latam-pass-premmia-50-bonus-dez26.html"
     }
   ],
   "regua": {
@@ -1960,6 +1972,48 @@
       "motivo": "essa rota já chegou a 100%",
       "baseVeredito": "teto",
       "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
+      "id": "latam pass|50|transferencia_bonificada|2026-12-15",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [
+        "Premmia"
+      ],
+      "percentual": 50,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 40,
+      "custoMilheiro": 25.67,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Latam Pass oferece 50% de milhas bônus na troca de pontos Premmia – milheiro a partir de R$ 25,67",
+      "publicado": "2026-12-11T14:15:07.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/latam-pass-premmia-50-bonus-dez26.html",
+          "titulo": "Latam Pass oferece 50% de milhas bônus na troca de pontos Premmia – milheiro a partir de R$ 25,67",
+          "publicado": "2026-12-11T14:15:07.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "R$ 25,67 sai mais caro que comprar pronto a R$ 23,80",
+      "baseVeredito": "compra",
+      "teto": null,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -2693,6 +2747,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/latam-pass-premmia-50-bonus-dez26.html",
+      "titulo": "Latam Pass oferece 50% de milhas bônus na troca de pontos Premmia – milheiro a partir de R$ 25,67",
+      "link": "https://www.melhorescartoes.com.br/latam-pass-premmia-50-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-11T14:15:07.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Premmia"
+      ],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Premmia -> Latam Pass",
+      "percentual": 50,
+      "passagem": null,
+      "custoMilheiro": 25.67,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O Latam Pass está oferecendo 50% de bônus na transferência de pontos do Premmia para o programa. A oferta é válida até o próximo dia 15 de dezembro. Quem aproveitar, pode conseguir o milheiro Latam Pass a partir de R$ 25,67, um bom valor! Veja os lotes disponíveis e valores dos milheiros em cada um:… O post Latam Pass oferece 50% de milhas bônus na troca de pontos Premmia – milheiro a partir de R$",
+      "coletadoEm": "2026-12-11T14:24:41.495Z",
+      "nota": 40
+    },
     {
       "id": "pontospravoar.com/transfira-pontos-do-uau-caixa-com-ate-100-de-bonus-para-o-azul-fidelidade",
       "titulo": "Transfira pontos do Uau Caixa com até 100% de bônus para o Azul Fidelidade",
