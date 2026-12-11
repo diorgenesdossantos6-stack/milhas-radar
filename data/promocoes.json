@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-11T19:14:32.049Z",
+  "atualizadoEm": "2026-12-11T19:24:32.037Z",
   "totalAtivas": 48,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
+      "titulo": "12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto - trechos a partir de 3.273 milhas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T19:16:03.000Z",
+      "ate": "2026-12-12T23:59:00.000Z",
+      "dinheiro": null,
+      "milhas": 3273,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
       "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
@@ -2826,6 +2842,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
+      "titulo": "12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto - trechos a partir de 3.273 milhas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T19:16:03.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3273,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O 12.12 da Latam já começou! E o Latam Pass está com passagens aéreas com milhas com até 40% de desconto para destinos nacionais e internacionais. A promoção vai até amanhã, 12 de dezembro, mas os assentos promocionais são limitados. Então é bom não perder tempo! Para resgatar sua passagem aérea, acesse o site da… O post 12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto ",
+      "coletadoEm": "2026-12-11T19:24:32.037Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
       "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
