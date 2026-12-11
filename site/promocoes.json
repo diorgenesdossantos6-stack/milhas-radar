@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T21:04:33.023Z",
+  "atualizadoEm": "2026-12-11T21:14:32.848Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1305,6 +1305,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles",
+      "titulo": "Alerta PPV! Passagens para a Argentina a partir de 27 mil milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-11T21:00:42.000Z",
+      "ate": "2026-12-14T21:00:42.000Z",
+      "dinheiro": null,
+      "milhas": 27000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Argentina",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
       "titulo": "12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto - trechos a partir de 3.273 milhas",

@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-11T21:04:33.023Z",
+  "atualizadoEm": "2026-12-11T21:14:32.848Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles",
+      "titulo": "Alerta PPV! Passagens para a Argentina a partir de 27 mil milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-11T21:00:42.000Z",
+      "ate": "2026-12-14T21:00:42.000Z",
+      "dinheiro": null,
+      "milhas": 27000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Argentina",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
       "titulo": "12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto - trechos a partir de 3.273 milhas",
@@ -2853,6 +2870,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles",
+      "titulo": "Alerta PPV! Passagens para a Argentina a partir de 27 mil milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-11T21:00:42.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 27000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Argentina",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T21:00:42.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal planejar uma viagem para a Argentina utilizando milhas? No Alerta de Passagens PPV desta sexta-feira, nossa equipe selecionou diversas oportunidades de emissões pela Smiles, com voos para cidades argentinas a partir de 27 mil milhas + taxas. As opções contemplam diferentes cidades de origem no Passagens para Argentina com milhas Smiles Atenção: A…",
+      "coletadoEm": "2026-12-11T21:14:32.848Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa",
       "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
