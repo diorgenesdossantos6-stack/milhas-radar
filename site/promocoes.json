@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T19:24:32.037Z",
+  "atualizadoEm": "2026-12-11T19:34:39.590Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -141,19 +141,25 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
-        "Livelo",
-        "Esfera"
+        "Esfera",
+        "Livelo"
       ],
       "percentual": 80,
       "ate": "2026-12-11T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 83,
+      "nota": 88,
       "custoMilheiro": 15.47,
       "acumulo": null,
       "clube": null,
-      "titulo": "Prorrogou! Smiles oferece até 80% de bônus nas transferências + 77,5% de desconto na compra de milhas",
+      "titulo": "Últimas horas! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
       "publicado": "2026-12-10T16:00:13.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ultimas-horas-smiles-80-bonus-dez26.html",
+          "titulo": "Últimas horas! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+          "publicado": "2026-12-11T19:28:20.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1547-transferindo-pontos-livelo-dinheiro/",
@@ -2180,6 +2186,29 @@
         "ate": "2026-12-14"
       }
     },
+    "Esfera -> Smiles": {
+      "maxPercentual": 80,
+      "campanhas": 7,
+      "inicios": [
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-23",
+        "2026-11-27",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "ultimaEm": "2026-12-10T16:00:13.000Z",
+      "mediaPercentual": 80,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 6,
+        "medianaDias": 4,
+        "maiorDias": 12,
+        "ultima": "2026-12-10",
+        "de": "2026-12-14",
+        "ate": "2026-12-22"
+      }
+    },
     "Esfera -> ConnectMiles": {
       "maxPercentual": 80,
       "campanhas": 1,
@@ -2195,31 +2224,9 @@
         "ultima": "2026-11-27"
       }
     },
-    "Esfera -> Smiles": {
-      "maxPercentual": 80,
-      "campanhas": 6,
-      "inicios": [
-        "2026-11-17",
-        "2026-11-19",
-        "2026-11-23",
-        "2026-11-27",
-        "2026-12-09"
-      ],
-      "ultimaEm": "2026-12-09T13:14:33.000Z",
-      "mediaPercentual": 80,
-      "previsao": {
-        "pronta": true,
-        "campanhas": 5,
-        "medianaDias": 4,
-        "maiorDias": 12,
-        "ultima": "2026-12-09",
-        "de": "2026-12-13",
-        "ate": "2026-12-21"
-      }
-    },
     "Livelo -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 7,
+      "campanhas": 6,
       "inicios": [
         "2026-11-17",
         "2026-11-18",
@@ -2228,7 +2235,7 @@
         "2026-11-26",
         "2026-12-10"
       ],
-      "ultimaEm": "2026-12-10T16:00:13.000Z",
+      "ultimaEm": "2026-12-10T15:42:42.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
