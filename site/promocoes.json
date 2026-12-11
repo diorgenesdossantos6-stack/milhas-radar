@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T13:44:36.028Z",
+  "atualizadoEm": "2026-12-11T13:54:30.591Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1483,22 +1483,6 @@
       "destino": "Belém",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/explore-o-brasil-em-2027-passagens-belem-para-442",
-      "titulo": "Viaje pelo Brasil! Bons preços: voos para Belém do Pará a partir de R$ 442 ida e volta",
-      "link": "https://www.melhoresdestinos.com.br/promocao/explore-o-brasil-em-2027-passagens-belem-para-442",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-08T13:45:10.000Z",
-      "ate": "2026-12-11T13:45:10.000Z",
-      "dinheiro": 442,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Brasil",
-      "idaEVolta": true,
-      "taxas": false,
       "ehLista": false
     }
   ],
