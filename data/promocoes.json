@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T21:14:32.848Z",
+  "atualizadoEm": "2026-12-11T21:24:30.968Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
@@ -20,6 +20,22 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+      "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
+      "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T20:06:13.000Z",
+      "ate": "2026-12-14T20:06:13.000Z",
+      "dinheiro": 707,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Jericoacoara",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
@@ -86,6 +102,22 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+      "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
+      "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T19:00:25.000Z",
+      "ate": "2026-12-14T19:00:25.000Z",
+      "dinheiro": 293,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
@@ -156,6 +188,22 @@
       "destino": "Lisboa",
       "idaEVolta": true,
       "taxas": true,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+      "titulo": "Europa com a Latam! Voos diretos para Lisboa, Madri, Roma e mais destinos a partir de R$ 3.797 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T14:39:49.000Z",
+      "ate": "2026-12-14T14:39:49.000Z",
+      "dinheiro": 3797,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Lisboa",
+      "idaEVolta": true,
+      "taxas": false,
       "ehLista": false
     },
     {
@@ -356,23 +404,6 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
-      "titulo": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
-      "link": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-09T09:04:03.000Z",
-      "ate": "2026-12-12T09:04:03.000Z",
-      "dinheiro": 1901,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Miami",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -2905,6 +2936,38 @@
       "nota": 0
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+      "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
+      "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T20:06:13.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 707,
+        "milhas": null,
+        "programa": null,
+        "origem": null,
+        "destino": "Jericoacoara",
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T20:06:13.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O 12.12 chegou com uma excelente promoção para você conhecer um dos destinos mais bonitos do litoral brasileiro em 2027! Encontramos passagens aéreas para Jericoacoara, no Ceará, a partir de R$ 707 ida e volta, com diversas cidades brasileiras com tarifas abaixo de R$ 1 mil. O menor preço é saindo de Ribeirão Preto, mas…",
+      "coletadoEm": "2026-12-11T21:24:30.968Z",
+      "nota": 10
+    },
+    {
       "id": "pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa",
       "titulo": "Smiles oferece até 80% de bônus nas transferências do Uau CAIXA",
       "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa/",
@@ -3118,6 +3181,41 @@
       "confiancaPrazo": "baixa",
       "resumo": "Porto Alegre é o destaque do Alerta de Passagens PPV de hoje! Nossa equipe reuniu diversas oportunidades de emissões pelo Azul Fidelidade envolvendo a capital gaúcha, com passagens a partir de apenas 3.670 pontos + taxas. Confira os trechos e as datas disponíveis e aproveite para planejar sua próxima viagem! Passagens para Porto Alegre com…",
       "coletadoEm": "2026-12-11T19:14:32.049Z",
+      "nota": 0
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+      "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
+      "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T19:00:25.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass",
+        "Azul Fidelidade"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 293,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T19:00:25.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Chegamos à última data dupla do ano e, claro, não poderia faltar promoção de passagens aéreas! A Latam acaba de lançar sua campanha de 12.12 com descontos de até 40%, enquanto Gol e Azul também já anunciaram suas ofertas. Nós já fizemos algumas pesquisas para 60 destinos brasileiros e encontramos voos a partir de R$…",
+      "coletadoEm": "2026-12-11T21:24:30.968Z",
       "nota": 0
     },
     {
@@ -3438,6 +3536,40 @@
       "resumo": "O LATAM Pass está oferecendo 50% de bônus nas transferências de pontos do Premmia. A oferta é válida até terça-feira (15). O post LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia - CPM a partir de R$ 25,67 apareceu primeiro em Passageiro de Primeira .",
       "coletadoEm": "2026-12-11T14:44:32.078Z",
       "nota": 40
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+      "titulo": "Europa com a Latam! Voos diretos para Lisboa, Madri, Roma e mais destinos a partir de R$ 3.797 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T14:39:49.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 3797,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Lisboa",
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T14:39:49.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Viaje para 11 destinos na Europa nos voos diretos da Latam! Encontramos passagens aéreas a partir de R$ 3.797 saindo de várias cidades brasileiras. Os menores valores são para saídas de Fortaleza, mas há voos saindo do Recife, Florianópolis ou Porto Alegre por R$ 4.040. Já de São Paulo há passagens a partir de R$…",
+      "coletadoEm": "2026-12-11T21:24:30.968Z",
+      "nota": 0
     },
     {
       "id": "melhorescartoes.com.br/latam-pass-premmia-50-bonus-dez26.html",

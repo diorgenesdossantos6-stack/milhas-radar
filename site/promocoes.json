@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11T21:14:32.848Z",
+  "atualizadoEm": "2026-12-11T21:24:30.968Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-11",
@@ -1323,6 +1323,22 @@
       "trechoDe": "endereco"
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+      "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
+      "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T20:06:13.000Z",
+      "ate": "2026-12-14T20:06:13.000Z",
+      "dinheiro": 707,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Jericoacoara",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
       "titulo": "12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto - trechos a partir de 3.273 milhas",
       "link": "https://www.melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
@@ -1387,6 +1403,22 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+      "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
+      "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T19:00:25.000Z",
+      "ate": "2026-12-14T19:00:25.000Z",
+      "dinheiro": 293,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
@@ -1457,6 +1489,22 @@
       "destino": "Lisboa",
       "idaEVolta": true,
       "taxas": true,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+      "titulo": "Europa com a Latam! Voos diretos para Lisboa, Madri, Roma e mais destinos a partir de R$ 3.797 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T14:39:49.000Z",
+      "ate": "2026-12-14T14:39:49.000Z",
+      "dinheiro": 3797,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Lisboa",
+      "idaEVolta": true,
+      "taxas": false,
       "ehLista": false
     },
     {
@@ -1657,23 +1705,6 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
-      "titulo": "Flórida! Passagens para Miami a partir de R$ 1.901 com datas na primavera e verão",
-      "link": "https://www.melhoresdestinos.com.br/promocao/florida-passagens-baratas-miami-09dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-09T09:04:03.000Z",
-      "ate": "2026-12-12T09:04:03.000Z",
-      "dinheiro": 1901,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Miami",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
