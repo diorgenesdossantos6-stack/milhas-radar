@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-11T18:54:32.063Z",
-  "totalAtivas": 49,
-  "totalCampanhasAtivas": 33,
+  "atualizadoEm": "2026-12-11T19:04:39.320Z",
+  "totalAtivas": 48,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
+      "titulo": "12.12 da Smiles tem voos a partir de 5.800 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-11T19:03:52.000Z",
+      "ate": "2026-12-14T19:03:52.000Z",
+      "dinheiro": null,
+      "milhas": 5800,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
       "titulo": "Gramado e Canela! Seleção de voos para Porto Alegre a partir de 3.500 milhas o trecho saindo de várias cidades",
@@ -2555,35 +2571,6 @@
       }
     },
     {
-      "id": "esfera|x|acumulo|2026-12-11",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Esfera",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": null,
-      "ate": "2026-12-11T19:00:14.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 14,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Operação Turbina Saldo! Esfera oferece até 14 pontos por real em lojas parceiras",
-      "publicado": "2026-12-08T19:00:14.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/turbine-seu-saldo-esfera-com-ate-14-pontos-por-real-em-lojas-parceiras/",
-          "titulo": "Operação Turbina Saldo! Esfera oferece até 14 pontos por real em lojas parceiras",
-          "publicado": "2026-12-08T19:00:14.000Z"
-        }
-      ]
-    },
-    {
       "id": "azul fidelidade|x|acumulo|2026-12-18",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2805,6 +2792,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
+      "titulo": "12.12 da Smiles tem voos a partir de 5.800 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-11T19:03:52.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 5800,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T19:03:52.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles antecipou as ofertas da data dupla 12.12 e está com passagens aéreas a partir de apenas 5.800 milhas o trecho, mais taxas aeroportuárias. O menor valor é para viajar entre Vitória e o Rio de Janeiro, mas tem muitas outras rotas com preços promocionais, vale a pena pesquisar! Resgate agora clicando aqui. O post 12.12 da Smiles tem voos a partir de 5.800 milhas o trecho apareceu primeiro em",
+      "coletadoEm": "2026-12-11T19:04:39.320Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/smiles-uau-caixa-80-bonus-dez26.html",
       "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
