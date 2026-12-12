@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T16:24:29.886Z",
+  "atualizadoEm": "2026-12-12T16:34:31.108Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -1152,6 +1152,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383",
+      "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
+      "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-12T16:31:46.000Z",
+      "ate": "2026-12-15T16:31:46.000Z",
+      "dinheiro": 6383,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-mendoza-dez26",
       "titulo": "Argentina! Voos diretos da Latam para Mendoza por 26 mil milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-mendoza-dez26",
@@ -1527,22 +1543,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
-      "titulo": "Conheça Machu Picchu! Pacotes com voos e hotel em Cusco a partir de R$ 2.579 por pessoa + cupom de desconto",
-      "link": "https://www.melhoresdestinos.com.br/promocao/conheca-machu-picchu-pacotes-voos-hotel-2579",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-10T14:19:26.000Z",
-      "ate": "2026-12-13T14:19:26.000Z",
-      "dinheiro": 2579,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     }
