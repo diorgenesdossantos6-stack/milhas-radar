@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T15:14:32.869Z",
+  "atualizadoEm": "2026-12-12T15:24:35.927Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -1138,6 +1138,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-mendoza-dez26",
+      "titulo": "Argentina! Voos diretos da Latam para Mendoza por 26 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-mendoza-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-12T15:17:53.000Z",
+      "ate": "2026-12-15T15:17:53.000Z",
+      "dinheiro": null,
+      "milhas": 26000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Mendoza",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles",
       "titulo": "5 voos nacionais a partir de 5 mil milhas Smiles",
       "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles/",
@@ -1515,28 +1531,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas",
-      "titulo": "Alerta PPV! Encontre voos nacionais a partir de 3.332 milhas LATAM Pass",
-      "link": "https://pontospravoar.com/alerta-ppv-latam-pass-encontre-voos-nacionais-a-partir-de-3332-milhas/",
-      "fonte": "companhia",
-      "publicado": "2026-12-09T19:00:24.000Z",
-      "ate": "2026-12-12T19:00:24.000Z",
-      "dinheiro": null,
-      "milhas": 3332,
-      "programa": "Latam Pass",
-      "origem": "Fortaleza",
-      "destino": "Juazeiro do Norte",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "FOR",
-      "iataDestino": "JDO",
-      "data": "2027-02-16",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
     }
   ],
   "regua": {
