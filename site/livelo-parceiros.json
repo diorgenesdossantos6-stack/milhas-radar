@@ -1,27 +1,11 @@
 {
-  "atualizadoEm": "2026-12-12T02:54:32.014Z",
+  "atualizadoEm": "2026-12-12T03:04:29.935Z",
   "lidoEm": "2026-12-10T02:14:32.634Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": false,
-  "total": 10,
-  "emCampanha": 10,
+  "total": 7,
+  "emCampanha": 7,
   "parceiros": [
-    {
-      "id": "MOB",
-      "loja": "Mobifácil",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/mobifacil/MOB",
-      "categorias": [
-        "onibus"
-      ],
-      "pontosPorReal": 2,
-      "pontosClube": 3,
-      "pontosNormal": 1,
-      "multiplicador": 3,
-      "emCampanha": true,
-      "de": "2026-12-09T03:00:00.000Z",
-      "ate": "2026-12-12T02:59:59.000Z",
-      "regras": "Válido de 09 a 11/12/2026. 3 pontos por real gasto para clientes Clube e 2 pontos por real gasto para demais clientes, em passagens rodoviárias no site do parceiro, taxas não inclusas. Consulte condições."
-    },
     {
       "id": "ALB",
       "loja": "Aliexpress",
@@ -145,42 +129,6 @@
       "de": null,
       "ate": null,
       "regras": "Se o usuário participante realizar o pagamento de seu pedido através de: Cupom de Desconto, Vale-Compra e Gift Card, estes valores não serão considerados para efeito de acúmulo de Pontos Livelo."
-    },
-    {
-      "id": "GAM",
-      "loja": "Colcci",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/colcci/GAM",
-      "categorias": [
-        "calcados",
-        "modaebeleza",
-        "modaeacessorios"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 3,
-      "pontosNormal": 2,
-      "multiplicador": 1.5,
-      "emCampanha": true,
-      "de": "2026-12-07T03:00:00.000Z",
-      "ate": "2026-12-12T02:59:00.000Z",
-      "regras": "Campanha válida de 07 a 11/12/2026. Ganhe 3 pontos a cada real gasto. Consulte o regulamento."
-    },
-    {
-      "id": "LSS",
-      "loja": "Forever Liss",
-      "link": "https://livelo.com.br/juntar-pontos/parceiros/forever-liss/LSS",
-      "categorias": [
-        "modaebeleza",
-        "wellness",
-        "perfumariaecosmeticos"
-      ],
-      "pontosPorReal": 3,
-      "pontosClube": 3,
-      "pontosNormal": 2,
-      "multiplicador": 1.5,
-      "emCampanha": true,
-      "de": "2026-12-07T03:00:00.000Z",
-      "ate": "2026-12-12T02:59:00.000Z",
-      "regras": "Campanha válida de 07 a 11/12/2026. Ganhe 3 pontos por real gasto. Consulte o regulamento."
     }
   ],
   "erro": "__NEXT_DATA__ nao encontrado"
