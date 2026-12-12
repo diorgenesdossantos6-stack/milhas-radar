@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T14:04:35.318Z",
+  "atualizadoEm": "2026-12-12T14:14:29.742Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -763,6 +763,41 @@
           "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
           "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
           "publicado": "2026-12-12T13:15:57.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-15",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-15T14:00:14.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 30,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
+      "publicado": "2026-12-12T14:00:14.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras/",
+          "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
+          "publicado": "2026-12-12T14:00:14.000Z"
         }
       ],
       "referencia": {
