@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T18:24:29.759Z",
+  "atualizadoEm": "2026-12-12T18:34:31.543Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -737,7 +737,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-15T15:40:12.000Z",
+      "ate": "2026-12-15T18:30:18.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": 24.55,
@@ -757,9 +757,15 @@
         },
         "programa": "Livelo"
       },
-      "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,55",
+      "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
       "publicado": "2026-12-12T15:40:12.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia/",
+          "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
+          "publicado": "2026-12-12T18:30:18.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2455/",

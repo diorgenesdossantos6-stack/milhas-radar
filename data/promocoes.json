@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-12T18:24:29.759Z",
-  "totalAtivas": 43,
+  "atualizadoEm": "2026-12-12T18:34:31.543Z",
+  "totalAtivas": 44,
   "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
@@ -2339,7 +2339,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-15T15:40:12.000Z",
+      "ate": "2026-12-15T18:30:18.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": 24.55,
@@ -2359,9 +2359,15 @@
         },
         "programa": "Livelo"
       },
-      "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,55",
+      "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
       "publicado": "2026-12-12T15:40:12.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia/",
+          "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
+          "publicado": "2026-12-12T18:30:18.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2455/",
@@ -2752,6 +2758,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia",
+      "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
+      "link": "https://pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-12T18:30:18.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T18:30:18.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Se você está pensando em fazer upgrade para o Clube Premium da Livelo, esta é a hora de conferir a oferta! Os assinantes podem acumular 382mil pontos na modalidade anual ou 377 mil pontos na mensal, mas é preciso aproveitar até o fim do dia de hoje, 12 de dezembro. Veja os detalhes e as…",
+      "coletadoEm": "2026-12-12T18:34:31.543Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383",
       "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
