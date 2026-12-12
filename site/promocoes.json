@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T11:54:28.272Z",
+  "atualizadoEm": "2026-12-12T12:04:30.330Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -1154,6 +1154,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles",
+      "titulo": "5 voos nacionais a partir de 5 mil milhas Smiles",
+      "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-12T12:00:19.000Z",
+      "ate": "2026-12-15T12:00:19.000Z",
+      "dinheiro": null,
+      "milhas": 5000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": true
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles",
       "titulo": "Alerta PPV! Passagens para a Argentina a partir de 27 mil milhas Smiles",
       "link": "https://pontospravoar.com/alerta-ppv-passagens-para-a-argentina-a-partir-de-27-mil-milhas-smiles/",
@@ -1537,22 +1553,6 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
-      "titulo": "Pé na areia na Bahia! Voos + diárias no Patachocas Resort, em Morro de São Paulo, a partir de R$ 1.620 por pessoa",
-      "link": "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-09T13:08:28.000Z",
-      "ate": "2026-12-12T13:08:28.000Z",
-      "dinheiro": 1620,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Bahia",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
