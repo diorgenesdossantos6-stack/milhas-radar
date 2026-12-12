@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-12T19:54:31.984Z",
-  "totalAtivas": 44,
+  "atualizadoEm": "2026-12-12T20:04:32.975Z",
+  "totalAtivas": 45,
   "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
@@ -2339,7 +2339,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-15T18:30:18.000Z",
+      "ate": "2026-12-15T20:00:03.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": 24.55,
@@ -2359,14 +2359,14 @@
         },
         "programa": "Livelo"
       },
-      "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
+      "titulo": "Livelo oferece até 382 mil pontos para novos assinantes do Clube Premium",
       "publicado": "2026-12-12T15:40:12.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia/",
-          "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
-          "publicado": "2026-12-12T18:30:18.000Z"
+          "link": "https://pontospravoar.com/livelo-oferece-ate-382-mil-pontos-novos-assinantes-clube-premium/",
+          "titulo": "Livelo oferece até 382 mil pontos para novos assinantes do Clube Premium",
+          "publicado": "2026-12-12T20:00:03.000Z"
         },
         {
           "fonte": "Passageiro de Primeira",
@@ -2758,6 +2758,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/livelo-oferece-ate-382-mil-pontos-novos-assinantes-clube-premium",
+      "titulo": "Livelo oferece até 382 mil pontos para novos assinantes do Clube Premium",
+      "link": "https://pontospravoar.com/livelo-oferece-ate-382-mil-pontos-novos-assinantes-clube-premium/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-12T20:00:03.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T20:00:03.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo está com uma oferta especial para novas adesões ao Clube Premium. Na campanha, os clientes podem acumular 382 mil pontos na assinatura anual ou 377 mil pontos na modalidade mensal. A oportunidade é válida somente até o fim do dia de hoje, 12 de dezembro. Confira os valores dos planos, as condições da…",
+      "coletadoEm": "2026-12-12T20:04:32.975Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/clube-premium-livelo-garanta-ate-382-mil-pontos-upgrade-ate-fim-dia",
       "titulo": "Clube Premium Livelo: garanta até 382 mil pontos no upgrade até o fim do dia",
