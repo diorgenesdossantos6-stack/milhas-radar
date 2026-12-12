@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T13:34:31.342Z",
+  "atualizadoEm": "2026-12-12T13:44:30.123Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -151,8 +151,7 @@
       "destino": "Smiles",
       "origens": [
         "Caixa",
-        "Livelo",
-        "Esfera"
+        "Livelo"
       ],
       "percentual": 80,
       "ate": "2026-12-12T23:59:00.000Z",
@@ -162,7 +161,7 @@
       "acumulo": null,
       "clube": null,
       "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
-      "publicado": "2026-12-09T13:41:33.000Z",
+      "publicado": "2026-12-09T14:50:32.000Z",
       "fontes": [
         {
           "fonte": "Melhores Cartões",
