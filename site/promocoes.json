@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T14:24:35.042Z",
+  "atualizadoEm": "2026-12-12T14:34:33.332Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -781,7 +781,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-15T14:00:14.000Z",
+      "ate": "2026-12-15T14:24:51.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -793,6 +793,12 @@
       "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
       "publicado": "2026-12-12T14:00:14.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ofertas-data-dupla-livelo-12-12-dez26.html",
+          "titulo": "Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros",
+          "publicado": "2026-12-12T14:24:51.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras/",

@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-12T14:24:35.042Z",
-  "totalAtivas": 44,
+  "atualizadoEm": "2026-12-12T14:34:33.332Z",
+  "totalAtivas": 45,
   "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
@@ -2378,7 +2378,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-15T14:00:14.000Z",
+      "ate": "2026-12-15T14:24:51.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -2390,6 +2390,12 @@
       "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
       "publicado": "2026-12-12T14:00:14.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ofertas-data-dupla-livelo-12-12-dez26.html",
+          "titulo": "Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros",
+          "publicado": "2026-12-12T14:24:51.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras/",
@@ -2734,6 +2740,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/ofertas-data-dupla-livelo-12-12-dez26.html",
+      "titulo": "Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros",
+      "link": "https://www.melhorescartoes.com.br/ofertas-data-dupla-livelo-12-12-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-12T14:24:51.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": "Natura"
+      },
+      "clube": null,
+      "ate": "2026-12-15T14:24:51.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Hoje é dia de comprar os presentes de Natal! É que a Livelo está oferecendo até 12 pontos por real em mais de 50 parceiros. A oferta faz parte da campanha de data dupla e é válida somente até as 23h59 desse sábado, 12 de dezembro. Para aproveitar, acesse a página da promoção, escolha a… O post Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros apareceu primeiro e",
+      "coletadoEm": "2026-12-12T14:34:33.332Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras",
       "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
