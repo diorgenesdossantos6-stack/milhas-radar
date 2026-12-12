@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-12T14:44:35.435Z",
-  "totalAtivas": 45,
+  "atualizadoEm": "2026-12-12T14:54:31.611Z",
+  "totalAtivas": 44,
   "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
@@ -1693,6 +1693,48 @@
       }
     },
     {
+      "id": "smiles|80|transferencia_bonificada|2026-12-12",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Caixa"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
+      "publicado": "2026-12-11T18:22:42.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-uau-caixa-80-bonus-dez26.html",
+          "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-11T18:22:42.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 2,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
       "id": "smiles|80|transferencia_bonificada|2026-12-13",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1733,55 +1775,6 @@
       "veredito": "vale",
       "rotulo": "Vale a pena",
       "motivo": "milheiro R$ 15,46 contra R$ 17,54 de referência",
-      "baseVeredito": "cotacao",
-      "teto": null,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 2,
-        "texto": "costuma repetir a cada 90 dias"
-      }
-    },
-    {
-      "id": "smiles|80|transferencia_bonificada|2026-12-12",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [
-        "Caixa",
-        "Livelo"
-      ],
-      "percentual": 80,
-      "ate": "2026-12-12T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 83,
-      "custoMilheiro": 16.34,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
-      "publicado": "2026-12-09T14:50:32.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/smiles-uau-caixa-80-bonus-dez26.html",
-          "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
-          "publicado": "2026-12-11T18:22:42.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/gere-o-milheiro-smiles-a-partir-de-r-1634-transferindo-pontos-livelo-dinheiro/",
-          "titulo": "Gere o milheiro Smiles a partir de R$ 16,34 transferindo pontos Livelo + dinheiro",
-          "publicado": "2026-12-09T14:50:32.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "margem pequena sobre o preço de referência",
       "baseVeredito": "cotacao",
       "teto": null,
       "esperar": {
