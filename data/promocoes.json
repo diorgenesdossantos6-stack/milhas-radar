@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-12T13:14:30.464Z",
-  "totalAtivas": 44,
-  "totalCampanhasAtivas": 29,
+  "atualizadoEm": "2026-12-12T13:24:29.236Z",
+  "totalAtivas": 45,
+  "totalCampanhasAtivas": 30,
   "combinacoes": [],
   "passagens": [
     {
@@ -2336,6 +2336,41 @@
       }
     },
     {
+      "id": "livelo|x|acumulo|2026-12-12",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+      "publicado": "2026-12-12T13:15:57.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
+          "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+          "publicado": "2026-12-12T13:15:57.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2027-01-04",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2716,6 +2751,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros",
+      "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+      "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-12T13:15:57.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Neste sábado, a Livelo está oferecendo até 12 pontos por real gasto na Beleza na Web, Coffee++ e mais parceiros. As ofertas são válidas somente hoje (12). Confira! O post 12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-12T13:24:29.236Z",
+      "nota": 5
+    },
     {
       "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-5-mil-milhas-smiles",
       "titulo": "5 voos nacionais a partir de 5 mil milhas Smiles",

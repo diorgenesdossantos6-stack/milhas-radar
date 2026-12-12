@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T13:14:30.464Z",
+  "atualizadoEm": "2026-12-12T13:24:29.236Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -735,6 +735,41 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-12",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-12T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+      "publicado": "2026-12-12T13:15:57.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
+          "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
+          "publicado": "2026-12-12T13:15:57.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
