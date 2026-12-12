@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12T20:44:32.122Z",
+  "atualizadoEm": "2026-12-12T20:54:29.846Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-13",
@@ -1357,23 +1357,17 @@
       "id": "pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas",
       "titulo": "Alerta de Passagens PPV! Voos nacionais a partir de 3.273 milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-de-passagens-ppv-voos-nacionais-a-partir-de-3273-milhas/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-11T17:00:28.000Z",
       "ate": "2026-12-14T17:00:28.000Z",
       "dinheiro": null,
       "milhas": 3273,
       "programa": "Latam Pass",
-      "origem": "Belém",
-      "destino": "Macapá",
+      "origem": null,
+      "destino": null,
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "BEL",
-      "iataDestino": "MCP",
-      "data": "2027-02-15",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
