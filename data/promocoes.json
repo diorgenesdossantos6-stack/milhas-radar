@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T19:34:29.439Z",
+  "atualizadoEm": "2026-12-13T19:44:29.428Z",
   "totalAtivas": 39,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
@@ -333,22 +333,6 @@
       "destino": "Navegantes",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
-      "titulo": "Beto Carrero e BC! Voos diretos para Navegantes a partir de R$ 320 ida e volta, com datas no verão!",
-      "link": "https://www.melhoresdestinos.com.br/promocao/beto-carrero-balneario-voos-navegantes-320",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-10T19:36:44.000Z",
-      "ate": "2026-12-13T19:36:44.000Z",
-      "dinheiro": 320,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Navegantes",
-      "idaEVolta": true,
-      "taxas": false,
       "ehLista": false
     }
   ],
