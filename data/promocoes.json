@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-12T23:54:29.824Z",
-  "totalAtivas": 45,
-  "totalCampanhasAtivas": 30,
+  "atualizadoEm": "2026-12-13T00:04:29.991Z",
+  "totalAtivas": 40,
+  "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
     {
@@ -98,22 +98,6 @@
       "origem": null,
       "destino": "Jericoacoara",
       "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
-      "titulo": "12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto - trechos a partir de 3.273 milhas",
-      "link": "https://www.melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T19:16:03.000Z",
-      "ate": "2026-12-12T23:59:00.000Z",
-      "dinheiro": null,
-      "milhas": 3273,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
       "taxas": false,
       "ehLista": false
     },
@@ -397,6 +381,22 @@
       "destino": "Punta",
       "idaEVolta": true,
       "taxas": false,
+      "ehLista": false
+    },
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
+      "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-10T17:10:28.000Z",
+      "ate": "2026-12-13T17:10:28.000Z",
+      "dinheiro": 100,
+      "milhas": 6500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
       "ehLista": false
     }
   ],
@@ -1698,48 +1698,6 @@
       }
     },
     {
-      "id": "smiles|80|transferencia_bonificada|2026-12-12",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [
-        "Caixa"
-      ],
-      "percentual": 80,
-      "ate": "2026-12-12T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 83,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
-      "publicado": "2026-12-11T18:22:42.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/smiles-uau-caixa-80-bonus-dez26.html",
-          "titulo": "Smiles e UAU Caixa: ganhe até 80% de bônus na transferência de pontos",
-          "publicado": "2026-12-11T18:22:42.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "80% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 2,
-        "texto": "costuma repetir a cada 90 dias"
-      }
-    },
-    {
       "id": "smiles|80|transferencia_bonificada|2026-12-13",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1822,96 +1780,6 @@
       "veredito": "limite",
       "rotulo": "Razoável",
       "motivo": "100% contra um teto de 120% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 120,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 1,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-12",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Caixa"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-12T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 70,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
-      "publicado": "2026-12-11T12:13:37.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
-          "titulo": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
-          "publicado": "2026-12-11T13:10:30.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-caixa-100-bonus-dez26.html",
-          "titulo": "Azul Fidelidade oferece até 100% de bônus no envio de pontos UAU Caixa",
-          "publicado": "2026-12-11T12:13:37.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "100% contra um teto de 120% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 120,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 1,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-12",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Caixa"
-      ],
-      "percentual": 70,
-      "ate": "2026-12-12T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 52,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul e CAIXA oferecem até 70% de bônus nas transferências",
-      "publicado": "2026-12-11T16:59:30.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/azul-e-caixa-oferecem-ate-70-de-bonus-nas-transferencias-2/",
-          "titulo": "Azul e CAIXA oferecem até 70% de bônus nas transferências",
-          "publicado": "2026-12-11T16:59:30.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 120%",
       "baseVeredito": "teto",
       "teto": 120,
       "esperar": {
@@ -2292,41 +2160,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-12",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-12T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 12,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
-      "publicado": "2026-12-12T13:15:57.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/12-12-livelo-ganhe-ate-12-pontos-real-gasto-diversos-parceiros/",
-          "titulo": "12/12 na Livelo! Ganhe até 12 pontos por real gasto em diversos parceiros",
-          "publicado": "2026-12-12T13:15:57.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
