@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T20:54:30.134Z",
+  "atualizadoEm": "2026-12-13T21:04:30.940Z",
   "totalAtivas": 39,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
@@ -302,22 +302,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-voe-pelo-brasil-a-partir-de-apenas-2-800-pontos-azul-fidelidade",
-      "titulo": "Alerta PPV! Voe pelo Brasil a partir de apenas 2.800 pontos Azul Fidelidade",
-      "link": "https://pontospravoar.com/alerta-ppv-voe-pelo-brasil-a-partir-de-apenas-2-800-pontos-azul-fidelidade/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-10T21:00:30.000Z",
-      "ate": "2026-12-13T21:00:30.000Z",
-      "dinheiro": null,
-      "milhas": 2800,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Brasil",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
