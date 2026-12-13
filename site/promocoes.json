@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T17:04:32.783Z",
+  "atualizadoEm": "2026-12-13T17:14:31.451Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -45,7 +45,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -130,7 +130,47 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-16",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 70,
+      "ate": "2026-12-16T17:07:27.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 52,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
+      "publicado": "2026-12-13T17:07:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/veja-quatro-promocoes-terminam-hoje-azul-fidelidade/",
+          "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
+          "publicado": "2026-12-13T17:07:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -170,7 +210,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -581,8 +621,8 @@
       "nota": 5,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 16,
-        "loja": "Netshoes"
+        "porReal": 14,
+        "loja": null
       },
       "clube": null,
       "titulo": "Últimas horas! Compre na Renner ou Magalu e ganhe até 14 pontos Azul por real",
@@ -1361,22 +1401,6 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas",
-      "titulo": "Smiles tem voos a partir de 6.500 milhas ou R$ 100 + taxas",
-      "link": "https://passageirodeprimeira.com/smiles-tem-voos-a-partir-de-6-500-milhas-ou-r-106-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-10T17:10:28.000Z",
-      "ate": "2026-12-13T17:10:28.000Z",
-      "dinheiro": 100,
-      "milhas": 6500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -1818,7 +1842,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 12,
+      "campanhas": 13,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -1827,18 +1851,19 @@
         "2026-12-01",
         "2026-12-07",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-13"
       ],
-      "ultimaEm": "2026-12-11T19:50:27.000Z",
-      "mediaPercentual": 57,
+      "ultimaEm": "2026-12-13T17:07:27.000Z",
+      "mediaPercentual": 58,
       "previsao": {
         "pronta": true,
-        "campanhas": 8,
+        "campanhas": 9,
         "medianaDias": 3,
         "maiorDias": 6,
-        "ultima": "2026-12-11",
-        "de": "2026-12-14",
-        "ate": "2026-12-17"
+        "ultima": "2026-12-13",
+        "de": "2026-12-16",
+        "ate": "2026-12-19"
       }
     },
     "Premmia -> Azul Fidelidade": {
