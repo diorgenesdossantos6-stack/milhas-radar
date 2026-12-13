@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-13T17:24:29.220Z",
+  "atualizadoEm": "2026-12-13T17:34:32.190Z",
   "totalAtivas": 38,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
@@ -365,22 +365,6 @@
       "destino": "Punta",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
-      "titulo": "Poucas datas! Uruguai: voos diretos para Punta del Este desde R$ 1.142 ida e volta saindo de São Paulo e Porto Alegre",
-      "link": "https://www.melhoresdestinos.com.br/promocao/poucas-datas-voos-diretos-punta-del-este-1142",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-10T17:31:40.000Z",
-      "ate": "2026-12-13T17:31:40.000Z",
-      "dinheiro": 1142,
-      "milhas": null,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Punta",
-      "idaEVolta": true,
-      "taxas": false,
       "ehLista": false
     }
   ],
