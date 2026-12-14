@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-14T13:14:36.094Z",
-  "totalAtivas": 31,
-  "totalCampanhasAtivas": 23,
+  "atualizadoEm": "2026-12-14T13:24:33.309Z",
+  "totalAtivas": 33,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
     {
@@ -395,7 +395,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 13,
+      "campanhas": 14,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -405,18 +405,19 @@
         "2026-12-07",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-14"
       ],
-      "ultimaEm": "2026-12-13T17:07:27.000Z",
-      "mediaPercentual": 58,
+      "ultimaEm": "2026-12-14T13:19:59.000Z",
+      "mediaPercentual": 61,
       "previsao": {
         "pronta": true,
-        "campanhas": 9,
+        "campanhas": 10,
         "medianaDias": 3,
         "maiorDias": 6,
-        "ultima": "2026-12-13",
-        "de": "2026-12-16",
-        "ate": "2026-12-19"
+        "ultima": "2026-12-14",
+        "de": "2026-12-17",
+        "ate": "2026-12-20"
       }
     },
     "Premmia -> Azul Fidelidade": {
@@ -638,7 +639,7 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 10,
+      "campanhas": 11,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
@@ -646,18 +647,19 @@
         "2026-11-26",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-14"
       ],
-      "ultimaEm": "2026-12-10T13:51:58.000Z",
-      "mediaPercentual": 29,
+      "ultimaEm": "2026-12-14T13:19:33.000Z",
+      "mediaPercentual": 30,
       "previsao": {
         "pronta": true,
-        "campanhas": 7,
+        "campanhas": 8,
         "medianaDias": 4,
         "maiorDias": 8,
-        "ultima": "2026-12-10",
-        "de": "2026-12-14",
-        "ate": "2026-12-18"
+        "ultima": "2026-12-14",
+        "de": "2026-12-18",
+        "ate": "2026-12-22"
       }
     },
     "Esfera": {
@@ -1508,6 +1510,46 @@
   },
   "campanhasAtivas": [
     {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-17T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
+      "publicado": "2026-12-14T13:19:59.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
+          "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
+          "publicado": "2026-12-14T13:19:59.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1551,7 +1593,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1593,7 +1635,7 @@
       "teto": 120,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1633,7 +1675,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1675,9 +1717,8 @@
       "teto": 60,
       "esperar": {
         "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
       }
     },
     {
@@ -1718,9 +1759,8 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
       }
     },
     {
@@ -1746,6 +1786,46 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
+    },
+    {
+      "id": "latam pass|35|transferencia_bonificada|2026-12-17",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 35,
+      "ate": "2026-12-17T13:19:33.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 31,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
+      "publicado": "2026-12-14T13:19:33.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/modo-latam-pass-ultravioleta-35-bonus-dez26.html",
+          "titulo": "Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
+          "publicado": "2026-12-14T13:19:33.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "35% contra um teto de 40% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 40,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
     },
     {
       "id": "azul fidelidade|50|clube|2026-12-14",
@@ -2347,6 +2427,56 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos",
+      "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-14T13:19:59.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Azul Fidelidade e o PicPay anunciaram uma parceria que permite transformar cashback em pontos, com até 100% de bônus nas transferências até 17 de dezembro. Os assinantes do Clube Azul podem garantir bônus adicionais de acordo com o tempo de permanência. Não fique de fora dessa oportunidade de potencializar suas milhas! O post Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na tr",
+      "coletadoEm": "2026-12-14T13:24:33.309Z",
+      "nota": 95
+    },
+    {
+      "id": "melhorescartoes.com.br/modo-latam-pass-ultravioleta-35-bonus-dez26.html",
+      "titulo": "Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
+      "link": "https://www.melhorescartoes.com.br/modo-latam-pass-ultravioleta-35-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T13:19:33.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": 35,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T13:19:33.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está oferecendo 35% de milhas bônus na primeira transferência automática para clientes Nubank Ultravioleta que ativarem o Modo Latam Pass pela primeira vez, entre 14 e 20 de dezembro de 2026. O bônus total soma os 10% que o Modo Latam Pass já oferece nos envios automáticos e 25% extras da campanha,… O post Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus apareceu pr",
+      "coletadoEm": "2026-12-14T13:24:33.309Z",
+      "nota": 31
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-dez26",
       "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 9 mil milhas o trecho",
