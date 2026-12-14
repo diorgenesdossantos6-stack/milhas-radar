@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-14T13:54:30.859Z",
+  "atualizadoEm": "2026-12-14T14:04:36.958Z",
   "totalAtivas": 38,
   "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-dub-iberia-dez26",
+      "titulo": "Irlanda! Voos da Iberia de São Paulo para Dublin a partir de 26 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-dub-iberia-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T14:04:11.000Z",
+      "ate": "2026-12-17T14:04:11.000Z",
+      "dinheiro": null,
+      "milhas": 26000,
+      "programa": "Iberia Plus",
+      "origem": "São Paulo",
+      "destino": "Dublin",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
       "titulo": "Nova York! Voos diretos com bagagem a partir de 65 mil milhas Smiles o trecho",
@@ -574,6 +590,21 @@
         "ate": "2026-12-21"
       }
     },
+    "Itau -> Smiles": {
+      "maxPercentual": 80,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-14"
+      ],
+      "ultimaEm": "2026-12-14T13:29:22.000Z",
+      "mediaPercentual": 80,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-14"
+      }
+    },
     "Caixa -> Smiles": {
       "maxPercentual": 80,
       "campanhas": 3,
@@ -636,21 +667,6 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-11-22"
-      }
-    },
-    "Itau -> Smiles": {
-      "maxPercentual": 80,
-      "campanhas": 1,
-      "inicios": [
-        "2026-12-14"
-      ],
-      "ultimaEm": "2026-12-14T13:29:22.000Z",
-      "mediaPercentual": 80,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 1,
-        "faltam": 4,
-        "ultima": "2026-12-14"
       }
     },
     "Latam Pass": {
@@ -1552,9 +1568,7 @@
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
-      "origens": [
-        "Caixa"
-      ],
+      "origens": [],
       "percentual": 100,
       "ate": "2026-12-14T23:59:00.000Z",
       "confiancaPrazo": "media",
@@ -1563,19 +1577,13 @@
       "acumulo": null,
       "clube": null,
       "titulo": "Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta com até 100% de bônus!",
-      "publicado": "2026-12-11T14:00:57.000Z",
+      "publicado": "2026-12-14T13:39:39.000Z",
       "fontes": [
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-fidelidade-picpay-nova-parceria-dez26.html",
           "titulo": "Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta com até 100% de bônus!",
           "publicado": "2026-12-14T13:39:39.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/transfira-pontos-do-uau-caixa-com-ate-100-de-bonus-para-o-azul-fidelidade/",
-          "titulo": "Transfira pontos do Uau Caixa com até 100% de bônus para o Azul Fidelidade",
-          "publicado": "2026-12-11T14:00:57.000Z"
         }
       ],
       "referencia": {
@@ -1584,11 +1592,11 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "100% contra um teto de 120% nessa rota",
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
       "baseVeredito": "teto",
-      "teto": 120,
+      "teto": 100,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -1700,13 +1708,19 @@
       "percentual": 80,
       "ate": "2026-12-15T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 68,
+      "nota": 83,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Smiles e Itaú: ganhe até 80% de bônus na transferência de pontos",
+      "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
       "publicado": "2026-12-14T13:29:22.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
+          "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-14T14:00:21.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/smiles-itau-bonus-dez26.html",
@@ -2562,6 +2576,67 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-dub-iberia-dez26",
+      "titulo": "Irlanda! Voos da Iberia de São Paulo para Dublin a partir de 26 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-dub-iberia-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-14T14:04:11.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Iberia Plus"
+      ],
+      "par": "Iberia Plus",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 26000,
+        "programa": "Iberia Plus",
+        "origem": "São Paulo",
+        "destino": "Dublin",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T14:04:11.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Iberia Club está com ótimos preços para viajar de São Paulo para Dublin, com parada em Madri. Encontramos passagens aéreas nesta rota a partir de apenas 26 mil pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para voar nos meses de outubro e novembro de 2027. O post Irlanda! Voos da Iberia de São Paulo para Dublin a partir de 26 mil pontos o trecho apareceu primeiro em Melhor",
+      "coletadoEm": "2026-12-14T14:04:36.958Z",
+      "nota": 10
+    },
+    {
+      "id": "pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos",
+      "titulo": "Smiles e Itaú com até 80% de bônus na transferência de pontos",
+      "link": "https://pontospravoar.com/smiles-itau-ate-80-porcento-bonus-transferencia-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-14T14:00:21.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Itau -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Smiles acaba de liberar sua primeira promoção de transferência da semana. Desta vez, oferece aos seus clientes a possibilidade de ganhar até 80% de bônus na transferência de pontos do Itaú. Abaixo, veja os detalhes desta oferta válida até amanhã, dia 15 de dezembro. Promoção Smiles e Itaú Para esta promoção, a bonificação está estruturada…",
+      "coletadoEm": "2026-12-14T14:04:36.958Z",
+      "nota": 83
+    },
     {
       "id": "melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
       "titulo": "Só hoje! Livelo oferece 55% de desconto na compra de pontos mais 10% de bônus – milheiro a partir de R$ 28,06",
