@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T08:54:31.854Z",
+  "atualizadoEm": "2026-12-14T09:04:32.461Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
@@ -285,23 +285,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
-      "titulo": "Baixou! Passagens para Aruba ou Cancún a partir de R$ 2.253 saindo de São Paulo ida e volta",
-      "link": "https://www.melhoresdestinos.com.br/promocao/baixou-passagens-para-aruba-cancun-11dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T09:00:24.000Z",
-      "ate": "2026-12-14T09:00:24.000Z",
-      "dinheiro": 2253,
-      "milhas": null,
-      "programa": null,
-      "origem": "Baixou",
-      "destino": "Aruba Cancun",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
