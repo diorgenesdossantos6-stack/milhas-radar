@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-14T12:44:31.768Z",
-  "totalAtivas": 32,
+  "atualizadoEm": "2026-12-14T12:54:34.696Z",
+  "totalAtivas": 31,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
@@ -1839,19 +1839,13 @@
       "acumulo": null,
       "clube": null,
       "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
-      "publicado": "2026-12-11T12:51:38.000Z",
+      "publicado": "2026-12-11T15:40:20.000Z",
       "fontes": [
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
           "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
           "publicado": "2026-12-11T15:40:20.000Z"
-        },
-        {
-          "fonte": "Melhores Destinos",
-          "link": "https://www.melhoresdestinos.com.br/milhas/azul-desconto-20-passagens-nacionais-dez26",
-          "titulo": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",
-          "publicado": "2026-12-11T12:51:38.000Z"
         }
       ],
       "referencia": {
