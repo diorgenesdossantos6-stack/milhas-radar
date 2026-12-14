@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T16:44:31.794Z",
+  "atualizadoEm": "2026-12-14T16:54:32.683Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -638,6 +638,36 @@
         "min": 14,
         "max": 20.77,
         "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "latam pass|x|clube|2026-12-17",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-17T16:49:06.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",
+      "publicado": "2026-12-14T16:49:06.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/migracao-planos-clube-latam-pass-2026.html",
+          "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",
+          "publicado": "2026-12-14T16:49:06.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },

@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-14T16:44:31.794Z",
-  "totalAtivas": 41,
-  "totalCampanhasAtivas": 28,
+  "atualizadoEm": "2026-12-14T16:54:32.683Z",
+  "totalAtivas": 42,
+  "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
     {
@@ -2237,6 +2237,36 @@
       }
     },
     {
+      "id": "latam pass|x|clube|2026-12-17",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-17T16:49:06.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",
+      "publicado": "2026-12-14T16:49:06.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/migracao-planos-clube-latam-pass-2026.html",
+          "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",
+          "publicado": "2026-12-14T16:49:06.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|acumulo|2027-02-14",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2669,6 +2699,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/migracao-planos-clube-latam-pass-2026.html",
+      "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",
+      "link": "https://www.melhorescartoes.com.br/migracao-planos-clube-latam-pass-2026.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T16:49:06.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T16:49:06.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Novos planos vão oferecer mais milhas por mês, mas categoria Elite deixará de ser benefício fixo O post Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-14T16:54:32.683Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/bradesco-oferece-ate-8-pontos-por-dolar-no-exterior-e-devolve-iof-no-parcelamento",
       "titulo": "Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento",
