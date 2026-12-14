@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T14:54:33.285Z",
+  "atualizadoEm": "2026-12-14T15:04:32.972Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -1030,6 +1030,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
+      "titulo": "Voos entre São Paulo e Brasília a partir de 10 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T14:54:37.000Z",
+      "ate": "2026-12-17T14:54:37.000Z",
+      "dinheiro": null,
+      "milhas": 10000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-dub-iberia-dez26",
       "titulo": "Irlanda! Voos da Iberia de São Paulo para Dublin a partir de 26 mil pontos o trecho",

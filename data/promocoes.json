@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-14T14:54:33.285Z",
+  "atualizadoEm": "2026-12-14T15:04:32.972Z",
   "totalAtivas": 39,
   "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
+      "titulo": "Voos entre São Paulo e Brasília a partir de 10 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T14:54:37.000Z",
+      "ate": "2026-12-17T14:54:37.000Z",
+      "dinheiro": null,
+      "milhas": 10000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-dub-iberia-dez26",
       "titulo": "Irlanda! Voos da Iberia de São Paulo para Dublin a partir de 26 mil pontos o trecho",
@@ -2586,6 +2602,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
+      "titulo": "Voos entre São Paulo e Brasília a partir de 10 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-14T14:54:37.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 10000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T14:54:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com voos diretos de São Paulo para Brasília (e vice-versa) a partir de 10 mil milhas o trecho, mais taxas aeroportuárias. Resgate agora clicando aqui. Os menores valores são para clientes Clube Smiles e/ou Smiles Diamante ou Magno, mas têm bons preços para todos. A tarifa está disponível para viajar em fevereiro… O post Voos entre São Paulo e Brasília a partir de 10 mil milhas Smiles",
+      "coletadoEm": "2026-12-14T15:04:32.972Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/receba-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520",
       "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
