@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-14T19:44:37.280Z",
-  "totalAtivas": 50,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-14T19:54:31.178Z",
+  "totalAtivas": 51,
+  "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
     {
@@ -1467,6 +1467,17 @@
       "link": "https://passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses"
+    },
+    {
+      "em": "2026-12-14T19:46:06.000Z",
+      "valor": 21.56,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Cupom exclusivo! Assine o Clube Livelo e acumule até 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+      "link": "https://www.melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26",
+      "fonte": "Melhores Destinos",
+      "id": "melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26"
     }
   ],
   "regua": {
@@ -1687,7 +1698,7 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": 100,
-      "ate": "2026-12-17T18:10:13.000Z",
+      "ate": "2026-12-17T19:51:49.000Z",
       "confiancaPrazo": "baixa",
       "nota": 85,
       "custoMilheiro": 15.48,
@@ -1709,6 +1720,12 @@
       "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 15,48",
       "publicado": "2026-12-14T18:10:13.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/clube-azul-upgrade-100-bonus-dez26.html",
+          "titulo": "Clube Azul: suba de plano com 100% de bônus",
+          "publicado": "2026-12-14T19:51:49.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
@@ -2001,36 +2018,6 @@
         "cadencia": 60,
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|50|clube|2026-12-14",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 50,
-      "ate": "2026-12-14T19:50:27.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 30,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
-      "publicado": "2026-12-11T19:50:27.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-hoteis-do-ano/",
-          "titulo": "Retrospectiva 2026! As melhores ofertas de hotéis do ano",
-          "publicado": "2026-12-11T19:50:27.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
     {
@@ -2433,17 +2420,17 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-17T14:40:06.000Z",
+      "ate": "2026-12-17T19:46:06.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
-      "custoMilheiro": 25.2,
+      "custoMilheiro": 21.56,
       "acumulo": null,
       "clube": {
-        "milheiro": 25.2,
+        "milheiro": 21.56,
         "origem": "publicado na matéria",
         "veredito": "nao vale",
         "rotulo": "Caro",
-        "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
         "base": "clube",
         "regua": {
           "valor": 18.9,
@@ -2456,6 +2443,12 @@
       "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
       "publicado": "2026-12-14T14:40:06.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26",
+          "titulo": "Cupom exclusivo! Assine o Clube Livelo e acumule até 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+          "publicado": "2026-12-14T19:46:06.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/receba-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
@@ -2471,7 +2464,7 @@
       },
       "veredito": "nao vale",
       "rotulo": "Caro",
-      "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
     },
@@ -2788,6 +2781,56 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/clube-azul-upgrade-100-bonus-dez26.html",
+      "titulo": "Clube Azul: suba de plano com 100% de bônus",
+      "link": "https://www.melhorescartoes.com.br/clube-azul-upgrade-100-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T19:51:49.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T19:51:49.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com uma nova promoção que oferece 100% de bônus para quem já participa do Clube e deseja subir de plano. A oferta é válida até o próximo domingo, 20 de dezembro. Ela vale para assinantes ativos do Clube Azul nos planos 1.000, 2.000, 3.000, 5.000 ou 10.000 que mudam para um… O post Clube Azul: suba de plano com 100% de bônus apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-14T19:54:31.178Z",
+      "nota": 85
+    },
+    {
+      "id": "melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26",
+      "titulo": "Cupom exclusivo! Assine o Clube Livelo e acumule até 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+      "link": "https://www.melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-14T19:46:06.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 21.56,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T19:46:06.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Mais uma oportunidade exclusiva para os leitores do Melhores Destinos! O Clube Livelo está oferecendo até 25.000 pontos em um ano para quem assinar o novo Clube Essencial usando o cupom CLUBEMDDEZ no site da Livelo. A oferta é válida até as 23h59 da próxima quarta-feira, 16 de dezembro, para assinaturas na modalidade mensal ou… O post Cupom exclusivo! Assine o Clube Livelo e acumule até 25.000 pon",
+      "coletadoEm": "2026-12-14T19:54:31.178Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios",
       "titulo": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
