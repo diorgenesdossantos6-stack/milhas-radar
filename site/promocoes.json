@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T11:44:31.743Z",
+  "atualizadoEm": "2026-12-14T11:54:31.808Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -848,6 +848,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
+      "titulo": "Argentina barato! Voos diretos para Buenos Aires com bagagem despachada por 16.500 pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T11:51:04.000Z",
+      "ate": "2026-12-17T11:51:04.000Z",
+      "dinheiro": null,
+      "milhas": 16500,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Buenos Aires",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-resgate-passagens-nacionais-2800-pontos-taxas",
       "titulo": "Alerta PPV! Resgate passagens nacionais a partir de 2.800 pontos + taxas",

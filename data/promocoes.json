@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-14T11:44:31.743Z",
+  "atualizadoEm": "2026-12-14T11:54:31.808Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
+      "titulo": "Argentina barato! Voos diretos para Buenos Aires com bagagem despachada por 16.500 pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T11:51:04.000Z",
+      "ate": "2026-12-17T11:51:04.000Z",
+      "dinheiro": null,
+      "milhas": 16500,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Buenos Aires",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-resgate-passagens-nacionais-2800-pontos-taxas",
       "titulo": "Alerta PPV! Resgate passagens nacionais a partir de 2.800 pontos + taxas",
@@ -2337,6 +2353,41 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
+      "titulo": "Argentina barato! Voos diretos para Buenos Aires com bagagem despachada por 16.500 pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-14T11:51:04.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade",
+        "Aeroplan"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 16500,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Buenos Aires",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T11:51:04.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Nova chance de viajar para a Argentina com milhas, pagando muito barato! O Azul Pelo Mundo está com passagens aéreas para Buenos Aires por apenas 16.500 pontos Azul + taxas aeroportuárias, com saídas do Aeroporto Internacional de Guarulhos, em São Paulo. São voos DIRETOS da Air Canada, para viajar entre setembro e outubro de 2027.… O post Argentina barato! Voos diretos para Buenos Aires com bagage",
+      "coletadoEm": "2026-12-14T11:54:31.808Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/acaba-hoje-smiles-oferece-ate-17-milhas-real-gasto-shopping",
       "titulo": "Acaba hoje! Smiles oferece até 17 milhas por real gasto no shopping",
