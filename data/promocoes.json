@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-14T15:14:36.886Z",
-  "totalAtivas": 39,
+  "atualizadoEm": "2026-12-14T15:24:38.015Z",
+  "totalAtivas": 40,
   "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
@@ -2219,6 +2219,12 @@
       "publicado": "2026-12-04T15:20:27.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-polishop-portal-magalu-17-milhas-dez26.html",
+          "titulo": "Smiles oferece até 17 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+          "publicado": "2026-12-14T15:19:40.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/acaba-hoje-smiles-oferece-ate-17-milhas-real-gasto-shopping/",
           "titulo": "Acaba hoje! Smiles oferece até 17 milhas por real gasto no shopping",
@@ -2602,6 +2608,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/smiles-polishop-portal-magalu-17-milhas-dez26.html",
+      "titulo": "Smiles oferece até 17 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+      "link": "https://www.melhorescartoes.com.br/smiles-polishop-portal-magalu-17-milhas-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T15:19:40.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O Shopping Smiles ainda está com oportunidades do 12.12. Você tem a possibilidade de acumular até 17 milhas por real gasto em compras nas lojas Polishop, Portal das Malas e Magalu. A oferta é válida hoje, 14 de dezembro. Para aproveitar, clique aqui. Os assinantes do Clube Smiles ganham milhas bônus conforme o plano assinado.… O post Smiles oferece até 17 milhas por real gasto em compras na Polish",
+      "coletadoEm": "2026-12-14T15:24:38.015Z",
+      "nota": 5
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
       "titulo": "Voos entre São Paulo e Brasília a partir de 10 mil milhas Smiles o trecho",
