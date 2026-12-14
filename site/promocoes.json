@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T12:04:31.194Z",
+  "atualizadoEm": "2026-12-14T12:14:31.791Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -848,6 +848,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-dez26",
+      "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 9 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-for-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T12:10:53.000Z",
+      "ate": "2026-12-17T12:10:53.000Z",
+      "dinheiro": null,
+      "milhas": 9000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
       "titulo": "Argentina barato! Voos diretos para Buenos Aires com bagagem despachada por 16.500 pontos Azul o trecho",
