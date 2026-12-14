@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T15:54:31.274Z",
+  "atualizadoEm": "2026-12-14T16:04:38.632Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -642,6 +642,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-17",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-17T16:00:01.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 18,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+      "publicado": "2026-12-14T16:00:01.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+          "publicado": "2026-12-14T16:00:01.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-17",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1006,6 +1039,28 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais",
+      "titulo": "Alerta de Passagens PPV: voos pelo Brasil a partir de R$ 161",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-14T16:00:14.000Z",
+      "ate": "2026-12-17T16:00:14.000Z",
+      "dinheiro": 161,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "companhia",
+      "iataOrigem": "GRU",
+      "iataDestino": "FLN",
+      "data": "2027-02-16",
+      "comMilhas": false,
+      "cabine": "Economy"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-cabo-frio-dez26",
       "titulo": "Partiu Búzios e Arraial do Cabo! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",

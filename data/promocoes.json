@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-14T15:54:31.274Z",
-  "totalAtivas": 39,
-  "totalCampanhasAtivas": 26,
+  "atualizadoEm": "2026-12-14T16:04:38.632Z",
+  "totalAtivas": 40,
+  "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais",
+      "titulo": "Alerta de Passagens PPV: voos pelo Brasil a partir de R$ 161",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-14T16:00:14.000Z",
+      "ate": "2026-12-17T16:00:14.000Z",
+      "dinheiro": 161,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "companhia",
+      "iataOrigem": "GRU",
+      "iataDestino": "FLN",
+      "data": "2027-02-16",
+      "comMilhas": false,
+      "cabine": "Economy"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-cabo-frio-dez26",
       "titulo": "Partiu Búzios e Arraial do Cabo! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
@@ -2215,6 +2237,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-17",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-17T16:00:01.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 18,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+      "publicado": "2026-12-14T16:00:01.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+          "publicado": "2026-12-14T16:00:01.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-17",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2578,6 +2633,68 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais",
+      "titulo": "Alerta de Passagens PPV: voos pelo Brasil a partir de R$ 161",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-14T16:00:14.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 161,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T16:00:14.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal aproveitar as oportunidades para planejar sua próxima viagem pelo Brasil? O alerta de passagens PPV traz uma seleção de voos nacionais da LATAM, com passagens a partir de R$ 161. Confira os destinos, consulte as datas disponíveis e aproveite para organizar sua próxima viagem pagando menos! Como emitir passagens nacionais na LATAM? Para…",
+      "coletadoEm": "2026-12-14T16:04:38.632Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto",
+      "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+      "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-14T16:00:01.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 18,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-17T16:00:01.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "As compras de Natal também podem render muitos pontos! O Azul Fidelidade lançou uma oferta em parceria com a Natura, permitindo acumular até 18 pontos por real gasto em compras pelo site ou aplicativo. Aproveite para garantir os presentes de fim de ano e turbinar seu saldo até quarta-feira, 16 de dezembro. Promoção Azul Fidelidade…",
+      "coletadoEm": "2026-12-14T16:04:38.632Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-cabo-frio-dez26",
       "titulo": "Partiu Búzios e Arraial do Cabo! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
