@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T20:04:32.559Z",
+  "atualizadoEm": "2026-12-14T20:14:30.165Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 31,
   "combinacoes": [],
@@ -251,22 +251,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
-      "titulo": "Jeri bom demais! Voos diretos para Jericoacoara a partir de R$ 707 ida e volta saindo de várias cidades",
-      "link": "https://www.melhoresdestinos.com.br/promocao/jeri-bom-demais-voos-diretos-jericoacoara-707",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T20:06:13.000Z",
-      "ate": "2026-12-14T20:06:13.000Z",
-      "dinheiro": 707,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Jericoacoara",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "erros": [],
