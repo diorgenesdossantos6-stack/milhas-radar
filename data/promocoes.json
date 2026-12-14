@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-14T13:24:33.309Z",
-  "totalAtivas": 33,
-  "totalCampanhasAtivas": 25,
+  "atualizadoEm": "2026-12-14T13:34:32.755Z",
+  "totalAtivas": 35,
+  "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
     {
@@ -408,7 +408,7 @@
         "2026-12-13",
         "2026-12-14"
       ],
-      "ultimaEm": "2026-12-14T13:19:59.000Z",
+      "ultimaEm": "2026-12-14T13:19:58.000Z",
       "mediaPercentual": 61,
       "previsao": {
         "pronta": true,
@@ -635,6 +635,21 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-11-22"
+      }
+    },
+    "Itau -> Smiles": {
+      "maxPercentual": 80,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-14"
+      ],
+      "ultimaEm": "2026-12-14T13:29:22.000Z",
+      "mediaPercentual": 80,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-14"
       }
     },
     "Latam Pass": {
@@ -1522,14 +1537,20 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
-      "publicado": "2026-12-14T13:19:59.000Z",
+      "titulo": "Novidade! Azul Fidelidade e PicPay anunciam parceria e estreiam com até 100% de bônus na transferência",
+      "publicado": "2026-12-14T13:19:58.000Z",
       "fontes": [
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
           "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
           "publicado": "2026-12-14T13:19:59.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/",
+          "titulo": "Novidade! Azul Fidelidade e PicPay anunciam parceria e estreiam com até 100% de bônus na transferência",
+          "publicado": "2026-12-14T13:19:58.000Z"
         }
       ],
       "referencia": {
@@ -1637,6 +1658,48 @@
         "cadencia": 60,
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
+      "id": "smiles|80|transferencia_bonificada|2026-12-15",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 68,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles e Itaú: ganhe até 80% de bônus na transferência de pontos",
+      "publicado": "2026-12-14T13:29:22.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-itau-bonus-dez26.html",
+          "titulo": "Smiles e Itaú: ganhe até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-14T13:29:22.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
       }
     },
     {
@@ -2428,6 +2491,33 @@
   ],
   "promocoes": [
     {
+      "id": "melhorescartoes.com.br/smiles-itau-bonus-dez26.html",
+      "titulo": "Smiles e Itaú: ganhe até 80% de bônus na transferência de pontos",
+      "link": "https://www.melhorescartoes.com.br/smiles-itau-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T13:29:22.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Itau -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Smiles está oferecendo até 80% de bônus na transferência de pontos do Itaú para o programa. A oferta é válida até amanhã, dia 15 de dezembro. Para aproveitar, você precisa fazer o cadastro na página da promoção ANTES de transferir seus pontos. Veja como funciona a bonificação nessa oferta: O bônus é limitado a… O post Smiles e Itaú: ganhe até 80% de bônus na transferência de pontos apareceu prim",
+      "coletadoEm": "2026-12-14T13:34:32.755Z",
+      "nota": 68
+    },
+    {
       "id": "passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos",
       "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
       "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
@@ -2450,6 +2540,31 @@
       "confiancaPrazo": "alta",
       "resumo": "A Azul Fidelidade e o PicPay anunciaram uma parceria que permite transformar cashback em pontos, com até 100% de bônus nas transferências até 17 de dezembro. Os assinantes do Clube Azul podem garantir bônus adicionais de acordo com o tempo de permanência. Não fique de fora dessa oportunidade de potencializar suas milhas! O post Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na tr",
       "coletadoEm": "2026-12-14T13:24:33.309Z",
+      "nota": 95
+    },
+    {
+      "id": "pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia",
+      "titulo": "Novidade! Azul Fidelidade e PicPay anunciam parceria e estreiam com até 100% de bônus na transferência",
+      "link": "https://pontospravoar.com/azul-fidelidade-e-picpay-parceria-bonus-transferencia/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-14T13:19:58.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T13:19:58.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade e PicPay anunciaram uma nova parceria que permite aos clientes do banco digital converterem o cashback acumulado no aplicativo diretamente em pontos Azul na paridade de 1 para 1. Para marcar a estreia da integração, os programas lançaram uma campanha promocional válida entre os dias 14 e 17 de dezembro de 2026,…",
+      "coletadoEm": "2026-12-14T13:34:32.755Z",
       "nota": 95
     },
     {
