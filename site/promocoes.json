@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T17:54:36.708Z",
+  "atualizadoEm": "2026-12-14T18:04:31.416Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -642,21 +642,62 @@
       }
     },
     {
+      "id": "livelo|x|acumulo|2026-12-17",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-17T18:00:35.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 13,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Livelo oferece até 13 pontos por real em mais de 40 lojas parceiras",
+      "publicado": "2026-12-14T18:00:35.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-oferece-ate-13-pontos-real-mais-40-lojas-parceiras/",
+          "titulo": "Livelo oferece até 13 pontos por real em mais de 40 lojas parceiras",
+          "publicado": "2026-12-14T18:00:35.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "latam pass|x|clube|2026-12-17",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
       "destino": "Latam Pass",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-17T16:49:06.000Z",
+      "ate": "2026-12-17T17:54:57.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",
+      "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
       "publicado": "2026-12-14T16:49:06.000Z",
       "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/milhas/clube-latam-pass-veja-o-que-melhorou-e-piorou-nos-novos-planos/",
+          "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
+          "publicado": "2026-12-14T17:54:57.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/migracao-planos-clube-latam-pass-2026.html",
@@ -1390,22 +1431,6 @@
       "destino": null,
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
-      "titulo": "Gramado e Canela! Seleção de voos para Porto Alegre a partir de 3.500 milhas o trecho saindo de várias cidades",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-poa-azul-latam-gol-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T17:54:51.000Z",
-      "ate": "2026-12-14T17:54:51.000Z",
-      "dinheiro": null,
-      "milhas": 3500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Porto Alegre",
-      "idaEVolta": true,
-      "taxas": true,
       "ehLista": false
     }
   ],
