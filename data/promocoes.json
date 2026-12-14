@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-14T19:14:30.299Z",
-  "totalAtivas": 48,
-  "totalCampanhasAtivas": 31,
+  "atualizadoEm": "2026-12-14T19:24:34.389Z",
+  "totalAtivas": 49,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
+      "titulo": "Voos de São Paulo para Floripa, Curitiba ou Belo Horizonte a partir de 3 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T19:20:38.000Z",
+      "ate": "2026-12-17T19:20:38.000Z",
+      "dinheiro": null,
+      "milhas": 3000,
+      "programa": null,
+      "origem": "São Paulo",
+      "destino": "Floripa",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas",
       "titulo": "Alerta passagens PPV! Emissões na Smiles a partir de 6.700 milhas + taxas",
@@ -501,7 +517,7 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 14,
+      "campanhas": 15,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
@@ -512,8 +528,8 @@
         "2026-12-07",
         "2026-12-14"
       ],
-      "ultimaEm": "2026-12-14T13:43:18.000Z",
-      "mediaPercentual": 70,
+      "ultimaEm": "2026-12-14T19:18:04.000Z",
+      "mediaPercentual": 69,
       "previsao": {
         "pronta": true,
         "campanhas": 8,
@@ -1916,6 +1932,38 @@
       ]
     },
     {
+      "id": "livelo|55|compra_pontos|2026-12-17",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 55,
+      "ate": "2026-12-17T19:18:04.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 33,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+      "publicado": "2026-12-14T19:18:04.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
+          "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+          "publicado": "2026-12-14T19:18:04.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "latam pass|35|transferencia_bonificada|2026-12-17",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2734,6 +2782,63 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
+      "titulo": "Voos de São Paulo para Floripa, Curitiba ou Belo Horizonte a partir de 3 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-14T19:20:38.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3000,
+        "programa": null,
+        "origem": "São Paulo",
+        "destino": "Floripa",
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T19:20:38.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O post Voos de São Paulo para Floripa, Curitiba ou Belo Horizonte a partir de 3 mil milhas o trecho apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-14T19:24:34.389Z",
+      "nota": 10
+    },
+    {
+      "id": "pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus",
+      "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+      "link": "https://pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-14T19:18:04.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 55,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T19:18:04.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo prorrogou a oferta relâmpago para os assinantes do clube! A promoção oferece 55% de desconto na compra de pontos, além de 10% de bônus sobre os pontos adquiridos. Mas atenção: a oportunidade foi estendida até o fim do dia de hoje, 14 de dezembro. Confira os detalhes e aproveite! Pontos Livelo com 55%…",
+      "coletadoEm": "2026-12-14T19:24:34.389Z",
+      "nota": 33
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-22-pontos-por-real-gasto-insider-natura",
       "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
