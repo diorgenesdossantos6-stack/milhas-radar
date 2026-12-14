@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-14T16:04:38.632Z",
-  "totalAtivas": 40,
-  "totalCampanhasAtivas": 27,
+  "atualizadoEm": "2026-12-14T16:14:32.332Z",
+  "totalAtivas": 41,
+  "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
     {
@@ -2237,6 +2237,42 @@
       }
     },
     {
+      "id": "livelo|x|acumulo|2027-02-14",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo",
+        "Bradesco"
+      ],
+      "percentual": null,
+      "ate": "2027-02-14T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 8,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento",
+      "publicado": "2026-12-14T16:10:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/bradesco-oferece-ate-8-pontos-por-dolar-no-exterior-e-devolve-iof-no-parcelamento/",
+          "titulo": "Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento",
+          "publicado": "2026-12-14T16:10:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-17",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2633,6 +2669,35 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/bradesco-oferece-ate-8-pontos-por-dolar-no-exterior-e-devolve-iof-no-parcelamento",
+      "titulo": "Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento",
+      "link": "https://passageirodeprimeira.com/bradesco-oferece-ate-8-pontos-por-dolar-no-exterior-e-devolve-iof-no-parcelamento/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-14T16:10:27.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo",
+        "Bradesco"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 8,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2027-02-14T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Campanha Férias no Exterior, do Bradesco e da Livelo, dá até 3 pontos extras por dólar até 14/2/2027, com teto de 8 por dólar, e devolve o IOF no parcelamento. O post Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-14T16:14:32.332Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais",
       "titulo": "Alerta de Passagens PPV: voos pelo Brasil a partir de R$ 161",
