@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T10:54:30.113Z",
+  "atualizadoEm": "2026-12-14T11:04:30.247Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -499,6 +499,42 @@
       }
     },
     {
+      "id": "smiles|x|clube|2026-12-14",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
+      "publicado": "2026-12-04T15:20:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/acaba-hoje-smiles-oferece-ate-17-milhas-real-gasto-shopping/",
+          "titulo": "Acaba hoje! Smiles oferece até 17 milhas por real gasto no shopping",
+          "publicado": "2026-12-14T11:00:11.000Z"
+        },
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad/",
+          "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",
+          "publicado": "2026-12-11T15:10:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-15",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -638,18 +674,18 @@
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 20,
+        "porReal": 16,
         "loja": null
       },
       "clube": null,
-      "titulo": "Confira 7 promoções com até 20 pontos por real gasto no Azul Fidelidade",
+      "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
       "publicado": "2026-12-10T14:00:33.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/confira-7-promocoes-ate-20-pontos-real-gasto-azul-fidelidade/",
-          "titulo": "Confira 7 promoções com até 20 pontos por real gasto no Azul Fidelidade",
-          "publicado": "2026-12-11T11:00:29.000Z"
+          "link": "https://pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online/",
+          "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
+          "publicado": "2026-12-10T14:00:33.000Z"
         }
       ],
       "referencia": {
@@ -713,36 +749,6 @@
           "link": "https://passageirodeprimeira.com/smiles-oferece-ate-350-bonus-compra-milhas-para-assinantes-clube/",
           "titulo": "Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube",
           "publicado": "2026-12-07T20:30:16.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "smiles|x|clube|2026-12-14",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-14T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
-      "publicado": "2026-12-04T15:20:27.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad/",
-          "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",
-          "publicado": "2026-12-11T15:10:55.000Z"
         }
       ],
       "referencia": {
