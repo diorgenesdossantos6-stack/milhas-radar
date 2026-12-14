@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T14:34:31.041Z",
+  "atualizadoEm": "2026-12-14T14:44:33.954Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -224,48 +224,6 @@
       }
     },
     {
-      "id": "latam pass|50|transferencia_bonificada|2026-12-14",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [
-        "Premmia"
-      ],
-      "percentual": 50,
-      "ate": "2026-12-14T14:40:43.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 40,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia - CPM a partir de R$ 25,67",
-      "publicado": "2026-12-11T14:40:43.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/latam-pass-oferece-50-de-bonus-na-transferencia-de-pontos-do-premmia-cpm-a-partir-de-r-2567/",
-          "titulo": "LATAM Pass oferece 50% de bônus na transferência de pontos do Premmia - CPM a partir de R$ 25,67",
-          "publicado": "2026-12-11T14:40:43.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "50% contra um teto de 60% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 60,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
       "id": "latam pass|50|transferencia_bonificada|2026-12-15",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -317,7 +275,7 @@
       ],
       "percentual": 55,
       "ate": "2026-12-14T23:59:00.000Z",
-      "confiancaPrazo": "media",
+      "confiancaPrazo": "alta",
       "nota": 38,
       "custoMilheiro": 28.03,
       "acumulo": null,
@@ -325,6 +283,12 @@
       "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
       "publicado": "2026-12-14T13:43:18.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/por-poucas-horas-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
+          "titulo": "Por poucas horas! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+          "publicado": "2026-12-14T14:29:05.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
@@ -700,6 +664,57 @@
         "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-17",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-17T14:40:06.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 25.2,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 25.2,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
+      "publicado": "2026-12-14T14:40:06.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/receba-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
+          "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
+          "publicado": "2026-12-14T14:40:06.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "livelo|x|clube|2026-12-15",
@@ -1312,22 +1327,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
-      "titulo": "Europa com a Latam! Voos diretos para Lisboa, Madri, Roma e mais destinos a partir de R$ 3.797 ida e volta",
-      "link": "https://www.melhoresdestinos.com.br/promocao/europa-com-a-latam-voos-diretos-11dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T14:39:49.000Z",
-      "ate": "2026-12-14T14:39:49.000Z",
-      "dinheiro": 3797,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Lisboa",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -1407,15 +1406,6 @@
     }
   },
   "observacoes": [
-    {
-      "em": "2026-11-30T12:49:28.000Z",
-      "valor": 10.83,
-      "tipo": "clube",
-      "destino": "Azul Fidelidade",
-      "titulo": "Só hoje! Assine o Clube Azul no plano anual com 65% de desconto - milheiro a partir de R$ 10,83",
-      "link": "https://passageirodeprimeira.com/so-hoje-assine-o-clube-azul-no-plano-anual-com-65-de-desconto-milheiro-a-partir-de-r-1083/",
-      "fonte": "Passageiro de Primeira"
-    },
     {
       "em": "2026-11-30T14:00:48.000Z",
       "valor": 23.92,
@@ -1676,6 +1666,15 @@
       "titulo": "Só hoje! Livelo oferece 55% de desconto na compra de pontos mais 10% de bônus – milheiro a partir de R$ 28,06",
       "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
       "fonte": "Melhores Cartões"
+    },
+    {
+      "em": "2026-12-14T14:40:06.000Z",
+      "valor": 25.2,
+      "tipo": "clube",
+      "destino": null,
+      "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
+      "link": "https://passageirodeprimeira.com/receba-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
