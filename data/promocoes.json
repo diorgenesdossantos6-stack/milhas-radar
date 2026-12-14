@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-14T21:34:33.249Z",
-  "totalAtivas": 52,
-  "totalCampanhasAtivas": 31,
+  "atualizadoEm": "2026-12-14T21:44:30.342Z",
+  "totalAtivas": 53,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
     {
@@ -1445,6 +1445,17 @@
       "link": "https://www.melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26",
       "fonte": "Melhores Destinos",
       "id": "melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26"
+    },
+    {
+      "em": "2026-12-14T21:36:07.000Z",
+      "valor": 30.85,
+      "tipo": "clube",
+      "programa": "Esfera",
+      "destino": null,
+      "titulo": "Ganhe até 40.000 pontos bônus ao assinar ou atualizar o Clube Esfera – milheiro a partir de R$ 30,85",
+      "link": "https://www.melhorescartoes.com.br/clube-esfera-40k-pontos-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/clube-esfera-40k-pontos-dez26.html"
     }
   ],
   "regua": {
@@ -2227,6 +2238,51 @@
       }
     },
     {
+      "id": "esfera|x|clube|2026-12-17",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-17T21:36:07.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 30.85,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 30.85,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 30,85 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
+        "base": "clube",
+        "regua": {
+          "valor": 19,
+          "base": "padrao",
+          "amostras": 0,
+          "texto": "sem base ainda, usando um valor de partida"
+        },
+        "programa": "Esfera"
+      },
+      "titulo": "Ganhe até 40.000 pontos bônus ao assinar ou atualizar o Clube Esfera – milheiro a partir de R$ 30,85",
+      "publicado": "2026-12-14T21:36:07.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/clube-esfera-40k-pontos-dez26.html",
+          "titulo": "Ganhe até 40.000 pontos bônus ao assinar ou atualizar o Clube Esfera – milheiro a partir de R$ 30,85",
+          "publicado": "2026-12-14T21:36:07.000Z"
+        }
+      ],
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 30,85 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "livelo|x|acumulo|2026-12-17",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2754,6 +2810,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/clube-esfera-40k-pontos-dez26.html",
+      "titulo": "Ganhe até 40.000 pontos bônus ao assinar ou atualizar o Clube Esfera – milheiro a partir de R$ 30,85",
+      "link": "https://www.melhorescartoes.com.br/clube-esfera-40k-pontos-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T21:36:07.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [],
+      "par": "Esfera",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 30.85,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T21:36:07.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Clube Esfera está oferecendo até 40.000 pontos extras para quem assinar ou atualizar o plano até a próxima sexta-feira, 18 de dezembro. A oferta é exclusiva para os planos Pro, Master, VIP e Exclusive. Ficam de fora novas assinaturas dos planos Essencial e Premium. Para assinar, acesse a página da promoção. Os pontos bônus… O post Ganhe até 40.000 pontos bônus ao assinar ou atualizar o Clube Esf",
+      "coletadoEm": "2026-12-14T21:44:30.342Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia",
       "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
