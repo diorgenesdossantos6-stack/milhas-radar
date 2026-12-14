@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T15:34:32.913Z",
+  "atualizadoEm": "2026-12-14T15:44:31.885Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -437,36 +437,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|20|clube|2026-12-14",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 20,
-      "ate": "2026-12-14T15:40:20.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 12,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
-      "publicado": "2026-12-11T15:40:20.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
-          "titulo": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
-          "publicado": "2026-12-11T15:40:20.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1037,6 +1007,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-cabo-frio-dez26",
+      "titulo": "Partiu Búzios e Arraial do Cabo! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-cabo-frio-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T15:35:53.000Z",
+      "ate": "2026-12-17T15:35:53.000Z",
+      "dinheiro": null,
+      "milhas": 5000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Cabo Frio",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
       "titulo": "Voos entre São Paulo e Brasília a partir de 10 mil milhas Smiles o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
@@ -1333,22 +1319,6 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
-      "titulo": "Portugal! Voos da Latam para Lisboa a partir de 59 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-lisboa-portugal-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T15:42:30.000Z",
-      "ate": "2026-12-14T15:42:30.000Z",
-      "dinheiro": null,
-      "milhas": 59000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Lisboa",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
