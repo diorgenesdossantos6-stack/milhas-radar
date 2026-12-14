@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-14T18:54:30.969Z",
+  "atualizadoEm": "2026-12-14T19:04:31.647Z",
   "totalAtivas": 47,
   "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas",
+      "titulo": "Alerta passagens PPV! Emissões na Smiles a partir de 6.700 milhas + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-14T19:00:24.000Z",
+      "ate": "2026-12-17T19:00:24.000Z",
+      "dinheiro": null,
+      "milhas": 6700,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Emissoes Smiles",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-dez26",
       "titulo": "Jalapão! Voos diretos da Latam de São Paulo para Palmas a partir de 6 mil milhas o trecho",
@@ -251,55 +268,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
-      "titulo": "12.12 da Smiles tem voos a partir de 5.800 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/12-12-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T19:03:52.000Z",
-      "ate": "2026-12-14T19:03:52.000Z",
-      "dinheiro": null,
-      "milhas": 5800,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos",
-      "titulo": "Alerta PPV! Azul Fidelidade tem voos para Porto Alegre a partir de 3.670 pontos",
-      "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-tem-voos-para-porto-alegre-a-partir-de-3-670-pontos/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-11T19:00:40.000Z",
-      "ate": "2026-12-14T19:00:40.000Z",
-      "dinheiro": null,
-      "milhas": 3670,
-      "programa": "Azul Fidelidade",
-      "origem": "Azul Fidelidade Tem",
-      "destino": "Porto Alegre",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
-      "titulo": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
-      "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T19:00:25.000Z",
-      "ate": "2026-12-14T19:00:25.000Z",
-      "dinheiro": 293,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2777,6 +2745,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas",
+      "titulo": "Alerta passagens PPV! Emissões na Smiles a partir de 6.700 milhas + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-14T19:00:24.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 6700,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T19:00:24.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Planejando sua próxima viagem, mas está com poucas milhas? No alerta de passagens PPV de hoje, nossa equipe reuniu oportunidades de emissões nacionais a partir de apenas 6.700 milhas Smiles + taxas. Confira os destinos e as datas disponíveis a seguir! Passagens nacionais com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento…",
+      "coletadoEm": "2026-12-14T19:04:31.647Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses",
       "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
