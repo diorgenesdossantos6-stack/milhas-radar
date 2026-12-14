@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T19:04:31.647Z",
+  "atualizadoEm": "2026-12-14T19:14:30.299Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -803,18 +803,24 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-17T17:10:31.000Z",
+      "ate": "2026-12-17T19:11:21.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 18,
-        "loja": null
+        "porReal": 22,
+        "loja": "Insider"
       },
       "clube": null,
       "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
       "publicado": "2026-12-14T16:00:01.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-22-pontos-por-real-gasto-insider-natura/",
+          "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
+          "publicado": "2026-12-14T19:11:21.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-natura-18-pontos-dez26.html",
@@ -1447,23 +1453,6 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
-      "titulo": "Muito bom! Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/muito-bom-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-11T19:10:55.000Z",
-      "ate": "2026-12-14T19:10:55.000Z",
-      "dinheiro": null,
-      "milhas": 63000,
-      "programa": "Smiles",
-      "origem": "Bom",
-      "destino": "Nova York",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
