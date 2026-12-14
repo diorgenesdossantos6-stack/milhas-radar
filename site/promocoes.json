@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T18:34:37.632Z",
+  "atualizadoEm": "2026-12-14T18:44:30.780Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -1120,14 +1120,14 @@
       "ate": "2026-12-31T23:59:00.000Z",
       "confiancaPrazo": "alta",
       "nota": 0,
-      "custoMilheiro": 15.52,
+      "custoMilheiro": 13.07,
       "acumulo": null,
       "clube": {
-        "milheiro": 15.52,
+        "milheiro": 13.07,
         "origem": "publicado na matéria",
-        "veredito": "limite",
-        "rotulo": "No limite",
-        "motivo": "milheiro a R$ 15,52 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
         "base": "clube",
         "regua": {
           "valor": 17.54,
@@ -1140,16 +1140,16 @@
       "publicado": "2026-12-02T14:40:44.000Z",
       "fontes": [
         {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses/",
+          "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
+          "publicado": "2026-12-14T18:40:26.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/smiles-oferece-ate-50-mil-milhas-hora-novas-assinaturas-clube/",
           "titulo": "Smiles oferece até 50 mil milhas na hora em novas assinaturas do clube",
           "publicado": "2026-12-13T18:00:26.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh/",
-          "titulo": "Assine o Clube Smiles e ganhe milhas suficientes para voar a Floripa, BC ou BH",
-          "publicado": "2026-12-08T16:15:14.000Z"
         }
       ],
       "referencia": {
@@ -1158,9 +1158,9 @@
         "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "milheiro a R$ 15,52 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
     },
@@ -1576,15 +1576,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-30T16:54:08.000Z",
-      "valor": 29.47,
-      "tipo": "compra_pontos",
-      "destino": null,
-      "titulo": "Compre pontos Livelo com 56,6% de desconto e mais 3% OFF no Pix – milheiro a partir de R$ 29,47",
-      "link": "https://www.melhorescartoes.com.br/compra-pontos-livelo-cyber-monday-nov26.html",
-      "fonte": "Melhores Cartões"
-    },
-    {
       "em": "2026-11-30T19:50:23.000Z",
       "valor": 29.47,
       "tipo": "compra_pontos",
@@ -1843,6 +1834,15 @@
       "destino": "Azul Fidelidade",
       "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 15,48",
       "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
+      "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-14T18:40:26.000Z",
+      "valor": 13.07,
+      "tipo": "clube",
+      "destino": "Smiles",
+      "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
+      "link": "https://passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses/",
       "fonte": "Passageiro de Primeira"
     }
   ],
