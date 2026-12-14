@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T21:04:30.948Z",
+  "atualizadoEm": "2026-12-14T21:14:31.378Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -431,15 +431,21 @@
       "destino": "Latam Pass",
       "origens": [],
       "percentual": 35,
-      "ate": "2026-12-17T13:19:33.000Z",
+      "ate": "2026-12-17T21:10:11.000Z",
       "confiancaPrazo": "baixa",
       "nota": 31,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
+      "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
       "publicado": "2026-12-14T13:19:33.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/e-cliente-nubank-ultravioleta-ative-modo-latam-pass-ganhe-35-bonus-primeira-transferencia/",
+          "titulo": "É cliente Nubank Ultravioleta? Ative o Modo LATAM Pass e ganhe 35% de bônus na primeira transferência",
+          "publicado": "2026-12-14T21:10:11.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/modo-latam-pass-ultravioleta-35-bonus-dez26.html",
