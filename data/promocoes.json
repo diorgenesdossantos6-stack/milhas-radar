@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-14T17:04:32.985Z",
-  "totalAtivas": 42,
+  "atualizadoEm": "2026-12-14T17:14:30.921Z",
+  "totalAtivas": 43,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
@@ -2287,7 +2287,7 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-17T16:00:01.000Z",
+      "ate": "2026-12-17T17:10:31.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -2296,9 +2296,15 @@
         "loja": null
       },
       "clube": null,
-      "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+      "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
       "publicado": "2026-12-14T16:00:01.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-natura-18-pontos-dez26.html",
+          "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
+          "publicado": "2026-12-14T17:10:31.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto/",
@@ -2677,6 +2683,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-natura-18-pontos-dez26.html",
+      "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
+      "link": "https://www.melhorescartoes.com.br/azul-natura-18-pontos-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T17:10:31.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Natura"
+      },
+      "clube": null,
+      "ate": "2026-12-17T17:10:31.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Ainda dá tempo de garantir aqueles presentes de fim de ano! O Azul Fidelidade está oferecendo até 18 pontos por real em compras no site ou no aplicativo da Natura. Para aproveitar, basta inserir o cupom PONTOSAZUL na finalização do pedido. A maior pontuação vale para assinantes do Clube Azul, enquanto os demais clientes recebem… O post Ganhe até 18 pontos Azul por real em compras na Natura aparece",
+      "coletadoEm": "2026-12-14T17:14:30.921Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/migracao-planos-clube-latam-pass-2026.html",
       "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",

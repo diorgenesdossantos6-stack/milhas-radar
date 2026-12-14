@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T17:04:32.985Z",
+  "atualizadoEm": "2026-12-14T17:14:30.921Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -714,7 +714,7 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-17T16:00:01.000Z",
+      "ate": "2026-12-17T17:10:31.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -723,9 +723,15 @@
         "loja": null
       },
       "clube": null,
-      "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
+      "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
       "publicado": "2026-12-14T16:00:01.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-natura-18-pontos-dez26.html",
+          "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
+          "publicado": "2026-12-14T17:10:31.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto/",
