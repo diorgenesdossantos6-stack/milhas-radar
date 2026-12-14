@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T13:04:31.799Z",
+  "atualizadoEm": "2026-12-14T13:14:36.094Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|120|transferencia_bonificada|2026-12-15",
@@ -1137,22 +1137,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
-      "titulo": "Baixou mais! Voos da Latam para Salvador a partir de 7 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/promo-latam-salvador-sp-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T13:08:34.000Z",
-      "ate": "2026-12-14T13:08:34.000Z",
-      "dinheiro": null,
-      "milhas": 7000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Salvador",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false
     }
