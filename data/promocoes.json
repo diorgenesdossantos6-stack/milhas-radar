@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-14T13:44:32.814Z",
-  "totalAtivas": 37,
+  "atualizadoEm": "2026-12-14T13:54:30.859Z",
+  "totalAtivas": 38,
   "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
@@ -1457,6 +1457,17 @@
       "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803"
+    },
+    {
+      "em": "2026-12-14T13:49:16.000Z",
+      "valor": 28.06,
+      "tipo": "compra_pontos",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Só hoje! Livelo oferece 55% de desconto na compra de pontos mais 10% de bônus – milheiro a partir de R$ 28,06",
+      "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html"
     }
   ],
   "regua": {
@@ -1862,6 +1873,12 @@
       "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
       "publicado": "2026-12-14T13:43:18.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
+          "titulo": "Só hoje! Livelo oferece 55% de desconto na compra de pontos mais 10% de bônus – milheiro a partir de R$ 28,06",
+          "publicado": "2026-12-14T13:49:16.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
@@ -2545,6 +2562,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
+      "titulo": "Só hoje! Livelo oferece 55% de desconto na compra de pontos mais 10% de bônus – milheiro a partir de R$ 28,06",
+      "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T13:49:16.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 55,
+      "passagem": null,
+      "custoMilheiro": 28.06,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Livelo está com uma nova promoção que garante 55% de desconto na compra de pontos para assinantes do Clube Livelo. Além disso, quem aproveitar a promoção recebe mais 10% de pontos bônus, limitado a 15 mil pontos extras. A oferta é válida somente hoje, 14 de dezembro. Quem escolher o pagamento via Pix ainda… O post Só hoje! Livelo oferece 55% de desconto na compra de pontos mais 10% de bônus – mi",
+      "coletadoEm": "2026-12-14T13:54:30.859Z",
+      "nota": 38
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
       "titulo": "Nova York! Voos diretos com bagagem a partir de 65 mil milhas Smiles o trecho",
