@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-14T13:34:32.755Z",
-  "totalAtivas": 35,
-  "totalCampanhasAtivas": 26,
+  "atualizadoEm": "2026-12-14T13:44:32.814Z",
+  "totalAtivas": 37,
+  "totalCampanhasAtivas": 27,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
+      "titulo": "Nova York! Voos diretos com bagagem a partir de 65 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T13:43:49.000Z",
+      "ate": "2026-12-17T13:43:49.000Z",
+      "dinheiro": null,
+      "milhas": 65000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-dez26",
       "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 9 mil milhas o trecho",
@@ -285,26 +301,27 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
-      "titulo": "Muitas datas! Azul tem voos diretos entre São Paulo e o Recife a partir de 14 mil pontos o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-11T13:41:06.000Z",
-      "ate": "2026-12-14T13:41:06.000Z",
-      "dinheiro": null,
-      "milhas": 14000,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
   "historico": {
+    "Caixa -> Azul Fidelidade": {
+      "maxPercentual": 120,
+      "campanhas": 5,
+      "inicios": [
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-11"
+      ],
+      "ultimaEm": "2026-12-11T16:59:30.000Z",
+      "mediaPercentual": 96,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-11"
+      }
+    },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
       "campanhas": 9,
@@ -357,23 +374,6 @@
         "campanhas": 2,
         "faltam": 3,
         "ultima": "2026-12-02"
-      }
-    },
-    "Caixa -> Azul Fidelidade": {
-      "maxPercentual": 120,
-      "campanhas": 5,
-      "inicios": [
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-11"
-      ],
-      "ultimaEm": "2026-12-11T16:59:30.000Z",
-      "mediaPercentual": 96,
-      "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-12-11"
       }
     },
     "Esfera -> Azul Fidelidade": {
@@ -551,7 +551,7 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 13,
+      "campanhas": 14,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
@@ -559,18 +559,19 @@
         "2026-11-30",
         "2026-12-02",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-14"
       ],
-      "ultimaEm": "2026-12-07T14:56:05.000Z",
-      "mediaPercentual": 71,
+      "ultimaEm": "2026-12-14T13:43:18.000Z",
+      "mediaPercentual": 70,
       "previsao": {
         "pronta": true,
-        "campanhas": 7,
+        "campanhas": 8,
         "medianaDias": 2,
         "maiorDias": 7,
-        "ultima": "2026-12-07",
-        "de": "2026-12-09",
-        "ate": "2026-12-14"
+        "ultima": "2026-12-14",
+        "de": "2026-12-16",
+        "ate": "2026-12-21"
       }
     },
     "Caixa -> Smiles": {
@@ -1445,6 +1446,17 @@
       "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2455/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/receba-ate-382-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2455"
+    },
+    {
+      "em": "2026-12-14T13:43:18.000Z",
+      "valor": 28.03,
+      "tipo": "compra_pontos",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
+      "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803"
     }
   ],
   "regua": {
@@ -1524,6 +1536,54 @@
     }
   },
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Caixa"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 100,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta com até 100% de bônus!",
+      "publicado": "2026-12-11T14:00:57.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-fidelidade-picpay-nova-parceria-dez26.html",
+          "titulo": "Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta com até 100% de bônus!",
+          "publicado": "2026-12-14T13:39:39.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/transfira-pontos-do-uau-caixa-com-ate-100-de-bonus-para-o-azul-fidelidade/",
+          "titulo": "Transfira pontos do Uau Caixa com até 100% de bônus para o Azul Fidelidade",
+          "publicado": "2026-12-11T14:00:57.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "100% contra um teto de 120% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
       "tipo": "transferencia_bonificada",
@@ -1612,48 +1672,6 @@
       "motivo": "sai mais caro do que a referência de mercado",
       "baseVeredito": "cotacao",
       "teto": null,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Caixa"
-      ],
-      "percentual": 100,
-      "ate": "2026-12-14T14:00:57.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 70,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Transfira pontos do Uau Caixa com até 100% de bônus para o Azul Fidelidade",
-      "publicado": "2026-12-11T14:00:57.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/transfira-pontos-do-uau-caixa-com-ate-100-de-bonus-para-o-azul-fidelidade/",
-          "titulo": "Transfira pontos do Uau Caixa com até 100% de bônus para o Azul Fidelidade",
-          "publicado": "2026-12-11T14:00:57.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "100% contra um teto de 120% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 120,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -1825,6 +1843,43 @@
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
+    },
+    {
+      "id": "livelo|55|compra_pontos|2026-12-14",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 55,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 38,
+      "custoMilheiro": 28.03,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
+      "publicado": "2026-12-14T13:43:18.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+          "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
+          "publicado": "2026-12-14T13:43:18.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
@@ -2490,6 +2545,91 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
+      "titulo": "Nova York! Voos diretos com bagagem a partir de 65 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-14T13:43:49.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "AAdvantage"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 65000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T13:43:49.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com voos diretos de São Paulo para Nova York a partir de 65 mil milhas o trecho, mais taxas aeroportuárias. Os voos são operados pela parceira American Airlines e já incluem uma bagagem despachada de até 23 kg. Resgate agora clicando aqui. O post Nova York! Voos diretos com bagagem a partir de 65 mil milhas Smiles o trecho apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-14T13:44:32.814Z",
+      "nota": 0
+    },
+    {
+      "id": "passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803",
+      "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
+      "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-14T13:43:18.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 55,
+      "passagem": null,
+      "custoMilheiro": 28.03,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Até 15h de hoje (14), o programa está oferecendo 55% de desconto na compra de pontos + 10% de bônus para assinantes do Clube. O post Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03 apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-14T13:44:32.814Z",
+      "nota": 38
+    },
+    {
+      "id": "melhorescartoes.com.br/azul-fidelidade-picpay-nova-parceria-dez26.html",
+      "titulo": "Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta com até 100% de bônus!",
+      "link": "https://www.melhorescartoes.com.br/azul-fidelidade-picpay-nova-parceria-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-14T13:39:39.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-14T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O PicPay é o mais novo parceiro do Azul Fidelidade para transferência de pontos! A partir de hoje (14/12), os clientes do banco digital poderão converter o saldo de cashback em pontos e transferir para o programa de fidelidade da Azul. A paridade de conversão é de 1 ponto PicPay para 1 ponto Azul. E… O post Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta co",
+      "coletadoEm": "2026-12-14T13:44:32.814Z",
+      "nota": 100
+    },
     {
       "id": "melhorescartoes.com.br/smiles-itau-bonus-dez26.html",
       "titulo": "Smiles e Itaú: ganhe até 80% de bônus na transferência de pontos",
