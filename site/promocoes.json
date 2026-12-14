@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T18:04:31.416Z",
+  "atualizadoEm": "2026-12-14T18:14:32.524Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -134,6 +134,54 @@
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
+    },
+    {
+      "id": "azul fidelidade|100|clube|2026-12-17",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-17T18:10:13.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 85,
+      "custoMilheiro": 15.48,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 15.48,
+        "origem": "publicado na matéria",
+        "veredito": "limite",
+        "rotulo": "No limite",
+        "motivo": "milheiro a R$ 15,48 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+        "base": "clube",
+        "regua": {
+          "valor": 14.95,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
+        },
+        "programa": "Azul Fidelidade"
+      },
+      "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 15,48",
+      "publicado": "2026-12-14T18:10:13.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
+          "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 15,48",
+          "publicado": "2026-12-14T18:10:13.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "No limite",
+      "motivo": "milheiro a R$ 15,48 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-15",
@@ -1153,6 +1201,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-dez26",
+      "titulo": "Jalapão! Voos diretos da Latam de São Paulo para Palmas a partir de 6 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-14T18:07:00.000Z",
+      "ate": "2026-12-17T18:07:00.000Z",
+      "dinheiro": null,
+      "milhas": 6000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Palmas",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais",
       "titulo": "Alerta de Passagens PPV: voos pelo Brasil a partir de R$ 161",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais/",
@@ -1512,15 +1576,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-11-30T14:00:48.000Z",
-      "valor": 23.92,
-      "tipo": "clube",
-      "destino": null,
-      "titulo": "Último dia para receber até 392.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 23,92",
-      "link": "https://passageirodeprimeira.com/ultimo-dia-receber-ate-392-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2392/",
-      "fonte": "Passageiro de Primeira"
-    },
-    {
       "em": "2026-11-30T16:54:08.000Z",
       "valor": 29.47,
       "tipo": "compra_pontos",
@@ -1780,6 +1835,15 @@
       "titulo": "Receba até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
       "link": "https://passageirodeprimeira.com/receba-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
       "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-14T18:10:13.000Z",
+      "valor": 15.48,
+      "tipo": "clube",
+      "destino": "Azul Fidelidade",
+      "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 15,48",
+      "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
@@ -1873,7 +1937,7 @@
     },
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 14,
+      "campanhas": 15,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -1886,8 +1950,8 @@
         "2026-12-13",
         "2026-12-14"
       ],
-      "ultimaEm": "2026-12-14T13:19:58.000Z",
-      "mediaPercentual": 61,
+      "ultimaEm": "2026-12-14T18:10:13.000Z",
+      "mediaPercentual": 63,
       "previsao": {
         "pronta": true,
         "campanhas": 10,
