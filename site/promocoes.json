@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-14T19:34:34.056Z",
+  "atualizadoEm": "2026-12-14T19:44:37.280Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
@@ -763,7 +763,7 @@
       "destino": "Latam Pass",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-17T17:54:57.000Z",
+      "ate": "2026-12-17T19:44:08.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -772,6 +772,12 @@
       "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
       "publicado": "2026-12-14T16:49:06.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios/",
+          "titulo": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
+          "publicado": "2026-12-14T19:44:08.000Z"
+        },
         {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/milhas/clube-latam-pass-veja-o-que-melhorou-e-piorou-nos-novos-planos/",

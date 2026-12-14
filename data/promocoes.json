@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-14T19:34:34.056Z",
-  "totalAtivas": 49,
+  "atualizadoEm": "2026-12-14T19:44:37.280Z",
+  "totalAtivas": 50,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
@@ -2308,7 +2308,7 @@
       "destino": "Latam Pass",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-17T17:54:57.000Z",
+      "ate": "2026-12-17T19:44:08.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -2317,6 +2317,12 @@
       "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
       "publicado": "2026-12-14T16:49:06.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios/",
+          "titulo": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
+          "publicado": "2026-12-14T19:44:08.000Z"
+        },
         {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/milhas/clube-latam-pass-veja-o-que-melhorou-e-piorou-nos-novos-planos/",
@@ -2782,6 +2788,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios",
+      "titulo": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
+      "link": "https://passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-14T19:44:08.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T19:44:08.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O LATAM Pass lançou uma nova versão do seu Clube de assinatura, com mudanças na estrutura dos planos, na quantidade de milhas acumuladas mensalmente e nos benefícios oferecidos aos participantes. A reformulação substitui o antigo modelo de assinatura Base com pacotes adicionais por quatro opções: Start, Plus, Pro e Max. O post LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
+      "coletadoEm": "2026-12-14T19:44:37.280Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
       "titulo": "Voos de São Paulo para Floripa, Curitiba ou Belo Horizonte a partir de 3 mil milhas o trecho",
