@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T14:54:37.208Z",
+  "atualizadoEm": "2026-12-15T15:04:34.513Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -701,6 +701,38 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-16",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Clube Especial Livelo: ganhe 90 mil pontos na assinatura anual",
+      "publicado": "2026-12-15T15:00:41.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/clube-especial-livelo-ganhe-90-mil-pontos-assinatura-anual/",
+          "titulo": "Clube Especial Livelo: ganhe 90 mil pontos na assinatura anual",
+          "publicado": "2026-12-15T15:00:41.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "esfera|x|clube|2026-12-17",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1200,6 +1232,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-rio-bsb-smiles-dez26",
+      "titulo": "Voos entre o Rio de Janeiro e Brasília a partir de 10 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-bsb-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-15T14:56:57.000Z",
+      "ate": "2026-12-18T14:56:57.000Z",
+      "dinheiro": null,
+      "milhas": 10000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
       "titulo": "Voos de São Paulo para Floripa, Curitiba ou Belo Horizonte a partir de 3 mil milhas o trecho",
