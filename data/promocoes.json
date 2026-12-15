@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-15T13:54:31.909Z",
-  "totalAtivas": 48,
+  "atualizadoEm": "2026-12-15T14:04:31.356Z",
+  "totalAtivas": 47,
   "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
@@ -2550,24 +2550,18 @@
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
-        "porReal": 30,
-        "loja": null
+        "porReal": 12,
+        "loja": "Natura"
       },
       "clube": null,
-      "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
-      "publicado": "2026-12-12T14:00:14.000Z",
+      "titulo": "Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros",
+      "publicado": "2026-12-12T14:24:51.000Z",
       "fontes": [
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/ofertas-data-dupla-livelo-12-12-dez26.html",
           "titulo": "Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros",
           "publicado": "2026-12-12T14:24:51.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/12-12-livelo-aproveite-ofertas-ate-30-pontos-real-lojas-parceiras/",
-          "titulo": "12.12 Livelo: aproveite ofertas de até 30 pontos por real em lojas parceiras",
-          "publicado": "2026-12-12T14:00:14.000Z"
         }
       ],
       "referencia": {
