@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T15:14:34.098Z",
+  "atualizadoEm": "2026-12-15T15:24:32.068Z",
   "totalAtivas": 47,
   "totalCampanhasAtivas": 31,
   "combinacoes": [],
@@ -234,27 +234,9 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-mendoza-dez26",
-      "titulo": "Argentina! Voos diretos da Latam para Mendoza por 26 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-mendoza-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-12T15:17:53.000Z",
-      "ate": "2026-12-15T15:17:53.000Z",
-      "dinheiro": null,
-      "milhas": 26000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Mendoza",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
-  "erros": [
-    "HTTP 403"
-  ],
+  "erros": [],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
