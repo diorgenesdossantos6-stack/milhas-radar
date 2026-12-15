@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T16:24:32.912Z",
+  "atualizadoEm": "2026-12-15T16:34:35.963Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -271,6 +271,46 @@
         "cadencia": 90,
         "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-15",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 70,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 57,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul e Porto Bank oferecem até 70% de bônus nas transferências",
+      "publicado": "2026-12-15T16:25:32.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/azul-e-porto-bank-oferecem-ate-70-de-bonus-nas-transferencias/",
+          "titulo": "Azul e Porto Bank oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-15T16:25:32.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
       }
     },
     {
@@ -1514,22 +1554,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383",
-      "titulo": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
-      "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-12T16:31:46.000Z",
-      "ate": "2026-12-15T16:31:46.000Z",
-      "dinheiro": 6383,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -1883,7 +1907,7 @@
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 18,
+      "campanhas": 19,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -1897,7 +1921,7 @@
         "2026-12-14",
         "2026-12-15"
       ],
-      "ultimaEm": "2026-12-15T16:00:13.000Z",
+      "ultimaEm": "2026-12-15T16:25:32.000Z",
       "mediaPercentual": 68,
       "previsao": {
         "pronta": true,
