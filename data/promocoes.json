@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-15T19:04:32.801Z",
-  "totalAtivas": 51,
-  "totalCampanhasAtivas": 36,
+  "atualizadoEm": "2026-12-15T19:14:31.107Z",
+  "totalAtivas": 53,
+  "totalCampanhasAtivas": 38,
   "combinacoes": [],
   "passagens": [
     {
@@ -655,7 +655,7 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 11,
+      "campanhas": 12,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
@@ -664,18 +664,19 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-10",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
-      "ultimaEm": "2026-12-14T13:19:33.000Z",
+      "ultimaEm": "2026-12-15T19:00:31.000Z",
       "mediaPercentual": 30,
       "previsao": {
         "pronta": true,
-        "campanhas": 8,
-        "medianaDias": 4,
+        "campanhas": 9,
+        "medianaDias": 3,
         "maiorDias": 8,
-        "ultima": "2026-12-14",
+        "ultima": "2026-12-15",
         "de": "2026-12-18",
-        "ate": "2026-12-22"
+        "ate": "2026-12-23"
       }
     },
     "Esfera": {
@@ -2085,7 +2086,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -2146,6 +2147,46 @@
       }
     },
     {
+      "id": "latam pass|35|transferencia_bonificada|2026-12-20",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 35,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 31,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ative o Modo LATAM Pass no Nubank Ultravioleta e ganhe 35% de bônus na 1ª transferência",
+      "publicado": "2026-12-15T19:00:31.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ative-modo-latam-pass-nubank-ultravioleta-ganhe-35-porcento-bonus-primeira-transferencia/",
+          "titulo": "Ative o Modo LATAM Pass no Nubank Ultravioleta e ganhe 35% de bônus na 1ª transferência",
+          "publicado": "2026-12-15T19:00:31.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "35% contra um teto de 40% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 40,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "latam pass|35|transferencia_bonificada|2026-12-17",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2187,7 +2228,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -2416,6 +2457,30 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "accor all|x|clube|2026-12-18",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Accor ALL",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-18T19:14:17.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "ALL Signature libera Apple TV+, Universal+ e Deezer para assinantes",
+      "publicado": "2026-12-15T19:14:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/all-signature-streamings-gratis-dez26.html",
+          "titulo": "ALL Signature libera Apple TV+, Universal+ e Deezer para assinantes",
+          "publicado": "2026-12-15T19:14:17.000Z"
+        }
+      ]
     },
     {
       "id": "azul fidelidade|x|clube|2026-12-31",
@@ -3001,6 +3066,56 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/all-signature-streamings-gratis-dez26.html",
+      "titulo": "ALL Signature libera Apple TV+, Universal+ e Deezer para assinantes",
+      "link": "https://www.melhorescartoes.com.br/all-signature-streamings-gratis-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-15T19:14:17.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T19:14:17.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Mais benefícios para os assinantes do clube da rede ALL Accor! O ALL Signature, programa de assinatura da Accor, ganhou três novas opções de entretenimento: Apple TV+, Universal+ e Deezer. Os serviços chegaram ao catálogo para clientes dos planos Explorer, Absolute, XP e XP Legacy. Os assinantes podem escolher um aplicativo ou serviço de streaming… O post ALL Signature libera Apple TV+, Universal+",
+      "coletadoEm": "2026-12-15T19:14:31.107Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/ative-modo-latam-pass-nubank-ultravioleta-ganhe-35-porcento-bonus-primeira-transferencia",
+      "titulo": "Ative o Modo LATAM Pass no Nubank Ultravioleta e ganhe 35% de bônus na 1ª transferência",
+      "link": "https://pontospravoar.com/ative-modo-latam-pass-nubank-ultravioleta-ganhe-35-porcento-bonus-primeira-transferencia/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-15T19:00:31.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": 35,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Ainda não ativou o Modo LATAM Pass? O programa trouxe de volta sua oferta para quem ativar o modo no Nubank Ultravioleta. Até o dia 20 de dezembro é possível receber 25% de milhas bônus adicionais, além dos 10% de bônus padrão, totalizando 35% de bônus na primeira transferência automática entre os programas. LATAM Pass e…",
+      "coletadoEm": "2026-12-15T19:14:31.107Z",
+      "nota": 31
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
       "titulo": "Ibiza! Voos da Iberia saindo do Rio de Janeiro a partir de 23 mil pontos o trecho",
