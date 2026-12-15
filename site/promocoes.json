@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T18:54:33.197Z",
+  "atualizadoEm": "2026-12-15T19:04:32.801Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -1390,6 +1390,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
+      "titulo": "Ibiza! Voos da Iberia saindo do Rio de Janeiro a partir de 23 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-15T18:58:07.000Z",
+      "ate": "2026-12-18T18:58:07.000Z",
+      "dinheiro": null,
+      "milhas": 23000,
+      "programa": "Iberia Plus",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
       "titulo": "Muito bom! Voos Rio-SP da Azul a partir de 4 mil pontos o trecho",

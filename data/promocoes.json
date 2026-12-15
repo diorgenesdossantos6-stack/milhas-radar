@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-15T18:54:33.197Z",
+  "atualizadoEm": "2026-12-15T19:04:32.801Z",
   "totalAtivas": 51,
   "totalCampanhasAtivas": 36,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
+      "titulo": "Ibiza! Voos da Iberia saindo do Rio de Janeiro a partir de 23 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-15T18:58:07.000Z",
+      "ate": "2026-12-18T18:58:07.000Z",
+      "dinheiro": null,
+      "milhas": 23000,
+      "programa": "Iberia Plus",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
       "titulo": "Muito bom! Voos Rio-SP da Azul a partir de 4 mil pontos o trecho",
@@ -2985,6 +3001,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
+      "titulo": "Ibiza! Voos da Iberia saindo do Rio de Janeiro a partir de 23 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-15T18:58:07.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Iberia Plus"
+      ],
+      "par": "Iberia Plus",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 23000,
+        "programa": "Iberia Plus",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T18:58:07.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Iberia Club está com ótimos preços para viajar do Rio de Janeiro para Ibiza, na Espanha, com parada em Madri. Encontramos passagens aéreas nesta rota a partir de apenas 23 mil pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para voar em novembro de 2027. O post Ibiza! Voos da Iberia saindo do Rio de Janeiro a partir de 23 mil pontos o trecho apareceu primeiro em Melhores Car",
+      "coletadoEm": "2026-12-15T19:04:32.801Z",
+      "nota": 10
+    },
     {
       "id": "melhorescartoes.com.br/azul-sams-club-15k-pontos-dez26.html",
       "titulo": "Azul e Sam’s Club: ganhe até 15.000 pontos na assinatura e tenha o milheiro a partir de R$ 3,13",
