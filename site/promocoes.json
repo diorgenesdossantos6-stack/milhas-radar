@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T15:24:32.068Z",
+  "atualizadoEm": "2026-12-15T15:34:30.562Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -1232,6 +1232,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas",
+      "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-15T15:30:32.000Z",
+      "ate": "2026-12-18T15:30:32.000Z",
+      "dinheiro": null,
+      "milhas": 119000,
+      "programa": "Smiles",
+      "origem": "Safari e Aguas Cristalinas",
+      "destino": "Tanzania",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cnf-jpa-azul-dez26",
       "titulo": "Azul tem voos diretos de BH para João Pessoa a partir de 14 mil pontos o trecho",

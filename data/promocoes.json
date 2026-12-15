@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-15T15:24:32.068Z",
+  "atualizadoEm": "2026-12-15T15:34:30.562Z",
   "totalAtivas": 47,
   "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas",
+      "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-15T15:30:32.000Z",
+      "ate": "2026-12-18T15:30:32.000Z",
+      "dinheiro": null,
+      "milhas": 119000,
+      "programa": "Smiles",
+      "origem": "Safari e Aguas Cristalinas",
+      "destino": "Tanzania",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cnf-jpa-azul-dez26",
       "titulo": "Azul tem voos diretos de BH para João Pessoa a partir de 14 mil pontos o trecho",
@@ -2766,6 +2783,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas",
+      "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-15T15:30:32.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 119000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Tanzânia",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T15:30:32.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Dar es Salaam (DAR), na Tanzânia. Os voos são operados pela South African e a emissão pode ser feita a partir de 119.700 milhas Smiles + taxas o trecho. O post Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-15T15:34:30.562Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cnf-jpa-azul-dez26",
       "titulo": "Azul tem voos diretos de BH para João Pessoa a partir de 14 mil pontos o trecho",
