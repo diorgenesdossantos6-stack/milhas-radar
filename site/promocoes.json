@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T16:58:45.961Z",
+  "atualizadoEm": "2026-12-15T17:04:37.364Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -767,6 +767,41 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-15",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 12,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Livelo: 11 ofertas para acumular até 12 pontos por real gasto",
+      "publicado": "2026-12-15T16:59:36.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-ofertas-12-pontos-dez26.html",
+          "titulo": "Livelo: 11 ofertas para acumular até 12 pontos por real gasto",
+          "publicado": "2026-12-15T16:59:36.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
