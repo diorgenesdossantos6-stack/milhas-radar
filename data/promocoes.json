@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-15T20:54:35.452Z",
+  "atualizadoEm": "2026-12-15T21:04:32.375Z",
   "totalAtivas": 55,
   "totalCampanhasAtivas": 39,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
+      "titulo": "Alerta PPV! Passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-15T21:00:29.000Z",
+      "ate": "2026-12-18T21:00:29.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Azul Fidelidade",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
       "titulo": "Ibiza! Voos da Iberia saindo do Rio de Janeiro a partir de 23 mil pontos o trecho",
@@ -281,22 +298,6 @@
       "programa": "Azul Fidelidade",
       "origem": null,
       "destino": "Buenos Aires",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-nacionais-2800-pontos-taxas",
-      "titulo": "Alerta PPV! Resgate passagens nacionais a partir de 2.800 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-nacionais-2800-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-12T21:04:30.000Z",
-      "ate": "2026-12-15T21:04:30.000Z",
-      "dinheiro": null,
-      "milhas": 2800,
-      "programa": null,
-      "origem": null,
-      "destino": null,
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
@@ -3125,6 +3126,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
+      "titulo": "Alerta PPV! Passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-15T21:00:29.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 2800,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T21:00:29.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Quer viajar usando seus pontos Azul Fidelidade? No alerta de passagens PPV de hoje, nossa equipe reuniu diversas oportunidades de emissões, com passagens a partir de apenas 2.800 pontos + taxas. A seguir, confira os trechos e as datas disponíveis! Passagens nacionais com pontos Azul Fidelidade Atenção: A busca dessas emissões foi realizada no momento…",
+      "coletadoEm": "2026-12-15T21:04:32.375Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/smiles-bb-empresas-transfira-pontos-ate-70-porcento-bonus",
       "titulo": "Smiles e BB Empresas: transfira pontos com até 70% de bônus",
