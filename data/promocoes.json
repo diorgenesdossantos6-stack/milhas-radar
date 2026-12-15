@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-15T16:04:30.496Z",
-  "totalAtivas": 47,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-15T16:14:34.275Z",
+  "totalAtivas": 48,
+  "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
     {
@@ -273,7 +273,7 @@
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 17,
+      "campanhas": 18,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -287,8 +287,8 @@
         "2026-12-14",
         "2026-12-15"
       ],
-      "ultimaEm": "2026-12-15T12:03:18.000Z",
-      "mediaPercentual": 66,
+      "ultimaEm": "2026-12-15T16:00:13.000Z",
+      "mediaPercentual": 68,
       "previsao": {
         "pronta": true,
         "campanhas": 11,
@@ -1710,6 +1710,36 @@
       }
     },
     {
+      "id": "azul fidelidade|100|clube|2026-12-20",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 85,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Faça o upgrade no Clube Azul e receba 100% de bônus",
+      "publicado": "2026-12-15T16:00:13.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/faca-upgrade-clube-azul-receba-100-porcento-bonus/",
+          "titulo": "Faça o upgrade no Clube Azul e receba 100% de bônus",
+          "publicado": "2026-12-15T16:00:13.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|100|clube|2026-12-17",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2804,6 +2834,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/faca-upgrade-clube-azul-receba-100-porcento-bonus",
+      "titulo": "Faça o upgrade no Clube Azul e receba 100% de bônus",
+      "link": "https://pontospravoar.com/faca-upgrade-clube-azul-receba-100-porcento-bonus/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-15T16:00:13.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Pensando em dar um up no seu Clube Azul? O Azul Fidelidade está com uma nova promoção, oferecendo aos seus clientes 100% de bônus no upgrade para o Clube Azul anual. Abaixo, veja os detalhes desta oferta válida até o dia 20 de dezembro. Upgrade no Clube Azul com 100% de bônus O Azul Fidelidade está…",
+      "coletadoEm": "2026-12-15T16:14:34.275Z",
+      "nota": 85
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
       "titulo": "Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o trecho",
