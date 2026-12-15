@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T17:54:31.698Z",
+  "atualizadoEm": "2026-12-15T18:04:31.719Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -804,6 +804,54 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "azul fidelidade|x|clube|2026-12-31",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": 3.13,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 3.13,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 3,13 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+        "base": "clube",
+        "regua": {
+          "valor": 14.95,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
+        },
+        "programa": "Azul Fidelidade"
+      },
+      "titulo": "Azul e Sam’s Club: ganhe até 15.000 pontos na assinatura e tenha o milheiro a partir de R$ 3,13",
+      "publicado": "2026-12-15T18:04:13.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-sams-club-15k-pontos-dez26.html",
+          "titulo": "Azul e Sam’s Club: ganhe até 15.000 pontos na assinatura e tenha o milheiro a partir de R$ 3,13",
+          "publicado": "2026-12-15T18:04:13.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 3,13 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "latam pass|x|clube|2026-12-18",
@@ -1702,15 +1750,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-12-01T13:44:30.000Z",
-      "valor": 12.05,
-      "tipo": "clube",
-      "destino": "Azul Fidelidade",
-      "titulo": "Assine o Clube Azul com 50% de desconto e 100% de bônus – milheiro a partir de R$ 12,05",
-      "link": "https://www.melhorescartoes.com.br/clube-azul-oferta-50-off-nov26.html",
-      "fonte": "Melhores Cartões"
-    },
-    {
       "em": "2026-12-01T17:00:41.000Z",
       "valor": 13.27,
       "tipo": "clube",
@@ -1969,6 +2008,15 @@
       "destino": null,
       "titulo": "Ganhe até 40.000 pontos bônus ao assinar ou atualizar o Clube Esfera – milheiro a partir de R$ 30,85",
       "link": "https://www.melhorescartoes.com.br/clube-esfera-40k-pontos-dez26.html",
+      "fonte": "Melhores Cartões"
+    },
+    {
+      "em": "2026-12-15T18:04:13.000Z",
+      "valor": 3.13,
+      "tipo": "clube",
+      "destino": "Azul Fidelidade",
+      "titulo": "Azul e Sam’s Club: ganhe até 15.000 pontos na assinatura e tenha o milheiro a partir de R$ 3,13",
+      "link": "https://www.melhorescartoes.com.br/azul-sams-club-15k-pontos-dez26.html",
       "fonte": "Melhores Cartões"
     }
   ],
