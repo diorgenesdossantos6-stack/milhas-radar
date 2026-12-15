@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-15T12:54:31.985Z",
-  "totalAtivas": 47,
+  "atualizadoEm": "2026-12-15T13:04:31.219Z",
+  "totalAtivas": 48,
   "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
@@ -1533,9 +1533,15 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Só hoje! Transfira pontos do Porto Bank e receba até 100% de bônus no Azul Fidelidade",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
       "publicado": "2026-12-15T12:03:18.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
+          "publicado": "2026-12-15T13:00:18.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/so-hoje-transfira-pontos-porto-bank-receba-ate-100-porcento-bonus-azul-fidelidade/",
@@ -2753,6 +2759,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-15T13:00:18.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O Azul Fidelidade está oferecendo até 70% de bônus na transferência de pontos do Porto Bank e até 30% de bônus adicional dependendo do seu tempo de assinatura do Clube Azul. A oferta é válida até apenas hoje (15). O post Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-15T13:04:31.219Z",
+      "nota": 100
+    },
     {
       "id": "pontospravoar.com/so-hoje-transfira-pontos-porto-bank-receba-ate-100-porcento-bonus-azul-fidelidade",
       "titulo": "Só hoje! Transfira pontos do Porto Bank e receba até 100% de bônus no Azul Fidelidade",

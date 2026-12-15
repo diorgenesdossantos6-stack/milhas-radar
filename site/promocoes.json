@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T12:54:31.985Z",
+  "atualizadoEm": "2026-12-15T13:04:31.219Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -14,9 +14,15 @@
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Só hoje! Transfira pontos do Porto Bank e receba até 100% de bônus no Azul Fidelidade",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
       "publicado": "2026-12-15T12:03:18.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-de-bonus-na-transferencia-de-pontos-do-porto-bank/",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de pontos do Porto Bank",
+          "publicado": "2026-12-15T13:00:18.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/so-hoje-transfira-pontos-porto-bank-receba-ate-100-porcento-bonus-azul-fidelidade/",
