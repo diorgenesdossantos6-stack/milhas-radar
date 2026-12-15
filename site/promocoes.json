@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T19:34:31.253Z",
+  "atualizadoEm": "2026-12-15T19:44:36.782Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -978,6 +978,32 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "esfera|x|clube|2026-12-18",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-18T14:50:10.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+      "publicado": "2026-12-15T14:50:10.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
+          "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+          "publicado": "2026-12-15T14:50:10.000Z"
+        }
+      ]
     },
     {
       "id": "esfera|x|clube|2026-12-17",

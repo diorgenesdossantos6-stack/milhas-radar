@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-15T19:34:31.253Z",
-  "totalAtivas": 53,
-  "totalCampanhasAtivas": 38,
+  "atualizadoEm": "2026-12-15T19:44:36.782Z",
+  "totalAtivas": 54,
+  "totalCampanhasAtivas": 39,
   "combinacoes": [],
   "passagens": [
     {
@@ -302,7 +302,9 @@
       "ehLista": false
     }
   ],
-  "erros": [],
+  "erros": [
+    "HTTP 403"
+  ],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
@@ -2593,6 +2595,32 @@
       }
     },
     {
+      "id": "esfera|x|clube|2026-12-18",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-18T14:50:10.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+      "publicado": "2026-12-15T14:50:10.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
+          "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+          "publicado": "2026-12-15T14:50:10.000Z"
+        }
+      ]
+    },
+    {
       "id": "esfera|x|clube|2026-12-17",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -3532,6 +3560,31 @@
       "confiancaPrazo": "baixa",
       "resumo": "A Smiles está com voos diretos do Rio de Janeiro para Brasília (e vice-versa) a partir de 10 mil milhas o trecho, mais taxas aeroportuárias. Resgate agora clicando aqui. Os menores valores são para clientes Clube Smiles e/ou Smiles Diamante ou Magno, mas têm bons preços para todos. A tarifa está disponível para viajar nos… O post Voos entre o Rio de Janeiro e Brasília a partir de 10 mil milhas Smi",
       "coletadoEm": "2026-12-15T15:04:34.513Z",
+      "nota": 0
+    },
+    {
+      "id": "passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera",
+      "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+      "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-15T14:50:10.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [],
+      "par": "Esfera",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T14:50:10.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Em uma nova oferta, válida até sexta-feira (18), o programa está oferecendo até 40.000 pontos bônus para quem realizar a assinatura ou upgrade de plano do Clube. Os bônus serão creditados em 12 parcelas mensais ao longo de 1 ano de assinatura. O post Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-15T19:44:36.782Z",
       "nota": 0
     },
     {
