@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T17:24:35.383Z",
+  "atualizadoEm": "2026-12-15T17:34:31.311Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -1342,6 +1342,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
+      "titulo": "Muito bom! Voos Rio-SP da Azul a partir de 4 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-15T17:26:47.000Z",
+      "ate": "2026-12-18T17:26:47.000Z",
+      "dinheiro": null,
+      "milhas": 4000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas",
       "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",

@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-15T17:24:35.383Z",
+  "atualizadoEm": "2026-12-15T17:34:31.311Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 35,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
+      "titulo": "Muito bom! Voos Rio-SP da Azul a partir de 4 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-15T17:26:47.000Z",
+      "ate": "2026-12-18T17:26:47.000Z",
+      "dinheiro": null,
+      "milhas": 4000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas",
       "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",
@@ -2910,6 +2926,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
+      "titulo": "Muito bom! Voos Rio-SP da Azul a partir de 4 mil pontos o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rio-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-15T17:26:47.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 4000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T17:26:47.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com voos entre São Paulo e o Rio de Janeiro (e vice-versa) a partir de 4 mil pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar entre janeiro e abril de 2027. O post Muito bom! Voos Rio-SP da Azul a partir de 4 mil pontos o trecho apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-15T17:34:31.311Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas",
       "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",
