@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-15T19:54:30.958Z",
-  "totalAtivas": 54,
+  "atualizadoEm": "2026-12-15T20:04:32.661Z",
+  "totalAtivas": 55,
   "totalCampanhasAtivas": 39,
   "combinacoes": [],
   "passagens": [
@@ -1535,6 +1535,17 @@
       "link": "https://www.melhorescartoes.com.br/azul-sams-club-15k-pontos-dez26.html",
       "fonte": "Melhores Cartões",
       "id": "melhorescartoes.com.br/azul-sams-club-15k-pontos-dez26.html"
+    },
+    {
+      "em": "2026-12-15T19:55:59.000Z",
+      "valor": 12.42,
+      "tipo": "clube",
+      "programa": null,
+      "destino": "Smiles",
+      "titulo": "Muito bom! Assine o Clube Smiles e receba até 15.000 milhas na hora – milheiro a partir de R$ 12,42",
+      "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-15k-milhas-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/oferta-clube-smiles-15k-milhas-dez26.html"
     }
   ],
   "regua": {
@@ -1944,6 +1955,12 @@
       "titulo": "Smiles e Itaú oferecem até 70% de bônus nas transferências",
       "publicado": "2026-12-14T16:00:00.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/smiles-bb-empresas-transfira-pontos-ate-70-porcento-bonus/",
+          "titulo": "Smiles e BB Empresas: transfira pontos com até 70% de bônus",
+          "publicado": "2026-12-15T20:00:17.000Z"
+        },
         {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/smiles-e-itau-oferecem-ate-70-de-bonus-nas-transferencias-3/",
@@ -2459,6 +2476,54 @@
       }
     },
     {
+      "id": "smiles|x|clube|2026-12-18",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-18T19:55:59.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 12.42,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 12.42,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+        "base": "clube",
+        "regua": {
+          "valor": 17.54,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Smiles"
+        },
+        "programa": "Smiles"
+      },
+      "titulo": "Muito bom! Assine o Clube Smiles e receba até 15.000 milhas na hora – milheiro a partir de R$ 12,42",
+      "publicado": "2026-12-15T19:55:59.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-15k-milhas-dez26.html",
+          "titulo": "Muito bom! Assine o Clube Smiles e receba até 15.000 milhas na hora – milheiro a partir de R$ 12,42",
+          "publicado": "2026-12-15T19:55:59.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "accor all|x|clube|2026-12-18",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2879,38 +2944,6 @@
       "teto": null
     },
     {
-      "id": "livelo|x|clube|2026-12-15",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-15T20:00:03.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Livelo oferece até 382 mil pontos para novos assinantes do Clube Premium",
-      "publicado": "2026-12-12T20:00:03.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/livelo-oferece-ate-382-mil-pontos-novos-assinantes-clube-premium/",
-          "titulo": "Livelo oferece até 382 mil pontos para novos assinantes do Clube Premium",
-          "publicado": "2026-12-12T20:00:03.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "smiles|x|clube|2027-01-04",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -3092,6 +3125,56 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/smiles-bb-empresas-transfira-pontos-ate-70-porcento-bonus",
+      "titulo": "Smiles e BB Empresas: transfira pontos com até 70% de bônus",
+      "link": "https://pontospravoar.com/smiles-bb-empresas-transfira-pontos-ate-70-porcento-bonus/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-15T20:00:17.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": 70,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Perdeu o prazo da última promoção? A Smiles está com uma nova campanha, oferecendo aos seus clientes até 70% de bônus na transferência de pontos do BB Empresas. Esta oferta é válida até hoje, dia 15 de dezembro, e você confere os detalhes a seguir. Smiles e BB Empresas Para esta nova promoção, a bonificação…",
+      "coletadoEm": "2026-12-15T20:04:32.661Z",
+      "nota": 57
+    },
+    {
+      "id": "melhorescartoes.com.br/oferta-clube-smiles-15k-milhas-dez26.html",
+      "titulo": "Muito bom! Assine o Clube Smiles e receba até 15.000 milhas na hora – milheiro a partir de R$ 12,42",
+      "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-15k-milhas-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-15T19:55:59.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 12.42,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T19:55:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Clube Smiles está oferecendo até 15.000 milhas na hora para quem assinar o Plano 1.000, o mais básico e barato, na modalidade mensal ou anual. Para aproveitar, é só fazer a assinatura no site da Smiles usando o cupom BONUSCLUBE. Não há informações sobre a validade da oferta. Dessa vez, o milheiro sai a… O post Muito bom! Assine o Clube Smiles e receba até 15.000 milhas na hora – milheiro a parti",
+      "coletadoEm": "2026-12-15T20:04:32.661Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/all-signature-streamings-gratis-dez26.html",
       "titulo": "ALL Signature libera Apple TV+, Universal+ e Deezer para assinantes",
