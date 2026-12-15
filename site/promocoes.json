@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T02:04:30.306Z",
+  "atualizadoEm": "2026-12-15T02:14:31.723Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
@@ -193,7 +193,49 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
+      "id": "smiles|70|transferencia_bonificada|2026-12-15",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 70,
+      "ate": "2026-12-15T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 57,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles e Itaú oferecem até 70% de bônus nas transferências",
+      "publicado": "2026-12-14T16:00:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/smiles-e-itau-oferecem-ate-70-de-bonus-nas-transferencias-3/",
+          "titulo": "Smiles e Itaú oferecem até 70% de bônus nas transferências",
+          "publicado": "2026-12-14T16:00:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -1965,12 +2007,12 @@
     },
     "Itau -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 1,
+      "campanhas": 2,
       "inicios": [
         "2026-12-14"
       ],
-      "ultimaEm": "2026-12-14T13:29:22.000Z",
-      "mediaPercentual": 80,
+      "ultimaEm": "2026-12-14T16:00:00.000Z",
+      "mediaPercentual": 75,
       "previsao": {
         "pronta": false,
         "campanhas": 1,
