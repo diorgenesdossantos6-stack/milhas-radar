@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-15T15:44:36.130Z",
+  "atualizadoEm": "2026-12-15T15:54:31.555Z",
   "totalAtivas": 47,
   "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
+      "titulo": "Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-15T15:50:42.000Z",
+      "ate": "2026-12-18T15:50:42.000Z",
+      "dinheiro": null,
+      "milhas": 16000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Recife",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas",
       "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
@@ -2788,6 +2804,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
+      "titulo": "Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-15T15:50:42.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 16000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Recife",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T15:50:42.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com voos diretos de São Paulo para o Recife a partir de 16 mil milhas o trecho, mais taxas aeroportuárias. Resgate agora clicando aqui. Os menores valores são para clientes Clube Smiles e/ou Smiles Diamante ou Magno, mas têm bons preços para todos. A tarifa está disponível para viajar em maio de… O post Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o ",
+      "coletadoEm": "2026-12-15T15:54:31.555Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/clube-latam-pass-muda-formato-e-reorganiza-beneficios-em-quatro-planos-veja-precos",
       "titulo": "Clube LATAM Pass muda formato e reorganiza benefícios em quatro planos; veja preços",

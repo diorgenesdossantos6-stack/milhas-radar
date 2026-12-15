@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T15:44:36.130Z",
+  "atualizadoEm": "2026-12-15T15:54:31.555Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -1237,6 +1237,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
+      "titulo": "Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-15T15:50:42.000Z",
+      "ate": "2026-12-18T15:50:42.000Z",
+      "dinheiro": null,
+      "milhas": 16000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Recife",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas",
       "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
