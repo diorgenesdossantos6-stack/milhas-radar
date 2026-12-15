@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T14:24:33.501Z",
+  "atualizadoEm": "2026-12-15T14:34:33.512Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -1016,41 +1016,6 @@
       "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-15",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-15T14:24:51.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 12,
-        "loja": "Natura"
-      },
-      "clube": null,
-      "titulo": "Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros",
-      "publicado": "2026-12-12T14:24:51.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/ofertas-data-dupla-livelo-12-12-dez26.html",
-          "titulo": "Data dupla Livelo! Ganhe até 12 pontos por real na Natura, Riachuelo e mais parceiros",
-          "publicado": "2026-12-12T14:24:51.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "smiles|x|clube|2027-01-04",
