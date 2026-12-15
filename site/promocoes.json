@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15T17:04:37.364Z",
+  "atualizadoEm": "2026-12-15T17:14:34.285Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-15",
@@ -1342,6 +1342,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas",
+      "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",
+      "link": "https://pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-15T17:00:28.000Z",
+      "ate": "2026-12-18T17:00:28.000Z",
+      "dinheiro": null,
+      "milhas": 8000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Brasil Passagens Smiles",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
       "titulo": "Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o trecho",

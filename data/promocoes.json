@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-15T17:04:37.364Z",
+  "atualizadoEm": "2026-12-15T17:14:34.285Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 35,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas",
+      "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",
+      "link": "https://pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-15T17:00:28.000Z",
+      "ate": "2026-12-18T17:00:28.000Z",
+      "dinheiro": null,
+      "milhas": 8000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Brasil Passagens Smiles",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
       "titulo": "Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o trecho",
@@ -2893,6 +2910,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas",
+      "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",
+      "link": "https://pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-15T17:00:28.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 8000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T17:00:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Quer aproveitar suas milhas Smiles para conhecer novos destinos pelo Brasil? No alerta de passagens PPV dessa terça-feira, reunimos oportunidades de emissões nacionais a partir de 8.000 milhas + taxas. Veja as opções encontradas e confira as datas disponíveis! Passagens nacionais com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento da produção…",
+      "coletadoEm": "2026-12-15T17:14:34.285Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/livelo-ofertas-12-pontos-dez26.html",
       "titulo": "Livelo: 11 ofertas para acumular até 12 pontos por real gasto",
