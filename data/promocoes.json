@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-14T23:54:36.874Z",
-  "totalAtivas": 53,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-15T00:04:35.507Z",
+  "totalAtivas": 44,
+  "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
     {
@@ -1536,46 +1536,6 @@
   },
   "campanhasAtivas": [
     {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-14",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-14T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 100,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta com até 100% de bônus!",
-      "publicado": "2026-12-14T13:39:39.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-fidelidade-picpay-nova-parceria-dez26.html",
-          "titulo": "Azul Fidelidade fecha parceria com PicPay para transferência de pontos – e já tem oferta com até 100% de bônus!",
-          "publicado": "2026-12-14T13:39:39.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1852,55 +1812,6 @@
         "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
-    },
-    {
-      "id": "livelo|55|compra_pontos|2026-12-14",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 55,
-      "ate": "2026-12-14T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 38,
-      "custoMilheiro": 28.03,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
-      "publicado": "2026-12-14T13:43:18.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/por-poucas-horas-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
-          "titulo": "Por poucas horas! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
-          "publicado": "2026-12-14T14:29:05.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-55off-10-bonus-dez26.html",
-          "titulo": "Só hoje! Livelo oferece 55% de desconto na compra de pontos mais 10% de bônus – milheiro a partir de R$ 28,06",
-          "publicado": "2026-12-14T13:49:16.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ate-15h-livelo-oferece-55-de-desconto-na-compra-de-pontos-10-de-bonus-milheiro-a-partir-de-r-2803/",
-          "titulo": "Até 15h! Livelo oferece 55% de desconto na compra de pontos + 10% de bônus - milheiro a partir de R$ 28,03",
-          "publicado": "2026-12-14T13:43:18.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Não vale",
-      "motivo": "sai mais caro do que a referência de mercado",
-      "baseVeredito": "cotacao",
-      "teto": null
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
@@ -2192,48 +2103,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "smiles|x|clube|2026-12-14",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-14T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
-      "publicado": "2026-12-04T15:20:27.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/smiles-polishop-portal-magalu-17-milhas-dez26.html",
-          "titulo": "Smiles oferece até 17 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
-          "publicado": "2026-12-14T15:19:40.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acaba-hoje-smiles-oferece-ate-17-milhas-real-gasto-shopping/",
-          "titulo": "Acaba hoje! Smiles oferece até 17 milhas por real gasto no shopping",
-          "publicado": "2026-12-14T11:00:11.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimos-dias-para-ganhar-ate-45-mil-milhas-smiles-bonus-para-novos-clientes-nomad/",
-          "titulo": "Últimos dias para ganhar até 45 mil milhas Smiles bônus para novos clientes Nomad",
-          "publicado": "2026-12-11T15:10:55.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2622,39 +2491,6 @@
         "min": 14,
         "max": 20.77,
         "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-14",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-14T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 16,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
-      "publicado": "2026-12-10T14:00:33.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-e-netshoes-oferecem-ate-16-pontos-por-real-gasto-em-compras-online/",
-          "titulo": "Azul Fidelidade e Netshoes oferecem até 16 pontos por real gasto em compras online",
-          "publicado": "2026-12-10T14:00:33.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
