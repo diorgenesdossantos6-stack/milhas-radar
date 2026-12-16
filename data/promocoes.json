@@ -1,8 +1,61 @@
 {
-  "atualizadoEm": "2026-12-16T13:34:31.314Z",
-  "totalAtivas": 47,
+  "atualizadoEm": "2026-12-16T13:44:38.484Z",
+  "totalAtivas": 48,
   "totalCampanhasAtivas": 33,
-  "combinacoes": [],
+  "combinacoes": [
+    {
+      "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
+      "origem": "Livelo",
+      "destino": "Azul Fidelidade",
+      "descontoCompra": 55,
+      "bonusTransferencia": 100,
+      "ate": "2026-12-17T19:18:04.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
+              "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+              "publicado": "2026-12-14T19:18:04.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
+          "fontes": [
+            {
+              "fonte": "Melhores Destinos",
+              "link": "https://www.melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
+              "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
+              "publicado": "2026-12-16T13:42:52.000Z"
+            },
+            {
+              "fonte": "Melhores Cartões",
+              "link": "https://www.melhorescartoes.com.br/azul-parceiros-100-bonus-dez26.html",
+              "titulo": "Ganhe até 100% de bônus na transferência de pontos do cartão de crédito para o Azul Fidelidade",
+              "publicado": "2026-12-16T12:30:59.000Z"
+            },
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
+              "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
+              "publicado": "2026-12-16T12:20:43.000Z"
+            },
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
+              "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
+              "publicado": "2026-12-16T12:02:07.000Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "passagens": [
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
@@ -390,39 +443,36 @@
     },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 5,
+      "campanhas": 6,
       "inicios": [
         "2026-11-27",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-16"
       ],
-      "ultimaEm": "2026-12-02T14:30:00.000Z",
-      "mediaPercentual": 72,
+      "ultimaEm": "2026-12-16T12:02:07.000Z",
+      "mediaPercentual": 77,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-12-02"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-16"
       }
     },
     "Esfera -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 5,
+      "campanhas": 4,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
-        "2026-11-27",
-        "2026-12-16"
+        "2026-11-27"
       ],
-      "ultimaEm": "2026-12-16T12:02:07.000Z",
-      "mediaPercentual": 91,
+      "ultimaEm": "2026-11-27T21:00:17.000Z",
+      "mediaPercentual": 89,
       "previsao": {
-        "pronta": true,
-        "campanhas": 4,
-        "medianaDias": 5,
-        "maiorDias": 19,
-        "ultima": "2026-12-16",
-        "de": "2026-12-21",
-        "ate": "2027-01-04"
+        "pronta": false,
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-11-27"
       }
     },
     "Premmia -> Azul Fidelidade": {
@@ -1562,6 +1612,17 @@
       "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/ultimo-dia-para-receber-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520"
+    },
+    {
+      "em": "2026-12-16T13:42:52.000Z",
+      "valor": 13.28,
+      "tipo": "transferencia_bonificada",
+      "programa": "Livelo",
+      "destino": "Azul Fidelidade",
+      "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
+      "link": "https://www.melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
+      "fonte": "Melhores Destinos",
+      "id": "melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26"
     }
   ],
   "regua": {
@@ -1647,19 +1708,25 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
       "origens": [
-        "Esfera",
-        "Livelo"
+        "Livelo",
+        "Esfera"
       ],
       "percentual": 100,
-      "ate": "2026-12-19T12:30:59.000Z",
+      "ate": "2026-12-19T13:42:52.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
-      "custoMilheiro": null,
+      "custoMilheiro": 13.28,
       "acumulo": null,
       "clube": null,
       "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
       "publicado": "2026-12-16T12:02:07.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
+          "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
+          "publicado": "2026-12-16T13:42:52.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-parceiros-100-bonus-dez26.html",
@@ -1686,10 +1753,10 @@
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
       "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "100% contra um teto de 120% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 120,
+      "rotulo": "No limite",
+      "motivo": "margem pequena sobre o preço de referência",
+      "baseVeredito": "cotacao",
+      "teto": null,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -2921,6 +2988,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
+      "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
+      "link": "https://www.melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-16T13:42:52.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": 13.28,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T13:42:52.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com uma promoção que oferece até 100% de bônus na transferência de pontos do cartão de crédito para o programa - inclusive da Livelo (confira aqui)! O post Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28 apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-16T13:44:38.484Z",
+      "nota": 95
+    },
     {
       "id": "pontospravoar.com/natal-livelo-acumule-ate-15-pontos-real-mais-60-lojas",
       "titulo": "Natal na Livelo: acumule até 15 pontos por real em mais de 60 lojas",
