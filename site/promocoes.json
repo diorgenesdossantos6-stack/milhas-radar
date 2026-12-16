@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T16:54:34.138Z",
+  "atualizadoEm": "2026-12-16T17:04:33.595Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -119,14 +119,20 @@
       ],
       "percentual": 80,
       "ate": "2026-12-16T23:59:00.000Z",
-      "confiancaPrazo": "media",
+      "confiancaPrazo": "alta",
       "nota": 88,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
+      "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
       "publicado": "2026-12-16T13:48:57.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/so-hoje-smiles-esfera-ate-80-porcento-bonus-transferencia-pontos/",
+          "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-16T17:00:28.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",

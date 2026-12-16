@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-16T16:54:34.138Z",
-  "totalAtivas": 54,
+  "atualizadoEm": "2026-12-16T17:04:33.595Z",
+  "totalAtivas": 55,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
@@ -1832,14 +1832,20 @@
       ],
       "percentual": 80,
       "ate": "2026-12-16T23:59:00.000Z",
-      "confiancaPrazo": "media",
+      "confiancaPrazo": "alta",
       "nota": 88,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
+      "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
       "publicado": "2026-12-16T13:48:57.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/so-hoje-smiles-esfera-ate-80-porcento-bonus-transferencia-pontos/",
+          "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-16T17:00:28.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
@@ -3167,6 +3173,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/so-hoje-smiles-esfera-ate-80-porcento-bonus-transferencia-pontos",
+      "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
+      "link": "https://pontospravoar.com/so-hoje-smiles-esfera-ate-80-porcento-bonus-transferencia-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-16T17:00:28.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Smiles deu início a uma oferta válida apenas hoje, dia 16 de dezembro, em que oferece aos seus clientes até 80% de bônus na transferência de pontos Esfera. Abaixo, confira os principais detalhes desta promoção. Promoção Esfera e Smiles Para esta promoção, a bonificação está estruturada da seguinte maneira: 80% de bônus – assinantes…",
+      "coletadoEm": "2026-12-16T17:04:33.595Z",
+      "nota": 88
+    },
     {
       "id": "passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera",
       "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
