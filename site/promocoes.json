@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T10:54:30.305Z",
+  "atualizadoEm": "2026-12-16T11:04:37.297Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
@@ -511,6 +511,38 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-19",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-19T11:00:21.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos",
+      "publicado": "2026-12-16T11:00:21.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/faca-upgrade-clube-especial-livelo-receba-100000-pontos/",
+          "titulo": "Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos",
+          "publicado": "2026-12-16T11:00:21.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },

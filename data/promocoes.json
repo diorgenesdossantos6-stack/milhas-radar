@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T10:54:30.305Z",
-  "totalAtivas": 42,
-  "totalCampanhasAtivas": 31,
+  "atualizadoEm": "2026-12-16T11:04:37.297Z",
+  "totalAtivas": 43,
+  "totalCampanhasAtivas": 32,
   "combinacoes": [],
   "passagens": [
     {
@@ -2140,6 +2140,38 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-19",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-19T11:00:21.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos",
+      "publicado": "2026-12-16T11:00:21.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/faca-upgrade-clube-especial-livelo-receba-100000-pontos/",
+          "titulo": "Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos",
+          "publicado": "2026-12-16T11:00:21.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-18",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2789,6 +2821,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/faca-upgrade-clube-especial-livelo-receba-100000-pontos",
+      "titulo": "Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos",
+      "link": "https://pontospravoar.com/faca-upgrade-clube-especial-livelo-receba-100000-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-16T11:00:21.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T11:00:21.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Pensando em mudar de plano? A Livelo está com uma nova promoção de upgrade, em que é possível receber 100.000 pontos ao longo de 12 meses no Clube Especial. Esta oferta é válida para o pagamento mensal e anual. Abaixo, veja os detalhes de como aproveitar. Promoção de upgrade para o Clube Especial Esta promoção…",
+      "coletadoEm": "2026-12-16T11:04:37.297Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
       "titulo": "Alerta PPV! Passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
