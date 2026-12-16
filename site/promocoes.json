@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T18:04:52.233Z",
+  "atualizadoEm": "2026-12-16T18:15:05.359Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1474,6 +1474,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles",
+      "titulo": "Alerta de passagens PPV: viaje para o exterior a partir de 27.500 milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-16T18:00:02.000Z",
+      "ate": "2026-12-19T18:00:02.000Z",
+      "dinheiro": null,
+      "milhas": 27500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Exterior",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas",
       "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
