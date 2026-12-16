@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T17:04:33.595Z",
-  "totalAtivas": 55,
-  "totalCampanhasAtivas": 37,
+  "atualizadoEm": "2026-12-16T17:14:50.671Z",
+  "totalAtivas": 54,
+  "totalCampanhasAtivas": 36,
   "combinacoes": [
     {
       "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -2023,46 +2023,6 @@
           "link": "https://www.cartoesdecredito.me/noticia/azul-e-picpay-oferecem-ate-70-de-bonus-nas-transferencias/",
           "titulo": "Azul e PicPay oferecem até 70% de bônus nas transferências",
           "publicado": "2026-12-14T15:30:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 100%",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-16",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 70,
-      "ate": "2026-12-16T17:07:27.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 52,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
-      "publicado": "2026-12-13T17:07:27.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/veja-quatro-promocoes-terminam-hoje-azul-fidelidade/",
-          "titulo": "Veja quatro promoções que terminam hoje no Azul Fidelidade",
-          "publicado": "2026-12-13T17:07:27.000Z"
         }
       ],
       "referencia": {
