@@ -1,49 +1,8 @@
 {
-  "atualizadoEm": "2026-12-16T12:24:30.479Z",
-  "totalAtivas": 44,
+  "atualizadoEm": "2026-12-16T12:34:30.636Z",
+  "totalAtivas": 45,
   "totalCampanhasAtivas": 32,
-  "combinacoes": [
-    {
-      "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
-      "origem": "Livelo",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 55,
-      "bonusTransferencia": 100,
-      "ate": "2026-12-17T19:18:04.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
-          "fontes": [
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
-              "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
-              "publicado": "2026-12-14T19:18:04.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
-          "fontes": [
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
-              "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
-              "publicado": "2026-12-16T12:20:43.000Z"
-            },
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
-              "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
-              "publicado": "2026-12-16T12:02:07.000Z"
-            }
-          ]
-        }
-      ]
-    }
-  ],
+  "combinacoes": [],
   "passagens": [
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
@@ -431,36 +390,39 @@
     },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 6,
+      "campanhas": 5,
       "inicios": [
         "2026-11-27",
-        "2026-12-02",
-        "2026-12-16"
+        "2026-12-02"
       ],
-      "ultimaEm": "2026-12-16T12:02:07.000Z",
-      "mediaPercentual": 77,
+      "ultimaEm": "2026-12-02T14:30:00.000Z",
+      "mediaPercentual": 72,
       "previsao": {
         "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-12-16"
+        "campanhas": 2,
+        "faltam": 3,
+        "ultima": "2026-12-02"
       }
     },
     "Esfera -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 4,
+      "campanhas": 5,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-16"
       ],
-      "ultimaEm": "2026-11-27T21:00:17.000Z",
-      "mediaPercentual": 89,
+      "ultimaEm": "2026-12-16T12:02:07.000Z",
+      "mediaPercentual": 91,
       "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-11-27"
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 5,
+        "maiorDias": 19,
+        "ultima": "2026-12-16",
+        "de": "2026-12-21",
+        "ate": "2027-01-04"
       }
     },
     "Premmia -> Azul Fidelidade": {
@@ -1674,11 +1636,11 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
       "origens": [
-        "Livelo",
-        "Esfera"
+        "Esfera",
+        "Livelo"
       ],
       "percentual": 100,
-      "ate": "2026-12-19T12:20:43.000Z",
+      "ate": "2026-12-19T12:30:59.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
@@ -1687,6 +1649,12 @@
       "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
       "publicado": "2026-12-16T12:02:07.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-parceiros-100-bonus-dez26.html",
+          "titulo": "Ganhe até 100% de bônus na transferência de pontos do cartão de crédito para o Azul Fidelidade",
+          "publicado": "2026-12-16T12:30:59.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
@@ -1706,11 +1674,11 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "100% contra um teto de 120% nessa rota",
       "baseVeredito": "teto",
-      "teto": 100,
+      "teto": 120,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -2882,6 +2850,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-parceiros-100-bonus-dez26.html",
+      "titulo": "Ganhe até 100% de bônus na transferência de pontos do cartão de crédito para o Azul Fidelidade",
+      "link": "https://www.melhorescartoes.com.br/azul-parceiros-100-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-16T12:30:59.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Esfera -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T12:30:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 100% de bônus na transferência de pontos do cartão de crédito. A oferta é válida até sexta-feira, 18 de dezembro, e não participam desta promoção Esfera, Porto e Alloyal. Para aproveitar e garantir a bonificação, é obrigatório se cadastrar na página da promoção antes de fazer a transferência. Veja… O post Ganhe até 100% de bônus na transferência de pontos do c",
+      "coletadoEm": "2026-12-16T12:34:30.636Z",
+      "nota": 70
+    },
     {
       "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito",
       "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
