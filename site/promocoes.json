@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T13:04:35.776Z",
+  "atualizadoEm": "2026-12-16T13:14:32.983Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -595,6 +595,41 @@
       "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-19",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-19T13:00:15.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Natal na Livelo: acumule até 15 pontos por real em mais de 60 lojas",
+      "publicado": "2026-12-16T13:00:15.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-livelo-acumule-ate-15-pontos-real-mais-60-lojas/",
+          "titulo": "Natal na Livelo: acumule até 15 pontos por real em mais de 60 lojas",
+          "publicado": "2026-12-16T13:00:15.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "livelo|x|clube|2026-12-19",
