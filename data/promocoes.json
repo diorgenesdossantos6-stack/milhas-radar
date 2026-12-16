@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T09:54:34.224Z",
-  "totalAtivas": 43,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-16T10:04:31.668Z",
+  "totalAtivas": 42,
+  "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
     {
@@ -2037,36 +2037,6 @@
         "min": 14,
         "max": 20.77,
         "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "latam pass|x|transferencia_bonificada|2026-12-16",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-16T10:00:00.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 10,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "12 ótimas promoções de cartões, milhas e descontos para aproveitar hoje!",
-      "publicado": "2026-12-13T10:00:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/resumo-promocoes-13dez26.html",
-          "titulo": "12 ótimas promoções de cartões, milhas e descontos para aproveitar hoje!",
-          "publicado": "2026-12-13T10:00:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
