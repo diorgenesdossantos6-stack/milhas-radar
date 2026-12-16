@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T20:54:35.808Z",
+  "atualizadoEm": "2026-12-16T21:04:30.606Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1474,6 +1474,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas",
+      "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
+      "link": "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-16T20:49:28.000Z",
+      "ate": "2026-12-19T20:49:28.000Z",
+      "dinheiro": 1011,
+      "milhas": 76000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "St Martin",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
       "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",

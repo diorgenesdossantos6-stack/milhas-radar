@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T20:54:35.808Z",
+  "atualizadoEm": "2026-12-16T21:04:30.606Z",
   "totalAtivas": 55,
   "totalCampanhasAtivas": 36,
   "combinacoes": [
@@ -57,6 +57,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas",
+      "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
+      "link": "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-16T20:49:28.000Z",
+      "ate": "2026-12-19T20:49:28.000Z",
+      "dinheiro": 1011,
+      "milhas": 76000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "St Martin",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
       "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
@@ -428,9 +445,7 @@
       "ehLista": false
     }
   ],
-  "erros": [
-    "This operation was aborted"
-  ],
+  "erros": [],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
@@ -3218,6 +3233,41 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas",
+      "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
+      "link": "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-16T20:49:28.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade",
+        "ConnectMiles"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 1011,
+        "milhas": 76000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "St",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T20:49:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e St. Martin (SXM) a partir de 76.000 pontos Azul Fidelidade + taxas ou R$ 1.011 + taxas o trecho, com voos operados pela Copa Airlines. O post Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-16T21:04:30.606Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
       "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
