@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T13:54:33.952Z",
-  "totalAtivas": 49,
-  "totalCampanhasAtivas": 34,
+  "atualizadoEm": "2026-12-16T14:04:41.775Z",
+  "totalAtivas": 51,
+  "totalCampanhasAtivas": 36,
   "combinacoes": [
     {
       "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -2290,6 +2290,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-16",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 18,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Acaba hoje! Azul Fidelidade e Natura com até 18 pontos por real",
+      "publicado": "2026-12-16T14:00:54.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-e-natura-com-ate-18-pontos-por-real/",
+          "titulo": "Acaba hoje! Azul Fidelidade e Natura com até 18 pontos por real",
+          "publicado": "2026-12-16T14:00:54.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-16",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2344,6 +2377,43 @@
       "rotulo": "Caro",
       "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
+      "teto": null
+    },
+    {
+      "id": "azul fidelidade|x|pontos_dinheiro|2026-12-19",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-19T14:00:59.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 13.31,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,31",
+      "publicado": "2026-12-16T14:00:59.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1331/",
+          "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,31",
+          "publicado": "2026-12-16T14:00:59.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "No limite",
+      "motivo": "margem pequena sobre o preço de referência",
+      "baseVeredito": "cotacao",
       "teto": null
     },
     {
@@ -3031,6 +3101,61 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1331",
+      "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,31",
+      "link": "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1331/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-16T14:00:59.000Z",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 13.31,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T14:00:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Em recente pesquisa, identificamos que a Livelo está oferecendo um CPM [custo para cada mil pontos] mais atrativo nas transferências para o Azul Fidelidade na modalidade pontos + dinheiro. Utilizando a ferramenta, agora é possível gerar 1.000 milhas no programa aéreo a partir de R$ 13,31 no melhor dos cenários da campanha. Além disso, também é possível parcelar o valor em até 6x sem juros. Confira",
+      "coletadoEm": "2026-12-16T14:04:41.775Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/acaba-hoje-azul-fidelidade-e-natura-com-ate-18-pontos-por-real",
+      "titulo": "Acaba hoje! Azul Fidelidade e Natura com até 18 pontos por real",
+      "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-e-natura-com-ate-18-pontos-por-real/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-16T14:00:54.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 18,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Não perca tempo e garanta as compras de Natal ganhando muitos pontos! Hoje, 16 de dezembro, é o último dia para aproveitar a oferta do Azul Fidelidade em parceria com a Natura, permitindo acumular até 18 pontos por real gasto em compras pelo site ou aplicativo. Vamos aos detalhes! Promoção Azul Fidelidade e Natura Nesta promoção…",
+      "coletadoEm": "2026-12-16T14:04:41.775Z",
+      "nota": 5
+    },
     {
       "id": "melhorescartoes.com.br/smiles-esfera-80-bonus-dez26.html",
       "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
