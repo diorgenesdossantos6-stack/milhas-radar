@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-16T12:14:32.070Z",
-  "totalAtivas": 43,
+  "atualizadoEm": "2026-12-16T12:24:30.479Z",
+  "totalAtivas": 44,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
     {
@@ -27,6 +27,12 @@
           "papel": "transferência",
           "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
           "fontes": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
+              "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
+              "publicado": "2026-12-16T12:20:43.000Z"
+            },
             {
               "fonte": "Pontos pra Voar",
               "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
@@ -1672,7 +1678,7 @@
         "Esfera"
       ],
       "percentual": 100,
-      "ate": "2026-12-19T12:02:07.000Z",
+      "ate": "2026-12-19T12:20:43.000Z",
       "confiancaPrazo": "baixa",
       "nota": 95,
       "custoMilheiro": null,
@@ -1681,6 +1687,12 @@
       "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
       "publicado": "2026-12-16T12:02:07.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
+          "publicado": "2026-12-16T12:20:43.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
@@ -2870,6 +2882,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito",
+      "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-16T12:20:43.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T12:20:43.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 70% de bônus nas transferências de pontos do cartões de crédito, mais até 30% de bônus extra para assinantes do Clube Azul. A oferta é válida até sexta-feira (18) e contempla diversos parceiros. Confira! O post Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-16T12:24:30.479Z",
+      "nota": 95
+    },
     {
       "id": "pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo",
       "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
