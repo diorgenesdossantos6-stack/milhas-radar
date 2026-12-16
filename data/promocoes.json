@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-16T17:14:50.671Z",
-  "totalAtivas": 54,
+  "atualizadoEm": "2026-12-16T17:24:35.790Z",
+  "totalAtivas": 55,
   "totalCampanhasAtivas": 36,
   "combinacoes": [
     {
@@ -1635,6 +1635,17 @@
       "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-esfera-smiles-bonus-dez26",
       "fonte": "Melhores Destinos",
       "id": "melhoresdestinos.com.br/milhas/pontos-dinheiro-esfera-smiles-bonus-dez26"
+    },
+    {
+      "em": "2026-12-16T17:20:01.000Z",
+      "valor": 15.04,
+      "tipo": "transferencia_bonificada",
+      "programa": "Esfera",
+      "destino": "Smiles",
+      "titulo": "Transfira pontos Esfera para a Smiles usando pontos + dinheiro - milheiro Smiles a partir de R$ 15,04",
+      "link": "https://passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504"
     }
   ],
   "regua": {
@@ -1834,23 +1845,23 @@
       "ate": "2026-12-16T23:59:00.000Z",
       "confiancaPrazo": "alta",
       "nota": 88,
-      "custoMilheiro": null,
+      "custoMilheiro": 15.04,
       "acumulo": null,
       "clube": null,
       "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
       "publicado": "2026-12-16T13:48:57.000Z",
       "fontes": [
         {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504/",
+          "titulo": "Transfira pontos Esfera para a Smiles usando pontos + dinheiro - milheiro Smiles a partir de R$ 15,04",
+          "publicado": "2026-12-16T17:20:01.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/so-hoje-smiles-esfera-ate-80-porcento-bonus-transferencia-pontos/",
           "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
           "publicado": "2026-12-16T17:00:28.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
-          "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
-          "publicado": "2026-12-16T15:13:26.000Z"
         },
         {
           "fonte": "Melhores Cartões",
@@ -1865,11 +1876,11 @@
         "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "80% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
+      "veredito": "vale",
+      "rotulo": "Vale a pena",
+      "motivo": "milheiro R$ 15,04 contra R$ 17,54 de referência",
+      "baseVeredito": "cotacao",
+      "teto": null,
       "esperar": {
         "cadencia": 90,
         "desde": 0,
@@ -3133,6 +3144,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504",
+      "titulo": "Transfira pontos Esfera para a Smiles usando pontos + dinheiro - milheiro Smiles a partir de R$ 15,04",
+      "link": "https://passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-16T17:20:01.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": 15.04,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Smiles está oferecendo até 80% de bônus nas transferências de pontos da Esfera, com CPM a partir de R$ 15 na modalidade pontos + dinheiro. A promoção é válida apenas hoje (16) e permite parcelar o valor em até 12x sem juros. Aproveite essa oportunidade para maximizar suas milhas! O post Transfira pontos Esfera para a Smiles usando pontos + dinheiro - milheiro Smiles a partir de R$ 15,04 apareceu",
+      "coletadoEm": "2026-12-16T17:24:35.790Z",
+      "nota": 88
+    },
     {
       "id": "pontospravoar.com/so-hoje-smiles-esfera-ate-80-porcento-bonus-transferencia-pontos",
       "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
