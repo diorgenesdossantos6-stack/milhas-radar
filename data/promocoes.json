@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T17:44:35.907Z",
+  "atualizadoEm": "2026-12-16T17:54:31.120Z",
   "totalAtivas": 55,
   "totalCampanhasAtivas": 36,
   "combinacoes": [
@@ -57,6 +57,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas",
+      "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-16T17:50:20.000Z",
+      "ate": "2026-12-19T17:50:20.000Z",
+      "dinheiro": 63,
+      "milhas": 4750,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
       "titulo": "Alerta PPV! Passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
@@ -3144,6 +3160,42 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas",
+      "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-16T17:50:20.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 63,
+        "milhas": 4750,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T17:50:20.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Azul está oferecendo passagens aéreas para vários destinos nacionais a partir de 4.750 pontos + taxas o trecho. Além disso, caso você não tenha pontos para realizar a emissão, é possível transferir pontos da Livelo para o programa de fidelidade com até 100% de bônus e emitir trechos a partir de R$ 63,22 + taxas com a modalidade pontos + dinheiro. O post Azul tem passagens nacionais a partir de R",
+      "coletadoEm": "2026-12-16T17:54:31.120Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504",
       "titulo": "Transfira pontos Esfera para a Smiles usando pontos + dinheiro - milheiro Smiles a partir de R$ 15,04",
