@@ -1,6 +1,49 @@
 {
-  "atualizadoEm": "2026-12-16T12:04:35.499Z",
+  "atualizadoEm": "2026-12-16T12:14:32.070Z",
   "campanhasAtivas": [
+    {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Livelo",
+        "Esfera"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-19T12:02:07.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 95,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
+      "publicado": "2026-12-16T12:02:07.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
+          "publicado": "2026-12-16T12:02:07.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
       "tipo": "transferencia_bonificada",
@@ -43,7 +86,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -167,7 +210,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -207,7 +250,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -1165,7 +1208,42 @@
       }
     }
   ],
-  "combinacoes": [],
+  "combinacoes": [
+    {
+      "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
+      "origem": "Livelo",
+      "destino": "Azul Fidelidade",
+      "descontoCompra": 55,
+      "bonusTransferencia": 100,
+      "ate": "2026-12-17T19:18:04.000Z",
+      "partes": [
+        {
+          "papel": "compra",
+          "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
+              "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
+              "publicado": "2026-12-14T19:18:04.000Z"
+            }
+          ]
+        },
+        {
+          "papel": "transferência",
+          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
+          "fontes": [
+            {
+              "fonte": "Pontos pra Voar",
+              "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
+              "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
+              "publicado": "2026-12-16T12:02:07.000Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "passagens": [
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
@@ -1900,18 +1978,19 @@
     },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 5,
+      "campanhas": 6,
       "inicios": [
         "2026-11-27",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-16"
       ],
-      "ultimaEm": "2026-12-02T14:30:00.000Z",
-      "mediaPercentual": 72,
+      "ultimaEm": "2026-12-16T12:02:07.000Z",
+      "mediaPercentual": 77,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-12-02"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-16"
       }
     },
     "Esfera -> Azul Fidelidade": {
