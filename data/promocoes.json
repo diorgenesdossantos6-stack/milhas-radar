@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T20:04:34.389Z",
+  "atualizadoEm": "2026-12-16T20:14:36.602Z",
   "totalAtivas": 55,
   "totalCampanhasAtivas": 36,
   "combinacoes": [
@@ -57,6 +57,28 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
+      "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
+      "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-16T20:00:02.000Z",
+      "ate": "2026-12-19T20:00:02.000Z",
+      "dinheiro": 172,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "iataOrigem": "GRU",
+      "iataDestino": "FLN",
+      "data": "2027-02-15",
+      "comMilhas": false,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas",
       "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
@@ -3194,6 +3216,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
+      "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
+      "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-16T20:00:02.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 172,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T20:00:02.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal aproveitar boas tarifas para viajar pelo Brasil? No Alerta de Passagens PPV dessa quarta-feira, selecionamos oportunidades de voos nacionais a partir de R$ 172. Confira os destinos disponíveis e veja quais opções combinam com seu próximo roteiro! Como emitir passagens nacionais na LATAM? Para garantir as suas passagens nacionais LATAM, siga estes passos:…",
+      "coletadoEm": "2026-12-16T20:14:36.602Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas",
       "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",

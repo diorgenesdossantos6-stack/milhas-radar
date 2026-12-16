@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T20:04:34.389Z",
+  "atualizadoEm": "2026-12-16T20:14:36.602Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1474,6 +1474,28 @@
     }
   ],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
+      "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
+      "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-16T20:00:02.000Z",
+      "ate": "2026-12-19T20:00:02.000Z",
+      "dinheiro": 172,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "iataOrigem": "GRU",
+      "iataDestino": "FLN",
+      "data": "2027-02-15",
+      "comMilhas": false,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas",
       "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
