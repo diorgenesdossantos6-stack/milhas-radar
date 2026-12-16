@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-16T13:44:38.484Z",
-  "totalAtivas": 48,
-  "totalCampanhasAtivas": 33,
+  "atualizadoEm": "2026-12-16T13:54:33.952Z",
+  "totalAtivas": 49,
+  "totalCampanhasAtivas": 34,
   "combinacoes": [
     {
       "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -544,6 +544,30 @@
         "ate": "2026-12-14"
       }
     },
+    "Esfera -> Smiles": {
+      "maxPercentual": 80,
+      "campanhas": 8,
+      "inicios": [
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-23",
+        "2026-11-27",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-16"
+      ],
+      "ultimaEm": "2026-12-16T13:48:57.000Z",
+      "mediaPercentual": 80,
+      "previsao": {
+        "pronta": true,
+        "campanhas": 7,
+        "medianaDias": 4,
+        "maiorDias": 12,
+        "ultima": "2026-12-16",
+        "de": "2026-12-20",
+        "ate": "2026-12-28"
+      }
+    },
     "Itau -> Smiles": {
       "maxPercentual": 80,
       "campanhas": 2,
@@ -557,29 +581,6 @@
         "campanhas": 1,
         "faltam": 4,
         "ultima": "2026-12-14"
-      }
-    },
-    "Esfera -> Smiles": {
-      "maxPercentual": 80,
-      "campanhas": 7,
-      "inicios": [
-        "2026-11-17",
-        "2026-11-19",
-        "2026-11-23",
-        "2026-11-27",
-        "2026-12-09",
-        "2026-12-10"
-      ],
-      "ultimaEm": "2026-12-10T16:00:13.000Z",
-      "mediaPercentual": 80,
-      "previsao": {
-        "pronta": true,
-        "campanhas": 6,
-        "medianaDias": 4,
-        "maiorDias": 12,
-        "ultima": "2026-12-10",
-        "de": "2026-12-14",
-        "ate": "2026-12-22"
       }
     },
     "Esfera -> ConnectMiles": {
@@ -1810,6 +1811,48 @@
       }
     },
     {
+      "id": "smiles|80|transferencia_bonificada|2026-12-16",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 88,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
+      "publicado": "2026-12-16T13:48:57.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-esfera-80-bonus-dez26.html",
+          "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
+          "publicado": "2026-12-16T13:48:57.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|100|clube|2026-12-20",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2988,6 +3031,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/smiles-esfera-80-bonus-dez26.html",
+      "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
+      "link": "https://www.melhorescartoes.com.br/smiles-esfera-80-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-16T13:48:57.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Smiles está oferecendo até 80% de milhas bônus nas transferências de pontos Esfera para o programa. A promoção é válida somente hoje, 16 de dezembro. Para participar e garantir a bonificação, faça o cadastro na página da promoção antes de transferir os seus pontos. Veja como vai funcionar a bonificação: O bônus é limitado… O post Só hoje! Smiles oferece até 80% de bônus na transferência de ponto",
+      "coletadoEm": "2026-12-16T13:54:33.952Z",
+      "nota": 88
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
       "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
