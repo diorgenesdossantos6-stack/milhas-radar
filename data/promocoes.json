@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T23:44:32.339Z",
+  "atualizadoEm": "2026-12-16T23:54:38.609Z",
   "totalAtivas": 55,
   "totalCampanhasAtivas": 36,
   "combinacoes": [
@@ -445,7 +445,9 @@
       "ehLista": false
     }
   ],
-  "erros": [],
+  "erros": [
+    "HTTP 403"
+  ],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
