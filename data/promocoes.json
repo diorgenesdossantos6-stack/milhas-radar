@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-16T15:04:38.319Z",
-  "totalAtivas": 52,
+  "atualizadoEm": "2026-12-16T15:14:36.366Z",
+  "totalAtivas": 54,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
@@ -1827,7 +1827,8 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
-        "Esfera"
+        "Esfera",
+        "Santander"
       ],
       "percentual": 80,
       "ate": "2026-12-16T23:59:00.000Z",
@@ -1839,6 +1840,12 @@
       "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
       "publicado": "2026-12-16T13:48:57.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
+          "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
+          "publicado": "2026-12-16T15:13:26.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/smiles-esfera-80-bonus-dez26.html",
@@ -2695,15 +2702,21 @@
         "Esfera"
       ],
       "percentual": null,
-      "ate": "2026-12-18T14:50:10.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+      "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
       "publicado": "2026-12-15T14:50:10.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/esfera-oferece-ate-40000-pontos-bonus-adesao-upgrade-clube/",
+          "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
+          "publicado": "2026-12-16T15:00:55.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
@@ -3154,6 +3167,59 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera",
+      "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
+      "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-16T15:13:26.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera",
+        "Santander"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-16T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Smiles está oferecendo até 80% de bônus nas transferências de pontos da Esfera, programa de fidelidade do Grupo Santander. O maior bônus é para assinantes do Clube Smiles, assine clicando aqui e usando o cupom \"VEMPROCLUBE\" [sem aspas] e ganhe 13 mil milhas bônus na hora. A promoção é válida até às 23h59 de hoje (16). O post Assine o Clube Smiles para ganhar 80% de bônus nas transferências de po",
+      "coletadoEm": "2026-12-16T15:14:36.366Z",
+      "nota": 88
+    },
+    {
+      "id": "pontospravoar.com/esfera-oferece-ate-40000-pontos-bonus-adesao-upgrade-clube",
+      "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
+      "link": "https://pontospravoar.com/esfera-oferece-ate-40000-pontos-bonus-adesao-upgrade-clube/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-16T15:00:55.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [],
+      "par": "Esfera",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O programa Esfera está com uma nova nova oferta no clube, oferecendo aos seus clientes até 40 mil pontos de bônus na adesão ou upgrade de plano. A promoção é válida até o dia 18 de dezembro e você confere os detalhes abaixo! Clube Esfera em promoção Esta promoção de assinatura ou upgrade do Clube…",
+      "coletadoEm": "2026-12-16T15:14:36.366Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/pontos-dinheiro-esfera-smiles-bonus-dez26",
       "titulo": "Milheiro por R$ 15! Transfira da Esfera para a Smiles com bônus usando pontos mais dinheiro",

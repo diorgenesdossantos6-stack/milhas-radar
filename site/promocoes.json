@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T15:04:38.319Z",
+  "atualizadoEm": "2026-12-16T15:14:36.366Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -114,7 +114,8 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
-        "Esfera"
+        "Esfera",
+        "Santander"
       ],
       "percentual": 80,
       "ate": "2026-12-16T23:59:00.000Z",
@@ -126,6 +127,12 @@
       "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
       "publicado": "2026-12-16T13:48:57.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-para-ganhar-80-de-bonus-nas-transferencias-de-pontos-da-esfera/",
+          "titulo": "Assine o Clube Smiles para ganhar 80% de bônus nas transferências de pontos da Esfera",
+          "publicado": "2026-12-16T15:13:26.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/smiles-esfera-80-bonus-dez26.html",
@@ -982,15 +989,21 @@
         "Esfera"
       ],
       "percentual": null,
-      "ate": "2026-12-18T14:50:10.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
-      "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
+      "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
       "publicado": "2026-12-15T14:50:10.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/esfera-oferece-ate-40000-pontos-bonus-adesao-upgrade-clube/",
+          "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
+          "publicado": "2026-12-16T15:00:55.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
