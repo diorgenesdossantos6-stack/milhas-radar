@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T19:44:36.862Z",
+  "atualizadoEm": "2026-12-16T19:54:32.407Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1474,6 +1474,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas",
+      "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
+      "link": "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-16T19:50:49.000Z",
+      "ate": "2026-12-19T19:50:49.000Z",
+      "dinheiro": 1184,
+      "milhas": 89000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Miami",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles",
       "titulo": "Alerta de passagens PPV: viaje para o exterior a partir de 27.500 milhas Smiles",
