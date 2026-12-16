@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T20:44:30.411Z",
+  "atualizadoEm": "2026-12-16T20:54:35.808Z",
   "totalAtivas": 55,
   "totalCampanhasAtivas": 36,
   "combinacoes": [
@@ -428,7 +428,9 @@
       "ehLista": false
     }
   ],
-  "erros": [],
+  "erros": [
+    "This operation was aborted"
+  ],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
