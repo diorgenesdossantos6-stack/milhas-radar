@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T14:14:37.713Z",
+  "atualizadoEm": "2026-12-16T14:24:37.757Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -233,6 +233,48 @@
       "motivo": "milheiro a R$ 15,48 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
       "baseVeredito": "clube",
       "teto": null
+    },
+    {
+      "id": "smiles|80|transferencia_bonificada|2026-12-19",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-19T14:23:01.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 83,
+      "custoMilheiro": 15,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Milheiro por R$ 15! Transfira da Esfera para a Smiles com bônus usando pontos mais dinheiro",
+      "publicado": "2026-12-16T14:23:01.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Destinos",
+          "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-esfera-smiles-bonus-dez26",
+          "titulo": "Milheiro por R$ 15! Transfira da Esfera para a Smiles com bônus usando pontos mais dinheiro",
+          "publicado": "2026-12-16T14:23:01.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Vale a pena",
+      "motivo": "milheiro R$ 15,00 contra R$ 17,54 de referência",
+      "baseVeredito": "cotacao",
+      "teto": null,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
     },
     {
       "id": "azul fidelidade|70|transferencia_bonificada|2026-12-17",
@@ -1830,15 +1872,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-12-02T14:40:44.000Z",
-      "valor": 15.52,
-      "tipo": "clube",
-      "destino": "Smiles",
-      "titulo": "Voltou: Ganhe 10 mil milhas bônus assinando o Clube Smiles 1.000",
-      "link": "https://passageirodeprimeira.com/voltou-ganhe-10-mil-milhas-bonus-assinando-o-clube-smiles-1-000/",
-      "fonte": "Passageiro de Primeira"
-    },
-    {
       "em": "2026-12-02T15:08:55.000Z",
       "valor": 21.56,
       "tipo": "clube",
@@ -2098,6 +2131,15 @@
       "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
       "link": "https://www.melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
       "fonte": "Melhores Destinos"
+    },
+    {
+      "em": "2026-12-16T14:23:01.000Z",
+      "valor": 15,
+      "tipo": "transferencia_bonificada",
+      "destino": "Smiles",
+      "titulo": "Milheiro por R$ 15! Transfira da Esfera para a Smiles com bônus usando pontos mais dinheiro",
+      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-esfera-smiles-bonus-dez26",
+      "fonte": "Melhores Destinos"
     }
   ],
   "historico": {
@@ -2289,7 +2331,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 8,
+      "campanhas": 9,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -2299,7 +2341,7 @@
         "2026-12-10",
         "2026-12-16"
       ],
-      "ultimaEm": "2026-12-16T13:48:57.000Z",
+      "ultimaEm": "2026-12-16T14:23:01.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
