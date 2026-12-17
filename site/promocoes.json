@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T16:44:32.065Z",
+  "atualizadoEm": "2026-12-17T16:54:31.368Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1140,6 +1140,42 @@
       }
     },
     {
+      "id": "latam pass|x|clube|2026-12-17",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-17T19:44:08.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
+      "publicado": "2026-12-14T17:54:57.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios/",
+          "titulo": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
+          "publicado": "2026-12-14T19:44:08.000Z"
+        },
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/milhas/clube-latam-pass-veja-o-que-melhorou-e-piorou-nos-novos-planos/",
+          "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
+          "publicado": "2026-12-14T17:54:57.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-17",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1175,48 +1211,6 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "latam pass|x|clube|2026-12-17",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-17T19:44:08.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
-      "publicado": "2026-12-14T16:49:06.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/latam-pass-lanca-novo-clube-com-quatro-planos-e-mudancas-nos-beneficios/",
-          "titulo": "LATAM Pass lança novo Clube com quatro planos e mudanças nos benefícios",
-          "publicado": "2026-12-14T19:44:08.000Z"
-        },
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/milhas/clube-latam-pass-veja-o-que-melhorou-e-piorou-nos-novos-planos/",
-          "titulo": "Clube LATAM Pass: veja o que melhorou e piorou nos novos planos",
-          "publicado": "2026-12-14T17:54:57.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/migracao-planos-clube-latam-pass-2026.html",
-          "titulo": "Clube Latam Pass avisa fim dos planos atuais e libera migração com o mesmo preço por 12 meses",
-          "publicado": "2026-12-14T16:49:06.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
