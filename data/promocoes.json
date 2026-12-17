@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-17T12:34:32.927Z",
-  "totalAtivas": 47,
-  "totalCampanhasAtivas": 32,
+  "atualizadoEm": "2026-12-17T12:44:30.574Z",
+  "totalAtivas": 48,
+  "totalCampanhasAtivas": 33,
   "combinacoes": [
     {
       "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -2320,6 +2320,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-20",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-20T12:39:45.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
+      "publicado": "2026-12-17T12:39:45.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",
+          "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
+          "publicado": "2026-12-17T12:39:45.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|pontos_dinheiro|2026-12-19",
       "tipo": "pontos_dinheiro",
       "tipoNome": "Pontos + dinheiro",
@@ -3047,6 +3080,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",
+      "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
+      "link": "https://www.melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-17T12:39:45.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-20T12:39:45.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 11 pontos por real para assinantes do Clube Azul em compras nas lojas Renner. Demais clientes recebem até 6 pontos por real. A promoção é válida até domingo, 20 de dezembro. Para garantir a pontuação, é necessário fazer a compra pelo site da parceria (clique aqui). Os pontos serão… O post Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras aparec",
+      "coletadoEm": "2026-12-17T12:44:30.574Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas",
       "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
