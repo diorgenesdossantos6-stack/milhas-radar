@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T19:04:39.029Z",
+  "atualizadoEm": "2026-12-17T19:14:31.471Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
@@ -57,6 +57,23 @@
     }
   ],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas",
+      "titulo": "Trecho para Santiago a partir de R$ 479 ou 36 mil pontos Azul + taxas",
+      "link": "https://passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-17T19:10:37.000Z",
+      "ate": "2026-12-20T19:10:37.000Z",
+      "dinheiro": 479,
+      "milhas": 36000,
+      "programa": "Azul Fidelidade",
+      "origem": "Bom",
+      "destino": "Santiago",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-mendoza-a-partir-de-44-mil-milhas-smiles-taxas",
       "titulo": "Voe para Mendoza a partir de 44 mil milhas Smiles + taxas",
@@ -884,18 +901,19 @@
     },
     "Itau -> Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-11-20",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-17"
       ],
-      "ultimaEm": "2026-11-26T12:33:46.000Z",
-      "mediaPercentual": 58,
+      "ultimaEm": "2026-12-17T19:04:41.000Z",
+      "mediaPercentual": 55,
       "previsao": {
         "pronta": false,
-        "campanhas": 2,
-        "faltam": 3,
-        "ultima": "2026-11-26"
+        "campanhas": 3,
+        "faltam": 2,
+        "ultima": "2026-12-17"
       }
     },
     "Inter -> Latam Pass": {
@@ -2240,7 +2258,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -2280,8 +2298,40 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
+      "id": "latam pass|50|clube|2027-01-31",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Latam Pass",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 50,
+      "ate": "2027-01-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 30,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Continua em 2027! Cartão Latam Pass Itaú oferece 50% de milhas extras para clientes do clube",
+      "publicado": "2026-12-17T19:04:41.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/cartoes-latam-pass-50-milhas-bonus-clube-dez26.html",
+          "titulo": "Continua em 2027! Cartão Latam Pass Itaú oferece 50% de milhas extras para clientes do clube",
+          "publicado": "2026-12-17T19:04:41.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
     {
@@ -2930,39 +2980,6 @@
       }
     },
     {
-      "id": "azul fidelidade|x|acumulo|2026-12-17",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-17T19:11:21.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 22,
-        "loja": "Insider"
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
-      "publicado": "2026-12-14T19:11:21.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-22-pontos-por-real-gasto-insider-natura/",
-          "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
-          "publicado": "2026-12-14T19:11:21.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "livelo|x|acumulo|2027-02-14",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -3180,6 +3197,69 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas",
+      "titulo": "Trecho para Santiago a partir de R$ 479 ou 36 mil pontos Azul + taxas",
+      "link": "https://passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-17T19:10:37.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 479,
+        "milhas": 36000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Santiago",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-20T19:10:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Santiago (SCL) a partir de 36 mil pontos Azul Fidelidade + taxas por trecho com a Turkish Airlines! Além disso, você também pode aproveitar a oferta de transferência de pontos Livelo + dinheiro para o Azul Fidelidade com até 100% de bônus e realizar a emissão a partir de R$ 47",
+      "coletadoEm": "2026-12-17T19:14:31.471Z",
+      "nota": 0
+    },
+    {
+      "id": "melhorescartoes.com.br/cartoes-latam-pass-50-milhas-bonus-clube-dez26.html",
+      "titulo": "Continua em 2027! Cartão Latam Pass Itaú oferece 50% de milhas extras para clientes do clube",
+      "link": "https://www.melhorescartoes.com.br/cartoes-latam-pass-50-milhas-bonus-clube-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-17T19:04:41.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Itau -> Latam Pass",
+      "percentual": 50,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A promoção de pontuação turbinada nos cartões de crédito Latam Pass Itaú foi prorrogada mais uma vez! Agora, assinantes do Clube Latam Pass podem acumular 50% de milhas extras em todas as compras (até 5,25 milhas por dólar gasto) gasto no cartão até 31 de janeiro de 2027. A nova data já consta no regulamento… O post Continua em 2027! Cartão Latam Pass Itaú oferece 50% de milhas extras para cliente",
+      "coletadoEm": "2026-12-17T19:14:31.471Z",
+      "nota": 30
+    },
     {
       "id": "pontospravoar.com/livelo-oferece-ate-380-mil-pontos-novas-assinaturas-clube-premium",
       "titulo": "Livelo oferece até 380 mil pontos em novas assinaturas do Clube Premium",
