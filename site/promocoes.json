@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T12:44:30.574Z",
+  "atualizadoEm": "2026-12-17T12:54:35.308Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1319,6 +1319,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
+      "titulo": "Canadá! Voos da American Airlines para Toronto a partir de 71 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-17T12:48:42.000Z",
+      "ate": "2026-12-20T12:48:42.000Z",
+      "dinheiro": null,
+      "milhas": 71000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Toronto",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas",
       "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",

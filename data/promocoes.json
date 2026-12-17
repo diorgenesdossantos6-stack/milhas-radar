@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T12:44:30.574Z",
+  "atualizadoEm": "2026-12-17T12:54:35.308Z",
   "totalAtivas": 48,
   "totalCampanhasAtivas": 33,
   "combinacoes": [
@@ -57,6 +57,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
+      "titulo": "Canadá! Voos da American Airlines para Toronto a partir de 71 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-17T12:48:42.000Z",
+      "ate": "2026-12-20T12:48:42.000Z",
+      "dinheiro": null,
+      "milhas": 71000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Toronto",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas",
       "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
@@ -3080,6 +3096,41 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
+      "titulo": "Canadá! Voos da American Airlines para Toronto a partir de 71 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-17T12:48:42.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "AAdvantage"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 71000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Toronto",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-20T12:48:42.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com promoção de passagens aéreas para Toronto, no Canadá, a partir de 71.600 milhas Smiles o trecho + taxas, saindo do Aeroporto de Guarulhos, em São Paulo. São voos da American Airlines, com escala nos Estados Unidos. As tarifas estão disponíveis para viajar entre fevereiro e novembro de 2027 e incluem bagagem… O post Canadá! Voos da American Airlines para Toronto a partir de 71 mil",
+      "coletadoEm": "2026-12-17T12:54:35.308Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",
       "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
