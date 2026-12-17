@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T15:44:31.642Z",
-  "totalAtivas": 53,
+  "atualizadoEm": "2026-12-17T15:54:30.403Z",
+  "totalAtivas": 54,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
@@ -2470,7 +2470,7 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-20T14:30:17.000Z",
+      "ate": "2026-12-20T15:50:07.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -2479,20 +2479,20 @@
         "loja": "Magalu"
       },
       "clube": null,
-      "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
+      "titulo": "Ganhe até 11 pontos Azul por real em compras no Magalu",
       "publicado": "2026-12-17T12:39:45.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html",
+          "titulo": "Ganhe até 11 pontos Azul por real em compras no Magalu",
+          "publicado": "2026-12-17T15:50:07.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-11-pontos-por-real-gasto-magalu-renner/",
           "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu e Renner",
           "publicado": "2026-12-17T14:30:17.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",
-          "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
-          "publicado": "2026-12-17T12:39:45.000Z"
         }
       ],
       "referencia": {
@@ -3224,6 +3224,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html",
+      "titulo": "Ganhe até 11 pontos Azul por real em compras no Magalu",
+      "link": "https://www.melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-17T15:50:07.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "ate": "2026-12-20T15:50:07.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está oferecendo até 11 pontos por real em compras no parceiro Magalu. A oferta é válida até segunda-feira, 21 de dezembro, para compras realizadas no site da parceria. Os assinantes do Clube Azul garantem a maior pontuação. Confira as regras: Para aproveitar, clique aqui. A pontuação bônus é exclusiva para produtos vendidos… O post Ganhe até 11 pontos Azul por real em compras no ",
+      "coletadoEm": "2026-12-17T15:54:30.403Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/compras-natal-ganhe-ate-15-pontos-real-livelo",
       "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
