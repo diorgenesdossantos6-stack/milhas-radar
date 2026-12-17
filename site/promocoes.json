@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T14:24:32.261Z",
+  "atualizadoEm": "2026-12-17T14:34:31.393Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -584,18 +584,24 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-20T12:39:45.000Z",
+      "ate": "2026-12-20T14:30:17.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
         "porReal": 11,
-        "loja": null
+        "loja": "Magalu"
       },
       "clube": null,
       "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
       "publicado": "2026-12-17T12:39:45.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-11-pontos-por-real-gasto-magalu-renner/",
+          "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu e Renner",
+          "publicado": "2026-12-17T14:30:17.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",

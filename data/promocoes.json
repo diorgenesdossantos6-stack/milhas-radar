@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T14:24:32.261Z",
-  "totalAtivas": 50,
+  "atualizadoEm": "2026-12-17T14:34:31.393Z",
+  "totalAtivas": 51,
   "totalCampanhasAtivas": 35,
   "combinacoes": [
     {
@@ -2429,18 +2429,24 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-20T12:39:45.000Z",
+      "ate": "2026-12-20T14:30:17.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
         "porReal": 11,
-        "loja": null
+        "loja": "Magalu"
       },
       "clube": null,
       "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
       "publicado": "2026-12-17T12:39:45.000Z",
       "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-11-pontos-por-real-gasto-magalu-renner/",
+          "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu e Renner",
+          "publicado": "2026-12-17T14:30:17.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",
@@ -3183,6 +3189,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-fidelidade-oferece-ate-11-pontos-por-real-gasto-magalu-renner",
+      "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu e Renner",
+      "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-11-pontos-por-real-gasto-magalu-renner/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-17T14:30:17.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "ate": "2026-12-20T14:30:17.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Oportunidade para quem está pensando em realizar compras 🛍️ O Azul Fidelidade está oferecendo até 11 pontos por real gasto no Magalu e na Renner. As ofertas possuem validades diferentes. Confira! O post Azul Fidelidade oferece até 11 pontos por real gasto no Magalu e Renner apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-17T14:34:31.393Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
       "titulo": "Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 pontos o trecho mais taxas",
