@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T01:04:35.782Z",
+  "atualizadoEm": "2026-12-17T01:14:36.188Z",
   "totalAtivas": 47,
   "totalCampanhasAtivas": 32,
   "combinacoes": [
@@ -97,6 +97,23 @@
       "trechoDe": "companhia"
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
+      "titulo": "Itália 🇮🇹 Passagens aéreas para Milão, Roma e outras cidades a partir de R$ 3.565 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-16T19:55:02.000Z",
+      "ate": "2026-12-19T19:55:02.000Z",
+      "dinheiro": 3565,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Italia",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas",
       "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
       "link": "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas/",
@@ -110,6 +127,23 @@
       "destino": "Miami",
       "idaEVolta": true,
       "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-miami-16-12-26",
+      "titulo": "Miami 🦩 Voos a partir de R$ 1.829 ida e volta saindo de Manaus ou R$ 3.029 de São Paulo e mais cidades!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-miami-16-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-16T18:36:35.000Z",
+      "ate": "2026-12-19T18:36:35.000Z",
+      "dinheiro": 1829,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Miami",
+      "idaEVolta": true,
+      "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
     },
@@ -425,22 +459,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
-      "titulo": "Argentina barato! Voos diretos para Buenos Aires com bagagem despachada por 16.500 pontos Azul o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-argentina-pontos-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-14T11:51:04.000Z",
-      "ate": "2026-12-17T11:51:04.000Z",
-      "dinheiro": null,
-      "milhas": 16500,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Buenos Aires",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false
     }
@@ -3115,6 +3133,38 @@
       "nota": 0
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
+      "titulo": "Itália 🇮🇹 Passagens aéreas para Milão, Roma e outras cidades a partir de R$ 3.565 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-16T19:55:02.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 3565,
+        "milhas": null,
+        "programa": null,
+        "origem": null,
+        "destino": "Milão",
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T19:55:02.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Itália é sempre uma boa pedida: cidades históricas, gastronomia maravilhosa, monumentos, praças, museus, praia, montanha, enfim, opções não faltam! Rodamos uma super pesquisa para encontrar os menores preços nas passagens aéreas para Milão, Roma, Veneza e outras cidades e encontramos voos a partir de R$ 3.565 ida e volta. O menor valor é pra…",
+      "coletadoEm": "2026-12-17T01:14:36.188Z",
+      "nota": 10
+    },
+    {
       "id": "passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas",
       "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
       "link": "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas/",
@@ -3150,6 +3200,38 @@
       "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Miami (MIA). Os voos são operados pela Copa Airlines e a emissão pode ser feita a partir de 89.000 pontos Azul + taxas o trecho. Além disso, caso você não tenha pontos para realizar a emissão, é possível transferir pontos Livelo para o programa de fidelidade com até 100% de bô",
       "coletadoEm": "2026-12-16T19:54:32.407Z",
       "nota": 0
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-miami-16-12-26",
+      "titulo": "Miami 🦩 Voos a partir de R$ 1.829 ida e volta saindo de Manaus ou R$ 3.029 de São Paulo e mais cidades!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-miami-16-12-26",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-16T18:36:35.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 1829,
+        "milhas": null,
+        "programa": null,
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-19T18:36:35.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Miami é a queridinha dos brasileiros, com sua mistura de calor, praias e, claro, muitas compras! Rodamos uma super pesquisa e encontramos voos a partir de R$ 1.829 ida e volta saindo de Manaus, ou R$ 3.029 saindo de São Paulo e mais cidades. Confira as datas abaixo e aPROVEITE TAMBÉM: 🚙 Aluguel de carro:…",
+      "coletadoEm": "2026-12-17T01:14:36.188Z",
+      "nota": 10
     },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles",
