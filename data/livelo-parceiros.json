@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-17T02:54:31.281Z",
+  "atualizadoEm": "2026-12-17T03:04:35.597Z",
   "lidoEm": "2026-12-10T02:14:32.634Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": false,
-  "total": 7,
-  "emCampanha": 7,
+  "total": 6,
+  "emCampanha": 6,
   "parceiros": [
     {
       "id": "ALB",
@@ -28,22 +28,6 @@
       "de": null,
       "ate": null,
       "regras": "São elegíveis para acúmulo de Pontos Livelo, somente as compras das seguintes categorias: telefones celulares e acessórios; notebooks e tablets e acessórios; áudio doméstico; acessórios para decoração; suprimentos para jardinagem; moda feminina e masculina."
-    },
-    {
-      "id": "SUL",
-      "loja": "SulAmérica Seguro Viagem",
-      "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sulamerica-seguro-viagem/SUL",
-      "categorias": [
-        "seguroviagem"
-      ],
-      "pontosPorReal": 18,
-      "pontosClube": 20,
-      "pontosNormal": 10,
-      "multiplicador": 2,
-      "emCampanha": true,
-      "de": "2026-12-01T03:00:00.000Z",
-      "ate": "2026-12-17T02:59:59.000Z",
-      "regras": "Campanha válida de 01 a 16/12/2026. Ganhe 20 pontos a cada real gasto, exclusivo para assinantes do Clube Livelo e 18 pontos por real demais clientes na contratação do seguro viagem. Consulte o regulamento."
     },
     {
       "id": "ACE",
