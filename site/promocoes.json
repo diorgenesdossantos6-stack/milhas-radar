@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-16T23:54:38.609Z",
+  "atualizadoEm": "2026-12-17T00:04:31.107Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -58,7 +58,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -104,63 +104,8 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "smiles|80|transferencia_bonificada|2026-12-16",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [
-        "Esfera",
-        "Santander"
-      ],
-      "percentual": 80,
-      "ate": "2026-12-16T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 88,
-      "custoMilheiro": 15.04,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
-      "publicado": "2026-12-16T13:48:57.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/transfira-pontos-esfera-para-a-smiles-usando-pontos-dinheiro-milheiro-smiles-a-partir-de-r-1504/",
-          "titulo": "Transfira pontos Esfera para a Smiles usando pontos + dinheiro - milheiro Smiles a partir de R$ 15,04",
-          "publicado": "2026-12-16T17:20:01.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/so-hoje-smiles-esfera-ate-80-porcento-bonus-transferencia-pontos/",
-          "titulo": "Só hoje! Smiles e Esfera com até 80% de bônus na transferência de pontos",
-          "publicado": "2026-12-16T17:00:28.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/smiles-esfera-80-bonus-dez26.html",
-          "titulo": "Só hoje! Smiles oferece até 80% de bônus na transferência de pontos da Esfera",
-          "publicado": "2026-12-16T13:48:57.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Vale a pena",
-      "motivo": "milheiro R$ 15,04 contra R$ 17,54 de referência",
-      "baseVeredito": "cotacao",
-      "teto": null,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 0,
-        "texto": "costuma repetir a cada 90 dias"
       }
     },
     {
@@ -325,7 +270,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -504,49 +449,6 @@
       }
     },
     {
-      "id": "tap miles&go|x|clube|2026-12-16",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "TAP Miles&Go",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-16T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 10,
-      "custoMilheiro": 44.64,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 44.64,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 44,64 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "TAP Miles&Go"
-      },
-      "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
-      "publicado": "2026-12-07T16:30:47.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/acumule-ate-170-mil-milhas-em-12-meses-com-o-club-tap-milesgo-cpm-a-partir-de-r-4464/",
-          "titulo": "Acumule até 170 mil milhas em 12 meses com o Club TAP Miles&Go - CPM a partir de R$ 44,64",
-          "publicado": "2026-12-07T16:30:47.000Z"
-        }
-      ],
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 44,64 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
-    },
-    {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -601,96 +503,6 @@
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-16",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-16T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 18,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Acaba hoje! Azul Fidelidade e Natura com até 18 pontos por real",
-      "publicado": "2026-12-16T14:00:54.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-e-natura-com-ate-18-pontos-por-real/",
-          "titulo": "Acaba hoje! Azul Fidelidade e Natura com até 18 pontos por real",
-          "publicado": "2026-12-16T14:00:54.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-16",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-16T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 5,
-      "custoMilheiro": 25.2,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 25.2,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Último dia para receber até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
-      "publicado": "2026-12-15T15:00:41.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
-          "titulo": "Último dia para receber até 90.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 25,20",
-          "publicado": "2026-12-16T12:58:16.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/clube-especial-livelo-ganhe-90-mil-pontos-assinatura-anual/",
-          "titulo": "Clube Especial Livelo: ganhe 90 mil pontos na assinatura anual",
-          "publicado": "2026-12-15T15:00:41.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 25,20 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "azul fidelidade|x|pontos_dinheiro|2026-12-19",
