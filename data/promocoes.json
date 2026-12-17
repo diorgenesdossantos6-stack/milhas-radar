@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T21:24:37.619Z",
-  "totalAtivas": 47,
+  "atualizadoEm": "2026-12-17T21:34:49.803Z",
+  "totalAtivas": 48,
   "totalCampanhasAtivas": 33,
   "combinacoes": [],
   "passagens": [
@@ -180,17 +180,23 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
       "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-16T20:00:02.000Z",
       "ate": "2026-12-19T20:00:02.000Z",
       "dinheiro": 172,
       "milhas": null,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
       "idaEVolta": false,
       "taxas": false,
-      "ehLista": false
+      "ehLista": false,
+      "iataOrigem": "GRU",
+      "iataDestino": "FLN",
+      "data": "2027-02-15",
+      "comMilhas": false,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
     },
     {
       "id": "melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
@@ -1814,6 +1820,52 @@
   },
   "campanhasAtivas": [
     {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-17T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 100,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
+      "publicado": "2026-12-14T13:19:59.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
+          "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
+          "publicado": "2026-12-17T21:30:04.000Z"
+        },
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
+          "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
+          "publicado": "2026-12-14T13:19:59.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1868,46 +1920,6 @@
       "motivo": "margem pequena sobre o preço de referência",
       "baseVeredito": "cotacao",
       "teto": null,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-17T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 95,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
-      "publicado": "2026-12-14T13:19:59.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
-          "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
-          "publicado": "2026-12-14T13:19:59.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
       "esperar": {
         "cadencia": 60,
         "desde": 0,
@@ -3071,6 +3083,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay",
+      "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
+      "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-17T21:30:04.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-17T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje é o último dia para aproveitar a promoção em comemoração ao lançamento da parceria entre o Azul Fidelidade e o PicPay, em que é possível receber até 100% de bônus na transferência de pontos. Abaixo, confira os principais detalhes. Azul Fidelidade e PicPay com até 100% de bônus Para esta campanha, a bonificação está…",
+      "coletadoEm": "2026-12-17T21:34:49.803Z",
+      "nota": 100
+    },
     {
       "id": "passageirodeprimeira.com/so-ate-23h59-receba-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155",
       "titulo": "Só até 23h59! Receba 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
