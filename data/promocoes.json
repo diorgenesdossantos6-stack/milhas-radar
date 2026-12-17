@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T15:54:30.403Z",
-  "totalAtivas": 54,
+  "atualizadoEm": "2026-12-17T16:04:30.947Z",
+  "totalAtivas": 53,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
@@ -408,28 +408,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais",
-      "titulo": "Alerta de Passagens PPV: voos pelo Brasil a partir de R$ 161",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-161-reais/",
-      "fonte": "companhia",
-      "publicado": "2026-12-14T16:00:14.000Z",
-      "ate": "2026-12-17T16:00:14.000Z",
-      "dinheiro": 161,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Florianópolis",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "GRU",
-      "iataDestino": "FLN",
-      "data": "2027-02-16",
-      "comMilhas": false,
-      "cabine": "Economy"
     }
   ],
   "erros": [],
@@ -2920,6 +2898,45 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-17",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-17T19:11:21.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 22,
+        "loja": "Insider"
+      },
+      "clube": null,
+      "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
+      "publicado": "2026-12-14T17:10:31.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-22-pontos-por-real-gasto-insider-natura/",
+          "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
+          "publicado": "2026-12-14T19:11:21.000Z"
+        },
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/azul-natura-18-pontos-dez26.html",
+          "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
+          "publicado": "2026-12-14T17:10:31.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "latam pass|x|clube|2026-12-17",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2994,51 +3011,6 @@
         "min": 21,
         "max": 21,
         "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-17",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-17T19:11:21.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 22,
-        "loja": "Insider"
-      },
-      "clube": null,
-      "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
-      "publicado": "2026-12-14T16:00:01.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-22-pontos-por-real-gasto-insider-natura/",
-          "titulo": "Azul Fidelidade oferece até 22 pontos por real gasto na Insider e Natura",
-          "publicado": "2026-12-14T19:11:21.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-natura-18-pontos-dez26.html",
-          "titulo": "Ganhe até 18 pontos Azul por real em compras na Natura",
-          "publicado": "2026-12-14T17:10:31.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-natura-receba-ate-18-pontos-real-gasto/",
-          "titulo": "Azul Fidelidade e Natura: receba até 18 pontos por real gasto",
-          "publicado": "2026-12-14T16:00:01.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
