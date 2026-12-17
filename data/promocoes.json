@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T18:04:33.781Z",
-  "totalAtivas": 51,
+  "atualizadoEm": "2026-12-17T18:14:32.416Z",
+  "totalAtivas": 50,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
@@ -447,22 +447,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-dez26",
-      "titulo": "Jalapão! Voos diretos da Latam de São Paulo para Palmas a partir de 6 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-14T18:07:00.000Z",
-      "ate": "2026-12-17T18:07:00.000Z",
-      "dinheiro": null,
-      "milhas": 6000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Palmas",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -1988,36 +1972,17 @@
       "ate": "2026-12-17T19:51:49.000Z",
       "confiancaPrazo": "baixa",
       "nota": 85,
-      "custoMilheiro": 15.48,
+      "custoMilheiro": null,
       "acumulo": null,
-      "clube": {
-        "milheiro": 15.48,
-        "origem": "publicado na matéria",
-        "veredito": "limite",
-        "rotulo": "No limite",
-        "motivo": "milheiro a R$ 15,48 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
-        "base": "clube",
-        "regua": {
-          "valor": 14.95,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
-        },
-        "programa": "Azul Fidelidade"
-      },
-      "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 15,48",
-      "publicado": "2026-12-14T18:10:13.000Z",
+      "clube": null,
+      "titulo": "Clube Azul: suba de plano com 100% de bônus",
+      "publicado": "2026-12-14T19:51:49.000Z",
       "fontes": [
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/clube-azul-upgrade-100-bonus-dez26.html",
           "titulo": "Clube Azul: suba de plano com 100% de bônus",
           "publicado": "2026-12-14T19:51:49.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ganhe-ate-100-de-bonus-ao-fazer-upgrade-do-clube-azul-milheiro-a-partir-de-r-1548/",
-          "titulo": "Ganhe até 100% de bônus ao fazer upgrade do Clube Azul - Milheiro a partir de R$ 15,48",
-          "publicado": "2026-12-14T18:10:13.000Z"
         }
       ],
       "referencia": {
@@ -2025,12 +1990,7 @@
         "max": 18,
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "milheiro a R$ 15,48 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
-      "baseVeredito": "clube",
-      "teto": null
+      }
     },
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-18",
