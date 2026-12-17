@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T14:14:39.967Z",
+  "atualizadoEm": "2026-12-17T14:24:32.261Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 35,
   "combinacoes": [
@@ -57,6 +57,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
+      "titulo": "Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 pontos o trecho mais taxas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-17T14:21:45.000Z",
+      "ate": "2026-12-20T14:21:45.000Z",
+      "dinheiro": 87,
+      "milhas": 6580,
+      "programa": "Azul Fidelidade",
+      "origem": "São Paulo",
+      "destino": "Porto Alegre",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo",
       "titulo": "Ida e volta para Madri por R$ 2.023,42 + taxas o trecho pela Livelo - confira o passo a passo",
@@ -3167,6 +3183,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
+      "titulo": "Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 pontos o trecho mais taxas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-17T14:21:45.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 87,
+        "milhas": 6580,
+        "programa": "Azul Fidelidade",
+        "origem": "São Paulo",
+        "destino": "Porto Alegre",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-20T14:21:45.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Azul Fidelidade está com voos de São Paulo para Porto Alegre a partir de 6.580 pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar em fevereiro de 2027. Os valores abaixo são para viagens de ida e volta, mais taxas aeroportuárias. Para aproveitar, acesse o site da Azul (clique aqui). O post Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 ponto",
+      "coletadoEm": "2026-12-17T14:24:32.261Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-17dez26",
       "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",

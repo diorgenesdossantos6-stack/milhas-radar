@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T14:14:39.967Z",
+  "atualizadoEm": "2026-12-17T14:24:32.261Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1392,6 +1392,22 @@
     }
   ],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
+      "titulo": "Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 pontos o trecho mais taxas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-17T14:21:45.000Z",
+      "ate": "2026-12-20T14:21:45.000Z",
+      "dinheiro": 87,
+      "milhas": 6580,
+      "programa": "Azul Fidelidade",
+      "origem": "São Paulo",
+      "destino": "Porto Alegre",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo",
       "titulo": "Ida e volta para Madri por R$ 2.023,42 + taxas o trecho pela Livelo - confira o passo a passo",
