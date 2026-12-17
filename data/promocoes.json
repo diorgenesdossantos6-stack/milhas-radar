@@ -1,61 +1,8 @@
 {
-  "atualizadoEm": "2026-12-17T19:14:31.471Z",
-  "totalAtivas": 50,
-  "totalCampanhasAtivas": 37,
-  "combinacoes": [
-    {
-      "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
-      "origem": "Livelo",
-      "destino": "Azul Fidelidade",
-      "descontoCompra": 55,
-      "bonusTransferencia": 100,
-      "ate": "2026-12-17T19:18:04.000Z",
-      "partes": [
-        {
-          "papel": "compra",
-          "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
-          "fontes": [
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
-              "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
-              "publicado": "2026-12-14T19:18:04.000Z"
-            }
-          ]
-        },
-        {
-          "papel": "transferência",
-          "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
-          "fontes": [
-            {
-              "fonte": "Melhores Destinos",
-              "link": "https://www.melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
-              "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
-              "publicado": "2026-12-16T13:42:52.000Z"
-            },
-            {
-              "fonte": "Melhores Cartões",
-              "link": "https://www.melhorescartoes.com.br/azul-parceiros-100-bonus-dez26.html",
-              "titulo": "Ganhe até 100% de bônus na transferência de pontos do cartão de crédito para o Azul Fidelidade",
-              "publicado": "2026-12-16T12:30:59.000Z"
-            },
-            {
-              "fonte": "Passageiro de Primeira",
-              "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
-              "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
-              "publicado": "2026-12-16T12:20:43.000Z"
-            },
-            {
-              "fonte": "Pontos pra Voar",
-              "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros-incluindo-livelo/",
-              "titulo": "Azul Fidelidade oferece até 100% de bônus na transferência de parceiros – incluindo Livelo!",
-              "publicado": "2026-12-16T12:02:07.000Z"
-            }
-          ]
-        }
-      ]
-    }
-  ],
+  "atualizadoEm": "2026-12-17T19:24:29.304Z",
+  "totalAtivas": 49,
+  "totalCampanhasAtivas": 36,
+  "combinacoes": [],
   "passagens": [
     {
       "id": "passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas",
@@ -430,22 +377,6 @@
       "destino": null,
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
-      "titulo": "Voos de São Paulo para Floripa, Curitiba ou Belo Horizonte a partir de 3 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-cnf-fln-cwb-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-14T19:20:38.000Z",
-      "ate": "2026-12-17T19:20:38.000Z",
-      "dinheiro": null,
-      "milhas": 3000,
-      "programa": null,
-      "origem": "São Paulo",
-      "destino": "Floripa",
-      "idaEVolta": false,
-      "taxas": false,
       "ehLista": false
     }
   ],
@@ -2187,38 +2118,6 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|55|compra_pontos|2026-12-17",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": 55,
-      "ate": "2026-12-17T19:18:04.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 33,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
-      "publicado": "2026-12-14T19:18:04.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/prorrogou-compre-pontos-livelo-55-porcento-desconto-ganhe-10-porcento-bonus/",
-          "titulo": "Prorrogou! Compre pontos Livelo com 55% de desconto e ganhe 10% de bônus",
-          "publicado": "2026-12-14T19:18:04.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
