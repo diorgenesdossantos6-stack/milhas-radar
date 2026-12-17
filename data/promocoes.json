@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-17T15:04:32.797Z",
-  "totalAtivas": 52,
-  "totalCampanhasAtivas": 36,
+  "atualizadoEm": "2026-12-17T15:14:31.071Z",
+  "totalAtivas": 53,
+  "totalCampanhasAtivas": 37,
   "combinacoes": [
     {
       "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -2413,6 +2413,41 @@
       }
     },
     {
+      "id": "livelo|x|acumulo|2026-12-20",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-20T15:00:43.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
+      "publicado": "2026-12-17T15:00:43.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/compras-natal-ganhe-ate-15-pontos-real-livelo/",
+          "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
+          "publicado": "2026-12-17T15:00:43.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-20",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -3205,6 +3240,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/compras-natal-ganhe-ate-15-pontos-real-livelo",
+      "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
+      "link": "https://pontospravoar.com/compras-natal-ganhe-ate-15-pontos-real-livelo/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-17T15:00:43.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-20T15:00:43.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A quinta-feira chega com novas oportunidades para quem deseja turbinar o saldo de pontos antes do Natal! A Livelo está oferecendo até 15 pontos por real gasto em mais de 60 lojas parceiras, incluindo marcas como Avon, Insider e Morana. Confira lojas parcerias participantes, veja as condições de cada oferta e aproveite para acumular pontos…",
+      "coletadoEm": "2026-12-17T15:14:31.071Z",
+      "nota": 0
+    },
     {
       "id": "cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-13",
       "titulo": "Smiles oferece até 80% de bônus nas transferências",
