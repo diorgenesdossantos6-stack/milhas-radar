@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T15:34:31.178Z",
+  "atualizadoEm": "2026-12-17T15:44:31.642Z",
   "totalAtivas": 53,
   "totalCampanhasAtivas": 37,
   "combinacoes": [
@@ -430,22 +430,6 @@
       "data": "2027-02-16",
       "comMilhas": false,
       "cabine": "Economy"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-cabo-frio-dez26",
-      "titulo": "Partiu Búzios e Arraial do Cabo! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-cabo-frio-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-14T15:35:53.000Z",
-      "ate": "2026-12-17T15:35:53.000Z",
-      "dinheiro": null,
-      "milhas": 5000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Cabo Frio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
