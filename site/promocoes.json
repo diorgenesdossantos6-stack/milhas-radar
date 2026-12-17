@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T14:54:32.605Z",
+  "atualizadoEm": "2026-12-17T15:04:32.797Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -202,9 +202,15 @@
       "custoMilheiro": 15.55,
       "acumulo": null,
       "clube": null,
-      "titulo": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
+      "titulo": "Smiles oferece até 80% de bônus nas transferências",
       "publicado": "2026-12-17T13:30:56.000Z",
       "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-13/",
+          "titulo": "Smiles oferece até 80% de bônus nas transferências",
+          "publicado": "2026-12-17T14:57:11.000Z"
+        },
         {
           "fonte": "Melhores Destinos",
           "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-17dez26",
@@ -574,6 +580,38 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-20",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-20T14:56:47.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
+      "publicado": "2026-12-17T14:56:47.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/receba-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468/",
+          "titulo": "Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
+          "publicado": "2026-12-17T14:56:47.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1778,22 +1816,6 @@
       "programa": "Latam Pass",
       "origem": null,
       "destino": "Cabo Frio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
-      "titulo": "Voos entre São Paulo e Brasília a partir de 10 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-bsb-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-14T14:54:37.000Z",
-      "ate": "2026-12-17T14:54:37.000Z",
-      "dinheiro": null,
-      "milhas": 10000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
