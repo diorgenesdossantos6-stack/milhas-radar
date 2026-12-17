@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T18:54:36.220Z",
+  "atualizadoEm": "2026-12-17T19:04:39.029Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1794,23 +1794,6 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas",
-      "titulo": "Alerta passagens PPV! Emissões na Smiles a partir de 6.700 milhas + taxas",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-emissoes-smiles-6700-milhas-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-14T19:00:24.000Z",
-      "ate": "2026-12-17T19:00:24.000Z",
-      "dinheiro": null,
-      "milhas": 6700,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Emissoes Smiles",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
