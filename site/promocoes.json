@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T22:04:29.977Z",
+  "atualizadoEm": "2026-12-17T22:14:34.791Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
@@ -1222,6 +1222,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas",
+      "titulo": "Alerta PPV! Resgate passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-17T22:00:57.000Z",
+      "ate": "2026-12-20T22:00:57.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Azul Fidelidade",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "pontospravoar.com/alerta-passagens-ppv-encontre-voos-nacionais-7800-milhas-smiles",
       "titulo": "Alerta de passagens PPV! Encontre voos nacionais a partir de 7.800 milhas Smiles",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-encontre-voos-nacionais-7800-milhas-smiles/",
@@ -1397,17 +1414,23 @@
       "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
       "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
       "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
-      "fonte": "Pontos pra Voar",
+      "fonte": "companhia",
       "publicado": "2026-12-16T20:00:02.000Z",
       "ate": "2026-12-19T20:00:02.000Z",
       "dinheiro": 172,
       "milhas": null,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
       "idaEVolta": false,
       "taxas": false,
-      "ehLista": false
+      "ehLista": false,
+      "iataOrigem": "GRU",
+      "iataDestino": "FLN",
+      "data": "2027-02-15",
+      "comMilhas": false,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
     },
     {
       "id": "melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
@@ -1606,22 +1629,6 @@
       "destino": "João Pessoa",
       "idaEVolta": false,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-rio-bsb-smiles-dez26",
-      "titulo": "Voos entre o Rio de Janeiro e Brasília a partir de 10 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-bsb-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-15T14:56:57.000Z",
-      "ate": "2026-12-18T14:56:57.000Z",
-      "dinheiro": null,
-      "milhas": 10000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     }
   ],
