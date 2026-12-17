@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T13:04:30.520Z",
+  "atualizadoEm": "2026-12-17T13:14:31.190Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -58,7 +58,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -104,7 +104,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -270,7 +270,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -297,6 +297,36 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
+    },
+    {
+      "id": "azul fidelidade|60|pointsback|2026-12-18",
+      "tipo": "pointsback",
+      "tipoNome": "Pointsback",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 60,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 36,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Receba até 60% de bônus ao transformar cashback do Méliuz em pontos Azul Fidelidade",
+      "publicado": "2026-12-17T13:00:12.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/receba-ate-60-porcento-bonus-transformar-cashback-meliuz-pontos-azul-fidelidade/",
+          "titulo": "Receba até 60% de bônus ao transformar cashback do Méliuz em pontos Azul Fidelidade",
+          "publicado": "2026-12-17T13:00:12.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "livelo|55|compra_pontos|2026-12-17",
@@ -1320,6 +1350,23 @@
   ],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo",
+      "titulo": "Ida e volta para Madri por R$ 2.023,42 + taxas o trecho pela Livelo - confira o passo a passo",
+      "link": "https://passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-17T13:08:27.000Z",
+      "ate": "2026-12-20T13:08:27.000Z",
+      "dinheiro": 2023.42,
+      "milhas": null,
+      "programa": null,
+      "origem": "Ida Volta",
+      "destino": "Madri",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
       "titulo": "Canadá! Voos da American Airlines para Toronto a partir de 71 mil milhas Smiles o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
@@ -1707,22 +1754,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
-      "titulo": "Nova York! Voos diretos com bagagem a partir de 65 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-nyc-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-14T13:43:49.000Z",
-      "ate": "2026-12-17T13:43:49.000Z",
-      "dinheiro": null,
-      "milhas": 65000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
@@ -2076,7 +2107,7 @@
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 19,
+      "campanhas": 20,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -2088,18 +2119,19 @@
         "2026-12-11",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-17"
       ],
-      "ultimaEm": "2026-12-15T16:25:32.000Z",
+      "ultimaEm": "2026-12-17T13:00:12.000Z",
       "mediaPercentual": 68,
       "previsao": {
         "pronta": true,
-        "campanhas": 11,
-        "medianaDias": 3,
+        "campanhas": 12,
+        "medianaDias": 2,
         "maiorDias": 6,
-        "ultima": "2026-12-15",
-        "de": "2026-12-18",
-        "ate": "2026-12-21"
+        "ultima": "2026-12-17",
+        "de": "2026-12-19",
+        "ate": "2026-12-23"
       }
     },
     "Caixa -> Azul Fidelidade": {
