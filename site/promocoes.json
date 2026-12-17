@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T12:04:34.101Z",
+  "atualizadoEm": "2026-12-17T12:14:35.343Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1672,22 +1672,6 @@
       "origem": null,
       "destino": null,
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-dez26",
-      "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 9 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-for-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-14T12:10:53.000Z",
-      "ate": "2026-12-17T12:10:53.000Z",
-      "dinheiro": null,
-      "milhas": 9000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false
     }
