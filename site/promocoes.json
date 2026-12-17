@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T19:44:30.628Z",
+  "atualizadoEm": "2026-12-17T19:54:48.318Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -123,36 +123,6 @@
           "link": "https://pontospravoar.com/faca-upgrade-clube-azul-receba-100-porcento-bonus/",
           "titulo": "Faça o upgrade no Clube Azul e receba 100% de bônus",
           "publicado": "2026-12-15T16:00:13.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|100|clube|2026-12-17",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-17T19:51:49.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 85,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Clube Azul: suba de plano com 100% de bônus",
-      "publicado": "2026-12-14T19:51:49.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/clube-azul-upgrade-100-bonus-dez26.html",
-          "titulo": "Clube Azul: suba de plano com 100% de bônus",
-          "publicado": "2026-12-14T19:51:49.000Z"
         }
       ],
       "referencia": {
@@ -1032,57 +1002,6 @@
       "veredito": "nao vale",
       "rotulo": "Caro",
       "motivo": "milheiro a R$ 30,85 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
-      "baseVeredito": "clube",
-      "teto": null
-    },
-    {
-      "id": "livelo|x|clube|2026-12-17",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-17T19:46:06.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 21.56,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 21.56,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Cupom exclusivo! Assine o Clube Livelo e acumule até 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
-      "publicado": "2026-12-14T19:46:06.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Destinos",
-          "link": "https://www.melhoresdestinos.com.br/milhas/clube-livelo-oferta-exclusiva-25k-pontos-dez26",
-          "titulo": "Cupom exclusivo! Assine o Clube Livelo e acumule até 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
-          "publicado": "2026-12-14T19:46:06.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
     },
