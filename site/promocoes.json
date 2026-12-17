@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-17T20:54:35.675Z",
+  "atualizadoEm": "2026-12-17T21:04:31.447Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1224,6 +1224,40 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-encontre-voos-nacionais-7800-milhas-smiles",
+      "titulo": "Alerta de passagens PPV! Encontre voos nacionais a partir de 7.800 milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-encontre-voos-nacionais-7800-milhas-smiles/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-17T21:00:27.000Z",
+      "ate": "2026-12-20T21:00:27.000Z",
+      "dinheiro": null,
+      "milhas": 7800,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Encontre",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
+      "id": "passageirodeprimeira.com/muito-bom-qatar-airways-tem-passagens-em-classe-executiva-para-turquia-a-partir-de-r-6-773",
+      "titulo": "Muito bom! Qatar Airways tem passagens em Classe Executiva para Turquia a partir de R$ 6.773 o trecho",
+      "link": "https://passageirodeprimeira.com/muito-bom-qatar-airways-tem-passagens-em-classe-executiva-para-turquia-a-partir-de-r-6-773/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-17T21:00:21.000Z",
+      "ate": "2026-12-20T21:00:21.000Z",
+      "dinheiro": 6773,
+      "milhas": null,
+      "programa": "Qatar Privilege",
+      "origem": "Bom Qatar Airways Tem Passagens Em Classe Executiva",
+      "destino": "Turquia",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas",
       "titulo": "Trecho para Santiago a partir de R$ 479 ou 36 mil pontos Azul + taxas",
