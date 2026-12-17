@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-17T16:04:30.947Z",
-  "totalAtivas": 53,
-  "totalCampanhasAtivas": 37,
+  "atualizadoEm": "2026-12-17T16:14:33.057Z",
+  "totalAtivas": 54,
+  "totalCampanhasAtivas": 38,
   "combinacoes": [
     {
       "id": "combo|livelo|55|compra_pontos|2026-12-17|azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -2375,6 +2375,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-21",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
+      "publicado": "2026-12-17T16:00:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu/",
+          "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
+          "publicado": "2026-12-17T16:00:17.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|acumulo|2026-12-20",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -3196,6 +3229,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu",
+      "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
+      "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-17T16:00:17.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O Azul Fidelidade lançou uma nova oferta que permite os clientes turbinarem o acúmulo de pontos em compras no parceiro Magalu. Até o dia 21 de dezembro, é possível ganhar até 11 pontos por cada real gasto em compras online. Vamos aos detalhes! Azul Fidelidade e Magalu O acúmulo turbinado de milhas está estruturado da…",
+      "coletadoEm": "2026-12-17T16:14:33.057Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html",
       "titulo": "Ganhe até 11 pontos Azul por real em compras no Magalu",
