@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T06:54:52.287Z",
+  "atualizadoEm": "2026-12-18T07:04:36.344Z",
   "totalAtivas": 43,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
@@ -2104,7 +2104,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
