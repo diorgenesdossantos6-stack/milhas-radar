@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T14:44:53.523Z",
+  "atualizadoEm": "2026-12-18T14:54:15.503Z",
   "totalAtivas": 48,
-  "totalCampanhasAtivas": 33,
+  "totalCampanhasAtivas": 34,
   "combinacoes": [],
   "passagens": [
     {
@@ -1767,6 +1767,17 @@
       "link": "https://passageirodeprimeira.com/ultimo-dia-receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/ultimo-dia-receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455"
+    },
+    {
+      "em": "2026-12-18T14:31:14.000Z",
+      "valor": 24.55,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55",
+      "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455-2/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455-2"
     }
   ],
   "regua": {
@@ -2372,6 +2383,57 @@
       "teto": null
     },
     {
+      "id": "livelo|x|clube|2026-12-21",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-21T14:31:14.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 24.55,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 24.55,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55",
+      "publicado": "2026-12-18T14:31:14.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455-2/",
+          "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55",
+          "publicado": "2026-12-18T14:31:14.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "latam pass|x|acumulo|2027-01-31",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2578,6 +2640,32 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "esfera|x|clube|2026-12-18",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
+      "publicado": "2026-12-16T15:00:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/esfera-oferece-ate-40000-pontos-bonus-adesao-upgrade-clube/",
+          "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
+          "publicado": "2026-12-16T15:00:55.000Z"
+        }
+      ]
     },
     {
       "id": "azul fidelidade|x|pontos_dinheiro|2026-12-19",
@@ -2834,38 +2922,6 @@
       }
     },
     {
-      "id": "esfera|x|clube|2026-12-18",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Esfera",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": null,
-      "ate": "2026-12-18T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
-      "publicado": "2026-12-15T14:50:10.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/esfera-oferece-ate-40000-pontos-bonus-adesao-upgrade-clube/",
-          "titulo": "Esfera oferece até 40.000 pontos bônus na adesão ou upgrade do clube",
-          "publicado": "2026-12-16T15:00:55.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ganhe-40-mil-pontos-bonus-assinatura-atualizacao-clube-esfera/",
-          "titulo": "Ganhe 40 mil pontos bônus na assinatura ou atualização do Clube Esfera",
-          "publicado": "2026-12-15T14:50:10.000Z"
-        }
-      ]
-    },
-    {
       "id": "livelo|x|acumulo|2027-02-14",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -3107,6 +3163,31 @@
       "resumo": "Último dia para você assinar o Clube Livelo com bonificação 💳 Em parceria com o PP, o programa está oferecendo até 102.000 pontos bônus em novas assinaturas do Clube Premium mediante inserção do cupom \"CLUBEPPDEZ\" [sem aspas]. Ao todo serão creditados até 382.000 pontos no decorrer de 12 meses, gerando um milheiro a partir de R$ 24,55 - o que é bom! A campanha é válida até domingo (20) e contempl",
       "coletadoEm": "2026-12-18T14:34:37.820Z",
       "nota": 5
+    },
+    {
+      "id": "passageirodeprimeira.com/receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455-2",
+      "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55",
+      "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455-2/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-18T14:31:14.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 24.55,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T14:31:14.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Assine o Clube Livelo com bonificação 💳 Em parceria com o PP, o programa está oferecendo até 102.000 pontos bônus em novas assinaturas do Clube Premium mediante inserção do cupom \"CLUBEPPDEZ\" [sem aspas]. Ao todo serão creditados até 382.000 pontos no decorrer de 12 meses, gerando um milheiro a partir de R$ 24,55 - o que é bom! A campanha é válida até domingo (20) e contempla assinaturas mensais ",
+      "coletadoEm": "2026-12-18T14:54:15.503Z",
+      "nota": 0
     },
     {
       "id": "pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia",
