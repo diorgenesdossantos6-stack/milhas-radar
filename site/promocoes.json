@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T18:44:48.720Z",
+  "atualizadoEm": "2026-12-18T18:54:48.492Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1402,6 +1402,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "melhoresdestinos.com.br/promocao/carnaval-2027-voos-semana-folia-366",
+      "titulo": "Viaje no Carnaval 2027! Voos para a semana de folia a partir de R$ 366 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/carnaval-2027-voos-semana-folia-366",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-18T18:35:31.000Z",
+      "ate": "2026-12-21T18:35:31.000Z",
+      "dinheiro": 366,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Carnaval",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
       "titulo": "Voos diretos da Iberia Rio-Madri a partir de 20 mil pontos o trecho - confira as datas!",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
@@ -1416,6 +1432,23 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-18-12-26",
+      "titulo": "Espanha 🇪🇸 Passagens aéreas para Madri ou Barcelona a partir de R$ 3.451 ida e volta, com bagagem!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-18-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-18T17:22:29.000Z",
+      "ate": "2026-12-21T17:22:29.000Z",
+      "dinheiro": 3451,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Espanha Madri Barcelona",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
@@ -1454,6 +1487,38 @@
       "data": "2027-02-22",
       "comMilhas": false,
       "cabine": "Economy"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26",
+      "titulo": "Vila Galé com desconto! Pacotes de viagem com voos mais resort no Nordeste a partir de R$ 2.061 por pessoa",
+      "link": "https://www.melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-18T13:03:40.000Z",
+      "ate": "2026-12-21T13:03:40.000Z",
+      "dinheiro": 2061,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Nordeste",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/caribe-barato-voos-diretos-sao-paulo-punta-cana-1850",
+      "titulo": "Caribe barato e na melhor época! Voos diretos para São Paulo para Punta Cana a partir de R$ 1.850 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/caribe-barato-voos-diretos-sao-paulo-punta-cana-1850",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-18T12:56:11.000Z",
+      "ate": "2026-12-21T12:56:11.000Z",
+      "dinheiro": 1850,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "São Paulo",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas",
@@ -1744,39 +1809,6 @@
       "dinheiro": 63,
       "milhas": 4750,
       "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas",
-      "titulo": "Alerta PPV! Passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-azul-fidelidade-2800-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-15T21:00:29.000Z",
-      "ate": "2026-12-18T21:00:29.000Z",
-      "dinheiro": null,
-      "milhas": 2800,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Azul Fidelidade",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
-      "titulo": "Ibiza! Voos da Iberia saindo do Rio de Janeiro a partir de 23 mil pontos o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-ibiza-iberia-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-15T18:58:07.000Z",
-      "ate": "2026-12-18T18:58:07.000Z",
-      "dinheiro": null,
-      "milhas": 23000,
-      "programa": "Iberia Plus",
       "origem": null,
       "destino": null,
       "idaEVolta": false,
