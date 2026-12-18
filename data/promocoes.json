@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T19:39:29.323Z",
-  "totalAtivas": 51,
-  "totalCampanhasAtivas": 37,
+  "atualizadoEm": "2026-12-18T19:44:34.938Z",
+  "totalAtivas": 52,
+  "totalCampanhasAtivas": 38,
   "combinacoes": [],
   "passagens": [
     {
@@ -2480,6 +2480,36 @@
       }
     },
     {
+      "id": "smiles|x|transferencia_bonificada|2026-12-21",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-21T19:40:54.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Retrospectiva 2026! As melhores ofertas de transferência de pontos do cartão",
+      "publicado": "2026-12-18T19:40:54.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
+          "titulo": "Retrospectiva 2026! As melhores ofertas de transferência de pontos do cartão",
+          "publicado": "2026-12-18T19:40:54.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -3289,6 +3319,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao",
+      "titulo": "Retrospectiva 2026! As melhores ofertas de transferência de pontos do cartão",
+      "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-18T19:40:54.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "Latam Pass",
+        "Azul Fidelidade",
+        "Iberia Plus"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T19:40:54.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Para fechar a série e encerrarmos o ano com chave de ouro, que tal uma Retrospectiva para relembrarmos as melhores promoções de transferências bonificadas de pontos que ocorreram em 2026? Para esta matéria, selecionamos os principais programas de fidelidade aéreos utilizados pelos brasileiros: LATAM Pass, Smiles, Azul Fidelidade e Iberia Club. O post Retrospectiva 2026! As melhores ofertas de tran",
+      "coletadoEm": "2026-12-18T19:44:34.938Z",
+      "nota": 10
+    },
     {
       "id": "passageirodeprimeira.com/hotel-da-universal-em-orlando-com-diarias-a-partir-de-r-711-ou-53-mil-pontos-azul",
       "titulo": "Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul",
