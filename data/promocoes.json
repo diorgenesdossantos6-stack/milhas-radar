@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-18T22:04:35.531Z",
+  "atualizadoEm": "2026-12-18T22:14:37.173Z",
   "totalAtivas": 54,
   "totalCampanhasAtivas": 40,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-18T22:00:37.000Z",
+      "ate": "2026-12-21T22:00:37.000Z",
+      "dinheiro": null,
+      "milhas": 7120,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Trechos",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
@@ -399,23 +416,6 @@
       "destino": "Miami",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles",
-      "titulo": "Alerta de passagens PPV: viaje para o exterior a partir de 27.500 milhas Smiles",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-16T18:00:02.000Z",
-      "ate": "2026-12-19T18:00:02.000Z",
-      "dinheiro": null,
-      "milhas": 27500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Exterior",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
     }
@@ -3361,6 +3361,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-18T22:00:37.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 7120,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T22:00:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Na última edição do alerta de passagens PPV desta sexta-feira, reunimos trechos internacionais para você viajar nos próximos meses usando seus pontos do Azul Fidelidade, com emissões a partir de 7.120 pontos + taxas. Abaixo, confira os detalhes! Passagens internacionais com Pontos Azul Fidelidade Confira na tabela a seguir passagens para destinos internacionais. Para pesquisar outro…",
+      "coletadoEm": "2026-12-18T22:14:37.173Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/veja-5-opcoes-resgate-com-5-000-pontos-campanha-adesao-revolut",
       "titulo": "Veja 5 opções de resgate com os 5.000 pontos da campanha de adesão da Revolut",

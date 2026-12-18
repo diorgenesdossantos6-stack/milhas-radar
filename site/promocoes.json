@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T22:04:35.531Z",
+  "atualizadoEm": "2026-12-18T22:14:37.173Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1491,6 +1491,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-18T22:00:37.000Z",
+      "ate": "2026-12-21T22:00:37.000Z",
+      "dinheiro": null,
+      "milhas": 7120,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Trechos",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
       "link": "https://pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas/",
@@ -1885,23 +1902,6 @@
       "destino": "Miami",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles",
-      "titulo": "Alerta de passagens PPV: viaje para o exterior a partir de 27.500 milhas Smiles",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-exterior-27500-milhas-smiles/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-16T18:00:02.000Z",
-      "ate": "2026-12-19T18:00:02.000Z",
-      "dinheiro": null,
-      "milhas": 27500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Exterior",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
     }
