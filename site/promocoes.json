@@ -1,52 +1,6 @@
 {
-  "atualizadoEm": "2026-12-17T23:54:35.977Z",
+  "atualizadoEm": "2026-12-18T00:04:34.313Z",
   "campanhasAtivas": [
-    {
-      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-17",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-17T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 100,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
-      "publicado": "2026-12-14T13:19:59.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ultimas-horas-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-pontos-picpay/",
-          "titulo": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos PicPay",
-          "publicado": "2026-12-17T21:30:04.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-e-picpay-anunciam-parceria-com-ate-100-de-bonus-na-transferencia-de-cashback-em-pontos/",
-          "titulo": "Azul Fidelidade e PicPay anunciam parceria com até 100% de bônus na transferência de cashback em pontos",
-          "publicado": "2026-12-14T13:19:59.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Melhor momento",
-      "motivo": "100% é o topo do que essa rota costuma dar",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
       "tipo": "transferencia_bonificada",
@@ -239,46 +193,6 @@
         "cadencia": 90,
         "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
-      }
-    },
-    {
-      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-17",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 70,
-      "ate": "2026-12-17T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 52,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul e PicPay oferecem até 70% de bônus nas transferências",
-      "publicado": "2026-12-14T15:30:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/noticia/azul-e-picpay-oferecem-ate-70-de-bonus-nas-transferencias/",
-          "titulo": "Azul e PicPay oferecem até 70% de bônus nas transferências",
-          "publicado": "2026-12-14T15:30:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 100%",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 0,
-        "texto": "costuma repetir a cada 60 dias"
       }
     },
     {
@@ -494,57 +408,6 @@
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-17",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-17T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 5,
-      "custoMilheiro": 21.55,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 21.55,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Só até 23h59! Receba 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
-      "publicado": "2026-12-17T21:20:24.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/so-ate-23h59-receba-25-000-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2155/",
-          "titulo": "Só até 23h59! Receba 25.000 pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 21,55",
-          "publicado": "2026-12-17T21:20:24.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-12-21",
