@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-18T18:04:37.376Z",
-  "totalAtivas": 50,
-  "totalCampanhasAtivas": 36,
+  "atualizadoEm": "2026-12-18T18:14:34.126Z",
+  "totalAtivas": 51,
+  "totalCampanhasAtivas": 37,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
+      "titulo": "Voos diretos da Iberia Rio-Madri a partir de 20 mil pontos o trecho - confira as datas!",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-18T18:10:52.000Z",
+      "ate": "2026-12-21T18:10:52.000Z",
+      "dinheiro": null,
+      "milhas": 20000,
+      "programa": "Iberia Plus",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
       "titulo": "Nordeste com Smiles! Passagens aéreas para João Pessoa ou Aracaju a partir de 16 mil milhas o trecho",
@@ -477,19 +493,23 @@
     },
     "Esfera -> Azul Fidelidade": {
       "maxPercentual": 120,
-      "campanhas": 4,
+      "campanhas": 5,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-18"
       ],
-      "ultimaEm": "2026-11-27T21:00:17.000Z",
-      "mediaPercentual": 89,
+      "ultimaEm": "2026-12-18T18:00:26.000Z",
+      "mediaPercentual": 91,
       "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-11-27"
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 5,
+        "maiorDias": 21,
+        "ultima": "2026-12-18",
+        "de": "2026-12-23",
+        "ate": "2027-01-08"
       }
     },
     "Premmia -> Azul Fidelidade": {
@@ -2010,6 +2030,48 @@
       }
     },
     {
+      "id": "azul fidelidade|100|transferencia_bonificada|2026-12-18",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 100,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 75,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Acaba hoje! Azul Fidelidade oferece até 100% de bônus na transferência de parceiros",
+      "publicado": "2026-12-18T18:00:26.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
+          "titulo": "Acaba hoje! Azul Fidelidade oferece até 100% de bônus na transferência de parceiros",
+          "publicado": "2026-12-18T18:00:26.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "100% contra um teto de 120% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 120,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "smiles|100|transferencia_bonificada|2026-12-18",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -3172,6 +3234,67 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
+      "titulo": "Voos diretos da Iberia Rio-Madri a partir de 20 mil pontos o trecho - confira as datas!",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-18T18:10:52.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Iberia Plus"
+      ],
+      "par": "Iberia Plus",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 20000,
+        "programa": "Iberia Plus",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T18:10:52.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Iberia Club está com ótimos preços para viajar em voos diretos do Rio de Janeiro para Madri. Encontramos passagens aéreas nesta rota a partir de apenas 20 mil pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para voar em novembro de 2027. O post Voos diretos da Iberia Rio-Madri a partir de 20 mil pontos o trecho - confira as datas! apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-18T18:14:34.126Z",
+      "nota": 10
+    },
+    {
+      "id": "pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros",
+      "titulo": "Acaba hoje! Azul Fidelidade oferece até 100% de bônus na transferência de parceiros",
+      "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-100-porcento-bonus-transferencia-parceiros/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-18T18:00:26.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Esfera -> Azul Fidelidade",
+      "percentual": 100,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje é o último dia para aproveitar a promoção do Azul Fidelidade, em que oferece aos seus clientes até 100% de bônus na transferência de pontos de todos os parceiros, exceto Alloyal, Esfera e Porto Bank. Vai participar? Confira os detalhes a seguir. Azul Fidelidade e parceiros Para esta campanha, a bonificação está estruturada da…",
+      "coletadoEm": "2026-12-18T18:14:34.126Z",
+      "nota": 75
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
       "titulo": "Nordeste com Smiles! Passagens aéreas para João Pessoa ou Aracaju a partir de 16 mil milhas o trecho",
