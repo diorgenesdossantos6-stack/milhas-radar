@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T19:54:37.955Z",
+  "atualizadoEm": "2026-12-18T20:14:35.972Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -695,6 +695,36 @@
       }
     },
     {
+      "id": "azul fidelidade|15|pontos_dinheiro|2026-12-21",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": 15,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 9,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul oferece até 15% de desconto no Azul Pelo Mundo com Pontos + Dinheiro - CPM a partir de R$ 13,56",
+      "publicado": "2026-12-18T20:00:19.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-oferece-ate-15-de-desconto-no-azul-pelo-mundo-com-pontos-dinheiro-cpm-a-partir-de-r-1356/",
+          "titulo": "Azul oferece até 15% de desconto no Azul Pelo Mundo com Pontos + Dinheiro - CPM a partir de R$ 13,56",
+          "publicado": "2026-12-18T20:00:19.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-18",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -744,6 +774,41 @@
       "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-21",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-21T20:00:41.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Presente de Natal com pontos: ganhe até 15 pontos por real na Livelo",
+      "publicado": "2026-12-18T20:00:41.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/presente-natal-pontos-ganhe-ate-15-pontos-por-real-livelo/",
+          "titulo": "Presente de Natal com pontos: ganhe até 15 pontos por real na Livelo",
+          "publicado": "2026-12-18T20:00:41.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "livelo|x|clube|2026-12-21",
@@ -1133,54 +1198,6 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "smiles|x|clube|2026-12-18",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-18T19:55:59.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 12.42,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 12.42,
-        "origem": "publicado na matéria",
-        "veredito": "vale",
-        "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-        "base": "clube",
-        "regua": {
-          "valor": 17.54,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Smiles"
-        },
-        "programa": "Smiles"
-      },
-      "titulo": "Muito bom! Assine o Clube Smiles e receba até 15.000 milhas na hora – milheiro a partir de R$ 12,42",
-      "publicado": "2026-12-15T19:55:59.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/oferta-clube-smiles-15k-milhas-dez26.html",
-          "titulo": "Muito bom! Assine o Clube Smiles e receba até 15.000 milhas na hora – milheiro a partir de R$ 12,42",
-          "publicado": "2026-12-15T19:55:59.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "azul fidelidade|x|clube|2026-12-31",
@@ -2216,7 +2233,7 @@
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 20,
+      "campanhas": 21,
       "inicios": [
         "2026-11-19",
         "2026-11-24",
@@ -2229,18 +2246,19 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
-      "ultimaEm": "2026-12-17T13:00:12.000Z",
-      "mediaPercentual": 68,
+      "ultimaEm": "2026-12-18T20:00:19.000Z",
+      "mediaPercentual": 65,
       "previsao": {
         "pronta": true,
-        "campanhas": 12,
+        "campanhas": 13,
         "medianaDias": 2,
         "maiorDias": 6,
-        "ultima": "2026-12-17",
-        "de": "2026-12-19",
-        "ate": "2026-12-23"
+        "ultima": "2026-12-18",
+        "de": "2026-12-20",
+        "ate": "2026-12-24"
       }
     },
     "Caixa -> Azul Fidelidade": {
