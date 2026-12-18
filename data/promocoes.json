@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-18T17:14:37.352Z",
+  "atualizadoEm": "2026-12-18T17:24:36.241Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 36,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
+      "titulo": "Nordeste com Smiles! Passagens aéreas para João Pessoa ou Aracaju a partir de 16 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-18T17:21:38.000Z",
+      "ate": "2026-12-21T17:21:38.000Z",
+      "dinheiro": null,
+      "milhas": 16000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "João Pessoa",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais",
       "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
@@ -3172,6 +3188,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
+      "titulo": "Nordeste com Smiles! Passagens aéreas para João Pessoa ou Aracaju a partir de 16 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-18T17:21:38.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 16000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "João Pessoa",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T17:21:38.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Se você está planejando as próximas férias para o Nordeste, essa seleção é para você! Encontramos voos da Gol para João Pessoa (Paraíba) ou Aracaju (Sergipe) a partir de 16.000 milhas Smiles o trecho + taxas aeroportuárias. São opções saindo de Campinas, São Paulo e Goiânia, para viajar entre fevereiro e junho de 2027. Para… O post Nordeste com Smiles! Passagens aéreas para João Pessoa ou Aracaju ",
+      "coletadoEm": "2026-12-18T17:24:36.241Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais",
       "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
