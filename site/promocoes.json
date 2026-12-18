@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T16:24:36.578Z",
+  "atualizadoEm": "2026-12-18T16:34:37.211Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -149,7 +149,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -191,7 +191,47 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
+      "id": "smiles|100|transferencia_bonificada|2026-12-18",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": 100,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 75,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul Fidelidade e Smiles: 2 ofertas de transferência com até 100% de bônus que terminam hoje!",
+      "publicado": "2026-12-18T16:34:18.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ofertas-transferencia-bonus-terminam-hoje-18dez26.html",
+          "titulo": "Azul Fidelidade e Smiles: 2 ofertas de transferência com até 100% de bônus que terminam hoje!",
+          "publicado": "2026-12-18T16:34:18.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -2199,23 +2239,24 @@
     },
     "Smiles": {
       "maxPercentual": 130,
-      "campanhas": 5,
+      "campanhas": 6,
       "inicios": [
         "2026-11-18",
         "2026-11-25",
         "2026-12-02",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-18"
       ],
-      "ultimaEm": "2026-12-07T13:56:33.000Z",
+      "ultimaEm": "2026-12-18T16:34:18.000Z",
       "mediaPercentual": 100,
       "previsao": {
         "pronta": true,
-        "campanhas": 4,
+        "campanhas": 5,
         "medianaDias": 7,
-        "maiorDias": 7,
-        "ultima": "2026-12-07",
-        "de": "2026-12-14",
-        "ate": "2026-12-14"
+        "maiorDias": 11,
+        "ultima": "2026-12-18",
+        "de": "2026-12-25",
+        "ate": "2026-12-29"
       }
     },
     "Esfera -> Smiles": {
