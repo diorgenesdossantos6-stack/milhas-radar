@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T15:44:37.309Z",
+  "atualizadoEm": "2026-12-18T15:54:36.354Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -1679,22 +1679,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
-      "titulo": "Poucas datas! Voos da Gol de São Paulo para o Recife a partir de 16 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-rec-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-15T15:50:42.000Z",
-      "ate": "2026-12-18T15:50:42.000Z",
-      "dinheiro": null,
-      "milhas": 16000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Recife",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
