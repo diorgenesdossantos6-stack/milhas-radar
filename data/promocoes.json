@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T13:14:36.915Z",
-  "totalAtivas": 45,
-  "totalCampanhasAtivas": 30,
+  "atualizadoEm": "2026-12-18T13:24:30.280Z",
+  "totalAtivas": 46,
+  "totalCampanhasAtivas": 31,
   "combinacoes": [],
   "passagens": [
     {
@@ -957,6 +957,21 @@
         "campanhas": 2,
         "faltam": 3,
         "ultima": "2026-11-20"
+      }
+    },
+    "Premmia -> Livelo": {
+      "maxPercentual": 10,
+      "campanhas": 1,
+      "inicios": [
+        "2026-12-18"
+      ],
+      "ultimaEm": "2026-12-18T13:22:56.000Z",
+      "mediaPercentual": 10,
+      "previsao": {
+        "pronta": false,
+        "campanhas": 1,
+        "faltam": 4,
+        "ultima": "2026-12-18"
       }
     }
   },
@@ -2173,6 +2188,39 @@
       }
     },
     {
+      "id": "livelo|10|transferencia_bonificada|2026-12-21",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo",
+        "Premmia"
+      ],
+      "percentual": 10,
+      "ate": "2026-12-21T13:22:56.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 16,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Premmia e Livelo anunciam parceria com 10% de bônus no lançamento – CPM a partir de R$ 33,26",
+      "publicado": "2026-12-18T13:22:56.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/premmia-e-livelo-anunciam-parceria-com-10-de-bonus-no-lancamento-cpm-a-partir-de-r-3326/",
+          "titulo": "Premmia e Livelo anunciam parceria com 10% de bônus no lançamento – CPM a partir de R$ 33,26",
+          "publicado": "2026-12-18T13:22:56.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2940,6 +2988,32 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/premmia-e-livelo-anunciam-parceria-com-10-de-bonus-no-lancamento-cpm-a-partir-de-r-3326",
+      "titulo": "Premmia e Livelo anunciam parceria com 10% de bônus no lançamento – CPM a partir de R$ 33,26",
+      "link": "https://passageirodeprimeira.com/premmia-e-livelo-anunciam-parceria-com-10-de-bonus-no-lancamento-cpm-a-partir-de-r-3326/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-18T13:22:56.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo",
+        "Premmia"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 10,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T13:22:56.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Pontos Premmia agora podem ser transferidos para a Livelo, com pagamento complementar pelo app. Até domingo (20), a troca rende 10% de bônus. O post Premmia e Livelo anunciam parceria com 10% de bônus no lançamento – CPM a partir de R$ 33,26 apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-18T13:24:30.280Z",
+      "nota": 16
+    },
     {
       "id": "passageirodeprimeira.com/latam-prorroga-pontuacao-turbinada-do-cartao-latam-pass-itau-2",
       "titulo": "LATAM prorroga pontuação turbinada do cartão LATAM Pass Itaú",
