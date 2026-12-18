@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-18T16:54:36.303Z",
+  "atualizadoEm": "2026-12-18T17:04:38.067Z",
   "totalAtivas": 50,
   "totalCampanhasAtivas": 36,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais",
+      "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-18T17:00:46.000Z",
+      "ate": "2026-12-21T17:00:46.000Z",
+      "dinheiro": 173,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "Campinas",
+      "destino": "Porto Alegre",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "companhia",
+      "iataOrigem": "VCP",
+      "iataDestino": "POA",
+      "data": "2027-02-22",
+      "comMilhas": false,
+      "cabine": "Economy"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas",
       "titulo": "Alerta PPV! Resgate passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
@@ -347,23 +369,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas",
-      "titulo": "Viaje pelo Brasil: passagens na Smiles a partir de 8.000 milhas + taxas",
-      "link": "https://pontospravoar.com/viaje-brasil-passagens-smiles-8000-milhas-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-15T17:00:28.000Z",
-      "ate": "2026-12-18T17:00:28.000Z",
-      "dinheiro": null,
-      "milhas": 8000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Brasil Passagens Smiles",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -3167,6 +3172,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais",
+      "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-18T17:00:46.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 173,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T17:00:46.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal aproveitar esta sexta-feira para planejar sua próxima viagem? No alerta de passagens PPV desta quinta-feira, reunimos oportunidades de voos nacionais a partir de R$ 173. Confira os destinos e as datas disponíveis e escolha seu próximo roteiro! Como emitir passagens nacionais na LATAM? Para garantir as suas passagens nacionais LATAM, siga estes passos:…",
+      "coletadoEm": "2026-12-18T17:04:38.067Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/ofertas-transferencia-bonus-terminam-hoje-18dez26.html",
       "titulo": "Azul Fidelidade e Smiles: 2 ofertas de transferência com até 100% de bônus que terminam hoje!",
