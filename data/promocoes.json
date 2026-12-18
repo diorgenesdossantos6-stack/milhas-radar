@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T19:14:36.170Z",
-  "totalAtivas": 50,
-  "totalCampanhasAtivas": 36,
+  "atualizadoEm": "2026-12-18T19:24:47.907Z",
+  "totalAtivas": 51,
+  "totalCampanhasAtivas": 37,
   "combinacoes": [],
   "passagens": [
     {
@@ -509,19 +509,23 @@
     },
     "Livelo -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 6,
+      "campanhas": 7,
       "inicios": [
         "2026-11-27",
         "2026-12-02",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-18"
       ],
-      "ultimaEm": "2026-12-16T12:02:07.000Z",
-      "mediaPercentual": 77,
+      "ultimaEm": "2026-12-18T19:20:27.000Z",
+      "mediaPercentual": 76,
       "previsao": {
-        "pronta": false,
-        "campanhas": 3,
-        "faltam": 2,
-        "ultima": "2026-12-16"
+        "pronta": true,
+        "campanhas": 4,
+        "medianaDias": 5,
+        "maiorDias": 14,
+        "ultima": "2026-12-18",
+        "de": "2026-12-23",
+        "ate": "2027-01-01"
       }
     },
     "Esfera -> Azul Fidelidade": {
@@ -2145,6 +2149,48 @@
       }
     },
     {
+      "id": "azul fidelidade|70|transferencia_bonificada|2026-12-18",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 70,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 57,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul",
+      "publicado": "2026-12-18T19:20:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/hotel-da-universal-em-orlando-com-diarias-a-partir-de-r-711-ou-53-mil-pontos-azul/",
+          "titulo": "Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul",
+          "publicado": "2026-12-18T19:20:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Dá para esperar",
+      "motivo": "essa rota já chegou a 100%",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "flying blue|45|compra_pontos|2026-12-21",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -3243,6 +3289,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/hotel-da-universal-em-orlando-com-diarias-a-partir-de-r-711-ou-53-mil-pontos-azul",
+      "titulo": "Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul",
+      "link": "https://passageirodeprimeira.com/hotel-da-universal-em-orlando-com-diarias-a-partir-de-r-711-ou-53-mil-pontos-azul/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-18T19:20:27.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Livelo -> Azul Fidelidade",
+      "percentual": 70,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Azul Viagens está com uma oferta imperdível para o Universal Endless Summer Resort em Orlando, com diárias a partir de R$ 711 ou 53.364 pontos Azul. Aproveite a promoção de transferência de pontos Livelo com até 70% de bônus até hoje (18) e garanta sua estadia com até 29,3% de desconto. O post Hotel da Universal em Orlando com diárias a partir de R$ 711 ou 53 mil pontos Azul apareceu primeiro em",
+      "coletadoEm": "2026-12-18T19:24:47.907Z",
+      "nota": 57
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
