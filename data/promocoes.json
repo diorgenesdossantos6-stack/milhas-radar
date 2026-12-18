@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T15:04:36.756Z",
+  "atualizadoEm": "2026-12-18T15:14:38.602Z",
   "totalAtivas": 49,
   "totalCampanhasAtivas": 35,
   "combinacoes": [],
@@ -397,22 +397,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-cnf-jpa-azul-dez26",
-      "titulo": "Azul tem voos diretos de BH para João Pessoa a partir de 14 mil pontos o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cnf-jpa-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-15T15:09:57.000Z",
-      "ate": "2026-12-18T15:09:57.000Z",
-      "dinheiro": null,
-      "milhas": 14000,
-      "programa": "Azul Fidelidade",
-      "origem": "BH",
-      "destino": "João Pessoa",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "erros": [],
