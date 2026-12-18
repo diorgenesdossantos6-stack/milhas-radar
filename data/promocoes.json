@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-18T19:04:36.302Z",
-  "totalAtivas": 51,
-  "totalCampanhasAtivas": 37,
+  "atualizadoEm": "2026-12-18T19:14:36.170Z",
+  "totalAtivas": 50,
+  "totalCampanhasAtivas": 36,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas",
+      "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-18T19:00:37.000Z",
+      "ate": "2026-12-21T19:00:37.000Z",
+      "dinheiro": null,
+      "milhas": 43800,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Estados Unidos",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/carnaval-2027-voos-semana-folia-366",
       "titulo": "Viaje no Carnaval 2027! Voos para a semana de folia a partir de R$ 366 ida e volta",
@@ -401,22 +418,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas",
-      "titulo": "Azul tem passagens nacionais a partir de R$ 63 ou 4.750 pontos + taxas",
-      "link": "https://passageirodeprimeira.com/azul-passagens-nacionais-a-partir-r-63-ou-4-750-pontos-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-16T17:50:20.000Z",
-      "ate": "2026-12-19T17:50:20.000Z",
-      "dinheiro": 63,
-      "milhas": 4750,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2977,30 +2978,6 @@
       "teto": null
     },
     {
-      "id": "accor all|x|clube|2026-12-18",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Accor ALL",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-18T19:14:17.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "ALL Signature libera Apple TV+, Universal+ e Deezer para assinantes",
-      "publicado": "2026-12-15T19:14:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/all-signature-streamings-gratis-dez26.html",
-          "titulo": "ALL Signature libera Apple TV+, Universal+ e Deezer para assinantes",
-          "publicado": "2026-12-15T19:14:17.000Z"
-        }
-      ]
-    },
-    {
       "id": "azul fidelidade|x|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -3266,6 +3243,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas",
+      "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 43.800 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-estados-unidos-43800-milhas-smiles-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-18T19:00:37.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 43800,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Estados Unidos",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T19:00:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "No alerta de passagens PPV desta sexta-feira, nossa equipe reuniu diversas oportunidades de resgate para os Estados Unidos a partir de 43.800 milhas Smiles + taxas. A seguir, confira as disponibilidades e aproveite. Passagens para os Estados Unidos com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento da produção do artigo, podendo…",
+      "coletadoEm": "2026-12-18T19:14:36.170Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/promocao/carnaval-2027-voos-semana-folia-366",
       "titulo": "Viaje no Carnaval 2027! Voos para a semana de folia a partir de R$ 366 ida e volta",
