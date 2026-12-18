@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-18T12:04:36.556Z",
-  "totalAtivas": 43,
+  "atualizadoEm": "2026-12-18T12:14:36.015Z",
+  "totalAtivas": 44,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
@@ -2366,18 +2366,24 @@
       "destino": "Azul Fidelidade",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-20T15:50:07.000Z",
-      "confiancaPrazo": "baixa",
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
       "nota": 0,
       "custoMilheiro": null,
       "acumulo": {
         "porReal": 11,
-        "loja": "Magalu"
+        "loja": null
       },
       "clube": null,
       "titulo": "Ganhe até 11 pontos Azul por real em compras no Magalu",
       "publicado": "2026-12-17T12:39:45.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-renner-ganhe-ate-11-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
+          "publicado": "2026-12-18T12:00:46.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html",
@@ -2902,6 +2908,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/azul-fidelidade-renner-ganhe-ate-11-pontos-real-gasto",
+      "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
+      "link": "https://pontospravoar.com/azul-fidelidade-renner-ganhe-ate-11-pontos-real-gasto/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-18T12:00:46.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "As compras de Natal podem render pontos extras para suas próximas viagens! Em parceria com a Renner, o Azul Fidelidade está oferecendo até 11 pontos por real gasto. A campanha é válida até 20 de dezembro. Confira as condições e veja como aproveitar! Azul Fidelidade e Renner O acúmulo turbinado de pontos está definido da…",
+      "coletadoEm": "2026-12-18T12:14:36.015Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas",
       "titulo": "Alerta PPV! Resgate passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
