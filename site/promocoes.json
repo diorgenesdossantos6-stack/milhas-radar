@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T15:24:36.696Z",
+  "atualizadoEm": "2026-12-18T15:34:37.300Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -350,6 +350,39 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|10|transferencia_bonificada|2026-12-18",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo",
+        "Premmia"
+      ],
+      "percentual": 10,
+      "ate": "2026-12-18T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 21,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo e Premmia anunciam nova parceria para transferência de pontos com promoção de 10% de bônus — veja se vale a pena!",
+      "publicado": "2026-12-18T15:28:15.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-e-premmia-anunciam-nova-parceria-para-transferencia-de-pontos-veja-se-val.html",
+          "titulo": "Livelo e Premmia anunciam nova parceria para transferência de pontos com promoção de 10% de bônus — veja se vale a pena!",
+          "publicado": "2026-12-18T15:28:15.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1068,36 +1101,6 @@
       "teto": null
     },
     {
-      "id": "latam pass|x|clube|2026-12-18",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-18T15:30:38.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Clube LATAM Pass muda formato e reorganiza benefícios em quatro planos; veja preços",
-      "publicado": "2026-12-15T15:30:38.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/clube-latam-pass-muda-formato-e-reorganiza-beneficios-em-quatro-planos-veja-precos/",
-          "titulo": "Clube LATAM Pass muda formato e reorganiza benefícios em quatro planos; veja preços",
-          "publicado": "2026-12-15T15:30:38.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
       "id": "livelo|x|acumulo|2027-02-14",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -1692,23 +1695,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas",
-      "titulo": "Safari e águas cristalinas: Voe para a Tanzânia a partir de 119 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/safari-e-aguas-cristalinas-voe-para-a-tanzania-a-partir-de-119-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-15T15:30:32.000Z",
-      "ate": "2026-12-18T15:30:32.000Z",
-      "dinheiro": null,
-      "milhas": 119000,
-      "programa": "Smiles",
-      "origem": "Safari e Aguas Cristalinas",
-      "destino": "Tanzania",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
@@ -2605,11 +2591,11 @@
     },
     "Premmia -> Livelo": {
       "maxPercentual": 10,
-      "campanhas": 2,
+      "campanhas": 3,
       "inicios": [
         "2026-12-18"
       ],
-      "ultimaEm": "2026-12-18T14:00:50.000Z",
+      "ultimaEm": "2026-12-18T15:28:15.000Z",
       "mediaPercentual": 10,
       "previsao": {
         "pronta": false,
