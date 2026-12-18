@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T14:54:15.503Z",
+  "atualizadoEm": "2026-12-18T15:04:36.756Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -58,7 +58,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
@@ -416,6 +416,38 @@
         "min": 21,
         "max": 21,
         "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "azul fidelidade|20|pontos_dinheiro|2026-12-21",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 20,
+      "ate": "2026-12-21T15:00:51.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 12,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Azul 18 anos! Resgate passagens nacionais com até 20% de desconto",
+      "publicado": "2026-12-18T15:00:51.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-18-anos-resgate-passagens-nacionais-ate-20-porcento-desconto/",
+          "titulo": "Azul 18 anos! Resgate passagens nacionais com até 20% de desconto",
+          "publicado": "2026-12-18T15:00:51.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2092,25 +2124,26 @@
     },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 9,
+      "campanhas": 10,
       "inicios": [
         "2026-11-23",
         "2026-11-26",
         "2026-11-30",
         "2026-12-01",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-18"
       ],
-      "ultimaEm": "2026-12-07T14:40:00.000Z",
-      "mediaPercentual": 75,
+      "ultimaEm": "2026-12-18T15:00:51.000Z",
+      "mediaPercentual": 69,
       "previsao": {
         "pronta": true,
-        "campanhas": 6,
-        "medianaDias": 3,
-        "maiorDias": 5,
-        "ultima": "2026-12-07",
-        "de": "2026-12-10",
-        "ate": "2026-12-12"
+        "campanhas": 7,
+        "medianaDias": 4,
+        "maiorDias": 11,
+        "ultima": "2026-12-18",
+        "de": "2026-12-22",
+        "ate": "2026-12-29"
       }
     },
     "C6 Bank -> Azul Fidelidade": {
