@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-18T20:14:35.972Z",
-  "totalAtivas": 53,
-  "totalCampanhasAtivas": 39,
+  "atualizadoEm": "2026-12-18T20:24:38.366Z",
+  "totalAtivas": 54,
+  "totalCampanhasAtivas": 40,
   "combinacoes": [],
   "passagens": [
     {
@@ -2481,6 +2481,30 @@
       }
     },
     {
+      "id": "iberia plus|x|acumulo|2026-12-21",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Iberia Plus",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-21T20:20:28.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Veja 5 opções de resgate com os 5.000 pontos da campanha de adesão da Revolut",
+      "publicado": "2026-12-18T20:20:28.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/veja-5-opcoes-resgate-com-5-000-pontos-campanha-adesao-revolut/",
+          "titulo": "Veja 5 opções de resgate com os 5.000 pontos da campanha de adesão da Revolut",
+          "publicado": "2026-12-18T20:20:28.000Z"
+        }
+      ]
+    },
+    {
       "id": "smiles|x|transferencia_bonificada|2026-12-21",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -3337,6 +3361,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/veja-5-opcoes-resgate-com-5-000-pontos-campanha-adesao-revolut",
+      "titulo": "Veja 5 opções de resgate com os 5.000 pontos da campanha de adesão da Revolut",
+      "link": "https://passageirodeprimeira.com/veja-5-opcoes-resgate-com-5-000-pontos-campanha-adesao-revolut/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-18T20:20:28.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Iberia Plus"
+      ],
+      "par": "Iberia Plus",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-21T20:20:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Você sabia que pode ganhar 5.000 pontos ao abrir sua Conta Global Revolut? Isso mesmo, por meio do nosso link e acumulando R$ 150 em gastos com o cartão. Na prática, equivale a 33 pontos por real gasto, e o saldo pode ser enviado sem deságio para diversos programas como o Iberia Club. Nesta matéria, vamos te mostrar 5 sugestões de resgates para fazer com os pontos da campanha de adesão! O post Vej",
+      "coletadoEm": "2026-12-18T20:24:38.366Z",
+      "nota": 10
+    },
     {
       "id": "pontospravoar.com/presente-natal-pontos-ganhe-ate-15-pontos-por-real-livelo",
       "titulo": "Presente de Natal com pontos: ganhe até 15 pontos por real na Livelo",
