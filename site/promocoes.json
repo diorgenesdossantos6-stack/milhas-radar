@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-18T12:45:14.465Z",
+  "atualizadoEm": "2026-12-18T12:54:38.283Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -400,6 +400,38 @@
           "link": "https://www.melhorescartoes.com.br/missao-latam-pass-1500-milhas-bonus-nov26.html",
           "titulo": "Missão Latam Pass: ganhe 1.500 milhas bônus",
           "publicado": "2026-11-20T18:04:32.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "latam pass|x|acumulo|2027-01-31",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Latam Pass",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": null,
+      "ate": "2027-01-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "LATAM prorroga pontuação turbinada do cartão LATAM Pass Itaú",
+      "publicado": "2026-12-18T12:46:52.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/latam-prorroga-pontuacao-turbinada-do-cartao-latam-pass-itau-2/",
+          "titulo": "LATAM prorroga pontuação turbinada do cartão LATAM Pass Itaú",
+          "publicado": "2026-12-18T12:46:52.000Z"
         }
       ],
       "referencia": {
