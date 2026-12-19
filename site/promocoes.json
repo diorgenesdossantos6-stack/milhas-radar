@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T18:54:37.245Z",
+  "atualizadoEm": "2026-12-19T19:14:33.288Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -1008,6 +1008,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-19T19:00:27.000Z",
+      "ate": "2026-12-22T19:00:27.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": null,
+      "origem": null,
+      "destino": "Trechos Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas",
       "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",

@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-19T18:54:37.245Z",
+  "atualizadoEm": "2026-12-19T19:14:33.288Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-19T19:00:27.000Z",
+      "ate": "2026-12-22T19:00:27.000Z",
+      "dinheiro": null,
+      "milhas": 2800,
+      "programa": null,
+      "origem": null,
+      "destino": "Trechos Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas",
       "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
@@ -2863,6 +2880,38 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-19T19:00:27.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 2800,
+        "programa": null,
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-22T19:00:27.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Planejando sua próxima viagem? Confira na edição do alerta de passagens deste sábado, 15 opções de trechos pelo Brasil para você emitir, gastando a partir de 2.800 pontos + taxas. Confira as disponibilidades a seguir e aproveite antes que os preços mudem. Passagens nacionais com pontos e milhas Na tabela a seguir, mesclamos algumas emissões…",
+      "coletadoEm": "2026-12-19T19:14:33.288Z",
+      "nota": 10
+    },
     {
       "id": "pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros",
       "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
