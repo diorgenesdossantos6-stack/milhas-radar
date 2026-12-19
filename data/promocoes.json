@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T19:44:36.263Z",
+  "atualizadoEm": "2026-12-19T19:54:36.172Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
@@ -399,23 +399,6 @@
       "destino": "Italia",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas",
-      "titulo": "Trecho para Miami a partir de 89 mil pontos Azul ou R$ 1.184 + taxas",
-      "link": "https://passageirodeprimeira.com/trecho-para-miami-a-partir-89-mil-pontos-azul-ou-r-1-184-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-16T19:50:49.000Z",
-      "ate": "2026-12-19T19:50:49.000Z",
-      "dinheiro": 1184,
-      "milhas": 89000,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Miami",
-      "idaEVolta": true,
-      "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
     }
