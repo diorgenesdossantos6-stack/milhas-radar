@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T19:54:36.172Z",
+  "atualizadoEm": "2026-12-19T20:04:47.221Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -1364,45 +1364,6 @@
       "destino": "St Martin",
       "idaEVolta": true,
       "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais",
-      "titulo": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
-      "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
-      "fonte": "companhia",
-      "publicado": "2026-12-16T20:00:02.000Z",
-      "ate": "2026-12-19T20:00:02.000Z",
-      "dinheiro": 172,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Florianópolis",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false,
-      "iataOrigem": "GRU",
-      "iataDestino": "FLN",
-      "data": "2027-02-15",
-      "comMilhas": false,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
-      "titulo": "Itália 🇮🇹 Passagens aéreas para Milão, Roma e outras cidades a partir de R$ 3.565 ida e volta",
-      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-italia-16-12-26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-16T19:55:02.000Z",
-      "ate": "2026-12-19T19:55:02.000Z",
-      "dinheiro": 3565,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Italia",
-      "idaEVolta": true,
-      "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
     }
