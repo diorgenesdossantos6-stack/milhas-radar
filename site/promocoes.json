@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T11:44:36.492Z",
+  "atualizadoEm": "2026-12-19T11:54:36.530Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -93,6 +93,48 @@
       }
     },
     {
+      "id": "smiles|80|transferencia_bonificada|2026-12-22",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-22T11:52:58.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Prorrogado! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+      "publicado": "2026-12-19T11:52:58.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/prorrogado-smiles-80-bonus-dez26.html",
+          "titulo": "Prorrogado! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+          "publicado": "2026-12-19T11:52:58.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
       "id": "smiles|80|transferencia_bonificada|2026-12-19",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -130,7 +172,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -2064,7 +2106,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 10,
+      "campanhas": 11,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -2073,18 +2115,19 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-19"
       ],
-      "ultimaEm": "2026-12-17T13:30:56.000Z",
+      "ultimaEm": "2026-12-19T11:52:58.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 8,
-        "medianaDias": 4,
+        "campanhas": 9,
+        "medianaDias": 3,
         "maiorDias": 12,
-        "ultima": "2026-12-17",
-        "de": "2026-12-21",
-        "ate": "2026-12-29"
+        "ultima": "2026-12-19",
+        "de": "2026-12-22",
+        "ate": "2026-12-31"
       }
     },
     "Itau -> Smiles": {
