@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-19T10:54:35.536Z",
-  "totalAtivas": 41,
-  "totalCampanhasAtivas": 30,
+  "atualizadoEm": "2026-12-19T11:04:50.510Z",
+  "totalAtivas": 40,
+  "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
     {
@@ -420,7 +420,9 @@
       "trechoDe": "endereco"
     }
   ],
-  "erros": [],
+  "erros": [
+    "This operation was aborted"
+  ],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
@@ -1798,10 +1800,10 @@
   ],
   "regua": {
     "Livelo": {
-      "valor": 18.9,
-      "base": "mercado",
+      "valor": 19,
+      "base": "padrao",
       "amostras": 0,
-      "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+      "texto": "sem base ainda, usando um valor de partida"
     },
     "Esfera": {
       "valor": 19,
@@ -1917,17 +1919,11 @@
           "publicado": "2026-12-16T12:02:07.000Z"
         }
       ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "margem pequena sobre o preço de referência",
-      "baseVeredito": "cotacao",
-      "teto": null,
+      "veredito": "vale",
+      "rotulo": "Melhor momento",
+      "motivo": "100% é o topo do que essa rota costuma dar",
+      "baseVeredito": "teto",
+      "teto": 100,
       "esperar": {
         "cadencia": 60,
         "desde": 1,
@@ -1956,13 +1952,7 @@
           "titulo": "Faça o upgrade no Clube Azul e receba 100% de bônus",
           "publicado": "2026-12-15T16:00:13.000Z"
         }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-19",
@@ -1989,17 +1979,11 @@
           "publicado": "2026-12-16T14:23:01.000Z"
         }
       ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Vale a pena",
-      "motivo": "milheiro R$ 15,00 contra R$ 17,54 de referência",
-      "baseVeredito": "cotacao",
-      "teto": null,
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
       "esperar": {
         "cadencia": 90,
         "desde": 1,
@@ -2053,12 +2037,6 @@
           "publicado": "2026-12-15T19:00:31.000Z"
         }
       ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
       "veredito": "limite",
       "rotulo": "Razoável",
       "motivo": "35% contra um teto de 40% nessa rota",
@@ -2094,13 +2072,7 @@
           "titulo": "Continua em 2027! Cartão Latam Pass Itaú oferece 50% de milhas extras para clientes do clube",
           "publicado": "2026-12-17T19:04:41.000Z"
         }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "latam pass|50|clube|2026-12-31",
@@ -2126,13 +2098,7 @@
           "titulo": "50% de bônus! Cartão Latam Pass Itaú terá pontuação turbinada por mais tempo – peça o seu e ganhe até 100.000 milhas!",
           "publicado": "2026-11-26T12:33:46.000Z"
         }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "livelo|10|transferencia_bonificada|2026-12-20",
@@ -2159,13 +2125,7 @@
           "titulo": "Nova parceria! Livelo oferece 10% de bônus na transferência de pontos Premmia",
           "publicado": "2026-12-18T14:00:50.000Z"
         }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "livelo|10|transferencia_bonificada|2026-12-21",
@@ -2192,13 +2152,7 @@
           "titulo": "Premmia e Livelo anunciam parceria com 10% de bônus no lançamento – CPM a partir de R$ 33,26",
           "publicado": "2026-12-18T13:22:56.000Z"
         }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "azul fidelidade|20|pontos_dinheiro|2026-12-21",
@@ -2224,13 +2178,7 @@
           "titulo": "Azul 18 anos! Resgate passagens nacionais com até 20% de desconto",
           "publicado": "2026-12-18T15:00:51.000Z"
         }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "iberia plus|x|acumulo|2026-12-21",
@@ -2278,13 +2226,7 @@
           "titulo": "Retrospectiva 2026! As melhores ofertas de transferência de pontos do cartão",
           "publicado": "2026-12-18T19:40:54.000Z"
         }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
@@ -2334,13 +2276,7 @@
           "titulo": "Azul oferece até 15% de desconto no Azul Pelo Mundo com Pontos + Dinheiro - CPM a partir de R$ 13,56",
           "publicado": "2026-12-18T20:00:19.000Z"
         }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "livelo|x|acumulo|2026-12-21",
@@ -2369,13 +2305,7 @@
           "titulo": "Presente de Natal com pontos: ganhe até 15 pontos por real na Livelo",
           "publicado": "2026-12-18T20:00:41.000Z"
         }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "livelo|x|clube|2026-12-21",
@@ -2396,13 +2326,13 @@
         "origem": "publicado na matéria",
         "veredito": "nao vale",
         "rotulo": "Caro",
-        "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
         "base": "clube",
         "regua": {
-          "valor": 18.9,
-          "base": "mercado",
+          "valor": 19,
+          "base": "padrao",
           "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+          "texto": "sem base ainda, usando um valor de partida"
         },
         "programa": "Livelo"
       },
@@ -2416,15 +2346,9 @@
           "publicado": "2026-12-18T14:31:14.000Z"
         }
       ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
       "veredito": "nao vale",
       "rotulo": "Caro",
-      "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
       "baseVeredito": "clube",
       "teto": null
     },
@@ -2452,13 +2376,7 @@
           "titulo": "LATAM prorroga pontuação turbinada do cartão LATAM Pass Itaú",
           "publicado": "2026-12-18T12:46:52.000Z"
         }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-12-21",
@@ -2485,13 +2403,7 @@
           "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
           "publicado": "2026-12-17T16:00:17.000Z"
         }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "livelo|x|acumulo|2026-12-20",
@@ -2520,13 +2432,7 @@
           "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
           "publicado": "2026-12-17T15:00:43.000Z"
         }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "livelo|x|clube|2026-12-20",
@@ -2547,13 +2453,13 @@
         "origem": "publicado na matéria",
         "veredito": "nao vale",
         "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
         "base": "clube",
         "regua": {
-          "valor": 18.9,
-          "base": "mercado",
+          "valor": 19,
+          "base": "padrao",
           "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+          "texto": "sem base ainda, usando um valor de partida"
         },
         "programa": "Livelo"
       },
@@ -2579,15 +2485,9 @@
           "publicado": "2026-12-17T14:56:47.000Z"
         }
       ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
       "veredito": "nao vale",
       "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
       "baseVeredito": "clube",
       "teto": null
     },
@@ -2628,13 +2528,7 @@
           "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu e Renner",
           "publicado": "2026-12-17T14:30:17.000Z"
         }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "azul fidelidade|x|pontos_dinheiro|2026-12-19",
@@ -2660,18 +2554,7 @@
           "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,31",
           "publicado": "2026-12-16T14:00:59.000Z"
         }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "margem pequena sobre o preço de referência",
-      "baseVeredito": "cotacao",
-      "teto": null
+      ]
     },
     {
       "id": "livelo|x|acumulo|2026-12-19",
@@ -2700,45 +2583,7 @@
           "titulo": "Natal na Livelo: acumule até 15 pontos por real em mais de 60 lojas",
           "publicado": "2026-12-16T13:00:15.000Z"
         }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-19",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-19T11:00:21.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos",
-      "publicado": "2026-12-16T11:00:21.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/faca-upgrade-clube-especial-livelo-receba-100000-pontos/",
-          "titulo": "Faça o upgrade para o Clube Especial da Livelo e receba 100.000 pontos",
-          "publicado": "2026-12-16T11:00:21.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "azul fidelidade|x|clube|2026-12-31",
@@ -2757,12 +2602,13 @@
         "origem": "publicado na matéria",
         "veredito": "vale",
         "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 3,13 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+        "motivo": "milheiro a R$ 3,13 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
         "base": "clube",
         "regua": {
-          "valor": 14.95,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Azul Fidelidade"
+          "valor": 19,
+          "base": "padrao",
+          "amostras": 0,
+          "texto": "sem base ainda, usando um valor de partida"
         },
         "programa": "Azul Fidelidade"
       },
@@ -2776,15 +2622,9 @@
           "publicado": "2026-12-15T18:04:13.000Z"
         }
       ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
       "veredito": "vale",
       "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 3,13 contra uma régua de R$ 14,95, o que o mercado paga pelo milheiro Azul Fidelidade",
+      "motivo": "milheiro a R$ 3,13 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
       "baseVeredito": "clube",
       "teto": null
     },
@@ -2816,13 +2656,7 @@
           "titulo": "Bradesco oferece até 8 pontos por dólar no exterior e devolve IOF no parcelamento",
           "publicado": "2026-12-14T16:10:27.000Z"
         }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "smiles|x|clube|2027-01-04",
@@ -2846,13 +2680,7 @@
           "titulo": "Ganhe até 350% de bônus na compra de milhas Smiles",
           "publicado": "2026-12-11T18:00:04.000Z"
         }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "smiles|x|compra_pontos|2027-01-04",
@@ -2876,13 +2704,7 @@
           "titulo": "Smiles oferece até 350% de bônus na compra de milhas para assinantes do Clube",
           "publicado": "2026-12-07T20:30:16.000Z"
         }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     },
     {
       "id": "smiles|x|clube|2026-12-31",
@@ -2901,12 +2723,13 @@
         "origem": "publicado na matéria",
         "veredito": "vale",
         "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+        "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
         "base": "clube",
         "regua": {
-          "valor": 17.54,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Smiles"
+          "valor": 19,
+          "base": "padrao",
+          "amostras": 0,
+          "texto": "sem base ainda, usando um valor de partida"
         },
         "programa": "Smiles"
       },
@@ -2926,15 +2749,9 @@
           "publicado": "2026-12-13T18:00:26.000Z"
         }
       ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
       "veredito": "vale",
       "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+      "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 19,00, sem base ainda, usando um valor de partida",
       "baseVeredito": "clube",
       "teto": null
     },
@@ -2963,13 +2780,7 @@
           "titulo": "Ganhe até 5 pontos por real gasto ao reservar hotéis do Universal Orlando Resort pela Azul Viagens",
           "publicado": "2026-11-23T20:02:01.000Z"
         }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
+      ]
     }
   ],
   "promocoes": [
