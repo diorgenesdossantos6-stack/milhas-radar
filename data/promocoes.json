@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T18:34:37.706Z",
+  "atualizadoEm": "2026-12-19T18:43:58.278Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
@@ -399,23 +399,6 @@
       "destino": "Miami",
       "idaEVolta": true,
       "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-miami-16-12-26",
-      "titulo": "Miami 🦩 Voos a partir de R$ 1.829 ida e volta saindo de Manaus ou R$ 3.029 de São Paulo e mais cidades!",
-      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-miami-16-12-26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-16T18:36:35.000Z",
-      "ate": "2026-12-19T18:36:35.000Z",
-      "dinheiro": 1829,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Miami",
-      "idaEVolta": true,
-      "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
     }
