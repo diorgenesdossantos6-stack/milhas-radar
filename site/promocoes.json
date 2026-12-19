@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T16:04:37.831Z",
+  "atualizadoEm": "2026-12-19T16:14:47.469Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -29,6 +29,48 @@
         "max": 18,
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "smiles|80|transferencia_bonificada|2026-12-20",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
+      "publicado": "2026-12-19T16:01:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
+          "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
+          "publicado": "2026-12-19T16:01:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
       }
     },
     {
@@ -1931,7 +1973,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 11,
+      "campanhas": 12,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -1943,7 +1985,7 @@
         "2026-12-17",
         "2026-12-19"
       ],
-      "ultimaEm": "2026-12-19T11:52:58.000Z",
+      "ultimaEm": "2026-12-19T16:01:00.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
