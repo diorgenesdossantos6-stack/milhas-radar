@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T13:54:38.851Z",
+  "atualizadoEm": "2026-12-19T14:04:38.578Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -773,43 +773,6 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "azul fidelidade|x|pontos_dinheiro|2026-12-19",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-19T14:00:59.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 13.31,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,31",
-      "publicado": "2026-12-16T14:00:59.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/transfira-pontos-livelo-dinheiro-para-a-azul-milheiro-a-partir-de-r-1331/",
-          "titulo": "Transfira pontos Livelo + dinheiro para a Azul - milheiro a partir de R$ 13,31",
-          "publicado": "2026-12-16T14:00:59.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "No limite",
-      "motivo": "margem pequena sobre o preço de referência",
-      "baseVeredito": "cotacao",
-      "teto": null
     },
     {
       "id": "azul fidelidade|x|clube|2026-12-31",
