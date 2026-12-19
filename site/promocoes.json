@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T07:54:36.250Z",
+  "atualizadoEm": "2026-12-19T08:04:35.328Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -58,7 +58,7 @@
       "teto": null,
       "esperar": {
         "cadencia": 60,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
