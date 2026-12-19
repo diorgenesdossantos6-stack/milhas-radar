@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T20:44:36.513Z",
+  "atualizadoEm": "2026-12-19T20:54:34.947Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -1349,23 +1349,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas",
-      "titulo": "Voe para St. Martin a partir de 76 mil pontos Azul ou R$ 1.011 + taxas",
-      "link": "https://passageirodeprimeira.com/voe-para-st-martin-a-partir-de-76-mil-pontos-azul-ou-r-1-011-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-16T20:49:28.000Z",
-      "ate": "2026-12-19T20:49:28.000Z",
-      "dinheiro": 1011,
-      "milhas": 76000,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "St Martin",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
