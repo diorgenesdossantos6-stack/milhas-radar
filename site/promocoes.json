@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T12:14:37.293Z",
+  "atualizadoEm": "2026-12-19T12:34:48.075Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|transferencia_bonificada|2026-12-19",
@@ -7,8 +7,7 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Azul Fidelidade",
       "origens": [
-        "Livelo",
-        "Esfera"
+        "Livelo"
       ],
       "percentual": 100,
       "ate": "2026-12-19T13:42:52.000Z",
@@ -17,26 +16,14 @@
       "custoMilheiro": 13.28,
       "acumulo": null,
       "clube": null,
-      "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
-      "publicado": "2026-12-16T12:20:43.000Z",
+      "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
+      "publicado": "2026-12-16T13:42:52.000Z",
       "fontes": [
         {
           "fonte": "Melhores Destinos",
           "link": "https://www.melhoresdestinos.com.br/milhas/azul-fidelidade-livelo-pontos-dinheiro-dez26",
           "titulo": "Envie pontos Livelo mais dinheiro para a Azul com bônus e consiga o milheiro a partir de R$ 13,28",
           "publicado": "2026-12-16T13:42:52.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-parceiros-100-bonus-dez26.html",
-          "titulo": "Ganhe até 100% de bônus na transferência de pontos do cartão de crédito para o Azul Fidelidade",
-          "publicado": "2026-12-16T12:30:59.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-100-bonus-transferencias-pontos-cartoes-credito/",
-          "titulo": "Azul Fidelidade oferece até 100% de bônus nas transferências de pontos dos cartões de crédito",
-          "publicado": "2026-12-16T12:20:43.000Z"
         }
       ],
       "referencia": {
