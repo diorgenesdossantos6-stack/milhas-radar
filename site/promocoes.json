@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T21:14:36.462Z",
+  "atualizadoEm": "2026-12-20T21:24:35.191Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -674,32 +674,12 @@
       "ate": "2026-12-20T23:59:00.000Z",
       "confiancaPrazo": "alta",
       "nota": 0,
-      "custoMilheiro": 21.56,
+      "custoMilheiro": null,
       "acumulo": null,
-      "clube": {
-        "milheiro": 21.56,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Pink Hour! Assine o Clube Livelo e acumule 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+      "clube": null,
+      "titulo": "Livelo oferece até 380 mil pontos em novas assinaturas do Clube Premium",
       "publicado": "2026-12-17T18:00:13.000Z",
       "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/pink-hour-clube-livelo-25k-pontos-17dez26.html",
-          "titulo": "Pink Hour! Assine o Clube Livelo e acumule 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
-          "publicado": "2026-12-17T21:19:05.000Z"
-        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/livelo-oferece-ate-380-mil-pontos-novas-assinaturas-clube-premium/",
@@ -712,12 +692,7 @@
         "max": 21,
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
+      }
     },
     {
       "id": "azul fidelidade|x|acumulo|2026-12-21",
