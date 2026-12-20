@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T15:44:36.824Z",
+  "atualizadoEm": "2026-12-20T15:54:37.378Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -630,6 +630,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-20",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
+      "publicado": "2026-12-18T12:00:46.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/azul-fidelidade-renner-ganhe-ate-11-pontos-real-gasto/",
+          "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
+          "publicado": "2026-12-18T12:00:46.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-20",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -710,45 +743,6 @@
           "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu/",
           "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
           "publicado": "2026-12-17T16:00:17.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-20",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 11,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Ganhe até 11 pontos Azul por real em compras no Magalu",
-      "publicado": "2026-12-17T15:50:07.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-renner-ganhe-ate-11-pontos-real-gasto/",
-          "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
-          "publicado": "2026-12-18T12:00:46.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html",
-          "titulo": "Ganhe até 11 pontos Azul por real em compras no Magalu",
-          "publicado": "2026-12-17T15:50:07.000Z"
         }
       ],
       "referencia": {
