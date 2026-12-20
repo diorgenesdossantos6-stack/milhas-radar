@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T03:54:35.050Z",
+  "atualizadoEm": "2026-12-20T04:04:51.809Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -69,7 +69,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
@@ -111,7 +111,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 0,
+        "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
