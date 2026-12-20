@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-20T15:34:35.979Z",
+  "atualizadoEm": "2026-12-20T15:44:36.824Z",
   "totalAtivas": 34,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
+      "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
+      "link": "https://passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-20T15:40:12.000Z",
+      "ate": "2026-12-31T23:59:00.000Z",
+      "dinheiro": 500,
+      "milhas": 18000,
+      "programa": "Azul Fidelidade",
+      "origem": "Emita Um",
+      "destino": "Salvador Com Ate",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas",
       "titulo": "Smiles tem passagens aéreas a partir de 5.900 milhas + taxas",
@@ -2775,6 +2792,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
+      "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
+      "link": "https://passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-20T15:40:12.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 500,
+        "milhas": 18000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Salvador",
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Muito bom! Ao abrir uma conta na Nomad com o cupom 'PASSAGEIRO18K' e realizar a primeira conversão de R$ 500, você ganha até 18 mil pontos no Azul Fidelidade. Com esses pontos, dá para emitir um trecho de São Paulo (VCP) para Salvador (SSA) ou outros voos pelo Brasil. A oferta é válida até 31 de dezembro de 2026. O post Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão",
+      "coletadoEm": "2026-12-20T15:44:36.824Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/segue-valendo-smiles-oferece-ate-50-mil-milhas-hora-novas-assinaturas-clube",
       "titulo": "Segue valendo! Smiles oferece até 50 mil milhas na hora em novas assinaturas do clube",
