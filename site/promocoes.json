@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T16:54:35.913Z",
+  "atualizadoEm": "2026-12-20T17:04:36.955Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -1306,28 +1306,6 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/latam-pass-encontre-passagens-nacionais-3628-milhas-taxas",
-      "titulo": "LATAM Pass: encontre passagens nacionais a partir de 3.628 milhas + taxas",
-      "link": "https://pontospravoar.com/latam-pass-encontre-passagens-nacionais-3628-milhas-taxas/",
-      "fonte": "companhia",
-      "publicado": "2026-12-17T17:00:09.000Z",
-      "ate": "2026-12-20T17:00:09.000Z",
-      "dinheiro": null,
-      "milhas": 3628,
-      "programa": "Latam Pass",
-      "origem": "Belém",
-      "destino": "Macapá",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "BEL",
-      "iataDestino": "MCP",
-      "data": "2027-02-15",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
     }
   ],
   "regua": {
