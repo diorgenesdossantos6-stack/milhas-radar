@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T14:14:35.399Z",
+  "atualizadoEm": "2026-12-20T14:24:36.153Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
@@ -329,22 +329,6 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
-      "titulo": "Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 pontos o trecho mais taxas",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-17T14:21:45.000Z",
-      "ate": "2026-12-20T14:21:45.000Z",
-      "dinheiro": 87,
-      "milhas": 6580,
-      "programa": "Azul Fidelidade",
-      "origem": "São Paulo",
-      "destino": "Porto Alegre",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
