@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T14:54:32.474Z",
+  "atualizadoEm": "2026-12-20T15:04:35.039Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -630,6 +630,63 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-20",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-20T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": 21.56,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 21.56,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Pink Hour! Assine o Clube Livelo e acumule 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+      "publicado": "2026-12-17T18:00:13.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/pink-hour-clube-livelo-25k-pontos-17dez26.html",
+          "titulo": "Pink Hour! Assine o Clube Livelo e acumule 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
+          "publicado": "2026-12-17T21:19:05.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-oferece-ate-380-mil-pontos-novas-assinaturas-clube-premium/",
+          "titulo": "Livelo oferece até 380 mil pontos em novas assinaturas do Clube Premium",
+          "publicado": "2026-12-17T18:00:13.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2026-12-21",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -700,104 +757,6 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-20",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-20T15:00:43.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 15,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
-      "publicado": "2026-12-17T15:00:43.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/compras-natal-ganhe-ate-15-pontos-real-livelo/",
-          "titulo": "Compras de Natal: ganhe até 15 pontos por real na Livelo",
-          "publicado": "2026-12-17T15:00:43.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-20",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": 21.56,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 21.56,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Pink Hour! Assine o Clube Livelo e acumule 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
-      "publicado": "2026-12-17T14:56:47.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/pink-hour-clube-livelo-25k-pontos-17dez26.html",
-          "titulo": "Pink Hour! Assine o Clube Livelo e acumule 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
-          "publicado": "2026-12-17T21:19:05.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/livelo-oferece-ate-380-mil-pontos-novas-assinaturas-clube-premium/",
-          "titulo": "Livelo oferece até 380 mil pontos em novas assinaturas do Clube Premium",
-          "publicado": "2026-12-17T18:00:13.000Z"
-        },
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/receba-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468/",
-          "titulo": "Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
-          "publicado": "2026-12-17T14:56:47.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 21,56 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "azul fidelidade|x|clube|2026-12-31",
@@ -973,16 +932,16 @@
       "publicado": "2026-12-02T14:40:44.000Z",
       "fontes": [
         {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/segue-valendo-smiles-oferece-ate-50-mil-milhas-hora-novas-assinaturas-clube/",
+          "titulo": "Segue valendo! Smiles oferece até 50 mil milhas na hora em novas assinaturas do clube",
+          "publicado": "2026-12-20T15:00:58.000Z"
+        },
+        {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/milheiro-smiles-a-partir-de-r-1307-assinando-o-clube-1-000-por-6-meses/",
           "titulo": "Milheiro Smiles a partir de R$ 13,07 assinando o Clube 1.000 por 6 meses",
           "publicado": "2026-12-14T18:40:26.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/smiles-oferece-ate-50-mil-milhas-hora-novas-assinaturas-clube/",
-          "titulo": "Smiles oferece até 50 mil milhas na hora em novas assinaturas do clube",
-          "publicado": "2026-12-13T18:00:26.000Z"
         }
       ],
       "referencia": {
