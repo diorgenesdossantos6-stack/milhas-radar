@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T12:44:39.130Z",
+  "atualizadoEm": "2026-12-20T12:54:34.224Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -1334,22 +1334,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
-      "titulo": "Canadá! Voos da American Airlines para Toronto a partir de 71 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-17T12:48:42.000Z",
-      "ate": "2026-12-20T12:48:42.000Z",
-      "dinheiro": null,
-      "milhas": 71000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Toronto",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
