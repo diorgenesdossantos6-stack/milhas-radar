@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-20T13:44:36.527Z",
+  "atualizadoEm": "2026-12-20T13:54:37.604Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas",
+      "titulo": "Smiles tem passagens aéreas a partir de 5.900 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-20T13:50:44.000Z",
+      "ate": "2026-12-23T13:50:44.000Z",
+      "dinheiro": null,
+      "milhas": 5900,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos + taxas",
@@ -2822,6 +2838,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas",
+      "titulo": "Smiles tem passagens aéreas a partir de 5.900 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-20T13:50:44.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 5900,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-23T13:50:44.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Em nossas pesquisas, identificamos que a Smiles está oferecendo voos nacionais a partir de 5.900 milhas por trecho + taxas. Nessa matéria te mostramos alguns exemplos. Confira! O post Smiles tem passagens aéreas a partir de 5.900 milhas + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-20T13:54:37.604Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos + taxas",
