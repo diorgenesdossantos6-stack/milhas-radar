@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-20T12:54:34.224Z",
-  "totalAtivas": 35,
-  "totalCampanhasAtivas": 28,
+  "atualizadoEm": "2026-12-20T13:04:51.765Z",
+  "totalAtivas": 36,
+  "totalCampanhasAtivas": 29,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-20T13:00:29.000Z",
+      "ate": "2026-12-23T13:00:29.000Z",
+      "dinheiro": null,
+      "milhas": 7120,
+      "programa": null,
+      "origem": null,
+      "destino": "Trechos",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
@@ -2237,6 +2254,36 @@
       }
     },
     {
+      "id": "azul fidelidade|x|clube|2026-12-23",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-23T13:00:00.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Clube, compras e desconto! 3 ofertas da Azul que terminam hoje e ainda dá tempo de aproveitar",
+      "publicado": "2026-12-20T13:00:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ofertas-azul-terminam-hoje-20dez26.html",
+          "titulo": "Clube, compras e desconto! 3 ofertas da Azul que terminam hoje e ainda dá tempo de aproveitar",
+          "publicado": "2026-12-20T13:00:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "esfera|x|acumulo|2026-12-22",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2792,6 +2839,63 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-20T13:00:29.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 7120,
+        "programa": null,
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-23T13:00:29.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Planejando as viagens de 2027? Na edição do alerta de passagens PPV deste domingão, nossa equipe reuniu 15 opções de trechos internacionais a partir de 7.120 pontos + taxas para viajar nos próximos meses. Passagens internacionais Nessa tabela, mesclamos algumas emissões dos três programas de companhias aéreas nacionais para você aproveitar e emitir sua próxima…",
+      "coletadoEm": "2026-12-20T13:04:51.765Z",
+      "nota": 10
+    },
+    {
+      "id": "melhorescartoes.com.br/ofertas-azul-terminam-hoje-20dez26.html",
+      "titulo": "Clube, compras e desconto! 3 ofertas da Azul que terminam hoje e ainda dá tempo de aproveitar",
+      "link": "https://www.melhorescartoes.com.br/ofertas-azul-terminam-hoje-20dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-20T13:00:00.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-23T13:00:00.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Azul está com 3 ofertas terminando hoje, mas que ainda dá tempo de você aproveitar! São promoções de acúmulo turbinado em compras online, para fazer upgrade do Clube Azul e um cupom de desconto válido no Azul Viagens. Veja abaixo o resumo e como aproveitar cada oferta. A oferta do Clube Azul é de… O post Clube, compras e desconto! 3 ofertas da Azul que terminam hoje e ainda dá tempo de aproveita",
+      "coletadoEm": "2026-12-20T13:04:51.765Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
