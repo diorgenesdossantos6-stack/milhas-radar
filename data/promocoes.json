@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T13:04:51.765Z",
+  "atualizadoEm": "2026-12-20T13:14:38.194Z",
   "totalAtivas": 36,
   "totalCampanhasAtivas": 29,
   "combinacoes": [],
@@ -329,23 +329,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo",
-      "titulo": "Ida e volta para Madri por R$ 2.023,42 + taxas o trecho pela Livelo - confira o passo a passo",
-      "link": "https://passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-17T13:08:27.000Z",
-      "ate": "2026-12-20T13:08:27.000Z",
-      "dinheiro": 2023.42,
-      "milhas": null,
-      "programa": null,
-      "origem": "Ida Volta",
-      "destino": "Madri",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
