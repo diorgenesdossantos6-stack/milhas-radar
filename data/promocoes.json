@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T21:54:38.272Z",
+  "atualizadoEm": "2026-12-20T22:04:49.169Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
@@ -223,23 +223,6 @@
       "idaEVolta": true,
       "taxas": false,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas",
-      "titulo": "Alerta PPV! Resgate passagens no Azul Fidelidade a partir de 2.800 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-resgate-passagens-azul-fidelidade-2800-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-17T22:00:57.000Z",
-      "ate": "2026-12-20T22:00:57.000Z",
-      "dinheiro": null,
-      "milhas": 2800,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Azul Fidelidade",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     },
     {
       "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
