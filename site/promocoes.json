@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T17:24:40.191Z",
+  "atualizadoEm": "2026-12-20T17:34:36.692Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|100|clube|2026-12-20",
@@ -1269,23 +1269,6 @@
       "programa": "Azul Fidelidade",
       "origem": "Bom",
       "destino": "Santiago",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-mendoza-a-partir-de-44-mil-milhas-smiles-taxas",
-      "titulo": "Voe para Mendoza a partir de 44 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/voe-para-mendoza-a-partir-de-44-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-17T17:30:34.000Z",
-      "ate": "2026-12-20T17:30:34.000Z",
-      "dinheiro": null,
-      "milhas": 44000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Mendoza",
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false,
