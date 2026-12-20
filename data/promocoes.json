@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-20T19:04:44.578Z",
+  "atualizadoEm": "2026-12-20T19:14:50.608Z",
   "totalAtivas": 33,
   "totalCampanhasAtivas": 28,
   "combinacoes": [],
@@ -276,23 +276,6 @@
       "trechoDe": "endereco"
     },
     {
-      "id": "passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas",
-      "titulo": "Trecho para Santiago a partir de R$ 479 ou 36 mil pontos Azul + taxas",
-      "link": "https://passageirodeprimeira.com/muito-bom-trecho-para-santiago-a-partir-r-479-ou-36-mil-pontos-azul-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-17T19:10:37.000Z",
-      "ate": "2026-12-20T19:10:37.000Z",
-      "dinheiro": 479,
-      "milhas": 36000,
-      "programa": "Azul Fidelidade",
-      "origem": "Bom",
-      "destino": "Santiago",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
       "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
       "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
       "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
@@ -309,9 +292,7 @@
       "ehLista": false
     }
   ],
-  "erros": [
-    "HTTP 403"
-  ],
+  "erros": [],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
