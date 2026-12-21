@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-20T23:54:42.514Z",
-  "totalAtivas": 32,
-  "totalCampanhasAtivas": 28,
+  "atualizadoEm": "2026-12-21T00:04:46.210Z",
+  "totalAtivas": 26,
+  "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
     {
@@ -1696,78 +1696,6 @@
   },
   "campanhasAtivas": [
     {
-      "id": "azul fidelidade|100|clube|2026-12-20",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 100,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 85,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Faça o upgrade no Clube Azul e receba 100% de bônus",
-      "publicado": "2026-12-15T16:00:13.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/faca-upgrade-clube-azul-receba-100-porcento-bonus/",
-          "titulo": "Faça o upgrade no Clube Azul e receba 100% de bônus",
-          "publicado": "2026-12-15T16:00:13.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "smiles|80|transferencia_bonificada|2026-12-20",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": 80,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 83,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
-      "publicado": "2026-12-19T16:01:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/prorrogou-smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
-          "titulo": "Prorrogou! Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
-          "publicado": "2026-12-19T16:01:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "80% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 1,
-        "texto": "costuma repetir a cada 90 dias"
-      }
-    },
-    {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -1834,47 +1762,6 @@
       ]
     },
     {
-      "id": "latam pass|35|transferencia_bonificada|2026-12-20",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 35,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 31,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Ative o Modo LATAM Pass no Nubank Ultravioleta e ganhe 35% de bônus na 1ª transferência",
-      "publicado": "2026-12-15T19:00:31.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ative-modo-latam-pass-nubank-ultravioleta-ganhe-35-porcento-bonus-primeira-transferencia/",
-          "titulo": "Ative o Modo LATAM Pass no Nubank Ultravioleta e ganhe 35% de bônus na 1ª transferência",
-          "publicado": "2026-12-15T19:00:31.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "35% contra um teto de 40% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
-      }
-    },
-    {
       "id": "latam pass|50|clube|2027-01-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -1935,39 +1822,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|10|transferencia_bonificada|2026-12-20",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo",
-        "Premmia"
-      ],
-      "percentual": 10,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 16,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Nova parceria! Livelo oferece 10% de bônus na transferência de pontos Premmia",
-      "publicado": "2026-12-18T14:00:50.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/nova-parceria-livelo-oferece-10-porcento-bonus-transferencia-pontos-premmia/",
-          "titulo": "Nova parceria! Livelo oferece 10% de bônus na transferência de pontos Premmia",
-          "publicado": "2026-12-18T14:00:50.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2320,71 +2174,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-20",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 11,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
-      "publicado": "2026-12-18T12:00:46.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-renner-ganhe-ate-11-pontos-real-gasto/",
-          "titulo": "Azul Fidelidade e Renner: ganhe até 11 pontos por real gasto",
-          "publicado": "2026-12-18T12:00:46.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-20",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-20T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Livelo oferece até 380 mil pontos em novas assinaturas do Clube Premium",
-      "publicado": "2026-12-17T18:00:13.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/livelo-oferece-ate-380-mil-pontos-novas-assinaturas-clube-premium/",
-          "titulo": "Livelo oferece até 380 mil pontos em novas assinaturas do Clube Premium",
-          "publicado": "2026-12-17T18:00:13.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
