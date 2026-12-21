@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T19:54:35.760Z",
+  "atualizadoEm": "2026-12-21T20:04:36.574Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -566,41 +566,6 @@
           "publicado": "2026-12-19T11:00:44.000Z"
         }
       ]
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-21",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-21T20:00:41.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 15,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Presente de Natal com pontos: ganhe até 15 pontos por real na Livelo",
-      "publicado": "2026-12-18T20:00:41.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/presente-natal-pontos-ganhe-ate-15-pontos-por-real-livelo/",
-          "titulo": "Presente de Natal com pontos: ganhe até 15 pontos por real na Livelo",
-          "publicado": "2026-12-18T20:00:41.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "latam pass|x|acumulo|2027-01-31",
