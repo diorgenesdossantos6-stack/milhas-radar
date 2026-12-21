@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T19:14:36.545Z",
+  "atualizadoEm": "2026-12-21T19:24:35.384Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -898,6 +898,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-21T19:13:35.000Z",
+      "ate": "2026-12-24T19:13:35.000Z",
+      "dinheiro": null,
+      "milhas": 9800,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Trechos Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/trecho-para-punta-cana-a-partir-de-75-mil-pontos-azul-taxas",
       "titulo": "Trecho para Punta Cana a partir de 75 mil pontos Azul + taxas",

@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-21T19:14:36.545Z",
+  "atualizadoEm": "2026-12-21T19:24:35.384Z",
   "totalAtivas": 35,
   "totalCampanhasAtivas": 26,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-21T19:13:35.000Z",
+      "ate": "2026-12-24T19:13:35.000Z",
+      "dinheiro": null,
+      "milhas": 9800,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Trechos Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/trecho-para-punta-cana-a-partir-de-75-mil-pontos-azul-taxas",
       "titulo": "Trecho para Punta Cana a partir de 75 mil pontos Azul + taxas",
@@ -2567,6 +2584,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-21T19:13:35.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 9800,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-24T19:13:35.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Quer viajar nos próximos meses, mas o saldo de milhas está baixo? Na edição do alerta de passagens PPV desta segunda-feira, trouxemos opções de voos pelo Brasil na Smiles a partir de 9.800 milhas + taxas. Vamos aos detalhes! Passagens pelo Brasil com milhas Smiles Atenção: A busca dessas emissões foi realizada no momento da…",
+      "coletadoEm": "2026-12-21T19:24:35.384Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/livelo-oferece-ate-375000-pontos-adesao-clubes-essencial-especial-premium",
       "titulo": "Livelo oferece até 375.000 pontos na adesão dos Clubes Essencial, Especial e Premium",
