@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T14:14:39.979Z",
+  "atualizadoEm": "2026-12-21T14:24:36.828Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -66,6 +66,43 @@
           "publicado": "2026-12-01T21:15:50.000Z"
         }
       ]
+    },
+    {
+      "id": "livelo|55|compra_pontos|2026-12-22",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": 55,
+      "ate": "2026-12-22T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 33,
+      "custoMilheiro": 29.93,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo oferece 55% de desconto na compra de pontos - milheiro a partir de R$ 29,93",
+      "publicado": "2026-12-21T14:19:22.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/",
+          "titulo": "Livelo oferece 55% de desconto na compra de pontos - milheiro a partir de R$ 29,93",
+          "publicado": "2026-12-21T14:19:22.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null
     },
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -1057,15 +1094,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-12-06T12:00:43.000Z",
-      "valor": 22.68,
-      "tipo": "clube",
-      "destino": null,
-      "titulo": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial - Milheiro a partir de R$ 22,68",
-      "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
-      "fonte": "Passageiro de Primeira"
-    },
-    {
       "em": "2026-12-06T19:00:28.000Z",
       "valor": 13.07,
       "tipo": "clube",
@@ -1324,6 +1352,15 @@
       "destino": null,
       "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55",
       "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455-2/",
+      "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-21T14:19:22.000Z",
+      "valor": 29.93,
+      "tipo": "compra_pontos",
+      "destino": null,
+      "titulo": "Livelo oferece 55% de desconto na compra de pontos - milheiro a partir de R$ 29,93",
+      "link": "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/",
       "fonte": "Passageiro de Primeira"
     }
   ],
@@ -1606,7 +1643,7 @@
     },
     "Livelo": {
       "maxPercentual": 300,
-      "campanhas": 15,
+      "campanhas": 16,
       "inicios": [
         "2026-11-20",
         "2026-11-27",
@@ -1615,18 +1652,19 @@
         "2026-12-02",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-21"
       ],
-      "ultimaEm": "2026-12-14T19:18:04.000Z",
-      "mediaPercentual": 69,
+      "ultimaEm": "2026-12-21T14:19:22.000Z",
+      "mediaPercentual": 68,
       "previsao": {
         "pronta": true,
-        "campanhas": 8,
-        "medianaDias": 2,
+        "campanhas": 9,
+        "medianaDias": 3,
         "maiorDias": 7,
-        "ultima": "2026-12-14",
-        "de": "2026-12-16",
-        "ate": "2026-12-21"
+        "ultima": "2026-12-21",
+        "de": "2026-12-24",
+        "ate": "2026-12-28"
       }
     },
     "Caixa -> Smiles": {
