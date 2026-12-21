@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-21T16:24:44.278Z",
-  "totalAtivas": 32,
+  "atualizadoEm": "2026-12-21T16:34:37.048Z",
+  "totalAtivas": 33,
   "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
@@ -2125,7 +2125,7 @@
         "Livelo"
       ],
       "percentual": null,
-      "ate": "2026-12-24T15:30:07.000Z",
+      "ate": "2026-12-24T16:30:04.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
@@ -2136,9 +2136,9 @@
       "fontes": [
         {
           "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245/",
-          "titulo": "Receba até 375.000 pontos ao assinar o Clube Livelo - CPM a partir de R$ 22,45",
-          "publicado": "2026-12-21T15:30:07.000Z"
+          "link": "https://passageirodeprimeira.com/clube-livelo-como-comecar-o-ano-acumulando-pontos-e-aproveitando-beneficios-exclusivos/",
+          "titulo": "Clube Livelo: como começar o ano acumulando pontos e aproveitando benefícios exclusivos",
+          "publicado": "2026-12-21T16:30:04.000Z"
         }
       ],
       "referencia": {
@@ -2583,6 +2583,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/clube-livelo-como-comecar-o-ano-acumulando-pontos-e-aproveitando-beneficios-exclusivos",
+      "titulo": "Clube Livelo: como começar o ano acumulando pontos e aproveitando benefícios exclusivos",
+      "link": "https://passageirodeprimeira.com/clube-livelo-como-comecar-o-ano-acumulando-pontos-e-aproveitando-beneficios-exclusivos/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-21T16:30:04.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-24T16:30:04.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Clube Livelo oferece uma oportunidade incrível para acumular pontos todos os meses com três opções de assinatura: Essencial, Especial e Premium. Com benefícios como pontos que não expiram enquanto a assinatura estiver ativa e descontos em compras, essa é uma excelente forma de potencializar suas viagens. Conheça os planos e comece a aproveitar as vantagens exclusivas do programa. O post Clube Li",
+      "coletadoEm": "2026-12-21T16:34:37.048Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix",
       "titulo": "Compre pontos Livelo com 55% de desconto na compra de pontos + 5 extra no Pix",
