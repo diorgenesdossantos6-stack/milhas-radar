@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T13:14:37.185Z",
+  "atualizadoEm": "2026-12-21T13:24:37.788Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -128,39 +128,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|10|transferencia_bonificada|2026-12-21",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo",
-        "Premmia"
-      ],
-      "percentual": 10,
-      "ate": "2026-12-21T13:22:56.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 16,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Premmia e Livelo anunciam parceria com 10% de bônus no lançamento – CPM a partir de R$ 33,26",
-      "publicado": "2026-12-18T13:22:56.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/premmia-e-livelo-anunciam-parceria-com-10-de-bonus-no-lancamento-cpm-a-partir-de-r-3326/",
-          "titulo": "Premmia e Livelo anunciam parceria com 10% de bônus no lançamento – CPM a partir de R$ 33,26",
-          "publicado": "2026-12-18T13:22:56.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -357,9 +324,15 @@
         "loja": null
       },
       "clube": null,
-      "titulo": "Festival de pontos! Livelo oferece até 17 pontos por real gasto em parceiros",
+      "titulo": "Festival de Pontos Livelo: 15 ofertas para ganhar até 17 pontos por real",
       "publicado": "2026-12-21T13:13:02.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/festival-pontos-livelo-dez26.html",
+          "titulo": "Festival de Pontos Livelo: 15 ofertas para ganhar até 17 pontos por real",
+          "publicado": "2026-12-21T13:16:57.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/festival-de-pontos-livelo-oferece-ate-17-pontos-por-real-gasto-em-parceiros/",
