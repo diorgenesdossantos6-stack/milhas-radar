@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T16:54:36.410Z",
+  "atualizadoEm": "2026-12-21T17:04:36.147Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -861,6 +861,28 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/oportunidades-passagens-nacionais-latam-172-reais",
+      "titulo": "Oportunidades de passagens nacionais na LATAM a partir de R$ 172",
+      "link": "https://pontospravoar.com/oportunidades-passagens-nacionais-latam-172-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-21T17:00:29.000Z",
+      "ate": "2026-12-24T17:00:29.000Z",
+      "dinheiro": 172,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "companhia",
+      "iataOrigem": "GRU",
+      "iataDestino": "FLN",
+      "data": "2027-02-22",
+      "comMilhas": false,
+      "cabine": "Economy"
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
       "titulo": "Arraial do Cabo e Búzios! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
@@ -1057,28 +1079,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais",
-      "titulo": "Alerta de passagens PPV: oportunidades de voos nacionais a partir de R$ 173",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-oportunidades-voos-nacionais-173-reais/",
-      "fonte": "companhia",
-      "publicado": "2026-12-18T17:00:46.000Z",
-      "ate": "2026-12-21T17:00:46.000Z",
-      "dinheiro": 173,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": "Campinas",
-      "destino": "Porto Alegre",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "VCP",
-      "iataDestino": "POA",
-      "data": "2027-02-22",
-      "comMilhas": false,
-      "cabine": "Economy"
     },
     {
       "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
