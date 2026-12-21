@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-21T10:54:54.463Z",
-  "totalAtivas": 26,
+  "atualizadoEm": "2026-12-21T11:04:36.342Z",
+  "totalAtivas": 27,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
@@ -2001,6 +2001,39 @@
       }
     },
     {
+      "id": "azul fidelidade|x|acumulo|2026-12-21",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
+      "publicado": "2026-12-17T16:00:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu/",
+          "titulo": "Acaba hoje! Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
+          "publicado": "2026-12-21T11:00:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|clube|2026-12-23",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2174,39 +2207,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-21",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-21T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 11,
-        "loja": "Magalu"
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
-      "publicado": "2026-12-17T16:00:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu/",
-          "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
-          "publicado": "2026-12-17T16:00:17.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2443,6 +2443,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu",
+      "titulo": "Acaba hoje! Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
+      "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-21T11:00:00.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 11,
+        "loja": "Magalu"
+      },
+      "clube": null,
+      "ate": "2026-12-21T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje é o último dia para aproveitar a promoção do Azul Fidelidade, oferecendo aos seus clientes até 11 pontos por real gasto no Magalu. A seguir, confira os detalhes. Azul Fidelidade e Magalu O acúmulo turbinado de milhas está estruturado da seguinte forma: 11 pontos – assinantes Clube Azul 5 pontos – demais clientes O…",
+      "coletadoEm": "2026-12-21T11:04:36.342Z",
+      "nota": 5
+    },
     {
       "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
       "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
