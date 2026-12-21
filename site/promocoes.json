@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T20:14:37.097Z",
+  "atualizadoEm": "2026-12-21T20:24:36.372Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -254,30 +254,6 @@
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "iberia plus|x|acumulo|2026-12-21",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Iberia Plus",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-21T20:20:28.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 10,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Veja 5 opções de resgate com os 5.000 pontos da campanha de adesão da Revolut",
-      "publicado": "2026-12-18T20:20:28.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/veja-5-opcoes-resgate-com-5-000-pontos-campanha-adesao-revolut/",
-          "titulo": "Veja 5 opções de resgate com os 5.000 pontos da campanha de adesão da Revolut",
-          "publicado": "2026-12-18T20:20:28.000Z"
-        }
-      ]
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
