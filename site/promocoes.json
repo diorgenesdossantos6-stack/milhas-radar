@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T12:54:53.583Z",
+  "atualizadoEm": "2026-12-21T13:04:36.266Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -937,38 +937,6 @@
       "data": "2027-02-22",
       "comMilhas": false,
       "cabine": "Economy"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26",
-      "titulo": "Vila Galé com desconto! Pacotes de viagem com voos mais resort no Nordeste a partir de R$ 2.061 por pessoa",
-      "link": "https://www.melhoresdestinos.com.br/promocao/vila-gale-com-desconto-pacotes-18dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-18T13:03:40.000Z",
-      "ate": "2026-12-21T13:03:40.000Z",
-      "dinheiro": 2061,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Nordeste",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/caribe-barato-voos-diretos-sao-paulo-punta-cana-1850",
-      "titulo": "Caribe barato e na melhor época! Voos diretos para São Paulo para Punta Cana a partir de R$ 1.850 ida e volta",
-      "link": "https://www.melhoresdestinos.com.br/promocao/caribe-barato-voos-diretos-sao-paulo-punta-cana-1850",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-18T12:56:11.000Z",
-      "ate": "2026-12-21T12:56:11.000Z",
-      "dinheiro": 1850,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "São Paulo",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
