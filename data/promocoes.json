@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-21T14:04:37.956Z",
+  "atualizadoEm": "2026-12-21T14:14:39.979Z",
   "totalAtivas": 28,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26",
+      "titulo": "Jalapão! Passagens aéreas para Palmas a partir de 7 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-21T14:09:56.000Z",
+      "ate": "2026-12-24T14:09:56.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Palmas",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
       "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
@@ -2419,6 +2435,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26",
+      "titulo": "Jalapão! Passagens aéreas para Palmas a partir de 7 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-21T14:09:56.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 7000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Palmas",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-24T14:09:56.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com passagens aéreas para Palmas, no Tocantins, a partir de 7.393 milhas Latam Pass o trecho + taxas aeroportuárias. Os menores preços são com saídas de São Paulo, por 14.786 milhas ida e volta. Mas as tarifas estão bem parecidas saindo do Rio de Janeiro e Brasília, para viajar entre fevereiro… O post Jalapão! Passagens aéreas para Palmas a partir de 7 mil milhas o trecho aparece",
+      "coletadoEm": "2026-12-21T14:14:39.979Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/festival-pontos-livelo-dez26.html",
       "titulo": "Festival de Pontos Livelo: 15 ofertas para ganhar até 17 pontos por real",

@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T14:04:37.956Z",
+  "atualizadoEm": "2026-12-21T14:14:39.979Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -758,6 +758,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26",
+      "titulo": "Jalapão! Passagens aéreas para Palmas a partir de 7 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-21T14:09:56.000Z",
+      "ate": "2026-12-24T14:09:56.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Palmas",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
       "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
