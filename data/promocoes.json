@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-21T19:34:49.294Z",
-  "totalAtivas": 35,
-  "totalCampanhasAtivas": 26,
+  "atualizadoEm": "2026-12-21T19:44:37.761Z",
+  "totalAtivas": 34,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
     {
@@ -1965,36 +1965,6 @@
           "publicado": "2026-12-18T20:20:28.000Z"
         }
       ]
-    },
-    {
-      "id": "smiles|x|transferencia_bonificada|2026-12-21",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-21T19:40:54.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 10,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Retrospectiva 2026! As melhores ofertas de transferência de pontos do cartão",
-      "publicado": "2026-12-18T19:40:54.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/retrospectiva-2026-as-melhores-ofertas-de-transferencia-de-pontos-do-cartao/",
-          "titulo": "Retrospectiva 2026! As melhores ofertas de transferência de pontos do cartão",
-          "publicado": "2026-12-18T19:40:54.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
