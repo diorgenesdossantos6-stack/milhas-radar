@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-21T17:24:33.445Z",
-  "totalAtivas": 33,
+  "atualizadoEm": "2026-12-21T17:34:36.750Z",
+  "totalAtivas": 34,
   "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/trecho-para-punta-cana-a-partir-de-75-mil-pontos-azul-taxas",
+      "titulo": "Trecho para Punta Cana a partir de 75 mil pontos Azul + taxas",
+      "link": "https://passageirodeprimeira.com/trecho-para-punta-cana-a-partir-de-75-mil-pontos-azul-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-21T17:26:12.000Z",
+      "ate": "2026-12-24T17:26:12.000Z",
+      "dinheiro": null,
+      "milhas": 75000,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Punta Cana",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/oportunidades-passagens-nacionais-latam-172-reais",
       "titulo": "Oportunidades de passagens nacionais na LATAM a partir de R$ 172",
@@ -1607,6 +1624,17 @@
       "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2"
+    },
+    {
+      "em": "2026-12-21T17:29:57.000Z",
+      "valor": 29.93,
+      "tipo": "compra_pontos",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Compre pontos Livelo com 55% de desconto e mais 5% OFF no Pix – milheiro a partir de R$ 29,93",
+      "link": "https://www.melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html"
     }
   ],
   "regua": {
@@ -1851,6 +1879,12 @@
       "titulo": "Livelo oferece 55% de desconto na compra de pontos - milheiro a partir de R$ 29,93",
       "publicado": "2026-12-21T14:19:22.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html",
+          "titulo": "Compre pontos Livelo com 55% de desconto e mais 5% OFF no Pix – milheiro a partir de R$ 29,93",
+          "publicado": "2026-12-21T17:29:57.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix/",
@@ -2550,6 +2584,66 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html",
+      "titulo": "Compre pontos Livelo com 55% de desconto e mais 5% OFF no Pix – milheiro a partir de R$ 29,93",
+      "link": "https://www.melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-21T17:29:57.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 55,
+      "passagem": null,
+      "custoMilheiro": 29.93,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-22T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Livelo está oferecendo até 55% de desconto e +5% OFF para pagamentos via Pix na compra de pontos no programa. A promoção é válida até amanhã, 22 de dezembro. A oferta é exclusiva para assinantes do Clube Livelo e vale tanto para “Compra de pontos” quanto para a “Compra de pontos para um amigo”.… O post Compre pontos Livelo com 55% de desconto e mais 5% OFF no Pix – milheiro a partir de R$ 29,93 ",
+      "coletadoEm": "2026-12-21T17:34:36.750Z",
+      "nota": 33
+    },
+    {
+      "id": "passageirodeprimeira.com/trecho-para-punta-cana-a-partir-de-75-mil-pontos-azul-taxas",
+      "titulo": "Trecho para Punta Cana a partir de 75 mil pontos Azul + taxas",
+      "link": "https://passageirodeprimeira.com/trecho-para-punta-cana-a-partir-de-75-mil-pontos-azul-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-21T17:26:12.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade",
+        "ConnectMiles"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 75000,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Punta Cana",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-24T17:26:12.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Punta Cana (PUJ) a partir de 75.500 mil pontos Azul Fidelidade + taxas por trecho com a Copa Airlines. Confira! O post Trecho para Punta Cana a partir de 75 mil pontos Azul + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-21T17:34:36.750Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/oportunidades-passagens-nacionais-latam-172-reais",
       "titulo": "Oportunidades de passagens nacionais na LATAM a partir de R$ 172",
