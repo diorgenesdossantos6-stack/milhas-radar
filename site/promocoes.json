@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T15:24:34.504Z",
+  "atualizadoEm": "2026-12-21T15:34:36.688Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -383,6 +383,38 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-24",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-24T15:30:07.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Receba até 375.000 pontos ao assinar o Clube Livelo - CPM a partir de R$ 22,45",
+      "publicado": "2026-12-21T15:30:07.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245/",
+          "titulo": "Receba até 375.000 pontos ao assinar o Clube Livelo - CPM a partir de R$ 22,45",
+          "publicado": "2026-12-21T15:30:07.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -822,6 +854,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
+      "titulo": "Arraial do Cabo e Búzios! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-21T15:24:34.000Z",
+      "ate": "2026-12-24T15:24:34.000Z",
+      "dinheiro": null,
+      "milhas": 5000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Cabo Frio",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26",
       "titulo": "Jalapão! Passagens aéreas para Palmas a partir de 7 mil milhas o trecho",
