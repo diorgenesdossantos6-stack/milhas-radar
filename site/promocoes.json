@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T17:14:36.786Z",
+  "atualizadoEm": "2026-12-21T17:24:33.445Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -1043,39 +1043,6 @@
       "programa": "Iberia Plus",
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-18-12-26",
-      "titulo": "Espanha 🇪🇸 Passagens aéreas para Madri ou Barcelona a partir de R$ 3.451 ida e volta, com bagagem!",
-      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-espanha-madri-barcelona-18-12-26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-18T17:22:29.000Z",
-      "ate": "2026-12-21T17:22:29.000Z",
-      "dinheiro": 3451,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Espanha Madri Barcelona",
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
-      "titulo": "Nordeste com Smiles! Passagens aéreas para João Pessoa ou Aracaju a partir de 16 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/vooos-gol-joao-pessoa-aracaju-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-18T17:21:38.000Z",
-      "ate": "2026-12-21T17:21:38.000Z",
-      "dinheiro": null,
-      "milhas": 16000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "João Pessoa",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
