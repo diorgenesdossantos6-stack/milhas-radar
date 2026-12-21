@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T21:54:35.529Z",
+  "atualizadoEm": "2026-12-21T22:04:38.119Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -810,6 +810,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas",
+      "titulo": "Voe de Fortaleza para Paris a partir de 89 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-21T22:00:14.000Z",
+      "ate": "2026-12-24T22:00:14.000Z",
+      "dinheiro": null,
+      "milhas": 89000,
+      "programa": "Smiles",
+      "origem": "Fortaleza",
+      "destino": "Paris",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas",
       "titulo": "Alerta de passagens PPV! Trechos no Azul Fidelidade a partir de 3.500 pontos + taxas",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas/",
@@ -993,23 +1010,6 @@
       "programa": null,
       "origem": null,
       "destino": "Trechos Brasil",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas",
-      "titulo": "Alerta de passagens PPV! Trechos internacionais a partir de 7.120 pontos Azul Fidelidade + taxas",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-internacionais-7120-pontos-azul-fidelidade-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-18T22:00:37.000Z",
-      "ate": "2026-12-21T22:00:37.000Z",
-      "dinheiro": null,
-      "milhas": 7120,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Trechos",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
