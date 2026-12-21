@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T13:04:36.266Z",
+  "atualizadoEm": "2026-12-21T13:14:37.185Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -336,6 +336,41 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-22",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-22T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 17,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Festival de pontos! Livelo oferece até 17 pontos por real gasto em parceiros",
+      "publicado": "2026-12-21T13:13:02.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/festival-de-pontos-livelo-oferece-ate-17-pontos-por-real-gasto-em-parceiros/",
+          "titulo": "Festival de pontos! Livelo oferece até 17 pontos por real gasto em parceiros",
+          "publicado": "2026-12-21T13:13:02.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
