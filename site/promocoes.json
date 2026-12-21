@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T14:54:35.321Z",
+  "atualizadoEm": "2026-12-21T15:04:38.492Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -82,6 +82,41 @@
         "desde": 0,
         "texto": "costuma repetir a cada 90 dias"
       }
+    },
+    {
+      "id": "smiles|80|compra_pontos|2026-12-24",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": 80,
+      "ate": "2026-12-24T15:03:10.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 48,
+      "custoMilheiro": 16,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
+      "publicado": "2026-12-21T15:03:10.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
+          "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
+          "publicado": "2026-12-21T15:03:10.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "R$ 16,00 sai mais caro que comprar pronto a R$ 16,00",
+      "baseVeredito": "compra",
+      "teto": null
     },
     {
       "id": "flying blue|45|compra_pontos|2026-12-21",
@@ -205,38 +240,6 @@
         "min": 18,
         "max": 29.18,
         "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|20|pontos_dinheiro|2026-12-21",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [
-        "Itau"
-      ],
-      "percentual": 20,
-      "ate": "2026-12-21T15:00:51.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 12,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul 18 anos! Resgate passagens nacionais com até 20% de desconto",
-      "publicado": "2026-12-18T15:00:51.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/azul-18-anos-resgate-passagens-nacionais-ate-20-porcento-desconto/",
-          "titulo": "Azul 18 anos! Resgate passagens nacionais com até 20% de desconto",
-          "publicado": "2026-12-18T15:00:51.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -380,6 +383,41 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-24",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-24T15:02:06.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Natal na Livelo! Ganhe até 15 pontos por real em mais de 80 lojas parceiras",
+      "publicado": "2026-12-21T15:02:06.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-15-pontos-real-mais-80-lojas-parceiras/",
+          "titulo": "Natal na Livelo! Ganhe até 15 pontos por real em mais de 80 lojas parceiras",
+          "publicado": "2026-12-21T15:02:06.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1074,6 +1112,12 @@
     }
   },
   "tetosCompra": {
+    "Smiles": {
+      "valor": 16,
+      "menor": 16,
+      "amostras": 1,
+      "texto": "uma compra de pontos vista a R$ 16,00 o milheiro"
+    },
     "Latam Pass": {
       "valor": 23.8,
       "menor": 23.8,
@@ -1082,15 +1126,6 @@
     }
   },
   "observacoes": [
-    {
-      "em": "2026-12-06T19:00:28.000Z",
-      "valor": 13.07,
-      "tipo": "clube",
-      "destino": "Smiles",
-      "titulo": "Ainda dá tempo! Assine o Clube 1.000 da Smiles e receba 14 mil milhas na adesão",
-      "link": "https://pontospravoar.com/ainda-tempo-assine-clube-1000-smiles-receba-14-mil-milhas-adesao/",
-      "fonte": "Pontos pra Voar"
-    },
     {
       "em": "2026-12-07T16:30:47.000Z",
       "valor": 44.64,
@@ -1351,6 +1386,15 @@
       "titulo": "Livelo oferece 55% de desconto na compra de pontos - milheiro a partir de R$ 29,93",
       "link": "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/",
       "fonte": "Passageiro de Primeira"
+    },
+    {
+      "em": "2026-12-21T15:03:10.000Z",
+      "valor": 16,
+      "tipo": "compra_pontos",
+      "destino": "Smiles",
+      "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
+      "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {
@@ -1532,7 +1576,7 @@
     },
     "Smiles": {
       "maxPercentual": 130,
-      "campanhas": 7,
+      "campanhas": 8,
       "inicios": [
         "2026-11-18",
         "2026-11-25",
@@ -1541,8 +1585,8 @@
         "2026-12-18",
         "2026-12-21"
       ],
-      "ultimaEm": "2026-12-21T14:44:45.000Z",
-      "mediaPercentual": 99,
+      "ultimaEm": "2026-12-21T15:03:10.000Z",
+      "mediaPercentual": 96,
       "previsao": {
         "pronta": true,
         "campanhas": 6,
