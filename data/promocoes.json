@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-21T14:24:36.828Z",
-  "totalAtivas": 29,
-  "totalCampanhasAtivas": 23,
+  "atualizadoEm": "2026-12-21T14:34:37.118Z",
+  "totalAtivas": 28,
+  "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
     {
@@ -2167,57 +2167,6 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-21",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-21T14:31:14.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 24.55,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 24.55,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55",
-      "publicado": "2026-12-18T14:31:14.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455-2/",
-          "titulo": "Receba até 382.000 pontos ao assinar o Clube Livelo Premium - Milheiro a partir de R$ 24,55",
-          "publicado": "2026-12-18T14:31:14.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 24,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "latam pass|x|acumulo|2027-01-31",
