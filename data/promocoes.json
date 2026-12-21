@@ -1,9 +1,43 @@
 {
-  "atualizadoEm": "2026-12-21T20:54:38.227Z",
+  "atualizadoEm": "2026-12-21T21:04:35.714Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos no Azul Fidelidade a partir de 3.500 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-21T21:00:33.000Z",
+      "ate": "2026-12-24T21:00:33.000Z",
+      "dinheiro": null,
+      "milhas": 3500,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Trechos Azul Fidelidade",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
+      "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
+      "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-21T21:00:21.000Z",
+      "ate": "2027-01-04T23:59:00.000Z",
+      "dinheiro": null,
+      "milhas": 5300,
+      "programa": null,
+      "origem": null,
+      "destino": "Livelo",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas",
       "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
@@ -2495,6 +2529,74 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas",
+      "titulo": "Alerta de passagens PPV! Trechos no Azul Fidelidade a partir de 3.500 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-21T21:00:33.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3500,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-24T21:00:33.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Na última edição do alerta de passagens PPV desta segunda-feira, nossa equipe reuniu opções de trechos nacionais a partir de 3.500 pontos + taxas. Aproveite as disponibilidades a seguir e garanta sua próxima viagem. Passagens nacionais com pontos Azul Fidelidade Atenção: A busca dessas emissões foi realizada no momento da produção do artigo, podendo haver…",
+      "coletadoEm": "2026-12-21T21:04:35.714Z",
+      "nota": 0
+    },
+    {
+      "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
+      "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-21T21:00:21.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 5300,
+        "programa": null,
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-04T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Livelo está oferecendo passagens aéreas a partir de 5.300 pontos + taxas. Nessa matéria, te mostramos alguns exemplos para destinos nacionais. A oferta é válida até 4 de janeiro. Confira! O post Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-21T21:04:35.714Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas",
       "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
