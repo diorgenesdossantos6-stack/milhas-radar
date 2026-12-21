@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T18:04:36.766Z",
+  "atualizadoEm": "2026-12-21T18:14:36.319Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -395,6 +395,38 @@
         "min": 12.5,
         "max": 18,
         "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-23",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-23T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Livelo oferece até 375.000 pontos na adesão dos Clubes Essencial, Especial e Premium",
+      "publicado": "2026-12-21T18:00:14.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-oferece-ate-375000-pontos-adesao-clubes-essencial-especial-premium/",
+          "titulo": "Livelo oferece até 375.000 pontos na adesão dos Clubes Essencial, Especial e Premium",
+          "publicado": "2026-12-21T18:00:14.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -1052,22 +1084,6 @@
       "destino": "Carnaval",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
-      "titulo": "Voos diretos da Iberia Rio-Madri a partir de 20 mil pontos o trecho - confira as datas!",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-rio-mad-iberia-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-18T18:10:52.000Z",
-      "ate": "2026-12-21T18:10:52.000Z",
-      "dinheiro": null,
-      "milhas": 20000,
-      "programa": "Iberia Plus",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     },
     {
