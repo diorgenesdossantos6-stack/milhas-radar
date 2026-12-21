@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-21T16:04:36.772Z",
-  "totalAtivas": 31,
+  "atualizadoEm": "2026-12-21T16:14:33.460Z",
+  "totalAtivas": 32,
   "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
@@ -1876,7 +1876,7 @@
       ],
       "percentual": 55,
       "ate": "2026-12-22T23:59:00.000Z",
-      "confiancaPrazo": "media",
+      "confiancaPrazo": "alta",
       "nota": 33,
       "custoMilheiro": 29.93,
       "acumulo": null,
@@ -1884,6 +1884,12 @@
       "titulo": "Livelo oferece 55% de desconto na compra de pontos - milheiro a partir de R$ 29,93",
       "publicado": "2026-12-21T14:19:22.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix/",
+          "titulo": "Compre pontos Livelo com 55% de desconto na compra de pontos + 5 extra no Pix",
+          "publicado": "2026-12-21T16:00:48.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/livelo-oferece-55-de-desconto-na-compra-de-pontos-milheiro-a-partir-de-r-2993/",
@@ -2577,6 +2583,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix",
+      "titulo": "Compre pontos Livelo com 55% de desconto na compra de pontos + 5 extra no Pix",
+      "link": "https://pontospravoar.com/compre-pontos-livelo-55-porcento-desconto-compra-pontos-5-porcento-extra-pix/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-21T16:00:48.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": 55,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-22T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Natal é na Livelo! O programa de fidelidade está oferecendo aos assinantes do clube 55% de desconto na compra de pontos. Além disso, os clientes que optarem pelo pagamento no Pix terão 5% de desconto extra. A promoção é válida até amanhã, dia 22 de dezembro. Compre pontos Livelo com desconto A Livelo está oferecendo desconto…",
+      "coletadoEm": "2026-12-21T16:14:33.460Z",
+      "nota": 33
+    },
     {
       "id": "passageirodeprimeira.com/receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245",
       "titulo": "Receba até 375.000 pontos ao assinar o Clube Livelo - CPM a partir de R$ 22,45",
