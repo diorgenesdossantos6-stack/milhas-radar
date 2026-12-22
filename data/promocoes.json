@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-22T15:04:54.790Z",
-  "totalAtivas": 31,
+  "atualizadoEm": "2026-12-22T15:14:37.944Z",
+  "totalAtivas": 32,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
@@ -1649,6 +1649,17 @@
       "link": "https://www.melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html",
       "fonte": "Melhores Cartões",
       "id": "melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html"
+    },
+    {
+      "em": "2026-12-22T15:00:25.000Z",
+      "valor": 12.42,
+      "tipo": "clube",
+      "programa": null,
+      "destino": "Smiles",
+      "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
+      "link": "https://pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora/",
+      "fonte": "Pontos pra Voar",
+      "id": "pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora"
     }
   ],
   "regua": {
@@ -2057,7 +2068,7 @@
       "destino": "Smiles",
       "origens": [],
       "percentual": null,
-      "ate": "2026-12-25T11:55:09.000Z",
+      "ate": "2026-12-25T15:00:25.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": 12.42,
@@ -2079,6 +2090,12 @@
       "titulo": "Tá valendo! Ganhe até 15.000 milhas na hora ao assinar o Clube Smiles – milheiro a partir de R$ 12,42",
       "publicado": "2026-12-22T11:55:09.000Z",
       "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora/",
+          "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
+          "publicado": "2026-12-22T15:00:25.000Z"
+        },
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html",
@@ -2533,6 +2550,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora",
+      "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
+      "link": "https://pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-22T15:00:25.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 12.42,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-25T15:00:25.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles lançou uma nova campanha de assinatura do Clube Smiles 1.000, oferecendo aos novos assinantes até 15 mil milhas na hora. A promoção contempla as modalidades mensal e anual, com o custo do milheiro a partir de R$ 12,42. Confira os detalhes a seguir! Adesão ao Clube 1.000 Smiles O bônus será creditado na…",
+      "coletadoEm": "2026-12-22T15:14:37.944Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore",
       "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
