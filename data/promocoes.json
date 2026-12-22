@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-22T15:14:37.944Z",
+  "atualizadoEm": "2026-12-22T15:24:39.001Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-natal-smiles-gol-dez26",
+      "titulo": "Partiu Nordeste! Passagens aéreas para Natal a partir de 16.900 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-natal-smiles-gol-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-22T15:19:22.000Z",
+      "ate": "2026-12-25T15:19:22.000Z",
+      "dinheiro": null,
+      "milhas": 16900,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Natal",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas",
       "titulo": "Voe de Fortaleza para Paris a partir de 89 mil milhas Smiles + taxas",
@@ -2550,6 +2566,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-natal-smiles-gol-dez26",
+      "titulo": "Partiu Nordeste! Passagens aéreas para Natal a partir de 16.900 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-natal-smiles-gol-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-22T15:19:22.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 16900,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Natal",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-25T15:19:22.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Bom preço para garantir suas próximas férias no Nordeste! A Smiles está com voos da GOL para Natal, no Rio Grande do Norte, por 16.900 milhas o trecho + taxas. Encontramos disponibilidade saindo de Campinas e Brasília, para viajar entre abril e junho de 2027. Para resgatar sua passagem, acesse o site da Smiles. O… O post Partiu Nordeste! Passagens aéreas para Natal a partir de 16.900 milhas Smiles",
+      "coletadoEm": "2026-12-22T15:24:39.001Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora",
       "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
