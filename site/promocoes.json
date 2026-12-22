@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21T23:44:51.475Z",
+  "atualizadoEm": "2026-12-22T00:04:35.976Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-22",
@@ -117,30 +117,6 @@
       "motivo": "R$ 16,00 sai mais caro que comprar pronto a R$ 16,00",
       "baseVeredito": "compra",
       "teto": null
-    },
-    {
-      "id": "flying blue|45|compra_pontos|2026-12-21",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Flying Blue",
-      "origens": [],
-      "percentual": 45,
-      "ate": "2026-12-21T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 37,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
-      "publicado": "2026-12-01T21:15:50.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/flying-blue-oferece-ate-45-desconto-na-compra-de-milhas/",
-          "titulo": "Flying Blue oferece até 45% de desconto na compra de milhas",
-          "publicado": "2026-12-01T21:15:50.000Z"
-        }
-      ]
     },
     {
       "id": "livelo|55|compra_pontos|2026-12-22",
@@ -280,69 +256,6 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
-    },
-    {
-      "id": "azul fidelidade|15|pontos_dinheiro|2026-12-21",
-      "tipo": "pontos_dinheiro",
-      "tipoNome": "Pontos + dinheiro",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 15,
-      "ate": "2026-12-21T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 9,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Azul oferece até 15% de desconto no Azul Pelo Mundo com Pontos + Dinheiro - CPM a partir de R$ 13,56",
-      "publicado": "2026-12-18T20:00:19.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/azul-oferece-ate-15-de-desconto-no-azul-pelo-mundo-com-pontos-dinheiro-cpm-a-partir-de-r-1356/",
-          "titulo": "Azul oferece até 15% de desconto no Azul Pelo Mundo com Pontos + Dinheiro - CPM a partir de R$ 13,56",
-          "publicado": "2026-12-18T20:00:19.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|x|acumulo|2026-12-21",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-21T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 11,
-        "loja": "Magalu"
-      },
-      "clube": null,
-      "titulo": "Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
-      "publicado": "2026-12-17T16:00:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-oferece-ate-11-pontos-real-gasto-magalu/",
-          "titulo": "Acaba hoje! Azul Fidelidade oferece até 11 pontos por real gasto no Magalu",
-          "publicado": "2026-12-21T11:00:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "livelo|x|clube|2026-12-23",
