@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-22T11:54:34.628Z",
-  "totalAtivas": 26,
-  "totalCampanhasAtivas": 18,
+  "atualizadoEm": "2026-12-22T12:04:42.169Z",
+  "totalAtivas": 27,
+  "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
     {
@@ -1637,6 +1637,17 @@
       "link": "https://www.melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html",
       "fonte": "Melhores Cartões",
       "id": "melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html"
+    },
+    {
+      "em": "2026-12-22T11:55:09.000Z",
+      "valor": 12.42,
+      "tipo": "clube",
+      "programa": null,
+      "destino": "Smiles",
+      "titulo": "Tá valendo! Ganhe até 15.000 milhas na hora ao assinar o Clube Smiles – milheiro a partir de R$ 12,42",
+      "link": "https://www.melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html",
+      "fonte": "Melhores Cartões",
+      "id": "melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html"
     }
   ],
   "regua": {
@@ -1935,6 +1946,54 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
+    },
+    {
+      "id": "smiles|x|clube|2026-12-25",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-25T11:55:09.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 12.42,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 12.42,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+        "base": "clube",
+        "regua": {
+          "valor": 17.54,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Smiles"
+        },
+        "programa": "Smiles"
+      },
+      "titulo": "Tá valendo! Ganhe até 15.000 milhas na hora ao assinar o Clube Smiles – milheiro a partir de R$ 12,42",
+      "publicado": "2026-12-22T11:55:09.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html",
+          "titulo": "Tá valendo! Ganhe até 15.000 milhas na hora ao assinar o Clube Smiles – milheiro a partir de R$ 12,42",
+          "publicado": "2026-12-22T11:55:09.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "livelo|x|clube|2026-12-23",
@@ -2371,6 +2430,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html",
+      "titulo": "Tá valendo! Ganhe até 15.000 milhas na hora ao assinar o Clube Smiles – milheiro a partir de R$ 12,42",
+      "link": "https://www.melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-22T11:55:09.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 12.42,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-25T11:55:09.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Segue valendo a oferta do Clube Smiles que oferece até 15.000 milhas na hora para quem assinar o Plano 1.000, o mais básico e barato, na modalidade mensal ou anual. Para aproveitar, é só fazer a assinatura no site da Smiles usando o cupom BONUSCLUBE. Não há informações sobre a validade da oferta. Dessa vez,… O post Tá valendo! Ganhe até 15.000 milhas na hora ao assinar o Clube Smiles – milheiro a ",
+      "coletadoEm": "2026-12-22T12:04:42.169Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas",
       "titulo": "Voe de Fortaleza para Paris a partir de 89 mil milhas Smiles + taxas",
