@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T18:54:36.321Z",
+  "atualizadoEm": "2026-12-22T19:04:37.958Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -1079,23 +1079,6 @@
       "programa": null,
       "origem": null,
       "destino": "Trechos",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas",
-      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 2.800 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-2800-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-19T19:00:27.000Z",
-      "ate": "2026-12-22T19:00:27.000Z",
-      "dinheiro": null,
-      "milhas": 2800,
-      "programa": null,
-      "origem": null,
-      "destino": "Trechos Brasil",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
