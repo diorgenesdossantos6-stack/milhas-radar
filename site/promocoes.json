@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T12:34:36.480Z",
+  "atualizadoEm": "2026-12-22T12:44:38.173Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -214,6 +214,38 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
+    },
+    {
+      "id": "livelo|x|clube|2026-12-22",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-22T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Último dia para assinar o Clube Livelo e turbinar seu acúmulo no Festival de Pontos",
+      "publicado": "2026-12-22T12:41:52.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-turbinar-seu-acumulo-pontos-festival-de-pontos-assinar-clube-livelo/",
+          "titulo": "Último dia para assinar o Clube Livelo e turbinar seu acúmulo no Festival de Pontos",
+          "publicado": "2026-12-22T12:41:52.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "smiles|x|clube|2026-12-25",

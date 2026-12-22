@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-22T12:34:36.480Z",
-  "totalAtivas": 27,
-  "totalCampanhasAtivas": 19,
+  "atualizadoEm": "2026-12-22T12:44:38.173Z",
+  "totalAtivas": 28,
+  "totalCampanhasAtivas": 20,
   "combinacoes": [],
   "passagens": [
     {
@@ -1948,6 +1948,38 @@
       ]
     },
     {
+      "id": "livelo|x|clube|2026-12-22",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-22T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Último dia para assinar o Clube Livelo e turbinar seu acúmulo no Festival de Pontos",
+      "publicado": "2026-12-22T12:41:52.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-turbinar-seu-acumulo-pontos-festival-de-pontos-assinar-clube-livelo/",
+          "titulo": "Último dia para assinar o Clube Livelo e turbinar seu acúmulo no Festival de Pontos",
+          "publicado": "2026-12-22T12:41:52.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-25",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2430,6 +2462,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/ultimo-dia-turbinar-seu-acumulo-pontos-festival-de-pontos-assinar-clube-livelo",
+      "titulo": "Último dia para assinar o Clube Livelo e turbinar seu acúmulo no Festival de Pontos",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-turbinar-seu-acumulo-pontos-festival-de-pontos-assinar-clube-livelo/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-22T12:41:52.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-22T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje (22) é o último dia para você aproveitar o Festival de Pontos da Livelo! A campanha conta com ofertas diferenciadas para os assinantes do Clube do programa de recompensas, bem como para aqueles que querem assinar e aproveitar as promoções. Confira mais detalhes na matéria! O post Último dia para assinar o Clube Livelo e turbinar seu acúmulo no Festival de Pontos apareceu primeiro em Passageir",
+      "coletadoEm": "2026-12-22T12:44:38.173Z",
+      "nota": 5
+    },
     {
       "id": "melhorescartoes.com.br/clube-smiles-15k-milhas-hora-dez26.html",
       "titulo": "Tá valendo! Ganhe até 15.000 milhas na hora ao assinar o Clube Smiles – milheiro a partir de R$ 12,42",
