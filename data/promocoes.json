@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-22T16:24:46.233Z",
-  "totalAtivas": 32,
-  "totalCampanhasAtivas": 22,
+  "atualizadoEm": "2026-12-22T16:34:35.737Z",
+  "totalAtivas": 33,
+  "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
     {
@@ -614,7 +614,7 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 14,
+      "campanhas": 15,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
@@ -627,7 +627,7 @@
         "2026-12-15",
         "2026-12-22"
       ],
-      "ultimaEm": "2026-12-22T14:15:49.000Z",
+      "ultimaEm": "2026-12-22T16:30:28.000Z",
       "mediaPercentual": 33,
       "previsao": {
         "pronta": true,
@@ -1916,6 +1916,46 @@
       "teto": null
     },
     {
+      "id": "latam pass|35|transferencia_bonificada|2026-12-25",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 35,
+      "ate": "2026-12-25T16:30:28.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 31,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
+      "publicado": "2026-12-22T16:30:28.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
+          "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
+          "publicado": "2026-12-22T16:30:28.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "35% contra um teto de 40% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 40,
+      "esperar": {
+        "cadencia": 60,
+        "desde": 0,
+        "texto": "costuma repetir a cada 60 dias"
+      }
+    },
+    {
       "id": "latam pass|35|transferencia_bonificada|2026-12-23",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2566,6 +2606,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia",
+      "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
+      "link": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-22T16:30:28.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": 35,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-25T16:30:28.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O LATAM Pass está oferecendo 35% de bônus na primeira transferência automática de pontos para clientes Nubank Ultravioleta que ativarem o Modo LATAM Pass pela primeira vez no aplicativo da fintech. A campanha é válida até o amanhã (23). Aproveite! O post Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência apareceu primeiro em Passageiro d",
+      "coletadoEm": "2026-12-22T16:34:35.737Z",
+      "nota": 31
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-natal-smiles-gol-dez26",
       "titulo": "Partiu Nordeste! Passagens aéreas para Natal a partir de 16.900 milhas Smiles o trecho",
