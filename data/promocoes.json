@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-22T17:54:38.742Z",
+  "atualizadoEm": "2026-12-22T18:04:35.586Z",
   "totalAtivas": 33,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-gol-buenos-aires-argentina-dez26",
+      "titulo": "Argentina! Voos para Buenos Aires a partir de 26.500 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-buenos-aires-argentina-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-22T17:59:44.000Z",
+      "ate": "2026-12-25T17:59:44.000Z",
+      "dinheiro": null,
+      "milhas": 26500,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Buenos Aires",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-29000-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 29.000 milhas Smiles + taxas",
@@ -2622,6 +2638,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-gol-buenos-aires-argentina-dez26",
+      "titulo": "Argentina! Voos para Buenos Aires a partir de 26.500 milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-buenos-aires-argentina-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-22T17:59:44.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 26500,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Buenos Aires",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-25T17:59:44.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com passagens aéreas para Buenos Aires a partir de 26.500 milhas o trecho + taxas, para viajar entre março e junho de 2027. Os menores preços são com saídas de Floripa, por 53.000 milhas ida e volta. Também tem boas oportunidades saindo de Porto Alegre, São Paulo, Rio de Janeiro e Recife.… O post Argentina! Voos para Buenos Aires a partir de 26.500 milhas Smiles o trecho apareceu pri",
+      "coletadoEm": "2026-12-22T18:04:35.586Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-29000-milhas-smiles-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 29.000 milhas Smiles + taxas",
