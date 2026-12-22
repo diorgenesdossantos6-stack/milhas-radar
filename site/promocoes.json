@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T14:14:36.464Z",
+  "atualizadoEm": "2026-12-22T14:24:33.850Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -39,6 +39,36 @@
         "cadencia": 90,
         "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
+      "id": "latam pass|60|compra_pontos|2026-12-25",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 60,
+      "ate": "2026-12-25T14:15:49.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 51,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
+      "publicado": "2026-12-22T14:15:49.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore/",
+          "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
+          "publicado": "2026-12-22T14:15:49.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
     {
@@ -1718,7 +1748,7 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 13,
+      "campanhas": 14,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
@@ -1731,8 +1761,8 @@
         "2026-12-15",
         "2026-12-22"
       ],
-      "ultimaEm": "2026-12-22T14:04:35.000Z",
-      "mediaPercentual": 30,
+      "ultimaEm": "2026-12-22T14:15:49.000Z",
+      "mediaPercentual": 33,
       "previsao": {
         "pronta": true,
         "campanhas": 10,

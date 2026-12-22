@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-22T14:14:36.464Z",
-  "totalAtivas": 30,
-  "totalCampanhasAtivas": 21,
+  "atualizadoEm": "2026-12-22T14:24:33.850Z",
+  "totalAtivas": 31,
+  "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
     {
@@ -598,7 +598,7 @@
     },
     "Latam Pass": {
       "maxPercentual": 66,
-      "campanhas": 13,
+      "campanhas": 14,
       "inicios": [
         "2026-11-18",
         "2026-11-20",
@@ -611,8 +611,8 @@
         "2026-12-15",
         "2026-12-22"
       ],
-      "ultimaEm": "2026-12-22T14:04:35.000Z",
-      "mediaPercentual": 30,
+      "ultimaEm": "2026-12-22T14:15:49.000Z",
+      "mediaPercentual": 33,
       "previsao": {
         "pronta": true,
         "campanhas": 10,
@@ -1775,6 +1775,36 @@
       }
     },
     {
+      "id": "latam pass|60|compra_pontos|2026-12-25",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "destino": "Latam Pass",
+      "origens": [],
+      "percentual": 60,
+      "ate": "2026-12-25T14:15:49.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 51,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
+      "publicado": "2026-12-22T14:15:49.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore/",
+          "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
+          "publicado": "2026-12-22T14:15:49.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|80|compra_pontos|2026-12-24",
       "tipo": "compra_pontos",
       "tipoNome": "Compra de pontos com desconto",
@@ -2503,6 +2533,32 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore",
+      "titulo": "Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More",
+      "link": "https://passageirodeprimeira.com/lufthansa-oferece-60-de-bonus-na-compra-de-milhas-emita-a-executiva-latam-pelo-milesmore/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-22T14:15:49.000Z",
+      "tipo": "compra_pontos",
+      "tipoNome": "Compra de pontos com desconto",
+      "origem": [],
+      "destino": [
+        "Latam Pass",
+        "Miles & More"
+      ],
+      "par": "Latam Pass",
+      "percentual": 60,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-25T14:15:49.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Lufthansa está oferecendo 60% de bônus na compra de pacotes de milhas, além de outros benefícios adicionais. É possível escolher entre pacotes pequenos, médios ou grandes, de acordo com a sua necessidade. O post Lufthansa oferece 60% de bônus na compra de milhas: emita a Executiva LATAM pelo Miles&More apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-22T14:24:33.850Z",
+      "nota": 51
+    },
     {
       "id": "melhorescartoes.com.br/prorrogado-latam-pass-nubank-ultravioleta-25-dez26.html",
       "titulo": "Prorrogado! Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
