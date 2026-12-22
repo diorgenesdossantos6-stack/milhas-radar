@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-22T10:54:35.831Z",
-  "totalAtivas": 28,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-22T11:04:45.730Z",
+  "totalAtivas": 27,
+  "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
     {
@@ -2147,35 +2147,6 @@
         "mediana": 14.95,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "esfera|x|acumulo|2026-12-22",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Esfera",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": null,
-      "ate": "2026-12-22T11:00:44.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 13,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "É Natal na Esfera: turbine seu saldo com até 13 pontos por real",
-      "publicado": "2026-12-19T11:00:44.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/natal-esfera-turbine-saldo-ate-13-pontos-real/",
-          "titulo": "É Natal na Esfera: turbine seu saldo com até 13 pontos por real",
-          "publicado": "2026-12-19T11:00:44.000Z"
-        }
-      ]
     },
     {
       "id": "latam pass|x|acumulo|2027-01-31",
