@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-23T18:54:35.138Z",
+  "atualizadoEm": "2026-12-23T19:04:33.258Z",
   "totalAtivas": 31,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
+      "titulo": "Muito bom! Latam Pass tem voos de São Paulo para Orlando por 82 mil milhas IDA E VOLTA",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T18:59:18.000Z",
+      "ate": "2026-12-26T18:59:18.000Z",
+      "dinheiro": null,
+      "milhas": 82000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Orlando",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
       "titulo": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",
@@ -2647,6 +2663,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
+      "titulo": "Muito bom! Latam Pass tem voos de São Paulo para Orlando por 82 mil milhas IDA E VOLTA",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-23T18:59:18.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 82000,
+        "programa": "Latam Pass",
+        "origem": "São Paulo",
+        "destino": "Orlando",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T18:59:18.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Ótima oportunidade para garantir suas passagens aéreas para os Estados Unidos no precinho! Encontramos voos da Latam para Orlando por apenas 82.593 milhas Latam Pass IDA E VOLTA + taxas aeroportuárias, com saídas do Aeroporto de Guarulhos, em São Paulo. O menor preço é para o trecho de ida, por 35.397 milhas, enquanto a volta… O post Muito bom! Latam Pass tem voos de São Paulo para Orlando por 82 ",
+      "coletadoEm": "2026-12-23T19:04:33.258Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
       "titulo": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",

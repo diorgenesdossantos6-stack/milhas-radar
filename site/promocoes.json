@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T18:54:35.138Z",
+  "atualizadoEm": "2026-12-23T19:04:33.258Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -814,6 +814,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
+      "titulo": "Muito bom! Latam Pass tem voos de São Paulo para Orlando por 82 mil milhas IDA E VOLTA",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T18:59:18.000Z",
+      "ate": "2026-12-26T18:59:18.000Z",
+      "dinheiro": null,
+      "milhas": 82000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Orlando",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
       "titulo": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",
