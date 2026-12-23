@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-23T17:54:40.411Z",
-  "totalAtivas": 30,
+  "atualizadoEm": "2026-12-23T18:04:37.697Z",
+  "totalAtivas": 31,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
@@ -1828,7 +1828,7 @@
       "percentual": 90,
       "ate": "2026-12-23T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 64,
+      "nota": 69,
       "custoMilheiro": null,
       "acumulo": null,
       "clube": null,
@@ -1837,9 +1837,9 @@
       "fontes": [
         {
           "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/bonus-smiles-selecionados-90-dez26.html",
-          "titulo": "Smiles oferece 90% de bônus na transferência de pontos para clientes selecionados",
-          "publicado": "2026-12-21T14:44:45.000Z"
+          "link": "https://www.melhorescartoes.com.br/ultimas-horas-90-bonus-smiles-selecionados-dez26.html",
+          "titulo": "Últimas horas! 90% de bônus na transferência de pontos para a Smiles - vale para clientes selecionados!",
+          "publicado": "2026-12-23T18:00:48.000Z"
         }
       ],
       "referencia": {
@@ -2631,6 +2631,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/ultimas-horas-90-bonus-smiles-selecionados-dez26.html",
+      "titulo": "Últimas horas! 90% de bônus na transferência de pontos para a Smiles - vale para clientes selecionados!",
+      "link": "https://www.melhorescartoes.com.br/ultimas-horas-90-bonus-smiles-selecionados-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-23T18:00:48.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": 90,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-23T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Confira seu e-mail! Se você recebeu a mensagem da Smiles com o assunto \"Uma oferta especial para você: aproveite 90% de bônus”, tem só mais algumas horas para aproveitar a promoção! A oferta prevê 90% de bônus na transferência de pontos dos cartões de crédito para o programa e vale para todos os parceiros, exceto… O post Últimas horas! 90% de bônus na transferência de pontos para a Smiles - vale p",
+      "coletadoEm": "2026-12-23T18:04:37.697Z",
+      "nota": 69
+    },
     {
       "id": "passageirodeprimeira.com/executiva-a-american-airlines-para-miami-a-partir-de-166-mil-milhas-smiles-taxas",
       "titulo": "Executiva da American Airlines para Miami a partir de 166 mil milhas Smiles + taxas",
