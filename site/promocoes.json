@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T17:44:36.059Z",
+  "atualizadoEm": "2026-12-23T17:50:00.427Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -343,6 +343,36 @@
         "min": 21,
         "max": 21,
         "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "smiles|x|clube|2026-12-26",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-26T17:47:55.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Executiva da American Airlines para Miami a partir de 166 mil milhas Smiles + taxas",
+      "publicado": "2026-12-23T17:47:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/executiva-a-american-airlines-para-miami-a-partir-de-166-mil-milhas-smiles-taxas/",
+          "titulo": "Executiva da American Airlines para Miami a partir de 166 mil milhas Smiles + taxas",
+          "publicado": "2026-12-23T17:47:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
