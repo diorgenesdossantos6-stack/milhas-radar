@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-23T15:54:40.316Z",
+  "atualizadoEm": "2026-12-23T16:04:37.822Z",
   "totalAtivas": 27,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
+      "titulo": "Partiu Floripa! Latam tem voos diretos para Florianópolis a partir de 4 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T15:57:47.000Z",
+      "ate": "2026-12-26T15:57:47.000Z",
+      "dinheiro": null,
+      "milhas": 4000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
       "titulo": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
@@ -2491,6 +2507,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
+      "titulo": "Partiu Floripa! Latam tem voos diretos para Florianópolis a partir de 4 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-23T15:57:47.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 4000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Florianópolis",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T15:57:47.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com passagens aéreas para Florianópolis a partir de 3.929 milhas o trecho + taxas, para viajar entrejaneiro e julho de 2027. Os menores preços são com saídas de São Paulo e Porto Alegre, mas também há boas oportunidades saindo do Rio de Janeiro. Para aproveitar, acesse o site da Latam. De… O post Partiu Floripa! Latam tem voos diretos para Florianópolis a partir de 4 mil milhas o",
+      "coletadoEm": "2026-12-23T16:04:37.822Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
       "titulo": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
