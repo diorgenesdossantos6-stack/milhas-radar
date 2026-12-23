@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T20:14:36.830Z",
+  "atualizadoEm": "2026-12-23T20:24:53.202Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -861,6 +861,56 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-orlando-23-12-26",
+      "titulo": "Férias na Disney 🎢 Passagens aéreas para Orlando ou Tampa a partir de R$ 2.756 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-orlando-23-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T16:33:01.000Z",
+      "ate": "2026-12-26T16:33:01.000Z",
+      "dinheiro": 2756,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Orlando",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+      "titulo": "Costa do Sauipe All Inclusive! Pacotes com voos + resorts à beira-mar a partir de R$ 3.885 por pessoa com cupom",
+      "link": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T16:25:15.000Z",
+      "ate": "2026-12-26T16:25:15.000Z",
+      "dinheiro": 3885,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
+      "titulo": "Chile 🇨🇱 Passagens aéreas para Santiago a partir de R$ 1.271 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T16:13:15.000Z",
+      "ate": "2026-12-26T16:13:15.000Z",
+      "dinheiro": 1271,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Chile Santiago",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false,
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
