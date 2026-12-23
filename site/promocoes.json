@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T14:54:38.471Z",
+  "atualizadoEm": "2026-12-23T15:04:37.432Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -701,6 +701,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
+      "titulo": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T15:03:32.000Z",
+      "ate": "2026-12-26T15:03:32.000Z",
+      "dinheiro": null,
+      "milhas": 3613,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
       "titulo": "Poucas datas! Voos diretos para Buenos Aires com bagagem despachada por 18.500 pontos Azul o trecho",

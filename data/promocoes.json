@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-23T14:54:38.471Z",
+  "atualizadoEm": "2026-12-23T15:04:37.432Z",
   "totalAtivas": 27,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
+      "titulo": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T15:03:32.000Z",
+      "ate": "2026-12-26T15:03:32.000Z",
+      "dinheiro": null,
+      "milhas": 3613,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
       "titulo": "Poucas datas! Voos diretos para Buenos Aires com bagagem despachada por 18.500 pontos Azul o trecho",
@@ -2475,6 +2491,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
+      "titulo": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-23T15:03:32.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3613,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T15:03:32.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Planejando a próxima viagem? Encontramos passagens aéreas nacionais no Latam Pass a partir de 3.613 o trecho + taxas aeroportuárias. Para aproveitar, é só acessar o site da Latam. Confira as rotas com os menores preços: Veja também outros voos em promoção: O post Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-23T15:04:37.432Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/termina-18h-receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245",
       "titulo": "Termina 18h! Receba até 375.000 pontos ao assinar o Clube Livelo - CPM a partir de R$ 22,45",
