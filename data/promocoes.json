@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-23T20:54:35.662Z",
+  "atualizadoEm": "2026-12-23T21:04:36.327Z",
   "totalAtivas": 31,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass",
+      "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 35 mil milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass/",
+      "fonte": "companhia",
+      "publicado": "2026-12-23T21:00:02.000Z",
+      "ate": "2026-12-26T21:00:02.000Z",
+      "dinheiro": null,
+      "milhas": 35000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "MCO",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "companhia",
+      "iataOrigem": "GRU",
+      "iataDestino": "MCO",
+      "data": "2027-02-22",
+      "comMilhas": true,
+      "cabine": "Economy"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! 15 opções de voos para o Nordeste a partir de 7 mil pontos Azul Fidelidade",
@@ -2729,6 +2751,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass",
+      "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 35 mil milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-23T21:00:02.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 35000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Estados Unidos",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T21:00:02.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal aproveitar que o Natal está chegando e planejar sua próxima viagem aos Estados Unidos usando milhas LATAM Pass? O alerta de passagens PPV desta rodada reúne oportunidades de emissão para diferentes destinos norte-americanos, com passagens a partir de 35 mil milhas + taxas. Confira as opções selecionadas e aproveite para planejar sua próxima…",
+      "coletadoEm": "2026-12-23T21:04:36.327Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! 15 opções de voos para o Nordeste a partir de 7 mil pontos Azul Fidelidade",
