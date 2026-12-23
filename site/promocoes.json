@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T02:54:36.120Z",
+  "atualizadoEm": "2026-12-23T03:04:37.391Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -37,7 +37,7 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 1,
+        "desde": 2,
         "texto": "costuma repetir a cada 90 dias"
       }
     },
