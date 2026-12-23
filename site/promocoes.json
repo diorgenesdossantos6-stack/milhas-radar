@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T12:44:44.256Z",
+  "atualizadoEm": "2026-12-23T12:54:36.059Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -725,6 +725,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas",
+      "titulo": "Muito barato! Voe para a Cidade do Cabo a partir de 73 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-23T12:50:22.000Z",
+      "ate": "2026-12-26T12:50:22.000Z",
+      "dinheiro": null,
+      "milhas": 73000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Cidade do Cabo",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-gol-buenos-aires-argentina-dez26",
       "titulo": "Argentina! Voos para Buenos Aires a partir de 26.500 milhas Smiles o trecho",
