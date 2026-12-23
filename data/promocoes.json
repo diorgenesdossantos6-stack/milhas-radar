@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-23T17:14:36.375Z",
-  "totalAtivas": 28,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-23T17:24:34.989Z",
+  "totalAtivas": 29,
+  "totalCampanhasAtivas": 21,
   "combinacoes": [],
   "passagens": [
     {
@@ -2095,6 +2095,38 @@
       ]
     },
     {
+      "id": "latam pass|x|clube|2026-12-23",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Latam Pass",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": null,
+      "ate": "2026-12-23T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+      "publicado": "2026-12-23T17:20:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
+          "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+          "publicado": "2026-12-23T17:20:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-23",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2569,6 +2601,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu",
+      "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+      "link": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-23T17:20:55.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Itau -> Latam Pass",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-23T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "[Oferta] Muito bom! O Shopping LATAM Pass está oferecendo até 10 milhas por real gasto nas compras da Magalu até hoje (23). Clientes do Clube LATAM Pass com o Cartão LATAM Pass Itaú acumulam 10 milhas por real, enquanto assinantes e portadores do cartão ganham 6 milhas. O post Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-23T17:24:34.989Z",
+      "nota": 5
+    },
     {
       "id": "passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano",
       "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",

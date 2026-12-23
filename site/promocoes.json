@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T17:14:36.375Z",
+  "atualizadoEm": "2026-12-23T17:24:34.989Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -275,6 +275,38 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
+    },
+    {
+      "id": "latam pass|x|clube|2026-12-23",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Latam Pass",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": null,
+      "ate": "2026-12-23T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+      "publicado": "2026-12-23T17:20:55.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
+          "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+          "publicado": "2026-12-23T17:20:55.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "livelo|x|clube|2026-12-23",
