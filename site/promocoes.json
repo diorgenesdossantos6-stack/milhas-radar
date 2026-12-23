@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T21:24:35.889Z",
+  "atualizadoEm": "2026-12-23T21:34:36.552Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -815,6 +815,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas",
+      "titulo": "Emita passagens nacionais na LATAM a partir de 3.613 milhas + taxas",
+      "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-23T21:30:52.000Z",
+      "ate": "2026-12-26T21:30:52.000Z",
+      "dinheiro": null,
+      "milhas": 3613,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Na Latam",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 35 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass/",
@@ -1202,22 +1219,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
-      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-17T17:00:14.000Z",
-      "ate": "2027-12-31T23:59:00.000Z",
-      "dinheiro": 900,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Portugal",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
