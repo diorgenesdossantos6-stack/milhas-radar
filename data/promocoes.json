@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-23T18:24:37.698Z",
+  "atualizadoEm": "2026-12-23T18:34:51.294Z",
   "totalAtivas": 31,
   "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
+      "titulo": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T18:25:59.000Z",
+      "ate": "2026-12-26T18:25:59.000Z",
+      "dinheiro": null,
+      "milhas": 73000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Cidade",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
       "titulo": "Partiu Floripa! Latam tem voos diretos para Florianópolis a partir de 4 mil milhas o trecho",
@@ -2631,6 +2647,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
+      "titulo": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-23T18:25:59.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 73000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Cidade",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T18:25:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com promoção de passagens aéreas para a Cidade do Cabo, na África do Sul, por 73.000 milhas o trecho + taxas, saindo do Aeroporto de Guarulhos, em São Paulo. São voos DIRETOS da South African, com 2 bagagens despachadas inclusas, com datas para viajar entre julho e novembro de 2027. Para resgatar… O post África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas ",
+      "coletadoEm": "2026-12-23T18:34:51.294Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/ultimas-horas-90-bonus-smiles-selecionados-dez26.html",
       "titulo": "Últimas horas! 90% de bônus na transferência de pontos para a Smiles - vale para clientes selecionados!",
