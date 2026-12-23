@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T13:44:35.625Z",
+  "atualizadoEm": "2026-12-23T13:54:36.539Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -931,22 +931,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas",
-      "titulo": "Smiles tem passagens aéreas a partir de 5.900 milhas + taxas",
-      "link": "https://passageirodeprimeira.com/smiles-tem-passagens-aereas-a-partir-de-5-900-milhas-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-20T13:50:44.000Z",
-      "ate": "2026-12-23T13:50:44.000Z",
-      "dinheiro": null,
-      "milhas": 5900,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
