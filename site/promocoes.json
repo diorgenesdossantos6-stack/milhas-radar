@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-23T16:04:37.822Z",
+  "atualizadoEm": "2026-12-23T16:14:36.429Z",
   "campanhasAtivas": [
     {
       "id": "smiles|90|transferencia_bonificada|2026-12-23",
@@ -313,6 +313,57 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
+    },
+    {
+      "id": "livelo|x|clube|2026-12-26",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-26T16:10:40.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 21.55,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 21.55,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",
+      "publicado": "2026-12-23T16:10:40.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
+          "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",
+          "publicado": "2026-12-23T16:10:40.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "smiles|x|clube|2026-12-25",
@@ -1071,15 +1122,6 @@
   },
   "observacoes": [
     {
-      "em": "2026-12-09T21:32:11.000Z",
-      "valor": 15.55,
-      "tipo": "transferencia_bonificada",
-      "destino": "Smiles",
-      "titulo": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
-      "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26",
-      "fonte": "Melhores Destinos"
-    },
-    {
       "em": "2026-12-10T15:42:42.000Z",
       "valor": 15.46,
       "tipo": "transferencia_bonificada",
@@ -1339,6 +1381,15 @@
       "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
       "link": "https://pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora/",
       "fonte": "Pontos pra Voar"
+    },
+    {
+      "em": "2026-12-23T16:10:40.000Z",
+      "valor": 21.55,
+      "tipo": "clube",
+      "destino": null,
+      "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",
+      "link": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
+      "fonte": "Passageiro de Primeira"
     }
   ],
   "historico": {

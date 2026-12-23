@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-23T16:04:37.822Z",
-  "totalAtivas": 27,
-  "totalCampanhasAtivas": 19,
+  "atualizadoEm": "2026-12-23T16:14:36.429Z",
+  "totalAtivas": 28,
+  "totalCampanhasAtivas": 20,
   "combinacoes": [],
   "passagens": [
     {
@@ -1723,6 +1723,17 @@
       "link": "https://pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora/",
       "fonte": "Pontos pra Voar",
       "id": "pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora"
+    },
+    {
+      "em": "2026-12-23T16:10:40.000Z",
+      "valor": 21.55,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",
+      "link": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano"
     }
   ],
   "regua": {
@@ -2122,6 +2133,57 @@
       }
     },
     {
+      "id": "livelo|x|clube|2026-12-26",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-26T16:10:40.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 21.55,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 21.55,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",
+      "publicado": "2026-12-23T16:10:40.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
+          "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",
+          "publicado": "2026-12-23T16:10:40.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "smiles|x|clube|2026-12-25",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2507,6 +2569,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano",
+      "titulo": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 - Ganhe 25 mil pontos em 1 ano!",
+      "link": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-23T16:10:40.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 21.55,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T16:10:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Oportunidade para quem ainda não é assinante do Clube Livelo 💳 Em uma nova oferta, o programa está oferecendo até 13.000 pontos bônus em novas assinaturas do Clube Essencial com o cupom CLUBEPP2027. Ao todo serão creditados até 25.000 pontos no decorrer de 12 meses, gerando um milheiro a partir de R$ 21,55 – o que é bom! A campanha é válida até domingo (27) e contempla assinaturas mensais e anuai",
+      "coletadoEm": "2026-12-23T16:14:36.429Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
       "titulo": "Partiu Floripa! Latam tem voos diretos para Florianópolis a partir de 4 mil milhas o trecho",
