@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-23T13:14:36.839Z",
+  "atualizadoEm": "2026-12-23T13:24:36.041Z",
   "totalAtivas": 26,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
+      "titulo": "Poucas datas! Voos diretos para Buenos Aires com bagagem despachada por 18.500 pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T13:19:59.000Z",
+      "ate": "2026-12-26T13:19:59.000Z",
+      "dinheiro": null,
+      "milhas": 18500,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Buenos Aires",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas",
       "titulo": "Muito barato! Voe para a Cidade do Cabo a partir de 73 mil milhas Smiles + taxas",
@@ -2469,6 +2485,41 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
+      "titulo": "Poucas datas! Voos diretos para Buenos Aires com bagagem despachada por 18.500 pontos Azul o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-23T13:19:59.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade",
+        "Aeroplan"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 18500,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Buenos Aires",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T13:19:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Nova chance de viajar para a Argentina com milhas pagando barato! O Azul Pelo Mundo está com passagens aéreas para Buenos Aires por apenas 18.500 pontos Azul + taxas aeroportuárias, com saídas do Aeroporto Internacional de Guarulhos, em São Paulo. Encontramos poucas datas para viajar em janeiro de 2027, em voos DIRETOS da Air Canada.… O post Poucas datas! Voos diretos para Buenos Aires com bagagem",
+      "coletadoEm": "2026-12-23T13:24:36.041Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas",
       "titulo": "Muito barato! Voe para a Cidade do Cabo a partir de 73 mil milhas Smiles + taxas",
