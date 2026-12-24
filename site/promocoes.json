@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T21:54:36.381Z",
+  "atualizadoEm": "2026-12-24T22:04:43.077Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
@@ -983,23 +983,6 @@
       "ehLista": false
     },
     {
-      "id": "passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas",
-      "titulo": "Voe de Fortaleza para Paris a partir de 89 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-paris-a-partir-de-89-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-21T22:00:14.000Z",
-      "ate": "2026-12-24T22:00:14.000Z",
-      "dinheiro": null,
-      "milhas": 89000,
-      "programa": "Smiles",
-      "origem": "Fortaleza",
-      "destino": "Paris",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
       "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
       "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
@@ -1032,6 +1015,22 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
+      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
+      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-17T17:00:14.000Z",
+      "ate": "2027-12-31T23:59:00.000Z",
+      "dinheiro": 900,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Portugal",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
     }
   ],
   "regua": {
