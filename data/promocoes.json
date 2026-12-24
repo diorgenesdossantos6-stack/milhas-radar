@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-24T19:24:34.880Z",
+  "atualizadoEm": "2026-12-24T19:34:37.065Z",
   "totalAtivas": 22,
   "totalCampanhasAtivas": 17,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas",
+      "titulo": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
+      "link": "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-24T19:30:33.000Z",
+      "ate": "2026-12-27T19:30:33.000Z",
+      "dinheiro": null,
+      "milhas": 42000,
+      "programa": "Azul Fidelidade",
+      "origem": "Sao Paulo",
+      "destino": "Santiago",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/passagens-bruxelas-latam-dez26",
       "titulo": "Bélgica! Passagens aéreas para Bruxelas a partir de 55 mil milhas o trecho",
@@ -2542,6 +2559,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas",
+      "titulo": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
+      "link": "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-24T19:30:33.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 42000,
+        "programa": "Azul Fidelidade",
+        "origem": "São Paulo",
+        "destino": "Santiago",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-27T19:30:33.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Santiago (SCL) a partir de 42 mil pontos Azul Fidelidade + taxas por trecho com a Turkish Airlines. Não perca essa chance de explorar a capital chilena! O post Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas apareceu primeiro em Passageiro de Primei",
+      "coletadoEm": "2026-12-24T19:34:37.065Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes",
       "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",

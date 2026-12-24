@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T19:24:34.880Z",
+  "atualizadoEm": "2026-12-24T19:34:37.065Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
@@ -626,6 +626,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas",
+      "titulo": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
+      "link": "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-24T19:30:33.000Z",
+      "ate": "2026-12-27T19:30:33.000Z",
+      "dinheiro": null,
+      "milhas": 42000,
+      "programa": "Azul Fidelidade",
+      "origem": "Sao Paulo",
+      "destino": "Santiago",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/passagens-bruxelas-latam-dez26",
       "titulo": "Bélgica! Passagens aéreas para Bruxelas a partir de 55 mil milhas o trecho",
