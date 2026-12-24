@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T16:24:50.871Z",
+  "atualizadoEm": "2026-12-24T16:34:36.500Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
@@ -359,38 +359,6 @@
       "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
-    },
-    {
-      "id": "livelo|x|clube|2026-12-24",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-24T16:30:04.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Clube Livelo: como começar o ano acumulando pontos e aproveitando benefícios exclusivos",
-      "publicado": "2026-12-21T16:30:04.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/clube-livelo-como-comecar-o-ano-acumulando-pontos-e-aproveitando-beneficios-exclusivos/",
-          "titulo": "Clube Livelo: como começar o ano acumulando pontos e aproveitando benefícios exclusivos",
-          "publicado": "2026-12-21T16:30:04.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "latam pass|x|acumulo|2027-01-31",
