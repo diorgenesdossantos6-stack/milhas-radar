@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-24T10:54:37.085Z",
-  "totalAtivas": 24,
-  "totalCampanhasAtivas": 18,
+  "atualizadoEm": "2026-12-24T11:04:35.581Z",
+  "totalAtivas": 25,
+  "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
     {
@@ -2110,6 +2110,38 @@
       }
     },
     {
+      "id": "latam pass|x|transferencia_bonificada|2026-12-27",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Latam Pass",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-27T11:00:08.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Quando vale a pena transferir pontos Livelo para o LATAM Pass?",
+      "publicado": "2026-12-24T11:00:08.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
+          "titulo": "Quando vale a pena transferir pontos Livelo para o LATAM Pass?",
+          "publicado": "2026-12-24T11:00:08.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2602,6 +2634,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass",
+      "titulo": "Quando vale a pena transferir pontos Livelo para o LATAM Pass?",
+      "link": "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-24T11:00:08.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Livelo -> Latam Pass",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-27T11:00:08.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Transferir pontos Livelo para o LATAM Pass pode ser vantajoso, especialmente durante promoções de transferência bonificada. Com campanhas que oferecem milhas extras, é possível aumentar seu saldo e garantir passagens com condições melhores. Neste guia, explicamos quando essa estratégia faz sentido e quais cuidados tomar antes de transferir seus pontos. O post Quando vale a pena transferir pontos L",
+      "coletadoEm": "2026-12-24T11:04:35.581Z",
+      "nota": 10
+    },
     {
       "id": "passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas",
       "titulo": "Emita passagens nacionais na LATAM a partir de 3.613 milhas + taxas",
