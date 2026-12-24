@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T20:54:36.171Z",
+  "atualizadoEm": "2026-12-24T21:04:37.332Z",
   "totalAtivas": 22,
   "totalCampanhasAtivas": 17,
   "combinacoes": [],
@@ -334,23 +334,6 @@
       "origem": "Fortaleza",
       "destino": "Paris",
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas",
-      "titulo": "Alerta de passagens PPV! Trechos no Azul Fidelidade a partir de 3.500 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-azul-fidelidade-3500-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-21T21:00:33.000Z",
-      "ate": "2026-12-24T21:00:33.000Z",
-      "dinheiro": null,
-      "milhas": 3500,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Trechos Azul Fidelidade",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
