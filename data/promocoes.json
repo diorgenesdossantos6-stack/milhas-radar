@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T08:24:39.005Z",
+  "atualizadoEm": "2026-12-24T08:34:36.723Z",
   "totalAtivas": 24,
   "totalCampanhasAtivas": 18,
   "combinacoes": [],
@@ -411,7 +411,9 @@
       "trechoDe": "endereco"
     }
   ],
-  "erros": [],
+  "erros": [
+    "HTTP 503"
+  ],
   "historico": {
     "Azul Fidelidade": {
       "maxPercentual": 100,
