@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-23T23:54:38.363Z",
+  "atualizadoEm": "2026-12-24T00:04:39.219Z",
   "campanhasAtivas": [
-    {
-      "id": "smiles|90|transferencia_bonificada|2026-12-23",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": 90,
-      "ate": "2026-12-23T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 69,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Smiles oferece 90% de bônus na transferência de pontos para clientes selecionados",
-      "publicado": "2026-12-21T14:44:45.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/ultimas-horas-90-bonus-smiles-selecionados-dez26.html",
-          "titulo": "Últimas horas! 90% de bônus na transferência de pontos para a Smiles - vale para clientes selecionados!",
-          "publicado": "2026-12-23T18:00:48.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "90% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 2,
-        "texto": "costuma repetir a cada 90 dias"
-      }
-    },
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
       "tipo": "compra_pontos",
@@ -127,46 +87,6 @@
           "link": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
           "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
           "publicado": "2026-12-22T16:30:28.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "35% contra um teto de 40% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 1,
-        "texto": "costuma repetir a cada 60 dias"
-      }
-    },
-    {
-      "id": "latam pass|35|transferencia_bonificada|2026-12-23",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 35,
-      "ate": "2026-12-23T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 31,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Prorrogado! Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
-      "publicado": "2026-12-22T14:04:35.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/prorrogado-latam-pass-nubank-ultravioleta-25-dez26.html",
-          "titulo": "Prorrogado! Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus",
-          "publicado": "2026-12-22T14:04:35.000Z"
         }
       ],
       "referencia": {
@@ -275,76 +195,6 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
-    },
-    {
-      "id": "latam pass|x|clube|2026-12-23",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Latam Pass",
-      "origens": [
-        "Itau"
-      ],
-      "percentual": null,
-      "ate": "2026-12-23T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
-      "publicado": "2026-12-23T17:20:55.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
-          "titulo": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
-          "publicado": "2026-12-23T17:20:55.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-23",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-23T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 5,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Faça o upgrade para o Clube Livelo Premium e receba até 378.000 pontos",
-      "publicado": "2026-12-21T18:00:14.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/termina-18h-receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245/",
-          "titulo": "Termina 18h! Receba até 375.000 pontos ao assinar o Clube Livelo - CPM a partir de R$ 22,45",
-          "publicado": "2026-12-23T13:58:42.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/faca-upgrade-clube-livelo-premium-receba-ate-378000-pontos/",
-          "titulo": "Faça o upgrade para o Clube Livelo Premium e receba até 378.000 pontos",
-          "publicado": "2026-12-22T13:00:11.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "smiles|x|clube|2026-12-26",
