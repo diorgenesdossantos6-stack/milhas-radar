@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T13:34:37.744Z",
+  "atualizadoEm": "2026-12-24T13:44:43.816Z",
   "totalAtivas": 25,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
@@ -76,6 +76,22 @@
       "data": "2027-02-22",
       "comMilhas": true,
       "cabine": "Economy"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+      "titulo": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T20:44:38.000Z",
+      "ate": "2026-12-26T20:44:38.000Z",
+      "dinheiro": 304,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade",
@@ -394,22 +410,6 @@
       "data": "2027-02-22",
       "comMilhas": false,
       "cabine": "Economy"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
-      "titulo": "Arraial do Cabo e Búzios! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-21T15:24:34.000Z",
-      "ate": "2026-12-24T15:24:34.000Z",
-      "dinheiro": null,
-      "milhas": 5000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Cabo Frio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2797,6 +2797,41 @@
       "confiancaPrazo": "baixa",
       "resumo": "Que tal aproveitar que o Natal está chegando e planejar sua próxima viagem aos Estados Unidos usando milhas LATAM Pass? O alerta de passagens PPV desta rodada reúne oportunidades de emissão para diferentes destinos norte-americanos, com passagens a partir de 35 mil milhas + taxas. Confira as opções selecionadas e aproveite para planejar sua próxima…",
       "coletadoEm": "2026-12-23T21:04:36.327Z",
+      "nota": 0
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+      "titulo": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+      "fonte": "melhoresdestinos",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-23T20:44:38.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass",
+        "Azul Fidelidade"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 304,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-26T20:44:38.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Este é oficialmente o último post de promoções de passagens aéreas do ano (ou não, afinal a gente tá sempre de olho!). Bora aproveitar os melhores preços da Azul, Gol e Latam, com voos a partir de R$ 304 ida e volta! Dentre os destaques estão os preços para voar para Floripa no verão! Tem…",
+      "coletadoEm": "2026-12-24T13:44:43.816Z",
       "nota": 0
     },
     {

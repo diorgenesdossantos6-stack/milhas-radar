@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T13:34:37.744Z",
+  "atualizadoEm": "2026-12-24T13:44:43.816Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
@@ -770,6 +770,22 @@
       "cabine": "Economy"
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+      "titulo": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
+      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-23T20:44:38.000Z",
+      "ate": "2026-12-26T20:44:38.000Z",
+      "dinheiro": 304,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! 15 opções de voos para o Nordeste a partir de 7 mil pontos Azul Fidelidade",
       "link": "https://pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade/",
@@ -1086,22 +1102,6 @@
       "data": "2027-02-22",
       "comMilhas": false,
       "cabine": "Economy"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
-      "titulo": "Arraial do Cabo e Búzios! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-21T15:24:34.000Z",
-      "ate": "2026-12-24T15:24:34.000Z",
-      "dinheiro": null,
-      "milhas": 5000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Cabo Frio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
