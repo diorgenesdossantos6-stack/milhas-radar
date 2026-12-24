@@ -1,9 +1,48 @@
 {
-  "atualizadoEm": "2026-12-24T21:04:37.332Z",
+  "atualizadoEm": "2026-12-24T21:14:35.324Z",
   "totalAtivas": 22,
   "totalCampanhasAtivas": 17,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas",
+      "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-24T21:10:50.000Z",
+      "ate": "2026-12-27T21:10:50.000Z",
+      "dinheiro": null,
+      "milhas": 71000,
+      "programa": "Smiles",
+      "origem": "Smiles Tem",
+      "destino": "Miami",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
+      "id": "pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass",
+      "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/",
+      "fonte": "companhia",
+      "publicado": "2026-12-24T21:00:18.000Z",
+      "ate": "2026-12-27T21:00:18.000Z",
+      "dinheiro": null,
+      "milhas": 3472,
+      "programa": "Latam Pass",
+      "origem": "Curitiba",
+      "destino": "LDB",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "CWB",
+      "iataDestino": "LDB",
+      "data": "2027-03-08",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas",
       "titulo": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
@@ -371,22 +410,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
-      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-17T17:00:14.000Z",
-      "ate": "2027-12-31T23:59:00.000Z",
-      "dinheiro": 900,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Portugal",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2542,6 +2565,75 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas",
+      "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
+      "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-24T21:10:50.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "AAdvantage"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 71000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Miami",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-27T21:10:50.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Miami (MIA). Os voos são operados pela American Airlines e a emissão pode ser feita a partir de 71.200 milhas Smiles + taxas por trecho. O post Smiles tem passagens para Miami a partir de 71 mil milhas + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-24T21:14:35.324Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass",
+      "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-24T21:00:18.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3472,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-27T21:00:18.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A véspera de Natal chegou com oportunidades para quem deseja viajar pelo Brasil usando milhas! No alerta de passagens PPV de hoje, encontramos emissões nacionais a partir de 3.472 milhas LATAM Pass + taxas. Confira os destinos, consulte as datas disponíveis e aproveite para planejar sua próxima viagem! Passagens nacionais no LATAM Pass Para garantir…",
+      "coletadoEm": "2026-12-24T21:14:35.324Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas",
       "titulo": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
