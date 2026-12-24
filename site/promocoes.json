@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T19:04:36.478Z",
+  "atualizadoEm": "2026-12-24T19:14:34.790Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
@@ -972,23 +972,6 @@
       "programa": null,
       "origem": null,
       "destino": "Livelo",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas",
-      "titulo": "Alerta de passagens PPV! Trechos pelo Brasil a partir de 9.800 milhas Smiles + taxas",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-trechos-brasil-9800-milhas-smiles-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-21T19:13:35.000Z",
-      "ate": "2026-12-24T19:13:35.000Z",
-      "dinheiro": null,
-      "milhas": 9800,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Trechos Brasil",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
