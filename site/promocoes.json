@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-24T04:24:54.022Z",
+  "atualizadoEm": "2026-12-24T04:34:35.803Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
@@ -102,7 +102,7 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 1,
+        "desde": 2,
         "texto": "costuma repetir a cada 60 dias"
       }
     },
