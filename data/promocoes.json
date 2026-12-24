@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-24T14:54:37.729Z",
-  "totalAtivas": 25,
-  "totalCampanhasAtivas": 19,
+  "atualizadoEm": "2026-12-24T15:04:35.807Z",
+  "totalAtivas": 24,
+  "totalCampanhasAtivas": 18,
   "combinacoes": [],
   "passagens": [
     {
@@ -1972,41 +1972,6 @@
       }
     },
     {
-      "id": "smiles|80|compra_pontos|2026-12-24",
-      "tipo": "compra_pontos",
-      "tipoNome": "Compra de pontos com desconto",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": 80,
-      "ate": "2026-12-24T15:03:10.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 48,
-      "custoMilheiro": 16,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
-      "publicado": "2026-12-21T15:03:10.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/confiram-os-e-mails-smiles-oferece-cupom-de-80-de-desconto-para-compra-de-milhas-2/",
-          "titulo": "Confiram os e-mails! Smiles oferece cupom de 80% de desconto para compra de milhas",
-          "publicado": "2026-12-21T15:03:10.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Não vale",
-      "motivo": "R$ 16,00 sai mais caro que comprar pronto a R$ 16,00",
-      "baseVeredito": "compra",
-      "teto": null
-    },
-    {
       "id": "latam pass|35|transferencia_bonificada|2026-12-25",
       "tipo": "transferencia_bonificada",
       "tipoNome": "Transferência bonificada",
@@ -2169,6 +2134,38 @@
       ]
     },
     {
+      "id": "livelo|x|clube|2026-12-30",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
+      "publicado": "2026-12-24T15:00:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes/",
+          "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
+          "publicado": "2026-12-24T15:00:17.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-26",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2326,41 +2323,6 @@
           "link": "https://passageirodeprimeira.com/clube-livelo-como-comecar-o-ano-acumulando-pontos-e-aproveitando-beneficios-exclusivos/",
           "titulo": "Clube Livelo: como começar o ano acumulando pontos e aproveitando benefícios exclusivos",
           "publicado": "2026-12-21T16:30:04.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-24",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-24T15:02:06.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 15,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Natal na Livelo! Ganhe até 15 pontos por real em mais de 80 lojas parceiras",
-      "publicado": "2026-12-21T15:02:06.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/natal-livelo-ganhe-ate-15-pontos-real-mais-80-lojas-parceiras/",
-          "titulo": "Natal na Livelo! Ganhe até 15 pontos por real em mais de 80 lojas parceiras",
-          "publicado": "2026-12-21T15:02:06.000Z"
         }
       ],
       "referencia": {
@@ -2635,6 +2597,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes",
+      "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
+      "link": "https://pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-24T15:00:17.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Livelo está com uma campanha de adesão ao Clube Livelo Essencial, que permite aos novos assinantes acumular 23 mil pontos, tanto na modalidade mensal quanto na anual. A promoção é válida até o dia 30 de dezembro. Confira os valores de cada modalidade, as condições da campanha e veja como aproveitar essa oportunidade! Clube…",
+      "coletadoEm": "2026-12-24T15:04:35.807Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/passagens-bruxelas-latam-dez26",
       "titulo": "Bélgica! Passagens aéreas para Bruxelas a partir de 55 mil milhas o trecho",
