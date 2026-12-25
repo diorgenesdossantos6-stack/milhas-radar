@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T15:14:36.012Z",
+  "atualizadoEm": "2026-12-25T15:24:37.192Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|35|transferencia_bonificada|2026-12-25",
@@ -969,22 +969,6 @@
       "ehLista": false
     },
     {
-      "id": "melhoresdestinos.com.br/milhas/voos-natal-smiles-gol-dez26",
-      "titulo": "Partiu Nordeste! Passagens aéreas para Natal a partir de 16.900 milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-natal-smiles-gol-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-22T15:19:22.000Z",
-      "ate": "2026-12-25T15:19:22.000Z",
-      "dinheiro": null,
-      "milhas": 16900,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Natal",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
       "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
       "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
@@ -1017,6 +1001,22 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
+      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
+      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-17T17:00:14.000Z",
+      "ate": "2027-12-31T23:59:00.000Z",
+      "dinheiro": 900,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Portugal",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
     }
   ],
   "regua": {
