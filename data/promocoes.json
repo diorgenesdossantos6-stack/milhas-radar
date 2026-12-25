@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T04:14:49.240Z",
+  "atualizadoEm": "2026-12-25T04:34:36.373Z",
   "totalAtivas": 22,
   "totalCampanhasAtivas": 17,
   "combinacoes": [],
@@ -2006,8 +2006,9 @@
       "teto": 40,
       "esperar": {
         "cadencia": 60,
-        "desde": 2,
-        "texto": "costuma repetir a cada 60 dias"
+        "desde": 3,
+        "falta": 57,
+        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
