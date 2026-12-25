@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T13:24:37.448Z",
+  "atualizadoEm": "2026-12-25T13:34:36.085Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|60|compra_pontos|2026-12-25",
@@ -662,6 +662,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles",
+      "titulo": "5 voos nacionais a partir de 7 mil milhas Smiles",
+      "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-25T13:30:33.000Z",
+      "ate": "2026-12-28T13:30:33.000Z",
+      "dinheiro": null,
+      "milhas": 7000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": true
+    },
+    {
       "id": "passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas",
       "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
       "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
@@ -1050,22 +1066,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
-      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-17T17:00:14.000Z",
-      "ate": "2027-12-31T23:59:00.000Z",
-      "dinheiro": 900,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Portugal",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "regua": {
