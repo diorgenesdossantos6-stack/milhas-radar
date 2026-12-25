@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-25T15:54:35.722Z",
-  "totalAtivas": 21,
-  "totalCampanhasAtivas": 17,
+  "atualizadoEm": "2026-12-25T16:04:37.307Z",
+  "totalAtivas": 22,
+  "totalCampanhasAtivas": 18,
   "combinacoes": [],
   "passagens": [
     {
@@ -1856,6 +1856,17 @@
       "link": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
       "fonte": "Passageiro de Primeira",
       "id": "passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano"
+    },
+    {
+      "em": "2026-12-25T16:00:02.000Z",
+      "valor": 12.42,
+      "tipo": "clube",
+      "programa": null,
+      "destino": "Smiles",
+      "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
+      "link": "https://pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos/",
+      "fonte": "Pontos pra Voar",
+      "id": "pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos"
     }
   ],
   "regua": {
@@ -2143,6 +2154,54 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
+    },
+    {
+      "id": "smiles|x|clube|2026-12-28",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2026-12-28T16:00:02.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 12.42,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 12.42,
+        "origem": "publicado na matéria",
+        "veredito": "vale",
+        "rotulo": "Bom preço",
+        "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+        "base": "clube",
+        "regua": {
+          "valor": 17.54,
+          "base": "mercado",
+          "texto": "o que o mercado paga pelo milheiro Smiles"
+        },
+        "programa": "Smiles"
+      },
+      "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
+      "publicado": "2026-12-25T16:00:02.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos/",
+          "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
+          "publicado": "2026-12-25T16:00:02.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "vale",
+      "rotulo": "Bom preço",
+      "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
+      "baseVeredito": "clube",
+      "teto": null
     },
     {
       "id": "esfera|x|acumulo|2026-12-28",
@@ -2551,6 +2610,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos",
+      "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
+      "link": "https://pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-25T16:00:02.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 12.42,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-28T16:00:02.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Segue valendo a promoção de adesão ao Clube Smiles 1.000! Quem ainda não é assinante pode aproveitar a campanha para garantir até 15 mil milhas na hora, com opções de assinatura mensal e anual. O destaque fica por conta do custo do milheiro, que parte de apenas R$ 12,42. Confira os valores de cada modalidade…",
+      "coletadoEm": "2026-12-25T16:04:37.307Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/natal-esfera-turbine-saldo-ate-24-pontos-real",
       "titulo": "Natal na Esfera: turbine seu saldo com até 24 pontos por real",
