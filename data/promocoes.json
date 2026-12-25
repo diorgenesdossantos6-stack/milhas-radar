@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-25T16:24:41.152Z",
-  "totalAtivas": 22,
-  "totalCampanhasAtivas": 18,
+  "atualizadoEm": "2026-12-25T16:34:33.253Z",
+  "totalAtivas": 21,
+  "totalCampanhasAtivas": 17,
   "combinacoes": [],
   "passagens": [
     {
@@ -1952,47 +1952,6 @@
     }
   },
   "campanhasAtivas": [
-    {
-      "id": "latam pass|35|transferencia_bonificada|2026-12-25",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Latam Pass",
-      "origens": [],
-      "percentual": 35,
-      "ate": "2026-12-25T16:30:28.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 31,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
-      "publicado": "2026-12-22T16:30:28.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
-          "titulo": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
-          "publicado": "2026-12-22T16:30:28.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "35% contra um teto de 40% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 40,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
-      }
-    },
     {
       "id": "latam pass|50|clube|2027-01-31",
       "tipo": "clube",
