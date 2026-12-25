@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T17:54:35.435Z",
+  "atualizadoEm": "2026-12-25T18:04:35.573Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -942,22 +942,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-gol-buenos-aires-argentina-dez26",
-      "titulo": "Argentina! Voos para Buenos Aires a partir de 26.500 milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-gol-buenos-aires-argentina-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-22T17:59:44.000Z",
-      "ate": "2026-12-25T17:59:44.000Z",
-      "dinheiro": null,
-      "milhas": 26500,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Buenos Aires",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
