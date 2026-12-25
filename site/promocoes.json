@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T16:54:44.548Z",
+  "atualizadoEm": "2026-12-25T17:04:42.918Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -956,22 +956,6 @@
       "origem": null,
       "destino": "Buenos Aires",
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-29000-milhas-smiles-taxas",
-      "titulo": "Alerta PPV! Passagens internacionais a partir de 29.000 milhas Smiles + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-29000-milhas-smiles-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-22T17:00:48.000Z",
-      "ate": "2026-12-25T17:00:48.000Z",
-      "dinheiro": null,
-      "milhas": 29000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false
     },
