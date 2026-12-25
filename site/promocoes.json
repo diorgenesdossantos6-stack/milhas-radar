@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T14:54:35.340Z",
+  "atualizadoEm": "2026-12-25T15:04:37.100Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|35|transferencia_bonificada|2026-12-25",
@@ -205,6 +205,35 @@
       ]
     },
     {
+      "id": "esfera|x|acumulo|2026-12-28",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Esfera",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-28T15:00:28.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 24,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Natal na Esfera: turbine seu saldo com até 24 pontos por real",
+      "publicado": "2026-12-25T15:00:28.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/natal-esfera-turbine-saldo-ate-24-pontos-real/",
+          "titulo": "Natal na Esfera: turbine seu saldo com até 24 pontos por real",
+          "publicado": "2026-12-25T15:00:28.000Z"
+        }
+      ]
+    },
+    {
       "id": "livelo|x|clube|2026-12-30",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -314,54 +343,6 @@
       "veredito": "nao vale",
       "rotulo": "Caro",
       "motivo": "milheiro a R$ 21,55 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
-    },
-    {
-      "id": "smiles|x|clube|2026-12-25",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-25T15:00:25.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 12.42,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 12.42,
-        "origem": "publicado na matéria",
-        "veredito": "vale",
-        "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-        "base": "clube",
-        "regua": {
-          "valor": 17.54,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Smiles"
-        },
-        "programa": "Smiles"
-      },
-      "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
-      "publicado": "2026-12-22T15:00:25.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/assine-clube-1000-smiles-cupom-receba-15-mil-milhas-hora/",
-          "titulo": "Assine o Clube 1.000 da Smiles com cupom e receba 15 mil milhas na hora",
-          "publicado": "2026-12-22T15:00:25.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
     },
