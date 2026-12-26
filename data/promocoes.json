@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T18:54:35.638Z",
+  "atualizadoEm": "2026-12-26T19:04:36.804Z",
   "totalAtivas": 19,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
@@ -180,38 +180,6 @@
       "destino": null,
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade",
-      "titulo": "Alerta PPV! 15 opções de voos para o Nordeste a partir de 7 mil pontos Azul Fidelidade",
-      "link": "https://pontospravoar.com/alerta-ppv-15-opcoes-de-voos-para-o-nordeste-a-partir-de-7-mil-pontos-azul-fidelidade/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-23T19:00:57.000Z",
-      "ate": "2026-12-26T19:00:57.000Z",
-      "dinheiro": null,
-      "milhas": 7000,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Nordeste",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": true
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
-      "titulo": "Muito bom! Latam Pass tem voos de São Paulo para Orlando por 82 mil milhas IDA E VOLTA",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-23T18:59:18.000Z",
-      "ate": "2026-12-26T18:59:18.000Z",
-      "dinheiro": null,
-      "milhas": 82000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Orlando",
-      "idaEVolta": true,
-      "taxas": true,
       "ehLista": false
     },
     {
