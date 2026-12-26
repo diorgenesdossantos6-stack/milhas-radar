@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T14:54:35.955Z",
+  "atualizadoEm": "2026-12-26T15:04:44.325Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -620,6 +620,23 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas",
+      "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-26T15:00:11.000Z",
+      "ate": "2026-12-29T15:00:11.000Z",
+      "dinheiro": null,
+      "milhas": 3472,
+      "programa": null,
+      "origem": null,
+      "destino": "Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
       "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles",
       "titulo": "5 voos nacionais a partir de 7 mil milhas Smiles",
       "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles/",
@@ -890,22 +907,6 @@
       "programa": "Latam Pass",
       "origem": null,
       "destino": "Florianópolis",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
-      "titulo": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-23T15:03:32.000Z",
-      "ate": "2026-12-26T15:03:32.000Z",
-      "dinheiro": null,
-      "milhas": 3613,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false

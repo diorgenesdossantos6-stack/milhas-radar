@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-26T14:54:35.955Z",
+  "atualizadoEm": "2026-12-26T15:04:44.325Z",
   "totalAtivas": 21,
   "totalCampanhasAtivas": 17,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas",
+      "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-26T15:00:11.000Z",
+      "ate": "2026-12-29T15:00:11.000Z",
+      "dinheiro": null,
+      "milhas": 3472,
+      "programa": null,
+      "origem": null,
+      "destino": "Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles",
       "titulo": "5 voos nacionais a partir de 7 mil milhas Smiles",
@@ -275,22 +292,6 @@
       "programa": "Latam Pass",
       "origem": null,
       "destino": "Florianópolis",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
-      "titulo": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-23T15:03:32.000Z",
-      "ate": "2026-12-26T15:03:32.000Z",
-      "dinheiro": null,
-      "milhas": 3613,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
@@ -2504,6 +2505,38 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas",
+      "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-26T15:00:11.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3472,
+        "programa": null,
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-29T15:00:11.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A edição do alerta de passagens deste sábado está no ar! Como de costume, nossa equipe reuniu 15 opções de trechos pelo Brasil para você emitir, gastando a partir de 3.472 milhas + taxas. Abaixo, veja as disponibilidades e aproveite para garantir a próxima viagem. Passagens nacionais com pontos e milhas Na tabela a seguir,…",
+      "coletadoEm": "2026-12-26T15:04:44.325Z",
+      "nota": 10
+    },
     {
       "id": "pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos",
       "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
