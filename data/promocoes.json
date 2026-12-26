@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T13:14:36.175Z",
+  "atualizadoEm": "2026-12-26T13:24:33.987Z",
   "totalAtivas": 21,
   "totalCampanhasAtivas": 17,
   "combinacoes": [],
@@ -291,22 +291,6 @@
       "programa": "Latam Pass",
       "origem": null,
       "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
-      "titulo": "Poucas datas! Voos diretos para Buenos Aires com bagagem despachada por 18.500 pontos Azul o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-diretos-buenos-aires-pontos-azul-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-23T13:19:59.000Z",
-      "ate": "2026-12-26T13:19:59.000Z",
-      "dinheiro": null,
-      "milhas": 18500,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Buenos Aires",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
