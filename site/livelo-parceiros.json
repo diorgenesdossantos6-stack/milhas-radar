@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T10:14:45.739Z",
+  "atualizadoEm": "2026-12-26T10:24:37.543Z",
   "lidoEm": "2026-12-10T02:14:32.634Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": false,
@@ -115,5 +115,5 @@
       "regras": "Se o usuário participante realizar o pagamento de seu pedido através de: Cupom de Desconto, Vale-Compra e Gift Card, estes valores não serão considerados para efeito de acúmulo de Pontos Livelo."
     }
   ],
-  "erro": "HTTP 403"
+  "erro": "__NEXT_DATA__ nao encontrado"
 }
