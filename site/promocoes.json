@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T20:44:37.471Z",
+  "atualizadoEm": "2026-12-26T20:54:36.302Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -699,22 +699,6 @@
       "data": "2027-02-22",
       "comMilhas": true,
       "cabine": "Economy"
-    },
-    {
-      "id": "melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
-      "titulo": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
-      "link": "https://www.melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-23T20:44:38.000Z",
-      "ate": "2026-12-26T20:44:38.000Z",
-      "dinheiro": 304,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
-      "taxas": false,
-      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
