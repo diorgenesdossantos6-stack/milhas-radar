@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T15:54:37.547Z",
+  "atualizadoEm": "2026-12-26T16:04:48.920Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -894,22 +894,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
-      "titulo": "Partiu Floripa! Latam tem voos diretos para Florianópolis a partir de 4 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-latam-floripa-sp-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-23T15:57:47.000Z",
-      "ate": "2026-12-26T15:57:47.000Z",
-      "dinheiro": null,
-      "milhas": 4000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Florianópolis",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
