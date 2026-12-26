@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T18:04:35.948Z",
+  "atualizadoEm": "2026-12-26T18:14:34.964Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -592,23 +592,17 @@
       "id": "pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass",
       "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
       "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-24T21:00:18.000Z",
       "ate": "2026-12-27T21:00:18.000Z",
       "dinheiro": null,
       "milhas": 3472,
       "programa": "Latam Pass",
-      "origem": "Curitiba",
-      "destino": "LDB",
+      "origem": null,
+      "destino": null,
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "CWB",
-      "iataDestino": "LDB",
-      "data": "2027-03-08",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
+      "ehLista": false
     },
     {
       "id": "passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas",
@@ -682,23 +676,18 @@
       "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass",
       "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 35 mil milhas LATAM Pass",
       "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass/",
-      "fonte": "companhia",
+      "fonte": "Pontos pra Voar",
       "publicado": "2026-12-23T21:00:02.000Z",
       "ate": "2026-12-26T21:00:02.000Z",
       "dinheiro": null,
       "milhas": 35000,
       "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "MCO",
-      "idaEVolta": true,
+      "origem": null,
+      "destino": "Estados Unidos",
+      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "GRU",
-      "iataDestino": "MCO",
-      "data": "2027-02-22",
-      "comMilhas": true,
-      "cabine": "Economy"
+      "trechoDe": "endereco"
     },
     {
       "id": "melhoresdestinos.com.br/promocao/passagens-nacionais-23-12-26",
