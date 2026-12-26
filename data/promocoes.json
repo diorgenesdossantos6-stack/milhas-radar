@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T18:24:39.150Z",
+  "atualizadoEm": "2026-12-26T18:34:34.859Z",
   "totalAtivas": 19,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
@@ -211,22 +211,6 @@
       "origem": "São Paulo",
       "destino": "Orlando",
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
-      "titulo": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-23T18:25:59.000Z",
-      "ate": "2026-12-26T18:25:59.000Z",
-      "dinheiro": null,
-      "milhas": 73000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Cidade",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false
     },
