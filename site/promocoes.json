@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T21:24:36.064Z",
+  "atualizadoEm": "2026-12-26T21:34:35.734Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -656,23 +656,6 @@
       "programa": "Azul Fidelidade",
       "origem": "Azul Pelo Mundo Tem",
       "destino": "Buenos Aires",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas",
-      "titulo": "Emita passagens nacionais na LATAM a partir de 3.613 milhas + taxas",
-      "link": "https://passageirodeprimeira.com/emita-passagens-nacionais-na-latam-a-partir-de-3-613-milhas-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-23T21:30:52.000Z",
-      "ate": "2026-12-26T21:30:52.000Z",
-      "dinheiro": null,
-      "milhas": 3613,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Na Latam",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
