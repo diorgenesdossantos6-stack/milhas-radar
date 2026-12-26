@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T20:54:36.302Z",
+  "atualizadoEm": "2026-12-26T21:04:38.647Z",
   "totalAtivas": 19,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
@@ -143,28 +143,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass",
-      "titulo": "Alerta PPV! Passagens para os Estados Unidos a partir de 35 mil milhas LATAM Pass",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-para-os-estados-unidos-a-partir-de-35-mil-milhas-latam-pass/",
-      "fonte": "companhia",
-      "publicado": "2026-12-23T21:00:02.000Z",
-      "ate": "2026-12-26T21:00:02.000Z",
-      "dinheiro": null,
-      "milhas": 35000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "MCO",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "companhia",
-      "iataOrigem": "GRU",
-      "iataDestino": "MCO",
-      "data": "2027-02-22",
-      "comMilhas": true,
-      "cabine": "Economy"
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
