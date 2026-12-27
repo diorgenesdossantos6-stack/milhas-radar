@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T21:04:37.127Z",
+  "atualizadoEm": "2026-12-27T21:14:33.579Z",
   "totalAtivas": 18,
   "totalCampanhasAtivas": 14,
   "combinacoes": [],
@@ -52,23 +52,6 @@
       "idaEVolta": false,
       "taxas": false,
       "ehLista": true
-    },
-    {
-      "id": "passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas",
-      "titulo": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
-      "link": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-24T21:10:50.000Z",
-      "ate": "2026-12-27T21:10:50.000Z",
-      "dinheiro": null,
-      "milhas": 71000,
-      "programa": "Smiles",
-      "origem": "Smiles Tem",
-      "destino": "Miami",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
