@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T13:04:35.930Z",
+  "atualizadoEm": "2026-12-27T13:14:35.198Z",
   "totalAtivas": 18,
   "totalCampanhasAtivas": 14,
   "combinacoes": [],
@@ -105,23 +105,6 @@
       "origem": "Sao Paulo",
       "destino": "Santiago",
       "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/passagens-bruxelas-latam-dez26",
-      "titulo": "Bélgica! Passagens aéreas para Bruxelas a partir de 55 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/passagens-bruxelas-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-24T13:13:49.000Z",
-      "ate": "2026-12-27T13:13:49.000Z",
-      "dinheiro": null,
-      "milhas": 55000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Bruxelas Latam Dez26",
-      "idaEVolta": false,
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
