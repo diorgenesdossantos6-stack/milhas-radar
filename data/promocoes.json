@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-27T12:04:35.166Z",
+  "atualizadoEm": "2026-12-27T12:14:39.462Z",
   "totalAtivas": 18,
   "totalCampanhasAtivas": 14,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-27T12:00:37.000Z",
+      "ate": "2026-12-30T12:00:37.000Z",
+      "dinheiro": null,
+      "milhas": 7120,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas",
       "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
@@ -2223,6 +2239,38 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas",
+      "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos + taxas",
+      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-27T12:00:37.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [],
+      "par": "indefinido",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 7120,
+        "programa": null,
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-30T12:00:37.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Programando suas viagens para 2027? Na edição do alerta de passagens PPV deste domingo, reunimos 15 sugestões de trechos internacionais a partir de 7.120 pontos + taxas, para viajar nos próximos meses. Abaixo, confira os detalhes! Passagens internacionais Nessa tabela, mesclamos algumas emissões dos três programas de companhias aéreas nacionais para você aproveitar e emitir…",
+      "coletadoEm": "2026-12-27T12:14:39.462Z",
+      "nota": 10
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas",
       "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
