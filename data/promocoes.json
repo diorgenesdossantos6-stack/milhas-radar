@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-27T20:54:37.774Z",
+  "atualizadoEm": "2026-12-27T21:04:37.127Z",
   "totalAtivas": 18,
   "totalCampanhasAtivas": 14,
   "combinacoes": [],
@@ -69,28 +69,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass",
-      "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
-      "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/",
-      "fonte": "companhia",
-      "publicado": "2026-12-24T21:00:18.000Z",
-      "ate": "2026-12-27T21:00:18.000Z",
-      "dinheiro": null,
-      "milhas": 3472,
-      "programa": "Latam Pass",
-      "origem": "Curitiba",
-      "destino": "LDB",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "CWB",
-      "iataDestino": "LDB",
-      "data": "2027-03-08",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
