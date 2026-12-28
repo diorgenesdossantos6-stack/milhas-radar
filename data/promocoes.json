@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-28T13:04:45.302Z",
-  "totalAtivas": 19,
-  "totalCampanhasAtivas": 14,
+  "atualizadoEm": "2026-12-28T13:14:35.781Z",
+  "totalAtivas": 20,
+  "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
     {
@@ -1795,6 +1795,38 @@
       ]
     },
     {
+      "id": "livelo|x|clube|2026-12-29",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
+      "publicado": "2026-12-28T13:10:43.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/receba-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468-2/",
+          "titulo": "Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
+          "publicado": "2026-12-28T13:10:43.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|clube|2026-12-28",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2174,6 +2206,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/receba-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468-2",
+      "titulo": "Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
+      "link": "https://passageirodeprimeira.com/receba-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468-2/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-28T13:10:43.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "[Oferta] Muito bom! O Clube Livelo Premium está oferecendo até 100.000 pontos bônus em novas assinaturas, totalizando até 380.000 pontos ao longo de 12 meses, com CPM a partir de R$ 24,68. A promoção é válida até amanhã (29) e requer o uso do cupom “CLUBEPPDEZ”. O post Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68 apareceu primeiro em Passageiro de Primeira",
+      "coletadoEm": "2026-12-28T13:14:35.781Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade",
       "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
