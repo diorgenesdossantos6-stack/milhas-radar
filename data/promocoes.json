@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-28T18:04:36.094Z",
+  "atualizadoEm": "2026-12-28T18:14:37.604Z",
   "totalAtivas": 23,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles",
+      "titulo": "Alerta PPV! Confira passagens para Buenos Aires a partir de 30 mil milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-28T18:00:29.000Z",
+      "ate": "2026-12-31T18:00:29.000Z",
+      "dinheiro": null,
+      "milhas": 30000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Buenos Aires",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass",
       "titulo": "Alerta PPV: aproveite passagens nacionais a partir de 3.803 milhas LATAM Pass",
@@ -2258,6 +2275,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles",
+      "titulo": "Alerta PPV! Confira passagens para Buenos Aires a partir de 30 mil milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-28T18:00:29.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 30000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Buenos Aires",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T18:00:29.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Entre os destinos internacionais mais procurados pelos brasileiros, Buenos Aires é o destaque do alerta de passagens PPV de hoje! Encontramos boas oportunidades de emissões pela Smiles, com voos para a capital argentina a partir de 30 mil milhas + taxas, saindo de diferentes cidades brasileiras. Se a Argentina está nos seus planos para 2027,…",
+      "coletadoEm": "2026-12-28T18:14:37.604Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass",
       "titulo": "Alerta PPV: aproveite passagens nacionais a partir de 3.803 milhas LATAM Pass",
