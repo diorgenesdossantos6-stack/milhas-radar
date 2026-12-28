@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-28T15:04:37.370Z",
-  "totalAtivas": 23,
-  "totalCampanhasAtivas": 15,
+  "atualizadoEm": "2026-12-28T15:14:37.006Z",
+  "totalAtivas": 24,
+  "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
     {
@@ -1869,6 +1869,39 @@
       ]
     },
     {
+      "id": "livelo|x|acumulo|2026-12-31",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo",
+        "Bradesco"
+      ],
+      "percentual": null,
+      "ate": "2026-12-31T15:00:01.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
+      "publicado": "2026-12-28T15:00:01.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof/",
+          "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
+          "publicado": "2026-12-28T15:00:01.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|clube|2026-12-29",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2251,6 +2284,32 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof",
+      "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
+      "link": "https://pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-28T15:00:01.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo",
+        "Bradesco"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T15:00:01.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Vai passar as férias no exterior? O Bradesco está com uma campanha que permite acumular até 3 pontos Livelo extras por dólar gasto em compras internacionais, chegando a uma pontuação total de até 8 pontos por dólar, dependendo do cartão. Além disso, a promoção oferece a possibilidade de receber o valor do IOF de volta…",
+      "coletadoEm": "2026-12-28T15:14:37.006Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26",
       "titulo": "Milheiro Smiles a partir de R$ 15,24 enviando pontos Livelo mais dinheiro com bônus",

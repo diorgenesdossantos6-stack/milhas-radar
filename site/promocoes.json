@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T15:04:37.370Z",
+  "atualizadoEm": "2026-12-28T15:14:37.006Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -177,6 +177,39 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
+    },
+    {
+      "id": "livelo|x|acumulo|2026-12-31",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo",
+        "Bradesco"
+      ],
+      "percentual": null,
+      "ate": "2026-12-31T15:00:01.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
+      "publicado": "2026-12-28T15:00:01.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof/",
+          "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
+          "publicado": "2026-12-28T15:00:01.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
     },
     {
       "id": "livelo|x|clube|2026-12-29",
