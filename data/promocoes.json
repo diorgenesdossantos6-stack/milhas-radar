@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-28T19:14:37.227Z",
+  "atualizadoEm": "2026-12-28T19:24:37.470Z",
   "totalAtivas": 24,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas",
+      "titulo": "Voe de Fortaleza para Lisboa a partir de 69 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-28T19:21:59.000Z",
+      "ate": "2026-12-31T19:21:59.000Z",
+      "dinheiro": null,
+      "milhas": 69000,
+      "programa": "Latam Pass",
+      "origem": "Fortaleza",
+      "destino": "Lisboa",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
       "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o trecho",
@@ -2300,6 +2317,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas",
+      "titulo": "Voe de Fortaleza para Lisboa a partir de 69 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-28T19:21:59.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 69000,
+        "programa": "Latam Pass",
+        "origem": "Fortaleza",
+        "destino": "Lisboa",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T19:21:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre Fortaleza (FOR) e Lisboa (LIS). Os voos são operados pela LATAM e a emissão pode ser feita a partir de 69.002 milhas LATAM Pass + taxas. O post Voe de Fortaleza para Lisboa a partir de 69 mil milhas LATAM Pass + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-28T19:24:37.470Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
       "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o trecho",

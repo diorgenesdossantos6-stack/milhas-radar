@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T19:14:37.227Z",
+  "atualizadoEm": "2026-12-28T19:24:37.470Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -556,6 +556,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas",
+      "titulo": "Voe de Fortaleza para Lisboa a partir de 69 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-28T19:21:59.000Z",
+      "ate": "2026-12-31T19:21:59.000Z",
+      "dinheiro": null,
+      "milhas": 69000,
+      "programa": "Latam Pass",
+      "origem": "Fortaleza",
+      "destino": "Lisboa",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
       "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o trecho",
