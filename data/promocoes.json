@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-28T15:54:37.512Z",
-  "totalAtivas": 24,
-  "totalCampanhasAtivas": 16,
+  "atualizadoEm": "2026-12-28T16:04:38.220Z",
+  "totalAtivas": 23,
+  "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
     {
@@ -1932,54 +1932,6 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "smiles|x|clube|2026-12-28",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Smiles",
-      "origens": [],
-      "percentual": null,
-      "ate": "2026-12-28T16:00:02.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": 12.42,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 12.42,
-        "origem": "publicado na matéria",
-        "veredito": "vale",
-        "rotulo": "Bom preço",
-        "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-        "base": "clube",
-        "regua": {
-          "valor": 17.54,
-          "base": "mercado",
-          "texto": "o que o mercado paga pelo milheiro Smiles"
-        },
-        "programa": "Smiles"
-      },
-      "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
-      "publicado": "2026-12-25T16:00:02.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos/",
-          "titulo": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
-          "publicado": "2026-12-25T16:00:02.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "vale",
-      "rotulo": "Bom preço",
-      "motivo": "milheiro a R$ 12,42 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "livelo|x|clube|2026-12-30",
