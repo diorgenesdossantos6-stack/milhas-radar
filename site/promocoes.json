@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T12:54:33.891Z",
+  "atualizadoEm": "2026-12-28T13:04:45.302Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -63,47 +63,6 @@
         "max": 29.18,
         "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "azul fidelidade|30|transferencia_bonificada|2026-12-28",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Azul Fidelidade",
-      "origens": [],
-      "percentual": 30,
-      "ate": "2026-12-28T12:57:00.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 28,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Clube Azul: vale a pena assinar para receber mais bônus nas transferências?",
-      "publicado": "2026-12-25T12:57:00.000Z",
-      "fontes": [
-        {
-          "fonte": "Cartões de Crédito",
-          "link": "https://www.cartoesdecredito.me/milhas/clube-azul-vale-a-pena-assinar-para-receber-mais-bonus-nas-transferencias/",
-          "titulo": "Clube Azul: vale a pena assinar para receber mais bônus nas transferências?",
-          "publicado": "2026-12-25T12:57:00.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 12.5,
-        "max": 18,
-        "mediana": 14.95,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Dá para esperar",
-      "motivo": "essa rota já chegou a 100%",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 60,
-        "desde": 3,
-        "falta": 57,
-        "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
     },
     {
@@ -539,6 +498,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade",
+      "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-28T13:00:06.000Z",
+      "ate": "2026-12-31T13:00:06.000Z",
+      "dinheiro": null,
+      "milhas": 4700,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
       "titulo": "Latam Pass tem voos promocionais a partir de 3.384 milhas o trecho",
