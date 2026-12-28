@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-28T19:57:03.556Z",
-  "totalAtivas": 24,
-  "totalCampanhasAtivas": 15,
+  "atualizadoEm": "2026-12-28T20:04:37.417Z",
+  "totalAtivas": 25,
+  "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
     {
@@ -1915,6 +1915,32 @@
       ]
     },
     {
+      "id": "flying blue|x|clube|2026-12-31",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Flying Blue",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-31T20:03:04.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Esfera piora paridade de transferência para o Flying Blue em janeiro",
+      "publicado": "2026-12-28T20:03:04.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/esfera-piora-paridade-de-transferencia-para-o-flying-blue-em-janeiro/",
+          "titulo": "Esfera piora paridade de transferência para o Flying Blue em janeiro",
+          "publicado": "2026-12-28T20:03:04.000Z"
+        }
+      ]
+    },
+    {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2317,6 +2343,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/esfera-piora-paridade-de-transferencia-para-o-flying-blue-em-janeiro",
+      "titulo": "Esfera piora paridade de transferência para o Flying Blue em janeiro",
+      "link": "https://passageirodeprimeira.com/esfera-piora-paridade-de-transferencia-para-o-flying-blue-em-janeiro/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-28T20:03:04.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Flying Blue"
+      ],
+      "par": "Esfera -> Flying Blue",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T20:03:04.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A partir de 4 de janeiro, a transferência de pontos Esfera para o Flying Blue passará de 3,5:1 para 3,8:1. No Clube Esfera, a paridade irá de 3:1 para 3,3:1. O post Esfera piora paridade de transferência para o Flying Blue em janeiro apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-28T20:04:37.417Z",
+      "nota": 10
+    },
     {
       "id": "passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas",
       "titulo": "Voe de Fortaleza para Lisboa a partir de 69 mil milhas LATAM Pass + taxas",
