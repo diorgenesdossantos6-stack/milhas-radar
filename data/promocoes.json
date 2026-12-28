@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-28T13:24:36.494Z",
-  "totalAtivas": 20,
-  "totalCampanhasAtivas": 15,
+  "atualizadoEm": "2026-12-28T13:34:38.388Z",
+  "totalAtivas": 21,
+  "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
     {
@@ -69,22 +69,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles",
-      "titulo": "5 voos nacionais a partir de 7 mil milhas Smiles",
-      "link": "https://passageirodeprimeira.com/5-voos-nacionais-a-partir-de-7-mil-milhas-smiles/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-25T13:30:33.000Z",
-      "ate": "2026-12-28T13:30:33.000Z",
-      "dinheiro": null,
-      "milhas": 7000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": true
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
@@ -341,7 +325,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 12,
+      "campanhas": 13,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -351,18 +335,19 @@
         "2026-12-10",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-28"
       ],
-      "ultimaEm": "2026-12-19T16:01:00.000Z",
+      "ultimaEm": "2026-12-28T13:34:11.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 9,
-        "medianaDias": 3,
+        "campanhas": 10,
+        "medianaDias": 4,
         "maiorDias": 12,
-        "ultima": "2026-12-19",
-        "de": "2026-12-22",
-        "ate": "2026-12-31"
+        "ultima": "2026-12-28",
+        "de": "2027-01-01",
+        "ate": "2027-01-09"
       }
     },
     "Itau -> Smiles": {
@@ -1679,6 +1664,48 @@
   },
   "campanhasAtivas": [
     {
+      "id": "smiles|80|transferencia_bonificada|2026-12-29",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+      "publicado": "2026-12-28T13:34:11.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-parceiros-80-bonus-dez26.html",
+          "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+          "publicado": "2026-12-28T13:34:11.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
       "id": "latam pass|50|clube|2027-01-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2206,6 +2233,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/smiles-parceiros-80-bonus-dez26.html",
+      "titulo": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+      "link": "https://www.melhorescartoes.com.br/smiles-parceiros-80-bonus-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-28T13:34:11.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "A Smiles está oferecendo até 80% de bônus na transferência de pontos do cartão de crédito — exceto Esfera. A oferta é válida até amanhã, 29 de dezembro. Confira como funciona a bonificação: Para aproveitar, é necessário fazer o cadastro na página da promoção antes de transferir seus pontos. O bônus é limitado a 300.000… O post Smiles oferece até 80% de bônus na transferência de pontos do cartão de",
+      "coletadoEm": "2026-12-28T13:34:38.388Z",
+      "nota": 83
+    },
     {
       "id": "passageirodeprimeira.com/receba-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468-2",
       "titulo": "Receba até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
