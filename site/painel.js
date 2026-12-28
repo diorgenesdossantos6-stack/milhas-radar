@@ -276,13 +276,16 @@ function renderHistorico() {
 function renderLivelo() {
   const alvo = document.getElementById('livelo');
   const ps = (LIVELO.parceiros || []).filter((p) => p.pontosPorReal || p.pontosClube);
-  if (!ps.length) {
-    alvo.innerHTML = `<p class="nada">Não consegui ler as ofertas da Livelo${LIVELO.erro ? ` (${LIVELO.erro})` : ''}.</p>`;
-    return;
-  }
   const lido = LIVELO.lidoEm
     ? new Date(LIVELO.lidoEm).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' })
     : 'data desconhecida';
+
+  if (!ps.length) {
+    alvo.innerHTML = `<p class="nada">As ofertas das lojas estão indisponíveis no momento.
+      ${LIVELO.lidoEm ? `A última leitura foi em ${lido}, e as ofertas daquela data já podem ter acabado, por isso não aparecem aqui.` : ''}
+      Confira direto em <a href="https://www.livelo.com.br/ofertas" target="_blank" rel="noopener">livelo.com.br/ofertas</a>.</p>`;
+    return;
+  }
 
   const alerta = LIVELO.ok === false
     ? `<div class="obs aviso"><p><b>Esta lista está congelada.</b> A última leitura da Livelo falhou

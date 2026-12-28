@@ -11,6 +11,17 @@ const ARQ = path.join(RAIZ, 'data', 'livelo-parceiros.json');
 const URL_OFERTAS = 'https://www.livelo.com.br/ofertas';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
+// Oferta sem prazo publicado só vale enquanto a leitura é recente. Passado esse
+// tempo sem conseguir ler a Livelo, não dá para saber se ela ainda existe.
+const HORAS_SEM_PRAZO = 48;
+
+/** Tira o que já venceu e, se a leitura for antiga, também o que não tem prazo. */
+export function filtrarVigentes(parceiros, lidoEm, agora = new Date()) {
+  const horas = lidoEm ? (agora - new Date(lidoEm)) / 36e5 : Infinity;
+  const recente = horas <= HORAS_SEM_PRAZO;
+  return (parceiros || []).filter((p) => (p.ate ? new Date(p.ate) >= agora : recente));
+}
+
 function semTags(html) {
   return (html || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -93,7 +104,7 @@ export async function coletarLivelo() {
     const parceiros = extrairParceiros(await r.text());
     if (!parceiros.length) throw new Error('nenhum parceiro no JSON da pagina');
 
-    const vigentes = parceiros.filter((p) => !p.ate || new Date(p.ate) >= agora);
+    const vigentes = filtrarVigentes(parceiros, agora, agora);
     const saida = {
       atualizadoEm: agora.toISOString(),
       lidoEm: agora.toISOString(),
@@ -108,11 +119,12 @@ export async function coletarLivelo() {
   } catch (e) {
     // Falhou: preserva o que já havia, marcado como leitura antiga.
     const base = anterior || { parceiros: [], total: 0, emCampanha: 0, fonte: URL_OFERTAS };
-    const vigentes = (base.parceiros || []).filter((p) => !p.ate || new Date(p.ate) >= agora);
+    const lidoEm = base.lidoEm || base.atualizadoEm || null;
+    const vigentes = filtrarVigentes(base.parceiros, lidoEm, agora);
     const saida = {
       ...base,
       atualizadoEm: agora.toISOString(),
-      lidoEm: base.lidoEm || base.atualizadoEm || null,
+      lidoEm,
       ok: false,
       erro: e.message,
       total: vigentes.length,
