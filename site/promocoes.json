@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T16:04:38.220Z",
+  "atualizadoEm": "2026-12-28T16:14:37.804Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -547,6 +547,28 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass",
+      "titulo": "Alerta PPV: aproveite passagens nacionais a partir de 3.803 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass/",
+      "fonte": "companhia",
+      "publicado": "2026-12-28T16:00:29.000Z",
+      "ate": "2026-12-31T16:00:29.000Z",
+      "dinheiro": null,
+      "milhas": 3803,
+      "programa": "Latam Pass",
+      "origem": "Fortaleza",
+      "destino": "Juazeiro do Norte",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "FOR",
+      "iataDestino": "JDO",
+      "data": "2027-02-25",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
       "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",

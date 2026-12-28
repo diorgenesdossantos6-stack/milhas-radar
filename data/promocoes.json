@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-28T16:04:38.220Z",
+  "atualizadoEm": "2026-12-28T16:14:37.804Z",
   "totalAtivas": 23,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass",
+      "titulo": "Alerta PPV: aproveite passagens nacionais a partir de 3.803 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass/",
+      "fonte": "companhia",
+      "publicado": "2026-12-28T16:00:29.000Z",
+      "ate": "2026-12-31T16:00:29.000Z",
+      "dinheiro": null,
+      "milhas": 3803,
+      "programa": "Latam Pass",
+      "origem": "Fortaleza",
+      "destino": "Juazeiro do Norte",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "FOR",
+      "iataDestino": "JDO",
+      "data": "2027-02-25",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
       "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
@@ -2236,6 +2258,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass",
+      "titulo": "Alerta PPV: aproveite passagens nacionais a partir de 3.803 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-28T16:00:29.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3803,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T16:00:29.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A segunda-feira chegou com oportunidades para quem quer aproveitar melhor suas milhas! Encontramos passagens nacionais pelo LATAM Pass a partir de 3.803 milhas + taxas. Confira nossa seleção e comece a organizar sua próxima viagem! Passagens nacionais no LATAM Pass Para garantir as suas passagens nacionais no LATAM Pass, siga estes passos: Acesse a página…",
+      "coletadoEm": "2026-12-28T16:14:37.804Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof",
       "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
