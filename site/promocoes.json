@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T09:54:35.956Z",
+  "atualizadoEm": "2026-12-28T10:04:35.490Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -105,6 +105,32 @@
         "falta": 57,
         "texto": "a próxima costuma demorar mais 57 dias, então esperar tem custo"
       }
+    },
+    {
+      "id": "iberia plus|x|transferencia_bonificada|2026-12-31",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Iberia Plus",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2026-12-31T10:01:00.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 20,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Esfera e Iberia Club: redução dos bônus nas transferências ano após ano",
+      "publicado": "2026-12-28T10:01:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Cartões de Crédito",
+          "link": "https://www.cartoesdecredito.me/milhas/esfera-iberia-club-reducao-bonus-transferencias/",
+          "titulo": "Esfera e Iberia Club: redução dos bônus nas transferências ano após ano",
+          "publicado": "2026-12-28T10:01:00.000Z"
+        }
+      ]
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
