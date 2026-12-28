@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-28T13:44:43.901Z",
+  "atualizadoEm": "2026-12-28T13:54:35.326Z",
   "totalAtivas": 22,
   "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
+      "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-28T13:53:08.000Z",
+      "ate": "2026-12-31T13:53:08.000Z",
+      "dinheiro": null,
+      "milhas": 63000,
+      "programa": "Smiles",
+      "origem": "Mais Datas",
+      "destino": "Nova York",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade",
       "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
@@ -2239,6 +2256,41 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
+      "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-28T13:53:08.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles",
+        "AAdvantage"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 63000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": "Nova York",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T13:53:08.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Nova York (JFK). Os voos são operados pela American Airlines e a emissão pode ser feita a partir de 63.500 milhas Smiles + taxas por trecho. O post Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-28T13:54:35.326Z",
+      "nota": 0
+    },
     {
       "id": "cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-14",
       "titulo": "Smiles oferece até 80% de bônus nas transferências",

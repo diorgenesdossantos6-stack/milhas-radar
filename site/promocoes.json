@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T13:44:43.901Z",
+  "atualizadoEm": "2026-12-28T13:54:35.326Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -578,6 +578,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
+      "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-28T13:53:08.000Z",
+      "ate": "2026-12-31T13:53:08.000Z",
+      "dinheiro": null,
+      "milhas": 63000,
+      "programa": "Smiles",
+      "origem": "Mais Datas",
+      "destino": "Nova York",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade",
       "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
