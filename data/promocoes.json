@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-28T18:24:37.314Z",
-  "totalAtivas": 23,
+  "atualizadoEm": "2026-12-28T18:34:37.477Z",
+  "totalAtivas": 24,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
+      "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-28T18:31:51.000Z",
+      "ate": "2026-12-31T18:31:51.000Z",
+      "dinheiro": null,
+      "milhas": 10000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles",
       "titulo": "Alerta PPV! Confira passagens para Buenos Aires a partir de 30 mil milhas Smiles",
@@ -1917,15 +1933,24 @@
         "Bradesco"
       ],
       "percentual": null,
-      "ate": "2026-12-31T15:00:01.000Z",
+      "ate": "2026-12-31T18:28:14.000Z",
       "confiancaPrazo": "baixa",
       "nota": 0,
       "custoMilheiro": null,
-      "acumulo": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": "Insider"
+      },
       "clube": null,
       "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
       "publicado": "2026-12-28T15:00:01.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
+          "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
+          "publicado": "2026-12-28T18:28:14.000Z"
+        },
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof/",
@@ -2275,6 +2300,68 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
+      "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-28T18:31:51.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 10000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T18:31:51.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com voos diretos de São Paulo para Fortaleza (e vice-versa) por 10 mil milhas o trecho, mais taxas aeroportuárias. Os voos estão disponíveis para viajar entre abril e junho de 2027. Para aproveitar, clique aqui. Os valores abaixo são o total da viagem de ida e volta, mais taxas aeroportuárias. Para… O post Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o tr",
+      "coletadoEm": "2026-12-28T18:34:37.477Z",
+      "nota": 0
+    },
+    {
+      "id": "melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
+      "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
+      "link": "https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-28T18:28:14.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": "Insider"
+      },
+      "clube": null,
+      "ate": "2026-12-31T18:28:14.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A última semana do ano chegou e ainda dá tempo de aproveitar para acumular mais pontos na Livelo. O programa está oferecendo até 15 pontos por real em lojas parceiras como Seculus, Carrefour Mercado, C&A e mais. A validade das ofertas depende de cada parceiro e as melhores condições são para primeira compra ou categorias… O post Livelo oferece até 15 pontos por real em compras na Insider, Beleza n",
+      "coletadoEm": "2026-12-28T18:34:37.477Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles",
       "titulo": "Alerta PPV! Confira passagens para Buenos Aires a partir de 30 mil milhas Smiles",
