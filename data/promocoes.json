@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-28T13:54:35.326Z",
-  "totalAtivas": 22,
+  "atualizadoEm": "2026-12-28T14:04:37.533Z",
+  "totalAtivas": 23,
   "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
@@ -1699,6 +1699,12 @@
       "publicado": "2026-12-28T13:34:11.000Z",
       "fontes": [
         {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/",
+          "titulo": "Última chance do ano! Smiles oferece até 80% de bônus nas transferências de parceiros",
+          "publicado": "2026-12-28T14:00:46.000Z"
+        },
+        {
           "fonte": "Cartões de Crédito",
           "link": "https://www.cartoesdecredito.me/noticia/smiles-oferece-ate-80-de-bonus-nas-transferencias-14/",
           "titulo": "Smiles oferece até 80% de bônus nas transferências",
@@ -2256,6 +2262,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros",
+      "titulo": "Última chance do ano! Smiles oferece até 80% de bônus nas transferências de parceiros",
+      "link": "https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-28T14:00:46.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Última chance do ano para turbinar seu saldo de milhas Smiles! O programa lançou uma campanha que oferece até 80% de bônus nas transferências de pontos de todos os parceiros, exceto Esfera. A promoção fica disponível até amanhã, 29 de dezembro, e pode ser uma boa oportunidade para quem já está planejando as viagens de…",
+      "coletadoEm": "2026-12-28T14:04:37.533Z",
+      "nota": 83
+    },
     {
       "id": "passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
       "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
