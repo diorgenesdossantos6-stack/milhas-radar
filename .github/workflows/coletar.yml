@@ -22,7 +22,11 @@ jobs:
   coletar:
     runs-on: ubuntu-latest
     steps:
+      # Sem o ref, o checkout usa a versao de quando a execucao foi criada. Se ela
+      # esperou outra coleta terminar, essa versao ja e antiga e o push falha.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -50,7 +54,9 @@ jobs:
             echo "Nada novo."
           else
             git commit -m "dados: coleta $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            # Se alguem enviou codigo durante a coleta, junta antes de enviar.
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
 
       - uses: actions/configure-pages@v5
