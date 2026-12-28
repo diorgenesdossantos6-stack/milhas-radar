@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-28T20:54:35.449Z",
-  "totalAtivas": 25,
+  "atualizadoEm": "2026-12-28T21:04:52.338Z",
+  "totalAtivas": 26,
   "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
@@ -1923,7 +1923,7 @@
         "Esfera"
       ],
       "percentual": null,
-      "ate": "2026-12-31T20:03:04.000Z",
+      "ate": "2026-12-31T21:03:47.000Z",
       "confiancaPrazo": "baixa",
       "nota": 10,
       "custoMilheiro": null,
@@ -1932,6 +1932,12 @@
       "titulo": "Esfera piora paridade de transferência para o Flying Blue em janeiro",
       "publicado": "2026-12-28T20:03:04.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/esfera-flying-blue-muda-conversao-dez26.html",
+          "titulo": "Má notícia! Esfera vai piorar conversão de pontos para o programa da Air France/KLM",
+          "publicado": "2026-12-28T21:03:47.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/esfera-piora-paridade-de-transferencia-para-o-flying-blue-em-janeiro/",
@@ -2343,6 +2349,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/esfera-flying-blue-muda-conversao-dez26.html",
+      "titulo": "Má notícia! Esfera vai piorar conversão de pontos para o programa da Air France/KLM",
+      "link": "https://www.melhorescartoes.com.br/esfera-flying-blue-muda-conversao-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-28T21:03:47.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Flying Blue"
+      ],
+      "par": "Esfera -> Flying Blue",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T21:03:47.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O ano está acabando e tem mais uma notícia ruim para quem acumula milhas. A Esfera vai aumentar a quantidade de pontos necessária para transferências para o programa de fidelidade Flying Blue, da Air France-KLM. A mudança começa a valer em 4 de janeiro de 2027 e vai afetar tanto assinantes do Clube Esfera quanto… O post Má notícia! Esfera vai piorar conversão de pontos para o programa da Air Franc",
+      "coletadoEm": "2026-12-28T21:04:52.338Z",
+      "nota": 10
+    },
     {
       "id": "passageirodeprimeira.com/esfera-piora-paridade-de-transferencia-para-o-flying-blue-em-janeiro",
       "titulo": "Esfera piora paridade de transferência para o Flying Blue em janeiro",

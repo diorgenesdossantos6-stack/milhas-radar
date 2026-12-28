@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T20:54:35.449Z",
+  "atualizadoEm": "2026-12-28T21:04:52.338Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -161,7 +161,7 @@
         "Esfera"
       ],
       "percentual": null,
-      "ate": "2026-12-31T20:03:04.000Z",
+      "ate": "2026-12-31T21:03:47.000Z",
       "confiancaPrazo": "baixa",
       "nota": 10,
       "custoMilheiro": null,
@@ -170,6 +170,12 @@
       "titulo": "Esfera piora paridade de transferência para o Flying Blue em janeiro",
       "publicado": "2026-12-28T20:03:04.000Z",
       "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/esfera-flying-blue-muda-conversao-dez26.html",
+          "titulo": "Má notícia! Esfera vai piorar conversão de pontos para o programa da Air France/KLM",
+          "publicado": "2026-12-28T21:03:47.000Z"
+        },
         {
           "fonte": "Passageiro de Primeira",
           "link": "https://passageirodeprimeira.com/esfera-piora-paridade-de-transferencia-para-o-flying-blue-em-janeiro/",
