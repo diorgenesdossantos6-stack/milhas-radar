@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-28T11:54:38.321Z",
+  "atualizadoEm": "2026-12-28T12:04:35.959Z",
   "totalAtivas": 20,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
+      "titulo": "Latam Pass tem voos promocionais a partir de 3.384 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-28T12:04:23.000Z",
+      "ate": "2026-12-31T12:04:23.000Z",
+      "dinheiro": null,
+      "milhas": 3384,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos + taxas",
@@ -2182,6 +2198,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
+      "titulo": "Latam Pass tem voos promocionais a partir de 3.384 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-28T12:04:23.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3384,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T12:04:23.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com voos promocionais a partir de apenas 3.384 milhas o trecho, mais taxas aeroportuárias. O menor valor é para viajar entre São Paulo e Florianópolis, mas tem muitas rotas em promoção, vale a pena pesquisar! O post Latam Pass tem voos promocionais a partir de 3.384 milhas o trecho apareceu primeiro em Melhores Cartões .",
+      "coletadoEm": "2026-12-28T12:04:35.959Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/smiles-shopping-parceios-17-milhas-dez26.html",
       "titulo": "Shopping Smiles oferece até 17 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",

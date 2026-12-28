@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T11:54:38.321Z",
+  "atualizadoEm": "2026-12-28T12:04:35.959Z",
   "campanhasAtivas": [
     {
       "id": "latam pass|50|clube|2027-01-31",
@@ -539,6 +539,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
+      "titulo": "Latam Pass tem voos promocionais a partir de 3.384 milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-28T12:04:23.000Z",
+      "ate": "2026-12-31T12:04:23.000Z",
+      "dinheiro": null,
+      "milhas": 3384,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas",
       "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos + taxas",
