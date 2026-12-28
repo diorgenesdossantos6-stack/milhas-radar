@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-28T11:24:35.606Z",
-  "totalAtivas": 19,
+  "atualizadoEm": "2026-12-28T11:34:35.744Z",
+  "totalAtivas": 20,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
   "passagens": [
@@ -2117,6 +2117,12 @@
       "publicado": "2026-12-02T14:40:44.000Z",
       "fontes": [
         {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/smiles-shopping-parceios-17-milhas-dez26.html",
+          "titulo": "Shopping Smiles oferece até 17 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+          "publicado": "2026-12-28T11:30:21.000Z"
+        },
+        {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/segue-valendo-smiles-oferece-ate-50-mil-milhas-hora-novas-assinaturas-clube/",
           "titulo": "Segue valendo! Smiles oferece até 50 mil milhas na hora em novas assinaturas do clube",
@@ -2176,6 +2182,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/smiles-shopping-parceios-17-milhas-dez26.html",
+      "titulo": "Shopping Smiles oferece até 17 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+      "link": "https://www.melhorescartoes.com.br/smiles-shopping-parceios-17-milhas-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-28T11:30:21.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "Última semana do ano começando com oportunidade para turbinar seu saldo de pontos na Smiles! É possível acumular até 17 milhas por real gasto em compras nas lojas Polishop, Portal das Malas e Magalu. A oferta é válida até 31 de dezembro. Para aproveitar, clique aqui. Os assinantes do Clube Smiles ganham milhas bônus conforme… O post Shopping Smiles oferece até 17 milhas por real gasto em compras n",
+      "coletadoEm": "2026-12-28T11:34:35.744Z",
+      "nota": 0
+    },
     {
       "id": "cartoesdecredito.me/milhas/esfera-iberia-club-reducao-bonus-transferencias",
       "titulo": "Esfera e Iberia Club: redução dos bônus nas transferências ano após ano",
