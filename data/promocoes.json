@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-29T14:54:36.660Z",
+  "atualizadoEm": "2026-12-29T15:04:38.494Z",
   "totalAtivas": 31,
   "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas",
+      "titulo": "Azul tem passagens nacionais no verão a partir de 4.700 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-29T15:00:17.000Z",
+      "ate": "2027-01-01T15:00:17.000Z",
+      "dinheiro": null,
+      "milhas": 4700,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "No Verao",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-passagens-destinos-praia-5-mil-pontos-azul-fidelidade",
       "titulo": "Alerta PPV! Passagens para destinos de praia a partir de 5 mil pontos Azul Fidelidade",
@@ -158,23 +175,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas",
-      "titulo": "Alerta PPV! Passagens pelo Brasil a partir de 3.472 milhas + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-brasil-3472-milhas-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-26T15:00:11.000Z",
-      "ate": "2026-12-29T15:00:11.000Z",
-      "dinheiro": null,
-      "milhas": 3472,
-      "programa": null,
-      "origem": null,
-      "destino": "Brasil",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
@@ -2462,6 +2462,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas",
+      "titulo": "Azul tem passagens nacionais no verão a partir de 4.700 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-29T15:00:17.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 4700,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-01T15:00:17.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "[Alerta] Alerta de disponibilidade! Identificamos passagens aéreas da Azul para vários destinos nacionais a partir de 4.700 pontos + taxas o trecho. Exemplos incluem voos de Curitiba a São Paulo por 4.700 pontos e R$ 48,63 em taxas. O post Azul tem passagens nacionais no verão a partir de 4.700 pontos + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-29T15:04:38.494Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2",
       "titulo": "Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto",
