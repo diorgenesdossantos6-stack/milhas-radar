@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T15:24:36.939Z",
+  "atualizadoEm": "2026-12-29T15:34:37.725Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -683,6 +683,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26",
+      "titulo": "Voos de São Paulo para Salvador a partir de R$ 202 ou 13 mil milhas Smiles o trecho mais taxas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-29T15:26:32.000Z",
+      "ate": "2027-01-01T15:26:32.000Z",
+      "dinheiro": 202,
+      "milhas": 13000,
+      "programa": "Smiles",
+      "origem": "São Paulo",
+      "destino": "Salvador",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas",
       "titulo": "Azul tem passagens nacionais no verão a partir de 4.700 pontos + taxas",
