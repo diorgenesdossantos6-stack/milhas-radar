@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-29T11:54:38.028Z",
-  "totalAtivas": 27,
+  "atualizadoEm": "2026-12-29T12:04:36.958Z",
+  "totalAtivas": 28,
   "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
@@ -414,7 +414,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 12,
+      "campanhas": 13,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -424,18 +424,19 @@
         "2026-12-10",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-28"
       ],
-      "ultimaEm": "2026-12-19T16:01:00.000Z",
+      "ultimaEm": "2026-12-28T13:34:11.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 9,
-        "medianaDias": 3,
+        "campanhas": 10,
+        "medianaDias": 4,
         "maiorDias": 12,
-        "ultima": "2026-12-19",
-        "de": "2026-12-22",
-        "ate": "2026-12-31"
+        "ultima": "2026-12-28",
+        "de": "2027-01-01",
+        "ate": "2027-01-09"
       }
     },
     "Itau -> Smiles": {
@@ -470,25 +471,24 @@
     },
     "Livelo -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 6,
+      "campanhas": 5,
       "inicios": [
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
         "2026-11-25",
-        "2026-11-26",
-        "2026-12-28"
+        "2026-11-26"
       ],
-      "ultimaEm": "2026-12-28T13:34:11.000Z",
+      "ultimaEm": "2026-11-26T10:54:46.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 6,
+        "campanhas": 5,
         "medianaDias": 1,
-        "maiorDias": 32,
-        "ultima": "2026-12-28",
-        "de": "2026-12-29",
-        "ate": "2027-01-29"
+        "maiorDias": 6,
+        "ultima": "2026-11-26",
+        "de": "2026-11-27",
+        "ate": "2026-12-02"
       }
     },
     "Livelo": {
@@ -1769,13 +1769,13 @@
       "tipoNome": "Transferência bonificada",
       "destino": "Smiles",
       "origens": [
-        "Livelo",
-        "Esfera"
+        "Esfera",
+        "Livelo"
       ],
       "percentual": 80,
       "ate": "2026-12-29T23:59:00.000Z",
       "confiancaPrazo": "alta",
-      "nota": 83,
+      "nota": 88,
       "custoMilheiro": 15.24,
       "acumulo": null,
       "clube": null,
@@ -1783,16 +1783,16 @@
       "publicado": "2026-12-28T13:34:11.000Z",
       "fontes": [
         {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/",
+          "titulo": "Último dia! Smiles oferece até 80% de bônus nas transferências de pontos",
+          "publicado": "2026-12-29T12:00:54.000Z"
+        },
+        {
           "fonte": "Melhores Destinos",
           "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26",
           "titulo": "Milheiro Smiles a partir de R$ 15,24 enviando pontos Livelo mais dinheiro com bônus",
           "publicado": "2026-12-28T14:21:33.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/",
-          "titulo": "Última chance do ano! Smiles oferece até 80% de bônus nas transferências de parceiros",
-          "publicado": "2026-12-28T14:00:46.000Z"
         },
         {
           "fonte": "Cartões de Crédito",
@@ -2349,6 +2349,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos",
+      "titulo": "Último dia! Smiles oferece até 80% de bônus nas transferências de pontos",
+      "link": "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-29T12:00:54.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-29T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Último dia para aproveitar a transferência bonificada da Smiles! A campanha que oferece até 80% de bônus nas transferências de pontos de todos os parceiros, exceto Esfera, termina hoje, 29 de dezembro. Essa é a última oportunidade do ano para reforçar seu saldo de milhas e começar 2027 planejando novas viagens. Confira as condições e…",
+      "coletadoEm": "2026-12-29T12:04:36.958Z",
+      "nota": 88
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-para-acumular-ate-380-000-pontos-ao-assinar-o-clube-livelo-premium-cpm-a-partir-de-r-2468",
       "titulo": "Último dia para acumular até 380.000 pontos ao assinar o Clube Livelo Premium - CPM a partir de R$ 24,68",
