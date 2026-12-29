@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-29T14:24:37.778Z",
-  "totalAtivas": 30,
-  "totalCampanhasAtivas": 18,
+  "atualizadoEm": "2026-12-29T14:34:36.388Z",
+  "totalAtivas": 31,
+  "totalCampanhasAtivas": 19,
   "combinacoes": [],
   "passagens": [
     {
@@ -2053,6 +2053,41 @@
       }
     },
     {
+      "id": "latam pass|x|acumulo|2027-01-01",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Latam Pass",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": null,
+      "ate": "2027-01-01T14:25:16.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 3,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto",
+      "publicado": "2026-12-29T14:25:16.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/",
+          "titulo": "Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto",
+          "publicado": "2026-12-29T14:25:16.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 18,
+        "max": 29.18,
+        "mediana": 24.3,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "smiles|x|pontos_dinheiro|2027-01-01",
       "tipo": "pontos_dinheiro",
       "tipoNome": "Pontos + dinheiro",
@@ -2427,6 +2462,36 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2",
+      "titulo": "Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto",
+      "link": "https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-29T14:25:16.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Itau -> Latam Pass",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 3,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2027-01-01T14:25:16.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "[Oferta] Muito bom! O cartão LATAM Pass Itaú Platinum oferece 16.000 milhas bônus na adesão ao atingir a meta de R$ 4.000,00 nas três primeiras faturas. Além disso, você acumula até 3,0 pontos por dólar gasto e tem acesso ilimitado às salas VIP da LATAM. O post Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto apareceu primeiro em Passageiro de Pri",
+      "coletadoEm": "2026-12-29T14:34:36.388Z",
+      "nota": 0
+    },
     {
       "id": "melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html",
       "titulo": "Smiles oferece até 350% de bônus na compra de milhas",
