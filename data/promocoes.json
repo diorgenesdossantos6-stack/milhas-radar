@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-29T22:04:33.710Z",
+  "atualizadoEm": "2026-12-29T22:14:36.141Z",
   "totalAtivas": 33,
   "totalCampanhasAtivas": 21,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais",
+      "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
+      "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-29T22:00:59.000Z",
+      "ate": "2027-01-01T22:00:59.000Z",
+      "dinheiro": 165,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "Brasília",
+      "destino": "Vitória",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "iataOrigem": "BSB",
+      "iataDestino": "VIX",
+      "data": "2027-03-01",
+      "comMilhas": false,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2",
       "titulo": "Trecho para Amsterdam a partir de 62 mil milhas LATAM Pass + taxas",
@@ -2622,6 +2644,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais",
+      "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
+      "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-29T22:00:59.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 165,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-01T22:00:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Novas oportunidades para quem deseja viajar sem gastar tanto com passagens! Reunimos opções de voos nacionais pela LATAM com tarifas a partir de R$ 165. Confira os trechos selecionados e encontre seu próximo destino! Como emitir passagens nacionais na LATAM? Para garantir as suas passagens nacionais LATAM, siga estes passos: Acesse a página da campanha…",
+      "coletadoEm": "2026-12-29T22:14:36.141Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2",
       "titulo": "Trecho para Amsterdam a partir de 62 mil milhas LATAM Pass + taxas",

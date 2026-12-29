@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T22:04:33.710Z",
+  "atualizadoEm": "2026-12-29T22:14:36.141Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -744,6 +744,28 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais",
+      "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
+      "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-29T22:00:59.000Z",
+      "ate": "2027-01-01T22:00:59.000Z",
+      "dinheiro": 165,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "Brasília",
+      "destino": "Vitória",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "iataOrigem": "BSB",
+      "iataDestino": "VIX",
+      "data": "2027-03-01",
+      "comMilhas": false,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-amsterdam-a-partir-de-62-mil-milhas-latam-pass-taxas-2",
       "titulo": "Trecho para Amsterdam a partir de 62 mil milhas LATAM Pass + taxas",
