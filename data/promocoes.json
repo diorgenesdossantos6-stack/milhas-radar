@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-29T18:54:36.198Z",
+  "atualizadoEm": "2026-12-29T19:04:37.650Z",
   "totalAtivas": 32,
   "totalCampanhasAtivas": 20,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles",
+      "titulo": "Alerta PPV! Selecionamos voos internacionais a partir de 26 mil milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-29T19:00:21.000Z",
+      "ate": "2027-01-01T19:00:21.000Z",
+      "dinheiro": null,
+      "milhas": 26000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas",
       "titulo": "5 sugestões de voos internacionais a partir de 30 mil milhas Smiles + taxas",
@@ -2529,6 +2545,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles",
+      "titulo": "Alerta PPV! Selecionamos voos internacionais a partir de 26 mil milhas Smiles",
+      "link": "https://pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-29T19:00:21.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 26000,
+        "programa": "Smiles",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-01T19:00:21.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal encerrar o ano já com a próxima viagem internacional em mente? Na edição de hoje do Alerta de Passagens PPV, reunimos oportunidades de emissões para diferentes destinos no exterior a partir de 26 mil milhas Smiles + taxas. Confira nossa seleção e comece a tirar os planos de viagem de 2027 do papel!…",
+      "coletadoEm": "2026-12-29T19:04:37.650Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/oportunidade-livelo-ganhe-ate-15-pontos-real-lojas-selecionadas",
       "titulo": "Oportunidade na Livelo: ganhe até 15 pontos por real em lojas selecionadas",
