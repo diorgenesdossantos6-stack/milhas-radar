@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T13:34:35.552Z",
+  "atualizadoEm": "2026-12-29T13:44:41.356Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -239,6 +239,36 @@
         "min": 21,
         "max": 21,
         "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "smiles|x|pontos_dinheiro|2027-01-01",
+      "tipo": "pontos_dinheiro",
+      "tipoNome": "Pontos + dinheiro",
+      "destino": "Smiles",
+      "origens": [],
+      "percentual": null,
+      "ate": "2027-01-01T13:00:00.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Pontos mais dinheiro: como fabricar milhas pagando mais barato",
+      "publicado": "2026-12-29T13:00:00.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/pontos-mais-dinheiro-milhas-baratas.html",
+          "titulo": "Pontos mais dinheiro: como fabricar milhas pagando mais barato",
+          "publicado": "2026-12-29T13:00:00.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
