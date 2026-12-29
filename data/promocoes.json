@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-29T20:54:37.387Z",
-  "totalAtivas": 32,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-29T21:04:37.055Z",
+  "totalAtivas": 33,
+  "totalCampanhasAtivas": 21,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia",
+      "titulo": "Voe para Angra dos Reis no Carnaval a partir 15.500 pontos Azul + taxas por trecho utilizando a passagem cortesia",
+      "link": "https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-29T21:00:38.000Z",
+      "ate": "2027-01-01T21:00:38.000Z",
+      "dinheiro": null,
+      "milhas": 15500,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Angra dos Reis No Carnaval",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas",
       "titulo": "Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas",
@@ -2028,6 +2045,32 @@
       ]
     },
     {
+      "id": "flying blue|x|clube|2027-01-01",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Flying Blue",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2027-01-01T21:00:05.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
+      "publicado": "2026-12-29T21:00:05.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
+          "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
+          "publicado": "2026-12-29T21:00:05.000Z"
+        }
+      ]
+    },
+    {
       "id": "flying blue|x|clube|2026-12-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2562,6 +2605,67 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia",
+      "titulo": "Voe para Angra dos Reis no Carnaval a partir 15.500 pontos Azul + taxas por trecho utilizando a passagem cortesia",
+      "link": "https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-29T21:00:38.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 15500,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Angra",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-01T21:00:38.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta de disponibilidade! Encontramos passagens para Angra dos Reis a partir de 15.500 pontos Azul + taxas por trecho, utilizando a Passagem Cortesia. Os voos são operados pela Azul Conecta e estão disponíveis entre 6 e 10 de fevereiro, durante o Carnaval. O post Voe para Angra dos Reis no Carnaval a partir 15.500 pontos Azul + taxas por trecho utilizando a passagem cortesia apareceu primeiro em ",
+      "coletadoEm": "2026-12-29T21:04:37.055Z",
+      "nota": 0
+    },
+    {
+      "id": "pontospravoar.com/esfera-paridade-transferencia-flying-blue",
+      "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
+      "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-29T21:00:05.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Flying Blue"
+      ],
+      "par": "Esfera -> Flying Blue",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-01T21:00:05.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Esfera atualizará a paridade de transferência de pontos para o Flying Blue, programa de fidelidade da Air France e da KLM, a partir de 4 de janeiro de 2027. As novas condições serão aplicadas tanto aos assinantes do Clube Esfera quanto aos demais clientes do programa. Nova paridade de transferência da Esfera para o…",
+      "coletadoEm": "2026-12-29T21:04:37.055Z",
+      "nota": 10
+    },
     {
       "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas",
       "titulo": "Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas",

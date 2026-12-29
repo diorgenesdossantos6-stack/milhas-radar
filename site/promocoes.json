@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T20:54:37.387Z",
+  "atualizadoEm": "2026-12-29T21:04:37.055Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-29",
@@ -179,6 +179,32 @@
           "link": "https://www.cartoesdecredito.me/milhas/esfera-iberia-club-reducao-bonus-transferencias/",
           "titulo": "Esfera e Iberia Club: redução dos bônus nas transferências ano após ano",
           "publicado": "2026-12-28T10:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "flying blue|x|clube|2027-01-01",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Flying Blue",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2027-01-01T21:00:05.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
+      "publicado": "2026-12-29T21:00:05.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
+          "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
+          "publicado": "2026-12-29T21:00:05.000Z"
         }
       ]
     },
@@ -718,6 +744,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia",
+      "titulo": "Voe para Angra dos Reis no Carnaval a partir 15.500 pontos Azul + taxas por trecho utilizando a passagem cortesia",
+      "link": "https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-29T21:00:38.000Z",
+      "ate": "2027-01-01T21:00:38.000Z",
+      "dinheiro": null,
+      "milhas": 15500,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Angra dos Reis No Carnaval",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "passageirodeprimeira.com/emita-passagens-nacionais-latam-a-partir-3-455-milhas-taxas",
       "titulo": "Emita passagens nacionais na LATAM a partir de 3.455 milhas + taxas",
