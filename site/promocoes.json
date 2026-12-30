@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T11:54:34.346Z",
+  "atualizadoEm": "2026-12-30T12:04:36.132Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -922,22 +922,6 @@
       "dinheiro": null,
       "milhas": 3384,
       "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas",
-      "titulo": "Alerta PPV! Passagens internacionais a partir de 7.120 pontos + taxas",
-      "link": "https://pontospravoar.com/alerta-ppv-passagens-internacionais-7120-pontos-taxas/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-27T12:00:37.000Z",
-      "ate": "2026-12-30T12:00:37.000Z",
-      "dinheiro": null,
-      "milhas": 7120,
-      "programa": null,
       "origem": null,
       "destino": null,
       "idaEVolta": false,
