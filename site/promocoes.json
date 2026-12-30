@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T12:14:36.622Z",
+  "atualizadoEm": "2026-12-30T12:24:37.815Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -693,6 +693,23 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass",
+      "titulo": "Voe para Bruxelas a partir de 55 mil milhas LATAM Pass",
+      "link": "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-30T12:20:52.000Z",
+      "ate": "2027-01-02T12:20:52.000Z",
+      "dinheiro": null,
+      "milhas": 55000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Bruxelas",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais",
       "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
