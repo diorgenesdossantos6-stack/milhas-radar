@@ -1,6 +1,48 @@
 {
-  "atualizadoEm": "2026-12-30T13:44:49.317Z",
+  "atualizadoEm": "2026-12-30T13:54:37.455Z",
   "campanhasAtivas": [
+    {
+      "id": "smiles|80|transferencia_bonificada|2026-12-30",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2026-12-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 88,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Último dia! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+      "publicado": "2026-12-30T13:50:39.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/ultimo-dia-smiles-80-bonus-dez26.html",
+          "titulo": "Último dia! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+          "publicado": "2026-12-30T13:50:39.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
     {
       "id": "smiles|300|clube|2027-01-01",
       "tipo": "clube",
@@ -693,6 +735,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26",
+      "titulo": "Arraial do Cabo e Búzios! Voos de São Paulo para Cabo Frio por 5 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T13:45:30.000Z",
+      "ate": "2027-01-02T13:45:30.000Z",
+      "dinheiro": null,
+      "milhas": 5000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Cabo Frio",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-pass-dez26",
       "titulo": "Jalapão! Voos diretos da Latam de São Paulo para Palmas por 7 mil milhas o trecho",
@@ -1628,7 +1686,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 14,
+      "campanhas": 15,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -1642,7 +1700,7 @@
         "2026-12-28",
         "2026-12-30"
       ],
-      "ultimaEm": "2026-12-30T12:02:27.000Z",
+      "ultimaEm": "2026-12-30T13:50:39.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
