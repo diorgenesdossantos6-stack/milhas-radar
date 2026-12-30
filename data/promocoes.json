@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-30T18:04:36.976Z",
+  "atualizadoEm": "2026-12-30T18:14:39.173Z",
   "totalAtivas": 29,
   "totalCampanhasAtivas": 21,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass",
+      "titulo": "Reta final! Encontre voos nacionais a partir de 3.546 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass/",
+      "fonte": "companhia",
+      "publicado": "2026-12-30T18:00:15.000Z",
+      "ate": "2027-01-02T18:00:15.000Z",
+      "dinheiro": null,
+      "milhas": 3546,
+      "programa": "Latam Pass",
+      "origem": "Vitória",
+      "destino": "Brasília",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "iataOrigem": "VIX",
+      "iataDestino": "BSB",
+      "data": "2027-03-03",
+      "comMilhas": true,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26",
       "titulo": "Arraial do Cabo e Búzios! Voos de São Paulo para Cabo Frio por 5 mil milhas o trecho",
@@ -2721,6 +2743,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass",
+      "titulo": "Reta final! Encontre voos nacionais a partir de 3.546 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-30T18:00:15.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 3546,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-02T18:00:15.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Falta muito pouco para o ano acabar, mas ainda dá tempo de encontrar boas oportunidades para viajar! Neste Alerta de Passagens PPV, reunimos voos nacionais pelo LATAM Pass a partir de 3.546 milhas + taxas. Confira os destinos, consulte as datas disponíveis e comece a planejar suas próximas viagens para 2027! Passagens nacionais no LATAM…",
+      "coletadoEm": "2026-12-30T18:14:39.173Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343",
       "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43",
