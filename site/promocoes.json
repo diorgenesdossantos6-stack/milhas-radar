@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T22:04:37.556Z",
+  "atualizadoEm": "2026-12-30T22:14:36.904Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-30",
@@ -822,6 +822,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos",
+      "titulo": "Alerta PPV! Azul Fidelidade tem passagens internacionais a partir de 18.200 pontos",
+      "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-30T22:00:31.000Z",
+      "ate": "2027-01-02T22:00:31.000Z",
+      "dinheiro": null,
+      "milhas": 18200,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas",
       "titulo": "Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas",
       "link": "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
@@ -1216,23 +1232,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
-      "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
-      "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-21T21:00:21.000Z",
-      "ate": "2027-01-04T23:59:00.000Z",
-      "dinheiro": null,
-      "milhas": 5300,
-      "programa": null,
-      "origem": null,
-      "destino": "Livelo",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
