@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T20:04:36.754Z",
+  "atualizadoEm": "2026-12-30T20:14:36.593Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2026-12-30",
@@ -345,6 +345,30 @@
       "motivo": "milheiro a R$ 23,43 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
       "baseVeredito": "clube",
       "teto": null
+    },
+    {
+      "id": "accor all|x|clube|2027-01-02",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Accor ALL",
+      "origens": [],
+      "percentual": null,
+      "ate": "2027-01-02T20:00:11.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Tem vídeo novo no YouTube: Conheça as assinaturas do ALL Accor e veja como combiná-las",
+      "publicado": "2026-12-30T20:00:11.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/assinaturas-do-all-accor-como-combinar/",
+          "titulo": "Tem vídeo novo no YouTube: Conheça as assinaturas do ALL Accor e veja como combiná-las",
+          "publicado": "2026-12-30T20:00:11.000Z"
+        }
+      ]
     },
     {
       "id": "livelo|x|acumulo|2027-01-04",

@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-30T20:04:36.754Z",
-  "totalAtivas": 30,
-  "totalCampanhasAtivas": 22,
+  "atualizadoEm": "2026-12-30T20:14:36.593Z",
+  "totalAtivas": 31,
+  "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
     {
@@ -2331,6 +2331,30 @@
       "teto": null
     },
     {
+      "id": "accor all|x|clube|2027-01-02",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Accor ALL",
+      "origens": [],
+      "percentual": null,
+      "ate": "2027-01-02T20:00:11.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Tem vídeo novo no YouTube: Conheça as assinaturas do ALL Accor e veja como combiná-las",
+      "publicado": "2026-12-30T20:00:11.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/assinaturas-do-all-accor-como-combinar/",
+          "titulo": "Tem vídeo novo no YouTube: Conheça as assinaturas do ALL Accor e veja como combiná-las",
+          "publicado": "2026-12-30T20:00:11.000Z"
+        }
+      ]
+    },
+    {
       "id": "livelo|x|acumulo|2027-01-04",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2780,6 +2804,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/assinaturas-do-all-accor-como-combinar",
+      "titulo": "Tem vídeo novo no YouTube: Conheça as assinaturas do ALL Accor e veja como combiná-las",
+      "link": "https://pontospravoar.com/assinaturas-do-all-accor-como-combinar/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-30T20:00:11.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-02T20:00:11.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Tem vídeo novo do Pontos pra Voar no YouTube! No vídeo de hoje, a Laís Roani apresenta todas as assinaturas do ecossistema ALL Accor e explica como é possível combiná-las de forma estratégica, sem cair na pegadinha do limite de noites status. Como combinar as assinaturas do ALL Accor para economizar e subir de status…",
+      "coletadoEm": "2026-12-30T20:14:36.593Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/multiplique-seus-pontos-em-ate-15x-com-o-turbo-livelo-milheiro-a-partir-de-r-3038",
       "titulo": "Multiplique seus pontos em até 15x com o Turbo Livelo - milheiro a partir de R$ 30,38",
