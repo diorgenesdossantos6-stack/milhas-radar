@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-30T01:44:35.509Z",
+  "atualizadoEm": "2026-12-30T01:54:46.571Z",
   "lidoEm": "2026-12-10T02:14:32.634Z",
   "fonte": "https://www.livelo.com.br/ofertas",
   "ok": false,
   "total": 0,
   "emCampanha": 0,
   "parceiros": [],
-  "erro": "__NEXT_DATA__ nao encontrado"
+  "erro": "HTTP 403"
 }
