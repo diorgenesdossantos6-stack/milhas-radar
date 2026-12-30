@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T12:04:36.132Z",
+  "atualizadoEm": "2026-12-30T12:14:36.622Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -29,6 +29,48 @@
         "max": 20.77,
         "mediana": 17.54,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
+      "id": "smiles|80|transferencia_bonificada|2027-01-02",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2027-01-02T12:02:27.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
+      "publicado": "2026-12-30T12:02:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/",
+          "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-30T12:02:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
       }
     },
     {
@@ -1537,7 +1579,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 13,
+      "campanhas": 14,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -1548,18 +1590,19 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-19",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-30"
       ],
-      "ultimaEm": "2026-12-28T13:34:11.000Z",
+      "ultimaEm": "2026-12-30T12:02:27.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 10,
-        "medianaDias": 4,
+        "campanhas": 11,
+        "medianaDias": 3,
         "maiorDias": 12,
-        "ultima": "2026-12-28",
-        "de": "2027-01-01",
-        "ate": "2027-01-09"
+        "ultima": "2026-12-30",
+        "de": "2027-01-02",
+        "ate": "2027-01-11"
       }
     },
     "Itau -> Smiles": {

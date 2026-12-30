@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-30T12:04:36.132Z",
-  "totalAtivas": 26,
-  "totalCampanhasAtivas": 19,
+  "atualizadoEm": "2026-12-30T12:14:36.622Z",
+  "totalAtivas": 27,
+  "totalCampanhasAtivas": 20,
   "combinacoes": [],
   "passagens": [
     {
@@ -537,7 +537,7 @@
     },
     "Esfera -> Smiles": {
       "maxPercentual": 80,
-      "campanhas": 13,
+      "campanhas": 14,
       "inicios": [
         "2026-11-17",
         "2026-11-19",
@@ -548,18 +548,19 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-19",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-30"
       ],
-      "ultimaEm": "2026-12-28T13:34:11.000Z",
+      "ultimaEm": "2026-12-30T12:02:27.000Z",
       "mediaPercentual": 80,
       "previsao": {
         "pronta": true,
-        "campanhas": 10,
-        "medianaDias": 4,
+        "campanhas": 11,
+        "medianaDias": 3,
         "maiorDias": 12,
-        "ultima": "2026-12-28",
-        "de": "2027-01-01",
-        "ate": "2027-01-09"
+        "ultima": "2026-12-30",
+        "de": "2027-01-02",
+        "ate": "2027-01-11"
       }
     },
     "Itau -> Smiles": {
@@ -1917,6 +1918,48 @@
       }
     },
     {
+      "id": "smiles|80|transferencia_bonificada|2027-01-02",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Smiles",
+      "origens": [
+        "Esfera"
+      ],
+      "percentual": 80,
+      "ate": "2027-01-02T12:02:27.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 83,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
+      "publicado": "2026-12-30T12:02:27.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/",
+          "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
+          "publicado": "2026-12-30T12:02:27.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 14,
+        "max": 20.77,
+        "mediana": 17.54,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "limite",
+      "rotulo": "Razoável",
+      "motivo": "80% contra um teto de 100% nessa rota",
+      "baseVeredito": "teto",
+      "teto": 100,
+      "esperar": {
+        "cadencia": 90,
+        "desde": 0,
+        "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
       "id": "latam pass|50|clube|2027-01-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2535,6 +2578,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos",
+      "titulo": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
+      "link": "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-30T12:02:27.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Esfera"
+      ],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Esfera -> Smiles",
+      "percentual": 80,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-02T12:02:27.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Oferta prorrogada! A Smiles estendeu até hoje, 30 de dezembro, sua campanha que oferece até 80% de bônus nas transferências de pontos de todos os parceiros, exceto Esfera. Quem ainda não aproveitou ganhou mais um dia para turbinar o saldo de milhas antes da virada do ano. Confira as condições e aproveite! Promoção Smiles e…",
+      "coletadoEm": "2026-12-30T12:14:36.622Z",
+      "nota": 83
+    },
     {
       "id": "pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais",
       "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
