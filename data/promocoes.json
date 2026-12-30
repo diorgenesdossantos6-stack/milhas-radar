@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-30T18:14:39.173Z",
+  "atualizadoEm": "2026-12-30T18:24:36.725Z",
   "totalAtivas": 29,
   "totalCampanhasAtivas": 21,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
+      "titulo": "Voos de São Paulo para Florianópolis por R$ 83 ou 5.500 milhas Smiles o trecho mais taxas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T18:21:40.000Z",
+      "ate": "2027-01-02T18:21:40.000Z",
+      "dinheiro": 83,
+      "milhas": 5500,
+      "programa": "Smiles",
+      "origem": "São Paulo",
+      "destino": "Florianópolis",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass",
       "titulo": "Reta final! Encontre voos nacionais a partir de 3.546 milhas LATAM Pass",
@@ -401,22 +417,6 @@
       "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
-      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-17T17:00:14.000Z",
-      "ate": "2027-12-31T23:59:00.000Z",
-      "dinheiro": 900,
-      "milhas": null,
-      "programa": null,
-      "origem": null,
-      "destino": "Portugal",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2743,6 +2743,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
+      "titulo": "Voos de São Paulo para Florianópolis por R$ 83 ou 5.500 milhas Smiles o trecho mais taxas",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-30T18:21:40.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 83,
+        "milhas": 5500,
+        "programa": "Smiles",
+        "origem": "São Paulo",
+        "destino": "Florianópolis",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-02T18:21:40.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Smiles está com ótimos preços para viajar de São Paulo para Florianópolis. Encontramos passagens aéreas nessa rota a partir de apenas 5.500 milhas o trecho, mais taxas aeroportuárias, para viajar entre março e junho de 2027. O menor valor é para clientes Clube Smiles e/ou Smiles Diamante, mas tem bons preços para todos os… O post Voos de São Paulo para Florianópolis por R$ 83 ou 5.500 milhas Smi",
+      "coletadoEm": "2026-12-30T18:24:36.725Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/reta-final-encontre-voos-nacionais-3546-milhas-latam-pass",
       "titulo": "Reta final! Encontre voos nacionais a partir de 3.546 milhas LATAM Pass",
