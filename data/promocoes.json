@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-30T12:24:37.815Z",
+  "atualizadoEm": "2026-12-30T12:34:36.708Z",
   "totalAtivas": 27,
   "totalCampanhasAtivas": 20,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26",
+      "titulo": "Voos diretos da Latam de São Paulo para Jericoacoara a partir de 11 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T12:27:32.000Z",
+      "ate": "2027-01-02T12:27:32.000Z",
+      "dinheiro": null,
+      "milhas": 11000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Jericoacoara",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass",
       "titulo": "Voe para Bruxelas a partir de 55 mil milhas LATAM Pass",
@@ -2595,6 +2611,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26",
+      "titulo": "Voos diretos da Latam de São Paulo para Jericoacoara a partir de 11 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-30T12:27:32.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 11000,
+        "programa": "Latam Pass",
+        "origem": "São Paulo",
+        "destino": "Jericoacoara",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-02T12:27:32.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com passagens aéreas de São Paulo para Jericoacoara a partir de 11 mil milhas o trecho, mais taxas aeroportuárias, em voo direto. Os voos estão disponíveis para viajar em janeiro, maio, agosto, setembro, outubro e novembro de 2027. Para aproveitar, clique aqui. Os valores abaixo são para viagens de ida e… O post Voos diretos da Latam de São Paulo para Jericoacoara a partir de 11 ",
+      "coletadoEm": "2026-12-30T12:34:36.708Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass",
       "titulo": "Voe para Bruxelas a partir de 55 mil milhas LATAM Pass",

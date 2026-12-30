@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T12:24:37.815Z",
+  "atualizadoEm": "2026-12-30T12:34:36.708Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -693,6 +693,22 @@
   ],
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26",
+      "titulo": "Voos diretos da Latam de São Paulo para Jericoacoara a partir de 11 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T12:27:32.000Z",
+      "ate": "2027-01-02T12:27:32.000Z",
+      "dinheiro": null,
+      "milhas": 11000,
+      "programa": "Latam Pass",
+      "origem": "São Paulo",
+      "destino": "Jericoacoara",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass",
       "titulo": "Voe para Bruxelas a partir de 55 mil milhas LATAM Pass",
