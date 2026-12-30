@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-30T17:34:35.491Z",
-  "totalAtivas": 28,
+  "atualizadoEm": "2026-12-30T17:44:47.783Z",
+  "totalAtivas": 29,
   "totalCampanhasAtivas": 21,
   "combinacoes": [],
   "passagens": [
@@ -1867,6 +1867,17 @@
       "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26",
       "fonte": "Melhores Destinos",
       "id": "melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26"
+    },
+    {
+      "em": "2026-12-30T17:40:46.000Z",
+      "valor": 23.43,
+      "tipo": "clube",
+      "programa": "Livelo",
+      "destino": null,
+      "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/",
+      "fonte": "Passageiro de Primeira",
+      "id": "passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343"
     }
   ],
   "regua": {
@@ -2241,6 +2252,63 @@
       ]
     },
     {
+      "id": "livelo|x|clube|2026-12-30",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-30T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 5,
+      "custoMilheiro": 23.43,
+      "acumulo": null,
+      "clube": {
+        "milheiro": 23.43,
+        "origem": "publicado na matéria",
+        "veredito": "nao vale",
+        "rotulo": "Caro",
+        "motivo": "milheiro a R$ 23,43 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+        "base": "clube",
+        "regua": {
+          "valor": 18.9,
+          "base": "mercado",
+          "amostras": 0,
+          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
+        },
+        "programa": "Livelo"
+      },
+      "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43",
+      "publicado": "2026-12-24T15:00:17.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/",
+          "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43",
+          "publicado": "2026-12-30T17:40:46.000Z"
+        },
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes/",
+          "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
+          "publicado": "2026-12-24T15:00:17.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Caro",
+      "motivo": "milheiro a R$ 23,43 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
+      "baseVeredito": "clube",
+      "teto": null
+    },
+    {
       "id": "livelo|x|acumulo|2027-01-01",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2373,38 +2441,6 @@
           "link": "https://pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof/",
           "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
           "publicado": "2026-12-28T15:00:01.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|clube|2026-12-30",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-30T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
-      "publicado": "2026-12-24T15:00:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes/",
-          "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
-          "publicado": "2026-12-24T15:00:17.000Z"
         }
       ],
       "referencia": {
@@ -2685,6 +2721,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343",
+      "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43",
+      "link": "https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-30T17:40:46.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 23.43,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2026-12-30T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "Hoje é o último dia para assinar o Clube Livelo Essencial e receber 23.000 pontos no decorrer de 12 meses, gerando um milheiro a partir de R$ 23,43 - o que é bom! A campanha é válida até hoje (30) e contempla assinaturas mensais e anuais. Aproveite! O post Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43 apareceu primeiro em Passageiro de Pr",
+      "coletadoEm": "2026-12-30T17:44:47.783Z",
+      "nota": 5
+    },
     {
       "id": "melhorescartoes.com.br/ultimo-dia-smiles-80-bonus-dez26.html",
       "titulo": "Último dia! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
