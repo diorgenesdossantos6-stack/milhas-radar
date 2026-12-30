@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-30T20:54:36.747Z",
+  "atualizadoEm": "2026-12-30T21:04:32.774Z",
   "totalAtivas": 31,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas",
+      "titulo": "Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-30T21:00:01.000Z",
+      "ate": "2027-01-02T21:00:01.000Z",
+      "dinheiro": null,
+      "milhas": 199000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Frankfurt",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
       "titulo": "Voos de São Paulo para Florianópolis por R$ 83 ou 5.500 milhas Smiles o trecho mais taxas",
@@ -398,23 +414,6 @@
       "destino": "Livelo",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
-      "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
-      "link": "https://passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-20T15:40:12.000Z",
-      "ate": "2026-12-31T23:59:00.000Z",
-      "dinheiro": 500,
-      "milhas": 18000,
-      "programa": "Azul Fidelidade",
-      "origem": "Emita Um",
-      "destino": "Salvador Com Ate",
-      "idaEVolta": false,
-      "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
     }
@@ -2804,6 +2803,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas",
+      "titulo": "Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-30T21:00:01.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 199000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Frankfurt",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-02T21:00:01.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre Rio de Janeiro (GIG) e Frankfurt (FRA), em Classe Econômica e Executiva, com a LATAM. A emissão pode ser feita a partir de 199.381 milhas LATAM Pass + taxas. Confira! O post Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas apareceu primeiro e",
+      "coletadoEm": "2026-12-30T21:04:32.774Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/assinaturas-do-all-accor-como-combinar",
       "titulo": "Tem vídeo novo no YouTube: Conheça as assinaturas do ALL Accor e veja como combiná-las",
