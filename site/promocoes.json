@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T20:54:30.399Z",
+  "atualizadoEm": "2026-12-31T21:04:33.441Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -225,32 +225,6 @@
           "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
           "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
           "publicado": "2026-12-29T21:00:05.000Z"
-        }
-      ]
-    },
-    {
-      "id": "flying blue|x|clube|2026-12-31",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Flying Blue",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": null,
-      "ate": "2026-12-31T21:03:47.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 10,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Má notícia! Esfera vai piorar conversão de pontos para o programa da Air France/KLM",
-      "publicado": "2026-12-28T21:03:47.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/esfera-flying-blue-muda-conversao-dez26.html",
-          "titulo": "Má notícia! Esfera vai piorar conversão de pontos para o programa da Air France/KLM",
-          "publicado": "2026-12-28T21:03:47.000Z"
         }
       ]
     },
