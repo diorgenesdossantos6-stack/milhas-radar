@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-31T14:34:43.771Z",
+  "atualizadoEm": "2026-12-31T14:44:34.313Z",
   "totalAtivas": 30,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "passageirodeprimeira.com/bora-orlando-trecho-a-partir-35-mil-milhas-latam-pass-taxas",
+      "titulo": "Bora para Orlando? Trecho a partir de 35 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/bora-orlando-trecho-a-partir-35-mil-milhas-latam-pass-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-31T14:40:55.000Z",
+      "ate": "2027-01-03T14:40:55.000Z",
+      "dinheiro": null,
+      "milhas": 35000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Orlando",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26",
       "titulo": "Muitas datas! Voos Fortaleza-Lisboa na classe executiva da Latam a partir de 182 mil milhas o trecho",
@@ -386,23 +402,6 @@
       "origem": null,
       "destino": "Destinos Praia",
       "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas",
-      "titulo": "Voe de Fortaleza para Lisboa a partir de 69 mil milhas LATAM Pass + taxas",
-      "link": "https://passageirodeprimeira.com/voe-de-fortaleza-para-lisboa-a-partir-de-69-mil-milhas-latam-pass-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-28T19:21:59.000Z",
-      "ate": "2026-12-31T19:21:59.000Z",
-      "dinheiro": null,
-      "milhas": 69000,
-      "programa": "Latam Pass",
-      "origem": "Fortaleza",
-      "destino": "Lisboa",
-      "idaEVolta": true,
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
@@ -2771,6 +2770,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/bora-orlando-trecho-a-partir-35-mil-milhas-latam-pass-taxas",
+      "titulo": "Bora para Orlando? Trecho a partir de 35 mil milhas LATAM Pass + taxas",
+      "link": "https://passageirodeprimeira.com/bora-orlando-trecho-a-partir-35-mil-milhas-latam-pass-taxas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-31T14:40:55.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 35000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": "Orlando",
+        "idaEVolta": true,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-03T14:40:55.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Alerta direto dos Grupos do PP no WhatsApp! 🚨 Encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Orlando (MCO). Os voos são operados pela LATAM e a emissão pode ser feita a partir de 35.480 milhas LATAM Pass + taxas. O post Bora para Orlando? Trecho a partir de 35 mil milhas LATAM Pass + taxas apareceu primeiro em Passageiro de Primeira .",
+      "coletadoEm": "2026-12-31T14:44:34.313Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26",
       "titulo": "Muitas datas! Voos Fortaleza-Lisboa na classe executiva da Latam a partir de 182 mil milhas o trecho",
