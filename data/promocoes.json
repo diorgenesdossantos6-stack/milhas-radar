@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T12:54:31.402Z",
+  "atualizadoEm": "2026-12-31T13:04:32.054Z",
   "totalAtivas": 30,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
@@ -384,23 +384,6 @@
       "trechoDe": "endereco"
     },
     {
-      "id": "pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade",
-      "titulo": "Alerta de passagens PPV! Viaje pelo Brasil a partir de 4.700 pontos Azul Fidelidade",
-      "link": "https://pontospravoar.com/alerta-passagens-ppv-viaje-brasil-4700-pontos-azul-fidelidade/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-28T13:00:06.000Z",
-      "ate": "2026-12-31T13:00:06.000Z",
-      "dinheiro": null,
-      "milhas": 4700,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Brasil",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
       "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
       "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
@@ -414,6 +397,23 @@
       "destino": "Livelo",
       "idaEVolta": false,
       "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
+    {
+      "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
+      "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
+      "link": "https://passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-20T15:40:12.000Z",
+      "ate": "2026-12-31T23:59:00.000Z",
+      "dinheiro": 500,
+      "milhas": 18000,
+      "programa": "Azul Fidelidade",
+      "origem": "Emita Um",
+      "destino": "Salvador Com Ate",
+      "idaEVolta": false,
+      "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
     }
