@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-31T16:04:36.831Z",
-  "totalAtivas": 29,
+  "atualizadoEm": "2026-12-31T16:14:32.112Z",
+  "totalAtivas": 30,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
@@ -2264,6 +2264,47 @@
       ]
     },
     {
+      "id": "livelo|x|acumulo|2026-12-31",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2026-12-31T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "nota": 5,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Termine o ano acumulando pontos! Livelo oferece até 15 pontos por real em parceiros",
+      "publicado": "2026-12-28T18:28:14.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/termine-ano-acumulando-pontos-livelo-oferece-ate-15-pontos-real-parceiros/",
+          "titulo": "Termine o ano acumulando pontos! Livelo oferece até 15 pontos por real em parceiros",
+          "publicado": "2026-12-31T16:00:14.000Z"
+        },
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
+          "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
+          "publicado": "2026-12-28T18:28:14.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "livelo|x|acumulo|2027-01-03",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2458,41 +2499,6 @@
         "min": 14,
         "max": 20.77,
         "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "livelo|x|acumulo|2026-12-31",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-31T18:28:14.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 15,
-        "loja": "Insider"
-      },
-      "clube": null,
-      "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
-      "publicado": "2026-12-28T18:28:14.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
-          "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
-          "publicado": "2026-12-28T18:28:14.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
@@ -2767,6 +2773,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/termine-ano-acumulando-pontos-livelo-oferece-ate-15-pontos-real-parceiros",
+      "titulo": "Termine o ano acumulando pontos! Livelo oferece até 15 pontos por real em parceiros",
+      "link": "https://pontospravoar.com/termine-ano-acumulando-pontos-livelo-oferece-ate-15-pontos-real-parceiros/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-31T16:00:14.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 15,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2026-12-31T23:59:00.000Z",
+      "confiancaPrazo": "media",
+      "resumo": "O último dia de 2026 chegou, mas ainda dá tempo de aumentar seu saldo de pontos antes da virada! A Livelo está oferecendo até 15 pontos por real gasto em lojas parceiras, incluindo marcas como Mistral, Beleza na Web e Insider. Confira as lojas participantes, consulte as condições de cada oferta e aproveite esta oportunidade…",
+      "coletadoEm": "2026-12-31T16:14:32.112Z",
+      "nota": 5
+    },
     {
       "id": "pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais",
       "titulo": "Véspera de Ano Novo! LATAM oferece passagens nacionais a partir de R$ 138",
