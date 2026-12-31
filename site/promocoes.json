@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T13:04:32.054Z",
+  "atualizadoEm": "2026-12-31T13:14:34.977Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -799,6 +799,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas",
+      "titulo": "Voe de Fortaleza para Paris a partir de 87 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-31T13:10:00.000Z",
+      "ate": "2027-01-03T13:10:00.000Z",
+      "dinheiro": null,
+      "milhas": 87000,
+      "programa": "Smiles",
+      "origem": "Fortaleza",
+      "destino": "Paris",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos",
       "titulo": "Alerta PPV! Azul Fidelidade tem passagens internacionais a partir de 18.200 pontos",
       "link": "https://pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos/",
@@ -1191,23 +1207,6 @@
       "destino": "Livelo",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad",
-      "titulo": "Emita um trecho para Salvador com até 18 mil pontos Azul na primeira conversão ao abrir uma conta na Nomad",
-      "link": "https://passageirodeprimeira.com/emita-um-trecho-para-salvador-com-ate-18-mil-pontos-azul-na-primeira-conversao-ao-abrir-uma-conta-na-nomad/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-20T15:40:12.000Z",
-      "ate": "2026-12-31T23:59:00.000Z",
-      "dinheiro": 500,
-      "milhas": 18000,
-      "programa": "Azul Fidelidade",
-      "origem": "Emita Um",
-      "destino": "Salvador Com Ate",
-      "idaEVolta": false,
-      "taxas": false,
       "ehLista": false,
       "trechoDe": "endereco"
     }
