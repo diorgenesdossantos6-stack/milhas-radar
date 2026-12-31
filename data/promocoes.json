@@ -1,9 +1,26 @@
 {
-  "atualizadoEm": "2026-12-31T20:04:30.946Z",
+  "atualizadoEm": "2026-12-31T20:14:41.644Z",
   "totalAtivas": 31,
   "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade",
+      "titulo": "Alerta de passagens PPV! Voos pelo Brasil a partir de 2.820 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-31T20:00:23.000Z",
+      "ate": "2027-01-03T20:00:23.000Z",
+      "dinheiro": null,
+      "milhas": 2820,
+      "programa": "Azul Fidelidade",
+      "origem": null,
+      "destino": "Brasil",
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false,
+      "trechoDe": "endereco"
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-voos-internacionais-8600-milhas-smiles-taxas",
       "titulo": "Alerta de passagens PPV! Voos internacionais a partir de 8.600 milhas Smiles + taxas",
@@ -393,22 +410,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas",
-      "titulo": "5 sugestões de voos internacionais a partir de 30 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/5-sugestoes-de-voos-internacionais-a-partir-de-30-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-29T17:42:04.000Z",
-      "ate": "2027-01-01T17:42:04.000Z",
-      "dinheiro": null,
-      "milhas": 30000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": true
     }
   ],
   "erros": [],
@@ -2831,6 +2832,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade",
+      "titulo": "Alerta de passagens PPV! Voos pelo Brasil a partir de 2.820 pontos Azul Fidelidade",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-31T20:00:23.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Azul Fidelidade",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 2820,
+        "programa": "Azul Fidelidade",
+        "origem": null,
+        "destino": "Brasil",
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-03T20:00:23.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Aproveite a véspera de feriado para garantir sua próxima viagem! Na última edição alerta de passagens PPV de 2026, selecionamos trechos pelo Brasil a partir de 2.820 pontos Azul Fidelidade + taxas. A seguir, confira as disponibilidades e veja se algum dos destinos combina com seus planos para 2027! Passagens nacionais com pontos Azul Fidelidade…",
+      "coletadoEm": "2026-12-31T20:14:41.644Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/azul-prorroga-pontuacao-de-ate-525-pontos-por-dolar-gasto-no-cartao-azul-itau-ate-marco-2",
       "titulo": "Azul prorroga pontuação de até 5,25 pontos por dólar gasto no cartão Azul Itaú até março",
