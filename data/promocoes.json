@@ -1,9 +1,31 @@
 {
-  "atualizadoEm": "2026-12-31T14:54:33.138Z",
-  "totalAtivas": 30,
+  "atualizadoEm": "2026-12-31T15:04:34.167Z",
+  "totalAtivas": 29,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais",
+      "titulo": "Véspera de Ano Novo! LATAM oferece passagens nacionais a partir de R$ 138",
+      "link": "https://pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais/",
+      "fonte": "companhia",
+      "publicado": "2026-12-31T15:00:16.000Z",
+      "ate": "2027-01-03T15:00:16.000Z",
+      "dinheiro": 138,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": "Campinas",
+      "destino": "Porto Alegre",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false,
+      "iataOrigem": "VCP",
+      "iataDestino": "POA",
+      "data": "2027-03-02",
+      "comMilhas": false,
+      "cabine": "Economy",
+      "trechoDe": "companhia"
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-bsb-rec-smiles-dez26",
       "titulo": "Voos de Brasília para o Recife por 13 mil milhas Smiles o trecho",
@@ -387,23 +409,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas",
-      "titulo": "Azul tem passagens nacionais no verão a partir de 4.700 pontos + taxas",
-      "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-no-verao-a-partir-de-4-700-pontos-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-29T15:00:17.000Z",
-      "ate": "2027-01-01T15:00:17.000Z",
-      "dinheiro": null,
-      "milhas": 4700,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "No Verao",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "erros": [],
@@ -2462,8 +2467,7 @@
       "tipoNome": "Acúmulo em loja parceira",
       "destino": "Livelo",
       "origens": [
-        "Livelo",
-        "Bradesco"
+        "Livelo"
       ],
       "percentual": null,
       "ate": "2026-12-31T18:28:14.000Z",
@@ -2475,20 +2479,14 @@
         "loja": "Insider"
       },
       "clube": null,
-      "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
-      "publicado": "2026-12-28T15:00:01.000Z",
+      "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
+      "publicado": "2026-12-28T18:28:14.000Z",
       "fontes": [
         {
           "fonte": "Melhores Cartões",
           "link": "https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
           "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
           "publicado": "2026-12-28T18:28:14.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/bradesco-oferece-ate-8-pontos-livelo-dolar-gasto-exterior-devolucao-iof/",
-          "titulo": "Bradesco oferece até 8 pontos Livelo por dólar gasto no exterior e devolução do IOF",
-          "publicado": "2026-12-28T15:00:01.000Z"
         }
       ],
       "referencia": {
@@ -2769,6 +2767,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais",
+      "titulo": "Véspera de Ano Novo! LATAM oferece passagens nacionais a partir de R$ 138",
+      "link": "https://pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-31T15:00:16.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": 138,
+        "milhas": null,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": false,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-03T15:00:16.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A véspera de Ano Novo chegou com oportunidades para quem já está planejando as próximas viagens! Reunimos opções de passagens nacionais na LATAM, com tarifas a partir de R$ 138. Aproveite para conferir os trechos selecionados, encontrar seu próximo destino e começar 2027 com uma nova viagem no horizonte! Como emitir passagens nacionais na LATAM?…",
+      "coletadoEm": "2026-12-31T15:04:34.167Z",
+      "nota": 0
+    },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-bsb-rec-smiles-dez26",
       "titulo": "Voos de Brasília para o Recife por 13 mil milhas Smiles o trecho",
