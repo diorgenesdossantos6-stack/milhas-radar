@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T12:34:32.920Z",
-  "totalAtivas": 29,
-  "totalCampanhasAtivas": 22,
+  "atualizadoEm": "2026-12-31T12:44:36.830Z",
+  "totalAtivas": 30,
+  "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
     {
@@ -470,7 +470,7 @@
     },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 10,
+      "campanhas": 11,
       "inicios": [
         "2026-11-23",
         "2026-11-26",
@@ -478,18 +478,19 @@
         "2026-12-01",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-31"
       ],
-      "ultimaEm": "2026-12-18T15:00:51.000Z",
-      "mediaPercentual": 69,
+      "ultimaEm": "2026-12-31T12:42:26.000Z",
+      "mediaPercentual": 67,
       "previsao": {
         "pronta": true,
-        "campanhas": 7,
+        "campanhas": 8,
         "medianaDias": 4,
-        "maiorDias": 11,
-        "ultima": "2026-12-18",
-        "de": "2026-12-22",
-        "ate": "2026-12-29"
+        "maiorDias": 13,
+        "ultima": "2026-12-31",
+        "de": "2027-01-04",
+        "ate": "2027-01-13"
       }
     },
     "C6 Bank -> Azul Fidelidade": {
@@ -2057,6 +2058,38 @@
       }
     },
     {
+      "id": "azul fidelidade|50|acumulo|2027-03-31",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 50,
+      "ate": "2027-03-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 30,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Prorrogado! Cartões Azul Itaú com 50% de pontuação extra para clientes do Clube e até 40 mil pontos na adesão",
+      "publicado": "2026-12-31T12:42:26.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/prorroga-pontuacao-extra-cartoes-azul-clube-dez26.html",
+          "titulo": "Prorrogado! Cartões Azul Itaú com 50% de pontuação extra para clientes do Clube e até 40 mil pontos na adesão",
+          "publicado": "2026-12-31T12:42:26.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "latam pass|50|clube|2027-01-31",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2748,6 +2781,33 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/prorroga-pontuacao-extra-cartoes-azul-clube-dez26.html",
+      "titulo": "Prorrogado! Cartões Azul Itaú com 50% de pontuação extra para clientes do Clube e até 40 mil pontos na adesão",
+      "link": "https://www.melhorescartoes.com.br/prorroga-pontuacao-extra-cartoes-azul-clube-dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-31T12:42:26.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Itau -> Azul Fidelidade",
+      "percentual": 50,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-03-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "O que acha de começar o ano acumulando mais pontos na Azul? A promoção que oferece 50% de pontos extras nos cartões Azul Itaú para assinantes do Clube Azul foi prorrogada até 31 de março de 2027! Com isso, é possível acumular até 5,25 pontos por dólar gasto em compras internacionais. A informação já consta… O post Prorrogado! Cartões Azul Itaú com 50% de pontuação extra para clientes do Clube e at",
+      "coletadoEm": "2026-12-31T12:44:36.830Z",
+      "nota": 30
+    },
     {
       "id": "melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html",
       "titulo": "Compre pontos a partir de R$ 30,38 com o Turbo Livelo",

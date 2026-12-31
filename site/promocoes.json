@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T12:34:32.920Z",
+  "atualizadoEm": "2026-12-31T12:44:36.830Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -71,6 +71,38 @@
         "cadencia": 90,
         "desde": 1,
         "texto": "costuma repetir a cada 90 dias"
+      }
+    },
+    {
+      "id": "azul fidelidade|50|acumulo|2027-03-31",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": 50,
+      "ate": "2027-03-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 30,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Prorrogado! Cartões Azul Itaú com 50% de pontuação extra para clientes do Clube e até 40 mil pontos na adesão",
+      "publicado": "2026-12-31T12:42:26.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/prorroga-pontuacao-extra-cartoes-azul-clube-dez26.html",
+          "titulo": "Prorrogado! Cartões Azul Itaú com 50% de pontuação extra para clientes do Clube e até 40 mil pontos na adesão",
+          "publicado": "2026-12-31T12:42:26.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
     {
@@ -1585,7 +1617,7 @@
     },
     "Itau -> Azul Fidelidade": {
       "maxPercentual": 100,
-      "campanhas": 10,
+      "campanhas": 11,
       "inicios": [
         "2026-11-23",
         "2026-11-26",
@@ -1593,18 +1625,19 @@
         "2026-12-01",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-31"
       ],
-      "ultimaEm": "2026-12-18T15:00:51.000Z",
-      "mediaPercentual": 69,
+      "ultimaEm": "2026-12-31T12:42:26.000Z",
+      "mediaPercentual": 67,
       "previsao": {
         "pronta": true,
-        "campanhas": 7,
+        "campanhas": 8,
         "medianaDias": 4,
-        "maiorDias": 11,
-        "ultima": "2026-12-18",
-        "de": "2026-12-22",
-        "ate": "2026-12-29"
+        "maiorDias": 13,
+        "ultima": "2026-12-31",
+        "de": "2027-01-04",
+        "ate": "2027-01-13"
       }
     },
     "C6 Bank -> Azul Fidelidade": {
