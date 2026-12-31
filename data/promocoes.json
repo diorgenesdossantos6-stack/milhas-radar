@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T17:04:34.150Z",
-  "totalAtivas": 31,
-  "totalCampanhasAtivas": 23,
+  "atualizadoEm": "2026-12-31T17:14:48.328Z",
+  "totalAtivas": 32,
+  "totalCampanhasAtivas": 24,
   "combinacoes": [],
   "passagens": [
     {
@@ -2376,6 +2376,30 @@
       "teto": null
     },
     {
+      "id": "accor all|x|clube|2027-01-03",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Accor ALL",
+      "origens": [],
+      "percentual": null,
+      "ate": "2027-01-03T17:00:53.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Como combinar o ALL Signature com outras assinaturas da Accor",
+      "publicado": "2026-12-31T17:00:53.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/combinar-all-signature-assinaturas-accor/",
+          "titulo": "Como combinar o ALL Signature com outras assinaturas da Accor",
+          "publicado": "2026-12-31T17:00:53.000Z"
+        }
+      ]
+    },
+    {
       "id": "livelo|x|acumulo|2027-01-03",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2784,6 +2808,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/combinar-all-signature-assinaturas-accor",
+      "titulo": "Como combinar o ALL Signature com outras assinaturas da Accor",
+      "link": "https://pontospravoar.com/combinar-all-signature-assinaturas-accor/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2026-12-31T17:00:53.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Accor ALL"
+      ],
+      "par": "Accor ALL",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-03T17:00:53.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "É possível combinar o ALL Signature com outras assinaturas da Accor para acumular pontos, economizar nas hospedagens e acelerar a conquista de categorias superiores no programa de fidelidade. Saiba quais benefícios são cumulativos e quando vale a pena combinar as assinaturas. ALL Signature e as demais assinaturas da Accor O ALL Signature, clube de assinatura…",
+      "coletadoEm": "2026-12-31T17:14:48.328Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/ultimo-dia-para-assinar-o-clube-smiles-1-000-e-ganhar-ate-14-mil-milhas-na-hora",
       "titulo": "Último dia para assinar o Clube Smiles 1.000 e ganhar até 14 mil milhas na hora",

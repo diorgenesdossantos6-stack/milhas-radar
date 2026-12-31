@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T17:04:34.150Z",
+  "atualizadoEm": "2026-12-31T17:14:48.328Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -386,6 +386,30 @@
       "motivo": "milheiro a R$ 13,07 contra uma régua de R$ 17,54, o que o mercado paga pelo milheiro Smiles",
       "baseVeredito": "clube",
       "teto": null
+    },
+    {
+      "id": "accor all|x|clube|2027-01-03",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "destino": "Accor ALL",
+      "origens": [],
+      "percentual": null,
+      "ate": "2027-01-03T17:00:53.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Como combinar o ALL Signature com outras assinaturas da Accor",
+      "publicado": "2026-12-31T17:00:53.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/combinar-all-signature-assinaturas-accor/",
+          "titulo": "Como combinar o ALL Signature com outras assinaturas da Accor",
+          "publicado": "2026-12-31T17:00:53.000Z"
+        }
+      ]
     },
     {
       "id": "livelo|x|acumulo|2027-01-03",
