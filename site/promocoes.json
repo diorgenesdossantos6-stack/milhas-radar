@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T21:14:46.336Z",
+  "atualizadoEm": "2026-12-31T21:24:30.849Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -819,6 +819,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas",
+      "titulo": "Trecho para Cancún a partir de 69 mil milhas Smiles + taxas",
+      "link": "https://passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-31T21:20:11.000Z",
+      "ate": "2027-01-03T21:20:11.000Z",
+      "dinheiro": null,
+      "milhas": 69000,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": "Cancún",
+      "idaEVolta": true,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade",
       "titulo": "Alerta de passagens PPV! Voos pelo Brasil a partir de 2.820 pontos Azul Fidelidade",
       "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-brasil-2820-pontos-azul-fidelidade/",
@@ -1208,22 +1224,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles",
-      "titulo": "Alerta PPV! Selecionamos voos internacionais a partir de 26 mil milhas Smiles",
-      "link": "https://pontospravoar.com/alerta-ppv-selecionamos-voos-internacionais-26-mil-milhas-smiles/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-29T19:00:21.000Z",
-      "ate": "2027-01-01T19:00:21.000Z",
-      "dinheiro": null,
-      "milhas": 26000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
