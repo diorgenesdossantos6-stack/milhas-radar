@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T12:14:35.661Z",
+  "atualizadoEm": "2026-12-31T12:24:35.996Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -253,6 +253,43 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
+    },
+    {
+      "id": "livelo|x|acumulo|2027-01-03",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2027-01-03T12:15:03.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 30.38,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Compre pontos a partir de R$ 30,38 com o Turbo Livelo",
+      "publicado": "2026-12-31T12:15:03.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html",
+          "titulo": "Compre pontos a partir de R$ 30,38 com o Turbo Livelo",
+          "publicado": "2026-12-31T12:15:03.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null
     },
     {
       "id": "accor all|x|clube|2027-01-02",

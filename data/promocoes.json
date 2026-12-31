@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T12:14:35.661Z",
-  "totalAtivas": 28,
-  "totalCampanhasAtivas": 21,
+  "atualizadoEm": "2026-12-31T12:24:35.996Z",
+  "totalAtivas": 29,
+  "totalCampanhasAtivas": 22,
   "combinacoes": [],
   "passagens": [
     {
@@ -2238,6 +2238,43 @@
       ]
     },
     {
+      "id": "livelo|x|acumulo|2027-01-03",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2027-01-03T12:15:03.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": 30.38,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Compre pontos a partir de R$ 30,38 com o Turbo Livelo",
+      "publicado": "2026-12-31T12:15:03.000Z",
+      "fontes": [
+        {
+          "fonte": "Melhores Cartões",
+          "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html",
+          "titulo": "Compre pontos a partir de R$ 30,38 com o Turbo Livelo",
+          "publicado": "2026-12-31T12:15:03.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      },
+      "veredito": "nao vale",
+      "rotulo": "Não vale",
+      "motivo": "sai mais caro do que a referência de mercado",
+      "baseVeredito": "cotacao",
+      "teto": null
+    },
+    {
       "id": "accor all|x|clube|2027-01-02",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2711,6 +2748,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html",
+      "titulo": "Compre pontos a partir de R$ 30,38 com o Turbo Livelo",
+      "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Cartões",
+      "publicado": "2026-12-31T12:15:03.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": 30.38,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-03T12:15:03.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "A Livelo está com condições especiais para multiplicar seus pontos com o Turbo Livelo e conseguir o milheiro a partir de R$ 30,38. A oferta é válida até segunda-feira, 4 de janeiro, e vale para todos os clientes, assinantes do Clube Livelo ou não. O custo do milheiro varia conforme o perfil do cliente e… O post Compre pontos a partir de R$ 30,38 com o Turbo Livelo apareceu primeiro em Melhores Car",
+      "coletadoEm": "2026-12-31T12:24:35.996Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas",
       "titulo": "Como aproveitar transferência bonificada para acumular mais milhas",
