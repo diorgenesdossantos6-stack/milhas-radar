@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T13:24:30.612Z",
+  "atualizadoEm": "2026-12-31T13:34:30.304Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -831,6 +831,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam",
+      "titulo": "Últimas ofertas de 2026! Seleção de voos nacionais a partir de R$ 260 ida e volta com Azul, Gol e Latam",
+      "link": "https://www.melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T21:43:43.000Z",
+      "ate": "2027-01-02T21:43:43.000Z",
+      "dinheiro": 260,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas",
       "titulo": "Voe em Executiva para Frankfurt a partir de 199 mil milhas LATAM Pass + taxas",
       "link": "https://passageirodeprimeira.com/voe-frankfurt-a-partir-199-mil-milhas-latam-pass-taxas/",
@@ -847,6 +863,22 @@
       "ehLista": false
     },
     {
+      "id": "melhoresdestinos.com.br/promocao/ultima-hora-cvc-voos-nacionais-janeiro-505",
+      "titulo": "Última hora! CVC tem voos nacionais exclusivos para janeiro a partir de R$ 505 ida e volta com bagagem despachada",
+      "link": "https://www.melhoresdestinos.com.br/promocao/ultima-hora-cvc-voos-nacionais-janeiro-505",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T20:33:59.000Z",
+      "ate": "2027-01-02T20:33:59.000Z",
+      "dinheiro": 505,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": null,
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
+    },
+    {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
       "titulo": "Voos de São Paulo para Florianópolis por R$ 83 ou 5.500 milhas Smiles o trecho mais taxas",
       "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
@@ -860,6 +892,22 @@
       "destino": "Florianópolis",
       "idaEVolta": false,
       "taxas": true,
+      "ehLista": false
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/africa-do-sul-bom-preco-cape-town-3058",
+      "titulo": "África do Sul com bom preço! Voos diretos para Cidade do Cabo a partir de R$ 3.058 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/africa-do-sul-bom-preco-cape-town-3058",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T18:20:56.000Z",
+      "ate": "2027-01-02T18:20:56.000Z",
+      "dinheiro": 3058,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Cidade",
+      "idaEVolta": true,
+      "taxas": false,
       "ehLista": false
     },
     {
@@ -883,6 +931,22 @@
       "comMilhas": true,
       "cabine": "Economy",
       "trechoDe": "companhia"
+    },
+    {
+      "id": "melhoresdestinos.com.br/promocao/caribe-amazonico-voos-santarem-809",
+      "titulo": "Caribe amazônico! Voos para Alter do Chão (Santarém) a partir de R$ 809 ida e volta",
+      "link": "https://www.melhoresdestinos.com.br/promocao/caribe-amazonico-voos-santarem-809",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-30T17:31:47.000Z",
+      "ate": "2027-01-02T17:31:47.000Z",
+      "dinheiro": 809,
+      "milhas": null,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": "Alter",
+      "idaEVolta": true,
+      "taxas": false,
+      "ehLista": false
     },
     {
       "id": "melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26",
@@ -1136,79 +1200,6 @@
       "idaEVolta": true,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles",
-      "titulo": "Alerta PPV! Confira passagens para Buenos Aires a partir de 30 mil milhas Smiles",
-      "link": "https://pontospravoar.com/alerta-ppv-confira-passagens-buenos-aires-30-mil-milhas-smiles/",
-      "fonte": "Pontos pra Voar",
-      "publicado": "2026-12-28T18:00:29.000Z",
-      "ate": "2026-12-31T18:00:29.000Z",
-      "dinheiro": null,
-      "milhas": 30000,
-      "programa": "Smiles",
-      "origem": null,
-      "destino": "Buenos Aires",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass",
-      "titulo": "Alerta PPV: aproveite passagens nacionais a partir de 3.803 milhas LATAM Pass",
-      "link": "https://pontospravoar.com/alerta-ppv-aproveite-passagens-nacionais-3803-milhas-latam-pass/",
-      "fonte": "companhia",
-      "publicado": "2026-12-28T16:00:29.000Z",
-      "ate": "2026-12-31T16:00:29.000Z",
-      "dinheiro": null,
-      "milhas": 3803,
-      "programa": "Latam Pass",
-      "origem": "Fortaleza",
-      "destino": "Juazeiro do Norte",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "iataOrigem": "FOR",
-      "iataDestino": "JDO",
-      "data": "2027-02-25",
-      "comMilhas": true,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
-    },
-    {
-      "id": "passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas",
-      "titulo": "Mais datas: Voe para Nova York a partir de 63 mil milhas Smiles + taxas",
-      "link": "https://passageirodeprimeira.com/mais-datas-voe-para-nova-york-a-partir-de-63-mil-milhas-smiles-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-28T13:53:08.000Z",
-      "ate": "2026-12-31T13:53:08.000Z",
-      "dinheiro": null,
-      "milhas": 63000,
-      "programa": "Smiles",
-      "origem": "Mais Datas",
-      "destino": "Nova York",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
-      "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
-      "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
-      "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-21T21:00:21.000Z",
-      "ate": "2027-01-04T23:59:00.000Z",
-      "dinheiro": null,
-      "milhas": 5300,
-      "programa": null,
-      "origem": null,
-      "destino": "Livelo",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     }
   ],
   "regua": {
