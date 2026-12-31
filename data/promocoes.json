@@ -1,9 +1,25 @@
 {
-  "atualizadoEm": "2026-12-31T14:24:38.812Z",
+  "atualizadoEm": "2026-12-31T14:34:43.771Z",
   "totalAtivas": 30,
   "totalCampanhasAtivas": 23,
   "combinacoes": [],
   "passagens": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26",
+      "titulo": "Muitas datas! Voos Fortaleza-Lisboa na classe executiva da Latam a partir de 182 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26",
+      "fonte": "Melhores Destinos",
+      "publicado": "2026-12-31T14:24:47.000Z",
+      "ate": "2027-01-03T14:24:47.000Z",
+      "dinheiro": null,
+      "milhas": 182000,
+      "programa": "Latam Pass",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
     {
       "id": "passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas",
       "titulo": "Voe de Fortaleza para Paris a partir de 87 mil milhas Smiles + taxas",
@@ -390,22 +406,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
-      "titulo": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-28T18:31:51.000Z",
-      "ate": "2026-12-31T18:31:51.000Z",
-      "dinheiro": null,
-      "milhas": 10000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": null,
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "erros": [],
@@ -2771,6 +2771,40 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26",
+      "titulo": "Muitas datas! Voos Fortaleza-Lisboa na classe executiva da Latam a partir de 182 mil milhas o trecho",
+      "link": "https://www.melhoresdestinos.com.br/milhas/voos-for-lis-exec-latam-dez26",
+      "fonte": "melhorescartoes",
+      "fonteNome": "Melhores Destinos",
+      "publicado": "2026-12-31T14:24:47.000Z",
+      "tipo": "passagem",
+      "tipoNome": "Oportunidade de passagem",
+      "origem": [],
+      "destino": [
+        "Latam Pass"
+      ],
+      "par": "Latam Pass",
+      "percentual": null,
+      "passagem": {
+        "dinheiro": null,
+        "milhas": 182000,
+        "programa": "Latam Pass",
+        "origem": null,
+        "destino": null,
+        "idaEVolta": false,
+        "taxas": true,
+        "ehLista": false
+      },
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-03T14:24:47.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "O Latam Pass está com passagens aéreas para viajar de Fortaleza para Lisboa em classe executiva a partir de 182 mil milhas o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar em janeiro, fevereiro, março, abril, maio, agosto e setembro de 2027. Para resgatar, acesse o site da Latam. O post Muitas datas! Voos Fortaleza-Lisboa na classe executiva da Latam a partir de 182 mil mi",
+      "coletadoEm": "2026-12-31T14:34:43.771Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/voe-fortaleza-paris-a-partir-87-mil-milhas-smiles-taxas",
       "titulo": "Voe de Fortaleza para Paris a partir de 87 mil milhas Smiles + taxas",
