@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T18:04:43.191Z",
+  "atualizadoEm": "2026-12-31T18:14:31.416Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -822,6 +822,22 @@
   "combinacoes": [],
   "passagens": [
     {
+      "id": "pontospravoar.com/alerta-passagens-ppv-voos-internacionais-8600-milhas-smiles-taxas",
+      "titulo": "Alerta de passagens PPV! Voos internacionais a partir de 8.600 milhas Smiles + taxas",
+      "link": "https://pontospravoar.com/alerta-passagens-ppv-voos-internacionais-8600-milhas-smiles-taxas/",
+      "fonte": "Pontos pra Voar",
+      "publicado": "2026-12-31T18:00:32.000Z",
+      "ate": "2027-01-03T18:00:32.000Z",
+      "dinheiro": null,
+      "milhas": 8600,
+      "programa": "Smiles",
+      "origem": null,
+      "destino": null,
+      "idaEVolta": false,
+      "taxas": true,
+      "ehLista": false
+    },
+    {
       "id": "pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais",
       "titulo": "Véspera de Ano Novo! LATAM oferece passagens nacionais a partir de R$ 138",
       "link": "https://pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais/",
@@ -1210,22 +1226,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": true
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26",
-      "titulo": "Voos de São Paulo para Salvador a partir de R$ 202 ou 13 mil milhas Smiles o trecho mais taxas",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-29T15:26:32.000Z",
-      "ate": "2027-01-01T15:26:32.000Z",
-      "dinheiro": 202,
-      "milhas": 13000,
-      "programa": "Smiles",
-      "origem": "São Paulo",
-      "destino": "Salvador",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
     }
   ],
   "regua": {
