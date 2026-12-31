@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T11:54:33.585Z",
+  "atualizadoEm": "2026-12-31T12:04:35.829Z",
   "totalAtivas": 28,
   "totalCampanhasAtivas": 21,
   "combinacoes": [],
@@ -401,20 +401,21 @@
       "trechoDe": "endereco"
     },
     {
-      "id": "melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
-      "titulo": "Latam Pass tem voos promocionais a partir de 3.384 milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-28T12:04:23.000Z",
-      "ate": "2026-12-31T12:04:23.000Z",
+      "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
+      "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
+      "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-21T21:00:21.000Z",
+      "ate": "2027-01-04T23:59:00.000Z",
       "dinheiro": null,
-      "milhas": 3384,
-      "programa": "Latam Pass",
+      "milhas": 5300,
+      "programa": null,
       "origem": null,
-      "destino": null,
+      "destino": "Livelo",
       "idaEVolta": false,
       "taxas": true,
-      "ehLista": false
+      "ehLista": false,
+      "trechoDe": "endereco"
     }
   ],
   "erros": [],
