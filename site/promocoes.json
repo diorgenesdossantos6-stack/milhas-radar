@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-31T18:24:30.639Z",
+  "atualizadoEm": "2026-12-31T18:34:30.072Z",
   "campanhasAtivas": [
     {
       "id": "smiles|300|clube|2027-01-01",
@@ -305,19 +305,13 @@
       },
       "clube": null,
       "titulo": "Termine o ano acumulando pontos! Livelo oferece até 15 pontos por real em parceiros",
-      "publicado": "2026-12-28T18:28:14.000Z",
+      "publicado": "2026-12-31T16:00:14.000Z",
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
           "link": "https://pontospravoar.com/termine-ano-acumulando-pontos-livelo-oferece-ate-15-pontos-real-parceiros/",
           "titulo": "Termine o ano acumulando pontos! Livelo oferece até 15 pontos por real em parceiros",
           "publicado": "2026-12-31T16:00:14.000Z"
-        },
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
-          "titulo": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
-          "publicado": "2026-12-28T18:28:14.000Z"
         }
       ],
       "referencia": {
