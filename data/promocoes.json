@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T19:14:36.091Z",
-  "totalAtivas": 31,
-  "totalCampanhasAtivas": 24,
+  "atualizadoEm": "2026-12-31T19:24:37.454Z",
+  "totalAtivas": 32,
+  "totalCampanhasAtivas": 25,
   "combinacoes": [],
   "passagens": [
     {
@@ -2370,6 +2370,41 @@
       "teto": null
     },
     {
+      "id": "azul fidelidade|x|acumulo|2027-03-31",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Azul Fidelidade",
+      "origens": [
+        "Itau"
+      ],
+      "percentual": null,
+      "ate": "2027-03-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 5.25,
+        "loja": null
+      },
+      "clube": null,
+      "titulo": "Azul prorroga pontuação de até 5,25 pontos por dólar gasto no cartão Azul Itaú até março",
+      "publicado": "2026-12-31T19:20:59.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/azul-prorroga-pontuacao-de-ate-525-pontos-por-dolar-gasto-no-cartao-azul-itau-ate-marco-2/",
+          "titulo": "Azul prorroga pontuação de até 5,25 pontos por dólar gasto no cartão Azul Itaú até março",
+          "publicado": "2026-12-31T19:20:59.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 12.5,
+        "max": 18,
+        "mediana": 14.95,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "accor all|x|clube|2027-01-03",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2802,6 +2837,36 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/azul-prorroga-pontuacao-de-ate-525-pontos-por-dolar-gasto-no-cartao-azul-itau-ate-marco-2",
+      "titulo": "Azul prorroga pontuação de até 5,25 pontos por dólar gasto no cartão Azul Itaú até março",
+      "link": "https://passageirodeprimeira.com/azul-prorroga-pontuacao-de-ate-525-pontos-por-dolar-gasto-no-cartao-azul-itau-ate-marco-2/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-31T19:20:59.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Itau"
+      ],
+      "destino": [
+        "Azul Fidelidade"
+      ],
+      "par": "Itau -> Azul Fidelidade",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": 5.25,
+        "loja": null
+      },
+      "clube": null,
+      "ate": "2027-03-31T23:59:00.000Z",
+      "confiancaPrazo": "alta",
+      "resumo": "A Azul prorrogou a campanha que oferece até 5,25 pontos por dólar gasto no cartão Azul Itaú até 31 de março de 2027. Os cartões elegíveis, como o Azul Itaú Skyline e o Visa Infinite, garantem bonificações diferenciadas, especialmente para os participantes do Clube Azul. Além disso, novos clientes podem ganhar até 40.000 pontos bônus ao atender às metas de gastos nas primeiras faturas. O post Azul ",
+      "coletadoEm": "2026-12-31T19:24:37.454Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/alerta-passagens-ppv-voos-internacionais-8600-milhas-smiles-taxas",
       "titulo": "Alerta de passagens PPV! Voos internacionais a partir de 8.600 milhas Smiles + taxas",
