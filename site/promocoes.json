@@ -1,48 +1,6 @@
 {
-  "atualizadoEm": "2026-12-30T23:54:35.731Z",
+  "atualizadoEm": "2026-12-31T00:04:36.420Z",
   "campanhasAtivas": [
-    {
-      "id": "smiles|80|transferencia_bonificada|2026-12-30",
-      "tipo": "transferencia_bonificada",
-      "tipoNome": "Transferência bonificada",
-      "destino": "Smiles",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": 80,
-      "ate": "2026-12-30T23:59:00.000Z",
-      "confiancaPrazo": "media",
-      "nota": 88,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Último dia! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-      "publicado": "2026-12-30T13:50:39.000Z",
-      "fontes": [
-        {
-          "fonte": "Melhores Cartões",
-          "link": "https://www.melhorescartoes.com.br/ultimo-dia-smiles-80-bonus-dez26.html",
-          "titulo": "Último dia! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-          "publicado": "2026-12-30T13:50:39.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 14,
-        "max": 20.77,
-        "mediana": 17.54,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "limite",
-      "rotulo": "Razoável",
-      "motivo": "80% contra um teto de 100% nessa rota",
-      "baseVeredito": "teto",
-      "teto": 100,
-      "esperar": {
-        "cadencia": 90,
-        "desde": 0,
-        "texto": "costuma repetir a cada 90 dias"
-      }
-    },
     {
       "id": "smiles|300|clube|2027-01-01",
       "tipo": "clube",
@@ -288,63 +246,6 @@
           "publicado": "2026-11-24T16:20:27.000Z"
         }
       ]
-    },
-    {
-      "id": "livelo|x|clube|2026-12-30",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2026-12-30T23:59:00.000Z",
-      "confiancaPrazo": "alta",
-      "nota": 5,
-      "custoMilheiro": 23.43,
-      "acumulo": null,
-      "clube": {
-        "milheiro": 23.43,
-        "origem": "publicado na matéria",
-        "veredito": "nao vale",
-        "rotulo": "Caro",
-        "motivo": "milheiro a R$ 23,43 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-        "base": "clube",
-        "regua": {
-          "valor": 18.9,
-          "base": "mercado",
-          "amostras": 0,
-          "texto": "base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%"
-        },
-        "programa": "Livelo"
-      },
-      "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43",
-      "publicado": "2026-12-24T15:00:17.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/ultimo-dia-receber-23-mil-pontos-assinar-clube-livelo-essencial-milheiro-a-partir-r-2343/",
-          "titulo": "Último dia para receber 23 mil pontos ao assinar o Clube Livelo Essencial - Milheiro a partir de R$ 23,43",
-          "publicado": "2026-12-30T17:40:46.000Z"
-        },
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/clube-livelo-essencial-oferece-23-mil-pontos-para-novos-assinantes/",
-          "titulo": "Clube Livelo Essencial oferece 23 mil pontos para novos assinantes",
-          "publicado": "2026-12-24T15:00:17.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      },
-      "veredito": "nao vale",
-      "rotulo": "Caro",
-      "motivo": "milheiro a R$ 23,43 contra uma régua de R$ 18,90, base fraca, 0 preço(s) de Livelo visto(s); por ora uso o que o mercado paga menos 10%",
-      "baseVeredito": "clube",
-      "teto": null
     },
     {
       "id": "accor all|x|clube|2027-01-02",
