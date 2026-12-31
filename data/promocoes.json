@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T10:54:33.556Z",
-  "totalAtivas": 27,
-  "totalCampanhasAtivas": 20,
+  "atualizadoEm": "2026-12-31T11:04:37.297Z",
+  "totalAtivas": 28,
+  "totalCampanhasAtivas": 21,
   "combinacoes": [],
   "passagens": [
     {
@@ -2120,6 +2120,39 @@
       }
     },
     {
+      "id": "livelo|x|transferencia_bonificada|2027-01-03",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo",
+        "Esfera"
+      ],
+      "percentual": null,
+      "ate": "2027-01-03T11:00:04.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 10,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "titulo": "Como aproveitar transferência bonificada para acumular mais milhas",
+      "publicado": "2026-12-31T11:00:04.000Z",
+      "fontes": [
+        {
+          "fonte": "Passageiro de Primeira",
+          "link": "https://passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas/",
+          "titulo": "Como aproveitar transferência bonificada para acumular mais milhas",
+          "publicado": "2026-12-31T11:00:04.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "flying blue|x|clube|2027-01-01",
       "tipo": "clube",
       "tipoNome": "Clube / assinatura",
@@ -2677,6 +2710,32 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas",
+      "titulo": "Como aproveitar transferência bonificada para acumular mais milhas",
+      "link": "https://passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas/",
+      "fonte": "passageirodeprimeira",
+      "fonteNome": "Passageiro de Primeira",
+      "publicado": "2026-12-31T11:00:04.000Z",
+      "tipo": "transferencia_bonificada",
+      "tipoNome": "Transferência bonificada",
+      "origem": [
+        "Livelo",
+        "Esfera"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-03T11:00:04.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "As promoções de transferência bonificada são uma excelente oportunidade para quem quer acumular milhas e viajar gastando menos. Ao transferir pontos de programas como Livelo e Esfera para companhias aéreas, é possível receber milhas extras, multiplicando seu saldo de forma vantajosa. Fique atento às campanhas e compare os bônus oferecidos para maximizar seus resgates. O post Como aproveitar transf",
+      "coletadoEm": "2026-12-31T11:04:37.297Z",
+      "nota": 10
+    },
     {
       "id": "pontospravoar.com/alerta-ppv-azul-fidelidade-passagens-internacionais-18200-pontos",
       "titulo": "Alerta PPV! Azul Fidelidade tem passagens internacionais a partir de 18.200 pontos",
