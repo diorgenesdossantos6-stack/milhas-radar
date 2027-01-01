@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T14:24:32.551Z",
+  "atualizadoEm": "2027-01-01T14:34:30.286Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2027-01-02",
@@ -381,41 +381,6 @@
         "min": 21,
         "max": 21,
         "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
-    },
-    {
-      "id": "latam pass|x|acumulo|2027-01-01",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Latam Pass",
-      "origens": [
-        "Itau"
-      ],
-      "percentual": null,
-      "ate": "2027-01-01T14:25:16.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 3,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto",
-      "publicado": "2026-12-29T14:25:16.000Z",
-      "fontes": [
-        {
-          "fonte": "Passageiro de Primeira",
-          "link": "https://passageirodeprimeira.com/peca-o-cartao-latam-pass-itau-platinum-com-16-mil-milhas-na-adesao-e-ate-30-pontos-por-dolar-gasto-2/",
-          "titulo": "Peça o cartão LATAM Pass Itaú Platinum com 16 mil milhas na adesão e até 3,0 pontos por dólar gasto",
-          "publicado": "2026-12-29T14:25:16.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 18,
-        "max": 29.18,
-        "mediana": 24.3,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
     },
