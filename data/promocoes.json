@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-01T17:54:29.723Z",
-  "totalAtivas": 18,
-  "totalCampanhasAtivas": 17,
+  "atualizadoEm": "2027-01-01T18:04:43.820Z",
+  "totalAtivas": 17,
+  "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
     {
@@ -2337,41 +2337,6 @@
       "motivo": "sai mais caro do que a referência de mercado",
       "baseVeredito": "cotacao",
       "teto": null
-    },
-    {
-      "id": "livelo|x|acumulo|2027-01-01",
-      "tipo": "acumulo",
-      "tipoNome": "Acúmulo em loja parceira",
-      "destino": "Livelo",
-      "origens": [
-        "Livelo"
-      ],
-      "percentual": null,
-      "ate": "2027-01-01T18:00:23.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 0,
-      "custoMilheiro": null,
-      "acumulo": {
-        "porReal": 15,
-        "loja": null
-      },
-      "clube": null,
-      "titulo": "Oportunidade na Livelo: ganhe até 15 pontos por real em lojas selecionadas",
-      "publicado": "2026-12-29T18:00:23.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/oportunidade-livelo-ganhe-ate-15-pontos-real-lojas-selecionadas/",
-          "titulo": "Oportunidade na Livelo: ganhe até 15 pontos por real em lojas selecionadas",
-          "publicado": "2026-12-29T18:00:23.000Z"
-        }
-      ],
-      "referencia": {
-        "min": 21,
-        "max": 21,
-        "mediana": 21,
-        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
-      }
     },
     {
       "id": "latam pass|x|acumulo|2027-01-31",
