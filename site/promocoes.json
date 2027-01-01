@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T20:54:33.194Z",
+  "atualizadoEm": "2027-01-01T21:04:30.473Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2027-01-02",
@@ -139,32 +139,6 @@
         "mediana": 21,
         "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
       }
-    },
-    {
-      "id": "flying blue|x|clube|2027-01-01",
-      "tipo": "clube",
-      "tipoNome": "Clube / assinatura",
-      "destino": "Flying Blue",
-      "origens": [
-        "Esfera"
-      ],
-      "percentual": null,
-      "ate": "2027-01-01T21:00:05.000Z",
-      "confiancaPrazo": "baixa",
-      "nota": 10,
-      "custoMilheiro": null,
-      "acumulo": null,
-      "clube": null,
-      "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
-      "publicado": "2026-12-29T21:00:05.000Z",
-      "fontes": [
-        {
-          "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
-          "titulo": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
-          "publicado": "2026-12-29T21:00:05.000Z"
-        }
-      ]
     },
     {
       "id": "marriott bonvoy|x|acumulo|2027-01-15",
@@ -887,23 +861,6 @@
       "trechoDe": "endereco"
     },
     {
-      "id": "passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia",
-      "titulo": "Voe para Angra dos Reis no Carnaval a partir 15.500 pontos Azul + taxas por trecho utilizando a passagem cortesia",
-      "link": "https://passageirodeprimeira.com/voe-para-angra-dos-reis-no-carnaval-a-partir-15-500-pontos-azul-taxas-por-trecho-utilizando-a-passagem-cortesia/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-29T21:00:38.000Z",
-      "ate": "2027-01-01T21:00:38.000Z",
-      "dinheiro": null,
-      "milhas": 15500,
-      "programa": "Azul Fidelidade",
-      "origem": null,
-      "destino": "Angra dos Reis No Carnaval",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
-    },
-    {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
       "titulo": "Resgate passagens aéreas na Livelo a partir de 5.300 pontos + taxas",
       "link": "https://passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas/",
@@ -919,6 +876,22 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
+    },
+    {
+      "id": "passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto",
+      "titulo": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
+      "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-15-desconto-passagens-para-portugal-4-pontos-livelo-dolar-gasto/",
+      "fonte": "Passageiro de Primeira",
+      "publicado": "2026-12-17T17:00:14.000Z",
+      "ate": "2027-12-31T23:59:00.000Z",
+      "dinheiro": 900,
+      "milhas": null,
+      "programa": null,
+      "origem": null,
+      "destino": "Portugal",
+      "idaEVolta": false,
+      "taxas": false,
+      "ehLista": false
     }
   ],
   "regua": {
