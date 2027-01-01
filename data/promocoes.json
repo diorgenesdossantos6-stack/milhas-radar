@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2027-01-01T10:54:32.210Z",
-  "totalAtivas": 20,
+  "atualizadoEm": "2027-01-01T11:04:30.045Z",
+  "totalAtivas": 21,
   "totalCampanhasAtivas": 20,
   "combinacoes": [],
   "passagens": [
@@ -2554,9 +2554,9 @@
       "fontes": [
         {
           "fonte": "Pontos pra Voar",
-          "link": "https://pontospravoar.com/ganhe-ate-350-porcento-bonus-compra-milhas-smiles/",
-          "titulo": "Ganhe até 350% de bônus na compra de milhas Smiles",
-          "publicado": "2026-12-11T18:00:04.000Z"
+          "link": "https://pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000/",
+          "titulo": "Últimos dias! Smiles oferece até 15 mil milhas na adesão do Clube 1.000",
+          "publicado": "2027-01-01T11:00:05.000Z"
         }
       ],
       "referencia": {
@@ -2631,6 +2631,31 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000",
+      "titulo": "Últimos dias! Smiles oferece até 15 mil milhas na adesão do Clube 1.000",
+      "link": "https://pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2027-01-01T11:00:05.000Z",
+      "tipo": "clube",
+      "tipoNome": "Clube / assinatura",
+      "origem": [],
+      "destino": [
+        "Smiles"
+      ],
+      "par": "Smiles",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": null,
+      "clube": null,
+      "ate": "2027-01-04T11:00:05.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Corre que ainda dá tempo! A promoção de adesão ao Clube Smiles 1.000 está nos últimos dias, e quem ainda não é assinante tem pouco tempo para aproveitar. A campanha oferece até 15 mil milhas na hora, com opções de assinatura mensal e anual. Outro destaque é o custo do milheiro, que parte de apenas…",
+      "coletadoEm": "2027-01-01T11:04:30.045Z",
+      "nota": 0
+    },
     {
       "id": "passageirodeprimeira.com/trecho-cancun-a-partir-69-mil-milhas-smiles-taxas",
       "titulo": "Trecho para Cancún a partir de 69 mil milhas Smiles + taxas",
