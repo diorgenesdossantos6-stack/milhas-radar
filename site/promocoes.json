@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T21:54:52.050Z",
+  "atualizadoEm": "2027-01-01T22:04:33.021Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2027-01-02",
@@ -820,28 +820,6 @@
       "taxas": true,
       "ehLista": false,
       "trechoDe": "endereco"
-    },
-    {
-      "id": "pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais",
-      "titulo": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
-      "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
-      "fonte": "companhia",
-      "publicado": "2026-12-29T22:00:59.000Z",
-      "ate": "2027-01-01T22:00:59.000Z",
-      "dinheiro": 165,
-      "milhas": null,
-      "programa": "Latam Pass",
-      "origem": "Brasília",
-      "destino": "Vitória",
-      "idaEVolta": false,
-      "taxas": false,
-      "ehLista": false,
-      "iataOrigem": "BSB",
-      "iataDestino": "VIX",
-      "data": "2027-03-01",
-      "comMilhas": false,
-      "cabine": "Economy",
-      "trechoDe": "companhia"
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
