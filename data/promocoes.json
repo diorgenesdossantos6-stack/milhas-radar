@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-02T13:24:32.105Z",
+  "atualizadoEm": "2027-01-02T13:34:31.226Z",
   "totalAtivas": 16,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
@@ -285,22 +285,6 @@
       "programa": "Latam Pass",
       "origem": "São Paulo",
       "destino": "Cabo Frio",
-      "idaEVolta": false,
-      "taxas": true,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-pass-dez26",
-      "titulo": "Jalapão! Voos diretos da Latam de São Paulo para Palmas por 7 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-pass-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-30T13:29:34.000Z",
-      "ate": "2027-01-02T13:29:34.000Z",
-      "dinheiro": null,
-      "milhas": 7000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Palmas",
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
