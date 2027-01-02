@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-02T13:44:30.184Z",
+  "atualizadoEm": "2027-01-02T13:54:31.895Z",
   "totalAtivas": 16,
   "totalCampanhasAtivas": 15,
   "combinacoes": [],
@@ -271,22 +271,6 @@
       "destino": "Alter",
       "idaEVolta": true,
       "taxas": false,
-      "ehLista": false
-    },
-    {
-      "id": "melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26",
-      "titulo": "Arraial do Cabo e Búzios! Voos de São Paulo para Cabo Frio por 5 mil milhas o trecho",
-      "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26",
-      "fonte": "Melhores Destinos",
-      "publicado": "2026-12-30T13:45:30.000Z",
-      "ate": "2027-01-02T13:45:30.000Z",
-      "dinheiro": null,
-      "milhas": 5000,
-      "programa": "Latam Pass",
-      "origem": "São Paulo",
-      "destino": "Cabo Frio",
-      "idaEVolta": false,
-      "taxas": true,
       "ehLista": false
     },
     {
