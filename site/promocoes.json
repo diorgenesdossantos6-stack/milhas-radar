@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-02T01:44:35.640Z",
+  "atualizadoEm": "2027-01-02T01:54:31.064Z",
   "campanhasAtivas": [
     {
       "id": "smiles|80|transferencia_bonificada|2027-01-02",
@@ -39,8 +39,9 @@
       "teto": 100,
       "esperar": {
         "cadencia": 90,
-        "desde": 2,
-        "texto": "costuma repetir a cada 90 dias"
+        "desde": 3,
+        "falta": 87,
+        "texto": "a próxima costuma demorar mais 87 dias, então esperar tem custo"
       }
     },
     {
