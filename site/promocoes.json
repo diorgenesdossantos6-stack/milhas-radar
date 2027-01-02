@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-02T12:14:32.780Z",
+  "atualizadoEm": "2027-01-02T12:24:33.035Z",
   "campanhasAtivas": [
     {
       "id": "azul fidelidade|50|acumulo|2027-03-31",
@@ -796,23 +796,6 @@
       "idaEVolta": false,
       "taxas": true,
       "ehLista": false
-    },
-    {
-      "id": "passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass",
-      "titulo": "Voe para Bruxelas a partir de 55 mil milhas LATAM Pass",
-      "link": "https://passageirodeprimeira.com/voe-para-bruxelas-a-partir-55-mil-milhas-latam-pass/",
-      "fonte": "Passageiro de Primeira",
-      "publicado": "2026-12-30T12:20:52.000Z",
-      "ate": "2027-01-02T12:20:52.000Z",
-      "dinheiro": null,
-      "milhas": 55000,
-      "programa": "Latam Pass",
-      "origem": null,
-      "destino": "Bruxelas",
-      "idaEVolta": true,
-      "taxas": true,
-      "ehLista": false,
-      "trechoDe": "endereco"
     },
     {
       "id": "passageirodeprimeira.com/resgate-passagens-aereas-livelo-a-partir-5-300-pontos-taxas",
