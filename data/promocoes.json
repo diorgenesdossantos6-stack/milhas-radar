@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-02T10:54:30.077Z",
-  "totalAtivas": 16,
-  "totalCampanhasAtivas": 15,
+  "atualizadoEm": "2027-01-02T11:04:31.605Z",
+  "totalAtivas": 17,
+  "totalCampanhasAtivas": 16,
   "combinacoes": [],
   "passagens": [
     {
@@ -2117,6 +2117,41 @@
       ]
     },
     {
+      "id": "livelo|x|acumulo|2027-01-05",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "destino": "Livelo",
+      "origens": [
+        "Livelo"
+      ],
+      "percentual": null,
+      "ate": "2027-01-05T11:00:59.000Z",
+      "confiancaPrazo": "baixa",
+      "nota": 0,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Turbo"
+      },
+      "clube": null,
+      "titulo": "Livelo lança nova oferta para multiplicar pontos em até 15x no Turbo Livelo",
+      "publicado": "2027-01-02T11:00:59.000Z",
+      "fontes": [
+        {
+          "fonte": "Pontos pra Voar",
+          "link": "https://pontospravoar.com/livelo-lanca-nova-oferta-multiplicar-pontos-ate-15x-turbo-livelo/",
+          "titulo": "Livelo lança nova oferta para multiplicar pontos em até 15x no Turbo Livelo",
+          "publicado": "2027-01-02T11:00:59.000Z"
+        }
+      ],
+      "referencia": {
+        "min": 21,
+        "max": 21,
+        "mediana": 21,
+        "fonte": "iDinheiro (tabela comparativa MaxMilhas/HotMilhas/BankMilhas)"
+      }
+    },
+    {
       "id": "azul fidelidade|x|acumulo|2027-03-31",
       "tipo": "acumulo",
       "tipoNome": "Acúmulo em loja parceira",
@@ -2436,6 +2471,34 @@
     }
   ],
   "promocoes": [
+    {
+      "id": "pontospravoar.com/livelo-lanca-nova-oferta-multiplicar-pontos-ate-15x-turbo-livelo",
+      "titulo": "Livelo lança nova oferta para multiplicar pontos em até 15x no Turbo Livelo",
+      "link": "https://pontospravoar.com/livelo-lanca-nova-oferta-multiplicar-pontos-ate-15x-turbo-livelo/",
+      "fonte": "pontospravoar",
+      "fonteNome": "Pontos pra Voar",
+      "publicado": "2027-01-02T11:00:59.000Z",
+      "tipo": "acumulo",
+      "tipoNome": "Acúmulo em loja parceira",
+      "origem": [
+        "Livelo"
+      ],
+      "destino": [],
+      "par": "Livelo",
+      "percentual": null,
+      "passagem": null,
+      "custoMilheiro": null,
+      "acumulo": {
+        "porReal": null,
+        "loja": "Turbo"
+      },
+      "clube": null,
+      "ate": "2027-01-05T11:00:59.000Z",
+      "confiancaPrazo": "baixa",
+      "resumo": "Que tal dar um impulso no seu saldo Livelo? A nova campanha do Turbo Livelo permite multiplicar os pontos em até 15x, com a possibilidade de economizar ainda mais ao escolher o pagamento via Pix. Veja os detalhes da promoção e confira as opções disponíveis! Turbo Livelo Nesta oferta, a Livelo oferece a seus clientes…",
+      "coletadoEm": "2027-01-02T11:04:31.605Z",
+      "nota": 0
+    },
     {
       "id": "pontospravoar.com/ultimos-dias-smiles-oferece-ate-15-mil-milhas-adesao-clube-1000",
       "titulo": "Últimos dias! Smiles oferece até 15 mil milhas na adesão do Clube 1.000",
